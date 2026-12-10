@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lurk прототип</title>
+<meta name="claude:search" content="Прототип мобильного приложения для поиска одежды: официальные магазины со скидками, ресейл и похожие вещи от инди и Instagram-брендов. Есть лента рекомендаций, календарь дропов, избранное с уведомлениями о цене и расчёт цены с доставкой и налогами. Похоже на Lyst или Shop, чёрно-белый интерфейс с красными ценниками.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday product: a shopping app people open daily, confident and quiet
+   IDEA a price tag / drop flyer: black ink on white, red sale stamp, every link marked as live
+   PICTURE the working app itself; each item drawn as a garment silhouette on its own colour tile
+   COLOUR white ground, ink #0c0c0c, sale red #e8321e, verified green #0a7d4f; night #0b0b0b
+   TYPE Archivo 800 for brand and prices, Inter for text
+   LAYOUT one phone-width app column with top search and bottom tab bar; on wide screens it sits centred on a grey field */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--out:light-dark(#e9e8e4,#000);--ink:light-dark(#0c0c0c,#f1f1f1);--mut:light-dark(#6a6a6a,#9a9a9a);--line:light-dark(#e5e5e5,#262626);--sur:light-dark(#f4f3f1,#161616);--red:#e8321e;--ok:light-dark(#0a7d4f,#3ccf8e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--out);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+.app{max-width:520px;height:100%;margin:0 auto;background:var(--bg);display:flex;flex-direction:column;position:relative}
+header{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.logo{font:800 26px/1 Archivo,sans-serif;letter-spacing:-.03em}
+.logo i{font-style:normal;color:var(--red)}
+.demo{font-size:12px;color:var(--mut)}
+main{flex:1;overflow-y:auto;padding:4px 16px 24px}
+h2{font:800 22px/1.1 Archivo,sans-serif;letter-spacing:-.02em;margin:22px 0 10px}
+h2 small{font:400 13px Inter,sans-serif;color:var(--mut);margin-left:6px;letter-spacing:0}
+.sub{color:var(--mut);font-size:13px;margin:-4px 0 10px}
+nav.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav.tabs button{background:none;border:0;padding:8px 0 10px;display:grid;justify-items:center;gap:2px;font-size:11px;color:var(--mut);cursor:pointer;min-height:52px}
+nav.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+nav.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.search{display:flex;gap:8px;margin-top:12px}
+.search input{flex:1;height:44px;border:1.5px solid var(--ink);border-radius:10px;padding:0 12px;font-size:16px;background:var(--bg)}
+.ibtn{width:44px;height:44px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg);display:grid;place-items:center;cursor:pointer;flex:none}
+.ibtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--sur);border-radius:10px;padding:3px;margin-top:12px}
+.seg button{border:0;background:none;padding:9px 4px;border-radius:8px;font-weight:600;font-size:13px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer;min-height:36px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select.chip{appearance:none;padding-right:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:none;border:0;padding:0;text-align:left;cursor:pointer;display:block;width:100%}
+.tile{aspect-ratio:4/5;border-radius:12px;position:relative;overflow:hidden;display:grid;place-items:center}
+.tile svg.g{width:74%;height:74%}
+.tag{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font:800 12px/1 Archivo,sans-serif;padding:5px 7px;border-radius:5px}
+.tag.k{background:#0c0c0c}
+.heart{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.85);display:grid;place-items:center;cursor:pointer}
+.heart svg{width:18px;height:18px;fill:none;stroke:#0c0c0c;stroke-width:2}
+.heart.on svg{fill:var(--red);stroke:var(--red)}
+.cb{font-weight:600;font-size:13px;margin-top:8px}
+.cn{font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cp{font:800 16px Archivo,sans-serif;white-space:nowrap}
+.cp s{font:400 12px Inter,sans-serif;color:var(--mut);margin-left:4px}
+.cp .x{font:500 12px Inter,sans-serif;color:var(--ok);margin-left:6px}
+.cp em{font-style:normal;color:var(--red)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:42%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.rail>*{scroll-snap-align:start}
+.brand{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:4px}
+.brand b{font:800 17px/1.1 Archivo,sans-serif}
+.brand .mut{color:var(--mut);font-size:12px}
+.why{font-size:12px;color:var(--ok)}
+.brand a{font-size:13px;font-weight:600}
+.drop{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.drop .t{font:800 22px/1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.drop b{display:block}
+.drop span{color:var(--mut);font-size:13px}
+.rem{border:1.5px solid var(--ink);background:var(--bg);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;cursor:pointer;min-height:36px;white-space:nowrap}
+.rem[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.day{font:800 15px Archivo,sans-serif;margin:20px 0 0;color:var(--mut)}
+.empty{border:1.5px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mut);margin-top:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row label{font-weight:600}
+.sheet{position:absolute;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;z-index:5}
+.sheet.open{display:flex}
+.panel{background:var(--bg);width:100%;max-height:92%;overflow-y:auto;border-radius:18px 18px 0 0;padding:0 16px 24px}
+.grab{position:sticky;top:0;background:var(--bg);padding:10px 0 6px;display:flex;justify-content:space-between;align-items:center;z-index:1}
+.grab button{border:0;background:var(--sur);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600;min-height:40px}
+.hero{aspect-ratio:16/10;border-radius:14px;display:grid;place-items:center}
+.hero svg.g{height:84%}
+.pt{font:800 28px/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:14px 0 2px}
+.offer{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.offer.best{border:2px solid var(--ink)}
+.os{font-weight:600}
+.ot{font-size:11px;font-weight:600;border-radius:4px;padding:2px 6px;margin-left:6px;background:var(--sur);vertical-align:2px}
+.om{font-size:12px;color:var(--mut)}
+.om .ok{color:var(--ok);font-weight:600}
+.live{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:5px;vertical-align:1px}
+.op{text-align:right;font:800 18px Archivo,sans-serif;white-space:nowrap}
+.op small{display:block;font:400 12px Inter,sans-serif;color:var(--mut)}
+.buy{grid-column:1/-1;display:block;text-align:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;border-radius:10px;padding:11px;margin-top:6px}
+.alert{display:flex;gap:8px;margin-top:16px;align-items:center;flex-wrap:wrap}
+.alert input{width:110px;height:44px;border:1.5px solid var(--ink);border-radius:10px;padding:0 10px;font-size:16px;background:var(--bg)}
+.alert button{height:44px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:600;padding:0 14px;cursor:pointer}
+.note{font-size:12px;color:var(--mut);margin-top:14px}
+.photo{display:flex;gap:10px;align-items:center;margin-top:12px;padding:10px;background:var(--sur);border-radius:10px;font-size:13px}
+.photo img{width:48px;height:48px;object-fit:cover;border-radius:8px}
+.vs{background:var(--sur);border-radius:12px;padding:12px;margin:12px 0;display:flex;gap:12px;align-items:center}
+.vs .tile{width:64px;aspect-ratio:1;flex:none}
+.toast{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap;z-index:9}
+.toast.on{opacity:1}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(min-width:900px){.app{box-shadow:0 0 0 1px var(--line)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="top"><div class="logo">lurk<i>.</i></div><div class="demo">Прототип · демо-цены</div></div>
+    <div class="search" id="sbar">
+      <input id="q" type="search" placeholder="Бренд, модель, вещь…" autocomplete="off" aria-label="Поиск">
+      <label class="ibtn" title="Поиск по фото"><input id="pf" type="file" accept="image/*" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></label>
+    </div>
+  </header>
+  <main id="m"></main>
+  <nav class="tabs" id="nav"></nav>
+  <div class="sheet" id="sh"><div class="panel" id="sp"></div></div>
+  <div class="toast" id="toast"></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-tee" viewBox="0 0 100 100"><path d="M30 18 42 13q8 7 16 0l12 5 14 14-10 8-6-5v50H32V35l-6 5-10-8z"/></symbol>
+  <symbol id="g-hoodie" viewBox="0 0 100 100"><path d="M32 26q18-20 36 0l12 6 10 38-10 2-8-28v42H28V44l-8 28-10-2 10-38z"/><path d="M40 26q10 12 20 0M38 66h24l4 14H34z" fill="none"/></symbol>
+  <symbol id="g-pants" viewBox="0 0 100 100"><path d="M30 10h40l5 80H56L50 38l-6 52H25z"/><path d="M30 18h40" fill="none"/></symbol>
+  <symbol id="g-jacket" viewBox="0 0 100 100"><path d="M34 16l10-4 6 7 6-7 10 4 14 10 8 46-10 2-6-28v42H28V46l-6 28-10-2 8-46z"/><path d="M50 19v67M36 60h8M56 60h8" fill="none"/></symbol>
+  <symbol id="g-sneaker" viewBox="0 0 100 100"><path d="M8 64q2-16 18-18l14-8q8 12 22 12l18 4q12 4 12 14v4H8z"/><path d="M8 70h84v8H8z" opacity=".55"/><path d="M42 44l6 8M50 42l6 9" fill="none"/></symbol>
+  <symbol id="g-boot" viewBox="0 0 100 100"><path d="M30 10h28v46q22 2 30 12v12H28z"/><path d="M28 74h60v8H28z" opacity=".55"/><path d="M58 56q-6 10 0 18" fill="none"/></symbol>
+</svg>
+<script>
+{
+const SITES={
+  ssense:['SSENSE','https://www.ssense.com'],mytheresa:['Mytheresa','https://www.mytheresa.com'],farfetch:['Farfetch','https://www.farfetch.com'],
+  end:['END.','https://www.endclothing.com'],nike:['Nike','https://www.nike.com/w?q='],margiela:['Maison Margiela','https://www.maisonmargiela.com'],
+  bape:['BAPE','https://us.bape.com'],ebay:['eBay','https://www.ebay.com/sch/i.html?_nkw='],stockx:['StockX','https://stockx.com/search?s='],
+  goat:['GOAT','https://www.goat.com/search?query='],vestiaire:['Vestiaire Collective','https://www.vestiairecollective.com/search/?q='],grailed:['Grailed','https://www.grailed.com']
+};
+const AUTH={stockx:1,goat:1,vestiaire:1};
+// o: [site, type shop|resale, price EUR, old price, origin region, shipping, ebay auth guarantee, minutes since check, sizes]
+const P=[
+ {id:'ro-geo',b:'Rick Owens',n:'Geobasket',k:'sneaker',c:'#111',t:'#e7e4de',tags:['dark','avant','luxury'],o:[['ssense','shop',690,1150,'CA',25,0,6,'41–45'],['mytheresa','shop',1180,0,'EU',0,0,14,'40–46'],['grailed','resale',420,0,'US',35,0,9,'43'],['ebay','resale',480,0,'US',30,1,3,'42, 44'],['vestiaire','resale',510,0,'EU',12,0,21,'42']]},
+ {id:'ro-ram',b:'Rick Owens',n:'Ramones Low',k:'sneaker',c:'#1b1b1b',t:'#dcdcdc',tags:['dark','avant','punk'],o:[['ssense','shop',640,920,'CA',25,0,11,'40–45'],['end','shop',860,0,'UK',15,0,7,'41–46'],['grailed','resale',380,0,'US',35,0,18,'44'],['vestiaire','resale',410,0,'EU',12,0,26,'43']]},
+ {id:'ro-cargo',b:'Rick Owens DRKSHDW',n:'Creatch Cargo',k:'pants',c:'#2b2b2b',t:'#e9e6e0',tags:['dark','avant','denim'],o:[['ssense','shop',395,610,'CA',25,0,5,'XS–L'],['farfetch','shop',520,0,'EU',10,0,30,'S–XL'],['grailed','resale',230,0,'US',30,0,12,'M']]},
+ {id:'mm-tabi',b:'Maison Margiela',n:'Tabi Boots',k:'boot',c:'#5b3a29',t:'#efe7dc',tags:['avant','minimal','luxury'],o:[['margiela','shop',990,0,'EU',0,0,8,'36–44'],['farfetch','shop',742,990,'EU',10,0,16,'38–42'],['vestiaire','resale',430,0,'EU',12,0,4,'41'],['grailed','resale',390,0,'US',35,0,27,'43']]},
+ {id:'mm-rep',b:'Maison Margiela',n:'Replica Sneakers',k:'sneaker',c:'#e9e2d0',t:'#d7d3c8',tags:['minimal','luxury'],o:[['mytheresa','shop',495,0,'EU',0,0,9,'40–46'],['end','shop',372,495,'UK',15,0,13,'41–45'],['ebay','resale',210,0,'EU',15,1,5,'43']]},
+ {id:'mmj-skull',b:'Mastermind Japan',n:'Skull Logo Hoodie',k:'hoodie',c:'#151515',t:'#e3e3e3',tags:['japan','dark','street'],o:[['grailed','resale',260,0,'US',35,0,10,'M, L'],['ebay','resale',310,0,'JP',28,1,2,'L'],['vestiaire','resale',340,0,'EU',12,0,33,'M']]},
+ {id:'bape-shark',b:'BAPE',n:'Shark Full Zip Hoodie',k:'hoodie',c:'#3f6b3a',t:'#e6efe2',tags:['japan','street','y2k'],o:[['bape','shop',420,0,'US',20,0,15,'S–XXL'],['stockx','resale',380,0,'EU',15,0,6,'M, L, XL'],['goat','resale',395,0,'US',25,0,19,'L'],['ebay','resale',300,0,'US',30,0,4,'M']]},
+ {id:'tf-knit',b:'Tom Ford',n:'Cashmere Crewneck',k:'tee',c:'#6e6253',t:'#f0ebe3',tags:['luxury','minimal'],o:[['mytheresa','shop',1190,1700,'EU',0,0,7,'48–56'],['farfetch','shop',1360,0,'EU',10,0,22,'46–54'],['vestiaire','resale',480,0,'EU',12,0,40,'50']]},
+ {id:'ch-hood',b:'Chrome Hearts',n:'Horseshoe Hoodie',k:'hoodie',c:'#0e0e0e',t:'#ececec',tags:['punk','luxury','street','y2k'],o:[['stockx','resale',950,0,'US',25,0,8,'M, L'],['goat','resale',1020,0,'US',25,0,12,'S, XL'],['ebay','resale',780,0,'US',30,1,3,'L'],['grailed','resale',700,0,'US',35,0,15,'M']]},
+ {id:'chanel-tw',b:'Chanel',n:'Tweed Jacket',k:'jacket',c:'#d9cfc1',t:'#f4efe8',tags:['luxury','minimal'],o:[['vestiaire','resale',2900,0,'EU',0,0,20,'36, 38'],['ebay','resale',3200,0,'US',40,1,9,'40']]},
+ {id:'nike-am95',b:'Nike',n:'Air Max 95',k:'sneaker',c:'#4a4f57',t:'#e4e8ec',tags:['sport','street','y2k'],o:[['nike','shop',129,189,'EU',0,0,4,'38–47'],['end','shop',179,0,'UK',15,0,18,'40–46'],['stockx','resale',140,0,'EU',15,0,6,'42, 43']]},
+ {id:'nike-acg',b:'Nike ACG',n:'Storm-FIT Jacket',k:'jacket',c:'#7a8a3a',t:'#eef0e2',tags:['sport','street'],o:[['nike','shop',189,299,'EU',0,0,10,'S–XL'],['end','shop',229,299,'UK',15,0,25,'M–XL'],['grailed','resale',150,0,'US',30,0,31,'L']]}
+];
+const INDIE=[
+ {b:'Alurehope',city:'США',url:'https://alurehope.us',tags:['grunge','washed','street','y2k']},
+ {b:'Reeinvigorate',city:'США',url:'https://reeinvigorate.us',tags:['washed','denim','grunge','dark']},
+ {b:'RDB Studios',city:'Лос-Анджелес',url:'https://rdbstudios.store',tags:['grunge','street','dark','punk']},
+ {b:'Peace in War',city:'США',url:'',tags:['street','punk','y2k']},
+ {b:'Divine Lyfe',city:'США',url:'',tags:['rhinestone','y2k','street']},
+ {b:'Bravest Studios',city:'США',url:'',tags:['washed','street','minimal']},
+ {b:'Love Rock Apparel',city:'США',url:'',tags:['rhinestone','punk','y2k','denim']}
+];
+const IND=[
+ {id:'i1',b:'Alurehope',n:'Washed Zip Hoodie',k:'hoodie',c:'#5c5650',t:'#ebe6df',p:110},
+ {id:'i2',b:'Reeinvigorate',n:'Flared Distressed Denim',k:'pants',c:'#3c4a63',t:'#e2e7ef',p:140},
+ {id:'i3',b:'RDB Studios',n:'Faded Heavy Hoodie',k:'hoodie',c:'#222',t:'#e6e6e6',p:120},
+ {id:'i4',b:'Peace in War',n:'Boxy Graphic Tee',k:'tee',c:'#efefef',t:'#d9d9d9',p:55},
+ {id:'i5',b:'Divine Lyfe',n:'Rhinestone Tee',k:'tee',c:'#141414',t:'#ede7f1',p:65},
+ {id:'i6',b:'Bravest Studios',n:'Heavyweight Hoodie',k:'hoodie',c:'#8a8174',t:'#f1ede6',p:95},
+ {id:'i7',b:'Love Rock Apparel',n:'Studded Flare Jeans',k:'pants',c:'#2a2f3a',t:'#e3e5ea',p:130},
+ {id:'i8',b:'RDB Studios',n:'Leather-look Jacket',k:'jacket',c:'#1a1a1a',t:'#e2dfda',p:180}
+];
+const DROPS=[[0,'20:00','Divine Lyfe','Winter rhinestone collection'],[1,'19:00','RDB Studios','Faded hoodies, restock'],[2,'18:00','Alurehope','Drop 07'],[2,'21:00','Love Rock Apparel','Studded denim'],[4,'17:00','Nike','Air Max 95, новые расцветки'],[5,'20:00','Reeinvigorate','Flare denim, ограниченный тираж']];
+const C={EE:['Эстония','EU','EUR',.24],FI:['Финляндия','EU','EUR',.255],DE:['Германия','EU','EUR',.19],FR:['Франция','EU','EUR',.2],GB:['Великобритания','UK','GBP',.2],US:['США','US','USD',0]};
+const RATE={EUR:1,GBP:.86,USD:1.08},SYM={EUR:'€',GBP:'£',USD:'$'};
+const SYN={худи:'hoodie',кофта:'hoodie',толстовка:'hoodie',кроссовки:'sneaker',кроссы:'sneaker',ботинки:'boot',сапоги:'boot',штаны:'pants',джинсы:'pants',брюки:'pants',куртка:'jacket',пиджак:'jacket',футболка:'tee',свитер:'tee'};
+let S={liked:['Rick Owens','Chrome Hearts'],fav:[],alerts:{},country:'EE',auth:false,remind:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem('lurk')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
+let tab='home',seg='shop',photo=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cur=()=>C[S.country][2];
+const fmt=v=>{const c=cur();return Math.round(v*RATE[c]).toLocaleString('ru-RU')+' '+SYM[c]};
+function landed(o){const [,, p,, r, sh]=o;const [, reg,, vat]=C[S.country];const base=p+sh;if(r===reg)return {t:base,tax:0};const duty=reg==='US'?base*.1:base*.12;const v=(base+duty)*vat;return {t:base+duty+v,tax:duty+v}}
+const url=(s,q)=>{const u=SITES[s][1];return u.endsWith('=')?u+encodeURIComponent(q):u};
+const art=(k,c,t,cls='tile')=>`<div class="${cls}" style="background:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg></div>`;
+const heartSvg='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
+function best(p,ty){const os=p.o.filter(o=>(!ty||o[1]===ty)&&(!S.auth||AUTH[o[0]]||o[6]));if(!os.length)return null;return os.map(o=>({o,l:landed(o).t})).sort((a,b)=>a.l-b.l)[0]}
+function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math.round((1-o[2]/o[3])*100):0;
+ return `<div><button class="card" data-p="${p.id}">${art(p.k,p.c,p.t).replace('</div>',(off?`<span class="tag">−${off}%</span>`:'')+'</div>')}<div class="cb">${esc(p.b)}</div><div class="cn">${esc(p.n)}</div><div class="cp">${off?'<em>':''}от ${fmt(b.l)}${off?'</em>':''}</div><div class="cn">${p.o.filter(x=>!ty||x[1]===ty).length} предл. · ${SITES[o[0]][0]}</div></button></div>`}
+function match(q){q=q.trim().toLowerCase();if(!q)return P;const w=Object.keys(SYN).find(x=>q.includes(x));const k=w?SYN[w]:null;return P.filter(p=>{const h=(p.b+' '+p.n+' '+p.k).toLowerCase();return h.includes(q)||k===p.k||q.split(/\s+/).every(x=>h.includes(x))})}
+const brandTags=b=>INDIE.find(x=>x.b===b)?.tags||[];
+function userTags(){const t=new Set();S.liked.forEach(b=>{P.filter(p=>p.b.startsWith(b)).forEach(p=>p.tags.forEach(x=>t.add(x)));brandTags(b).forEach(x=>t.add(x))});return t}
+const TAGRU={dark:'тёмное',avant:'авангард',luxury:'люкс',punk:'панк',japan:'японское',street:'стрит',y2k:'Y2K',minimal:'минимализм',sport:'спорт',denim:'денним',grunge:'гранж',washed:'варёное',rhinestone:'стразы'};
+function indieRanked(tags){return INDIE.map(x=>({...x,sc:x.tags.filter(t=>tags.has(t)).length,hit:x.tags.filter(t=>tags.has(t))})).sort((a,b)=>b.sc-a.sc)}
+function brandCard(x){return `<div class="brand"><b>${esc(x.b)}</b><span class="mut">${esc(x.city)} · ${x.tags.map(t=>TAGRU[t]).join(', ')}</span>${x.hit&&x.hit.length?`<span class="why">Похоже на твой вкус: ${x.hit.map(t=>TAGRU[t]).join(', ')}</span>`:''}${x.url?`<a href="${x.url}" target="_blank" rel="noopener">${esc(x.url.replace('https://',''))} ↗</a>`:'<span class="mut">сайт уточняется</span>'}</div>`}
+function dayLabel(d){if(d===0)return 'Сегодня';if(d===1)return 'Завтра';const x=new Date();x.setDate(x.getDate()+d);return x.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}
+function dropRow(d,i){const on=S.remind.includes(i);return `<div class="drop"><div class="t">${d[1]}</div><div><b>${esc(d[2])}</b><span>${esc(d[3])}</span></div><button class="rem" data-r="${i}" aria-pressed="${on}">${on?'Напомню':'Напомнить'}</button></div>`}
+function home(){const tags=userTags();const sale=P.filter(p=>p.o.some(o=>o[3]));const inds=indieRanked(tags).slice(0,5);
+ return `<h2>Для тебя</h2><p class="sub">Ты любишь: ${S.liked.map(esc).join(', ')||'ничего не выбрано'} · <a href="#" data-go="profile">изменить</a></p>
+ <h2>Скидки сейчас <small>в официальных магазинах</small></h2><div class="rail">${sale.map(p=>card(p,'shop')).join('')}</div>
+ <h2>Инди-бренды в твоём вкусе</h2><div class="rail">${inds.map(brandCard).join('')}</div>
+ <h2>Ближайшие дропы</h2>${DROPS.slice(0,3).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}`}
+function search(){const q=$('q').value;let body='';
+ const f=`<div class="seg" role="group">${[['shop','Магазины'],['resale','Ресейл'],['vibe','Тот же вайб']].map(([k,l])=>`<button data-seg="${k}" aria-pressed="${seg===k}">${l}</button>`).join('')}</div>`+
+ (photo?`<div class="photo"><img src="${photo}" alt=""><span>Поиск по фото. В прототипе показан пример выдачи, распознавание подключим на следующем этапе.</span></div>`:'');
+ if(seg==='vibe'){const src=match(q).slice(0,1)[0];const tags=src?new Set(src.tags):userTags();const ranked=indieRanked(tags);
+  const items=IND.map(i=>({...i,sc:brandTags(i.b).filter(t=>tags.has(t)).length})).sort((a,b)=>b.sc-a.sc);
+  const ref=src?best(src):null;
+  body=(src&&q.trim()?`<div class="vs">${art(src.k,src.c,src.t)}<div><div class="cb" style="margin:0">Похоже на ${esc(src.b)} ${esc(src.n)}</div><div class="cn">оригинал от ${fmt(ref.l)} · ниже вещи в том же стиле</div></div></div>`:`<p class="sub" style="margin-top:12px">Не знаешь, что хочешь? Вот вещи под твой вкус от небольших брендов.</p>`)+
+  `<div class="grid">${items.map(i=>`<div>${(u=>u?`<a class="card" href="${u}" target="_blank" rel="noopener" style="text-decoration:none">`:'<div class="card">')(INDIE.find(x=>x.b===i.b).url)}${art(i.k,i.c,i.t).replace('</div>','<span class="tag k">инди</span></div>')}<div class="cb">${esc(i.b)}</div><div class="cn">${esc(i.n)}</div><div class="cp">${fmt(i.p)}${ref&&q.trim()?(n=>`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`)(Math.max(2,Math.round(ref.l/i.p))):''}</div>${INDIE.find(x=>x.b===i.b).url?'</a>':'</div>'}</div>`).join('')}</div>`+
+  `<h2>Бренды в этом стиле</h2><div class="rail">${ranked.slice(0,5).map(brandCard).join('')}</div>`}
+ else{const list=match(q).filter(p=>best(p,seg));
+  body=`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`+
+  (list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`)}
+ return f+body}
+function drops(){let last=-1;return `<h2>Дропы</h2><p class="sub">Время по твоему часовому поясу. Напомним за 15 минут до старта.</p>`+DROPS.map((d,i)=>{const h=d[0]!==last?`<div class="day">${dayLabel(d[0])}</div>`:'';last=d[0];return h+dropRow(d,i)}).join('')}
+function favs(){const list=P.filter(p=>S.fav.includes(p.id));return `<h2>Избранное</h2>`+(list.length?`<div class="grid">${list.map(p=>{const a=S.alerts[p.id];return card(p).replace('</button></div>',`${a?`<div class="cn" style="color:var(--red)">Уведомим, если ≤ ${fmt(a)}</div>`:''}</button></div>`)}).join('')}</div>`:`<div class="empty">Нажми на сердечко у вещи, и мы будем следить за её ценой во всех магазинах и на ресейле.</div>`)}
+function profile(){const brands=[...new Set(P.map(p=>p.b.replace(' DRKSHDW','').replace(' ACG','')).concat(INDIE.map(x=>x.b)))];
+ return `<h2>Профиль</h2><div class="row"><label for="cty">Страна доставки</label><select id="cty" class="chip">${Object.entries(C).map(([k,v])=>`<option value="${k}"${k===S.country?' selected':''}>${v[0]} · ${v[2]}</option>`).join('')}</select></div>
+ <p class="sub" style="margin-top:8px">Цены показываем «под ключ»: с доставкой, пошлиной и НДС твоей страны (примерный расчёт).</p>
+ <h2>Любимые бренды</h2><div class="filters">${brands.map(b=>`<button class="chip" data-like="${esc(b)}" aria-pressed="${S.liked.includes(b)}">${esc(b)}</button>`).join('')}</div>
+ <p class="note">Это прототип: цены, наличие, дропы и время проверки — демо-данные. Ссылки ведут на настоящие сайты магазинов (для eBay, StockX, GOAT, Vestiaire и Nike — сразу на поиск этой модели).</p>`}
+function sheet(id){const p=P.find(x=>x.id===id);const os=p.o.map(o=>({o,...landed(o)})).sort((a,b)=>a.t-b.t);const fav=S.fav.includes(id);
+ $('sp').innerHTML=`<div class="grab"><button data-close>Закрыть</button><button class="heart ${fav?'on':''}" data-fav="${id}" aria-label="В избранное" style="position:static;background:var(--sur)">${heartSvg}</button></div>
+ ${art(p.k,p.c,p.t,'hero')}<div class="pt">${esc(p.b)}<br>${esc(p.n)}</div><div class="sub" style="margin:4px 0 0">${os.length} предложений · отсортировано по цене под ключ для: ${C[S.country][0]}</div>
+ ${os.map((x,i)=>{const o=x.o;const au=AUTH[o[0]]||o[6];return `<div class="offer${i?'':' best'}"><div><span class="os">${SITES[o[0]][0]}</span><span class="ot">${o[1]==='shop'?'Магазин':'Ресейл'}</span><div class="om"><span class="live"></span>Ссылка проверена ${o[7]} мин назад · размеры ${o[8]}</div><div class="om">${au?'<span class="ok">Проверка подлинности</span> · ':''}${x.tax?'вкл. пошлину и НДС '+fmt(x.tax):'без таможни'}${o[5]?' · доставка '+fmt(o[5]):''}</div></div>
+  <div class="op">${fmt(x.t)}<small>${o[3]?`<s>${fmt(o[3])}</s> `:''}цена ${fmt(o[2])}</small></div><a class="buy" href="${url(o[0],p.b+' '+p.n)}" target="_blank" rel="noopener">${i?'Открыть':'Лучшая цена · открыть'} на ${SITES[o[0]][0]} ↗</a></div>`}).join('')}
+ <div class="alert"><label for="al">Уведомить, если цена ниже</label><input id="al" type="number" inputmode="numeric" value="${S.alerts[id]?Math.round(S.alerts[id]*RATE[cur()]):Math.round(os[0].t*.85*RATE[cur()])}"><button data-alert="${id}">Следить</button></div>
+ <p class="note">Подлинность гарантирует продавец или площадка. Мы показываем, где купить, и отмечаем площадки с проверкой.</p>`;
+ $('sh').classList.add('open')}
+const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'],['search','Поиск','<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/>'],['drops','Дропы','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'],['favs','Избранное','<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>'],['profile','Профиль','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6 8-6s7 1.5 8 6"/>']];
+let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
+function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
+ $('m').innerHTML={home,search,drops,favs,profile}[tab]();}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-p],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go]');if(!t)return;
+ if(t.dataset.go){e.preventDefault();tab=t.dataset.go;render()}
+ else if(t.dataset.tab){tab=t.dataset.tab;render();$('m').scrollTop=0}
+ else if(t.dataset.seg){seg=t.dataset.seg;render()}
+ else if(t.dataset.p){sheet(t.dataset.p)}
+ else if('close' in t.dataset){$('sh').classList.remove('open')}
+ else if(t.dataset.fav){const id=t.dataset.fav;S.fav=S.fav.includes(id)?S.fav.filter(x=>x!==id):[...S.fav,id];save();t.classList.toggle('on');toast(S.fav.includes(id)?'Добавлено в избранное':'Убрано из избранного');render()}
+ else if(t.dataset.alert){const id=t.dataset.alert,v=parseFloat($('al').value);if(!(v>0)){toast('Введи цену');return}S.alerts[id]=v/RATE[cur()];if(!S.fav.includes(id))S.fav.push(id);save();toast('Уведомим, когда будет ≤ '+fmt(S.alerts[id]));render()}
+ else if(t.dataset.r){const i=+t.dataset.r;S.remind=S.remind.includes(i)?S.remind.filter(x=>x!==i):[...S.remind,i];save();render()}
+ else if(t.dataset.like){const b=t.dataset.like;S.liked=S.liked.includes(b)?S.liked.filter(x=>x!==b):[...S.liked,b];save();render()}
+ else if('auth' in t.dataset){S.auth=!S.auth;save();render()}});
+$('sh').addEventListener('click',e=>{if(e.target.id==='sh')$('sh').classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('sh').classList.remove('open')});
+document.addEventListener('change',e=>{if(e.target.id==='cty'){S.country=e.target.value;save();render()}});
+$('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
+$('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
+render();
+}
+</script>
+</body>
+</html>
