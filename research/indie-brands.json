@@ -1,0 +1,939 @@
+[
+  {
+    "name": "Alurehope",
+    "website": "alurehope.us",
+    "instagram": "@alurehope",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "archive hoodies",
+      "washed French terry",
+      "patchwork",
+      "studded",
+      "punk distressed denim",
+      "bootcut jeans",
+      "Japanese selvedge"
+    ],
+    "priceRange": "~EUR 37-74 / ~USD 68-99 (tees to hoodies)",
+    "drops": "yes",
+    "shopify": "yes",
+    "confidence": "high",
+    "notes": "SEED. Name confirmed (also seen as 'Allurehope' on TikTok). Listed on Shopify's Shop app (shop.app). Short preorders shipping in 2-5 weeks; some pre-made items say they ship from a warehouse in China. IG handle taken from its TikTok bio.",
+    "seed": true
+  },
+  {
+    "name": "Reinvigorate",
+    "website": "reinvigorate.shop",
+    "instagram": "@reinvigorate.us",
+    "country": "USA (unverified)",
+    "city": "unverified",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "washed hoodies",
+      "thermals",
+      "graphic",
+      "made-to-order"
+    ],
+    "priceRange": "USD 52-72 (hoodies)",
+    "drops": "yes",
+    "shopify": "likely",
+    "confidence": "medium",
+    "notes": "SEED - user wrote 'Reeinvigorate'; correct spelling is 'Reinvigorate'. IG/TikTok @reinvigorate.us (~33K IG followers) announces timed limited drops and preorders. Store found at reinvigorate.shop (made to order, free US shipping); reinvigorate.us itself not seen in results. reinvigorate.co is an unrelated sports-brace company. Shopify-default /collections/all URL seen.",
+    "seed": true
+  },
+  {
+    "name": "Peace In War (PEACEINWAR)",
+    "website": "unverified",
+    "instagram": "@peaceinwar.us",
+    "country": "USA",
+    "city": "Dallas, TX",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "faux-distressed",
+      "screen print",
+      "war/flag motifs",
+      "skull logo sweatpants",
+      "thermals",
+      "denim"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes (premade + preorder shop)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "SEED. Grailed: Dallas label founded by influencer/YouTuber 'Box'. IG @peaceinwar.us (~110K) is the main account (@peaceinwar is an unrelated Istanbul account). Official website NOT confirmed: many lookalike 'official store' domains (peace-in-war.com, peaceinwarshop.com, thepeaceinwar.com, peaceinwarr.com/.net, peaceinwars.com) look like SEO or counterfeit shops - do not link them.",
+    "seed": true
+  },
+  {
+    "name": "Divine Lyfe",
+    "website": "divinelyfe.com",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "grunge",
+      "Y2K",
+      "luxury streetwear",
+      "hoodies",
+      "tees",
+      "accessories"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "SEED. Own site describes 'luxury streetwear - bold designs, grunge aesthetics, Y2K-inspired fashion'. No IG, price or location found.",
+    "seed": true
+  },
+  {
+    "name": "Bravest Studios",
+    "website": "braveststudios.com",
+    "instagram": "@bravest",
+    "country": "USA",
+    "city": "New York (Brooklyn)",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "bootleg monogram",
+      "mesh shorts",
+      "paisley",
+      "graphic hoodies",
+      "bear-claw mules",
+      "collabs"
+    ],
+    "priceRange": "USD ~74 (shorts) to ~120 (hoodies), retail",
+    "drops": "yes",
+    "shopify": "likely",
+    "confidence": "high",
+    "notes": "SEED. Founded by Andrew Xu (2019/2020). IG @bravest ('Bravest Studios New York', ~685K). Its FAQ says braveststudios.com is the only official webstore; braveststudiosco.com is not confirmed. Shopify-style /policies/ URL seen. Larger, more established than other seeds.",
+    "seed": true
+  },
+  {
+    "name": "RDB Studios",
+    "website": "rdbstudios.store (user-supplied, unconfirmed)",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "Los Angeles (user claim, unverified)",
+    "cluster": "Unverified seeds (not clustered)",
+    "styleTags": [],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "SEED - NOT FOUND. No search result mentions rdbstudios.store or an 'RDB Studios' clothing label. 'RDB LA' (@rdbla) is an LA car customization shop, not a match. The name may be misspelled. Ask the user for the IG handle.",
+    "seed": true
+  },
+  {
+    "name": "RIOT",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Unverified seeds (not clustered)",
+    "styleTags": [],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "SEED - AMBIGUOUS. Several unrelated 'Riot' labels exist: RIOT CLUB (riotclub.framer.website, 'heavyweight staples and limited drops', USD 58-216), Riot Clothing (@_riot_clothing_official, ~110 followers), Riot Act Apparel (riotact.shop, protest graphics), Riot (riot.com.im, Isle of Man custom). RIOT CLUB is the closest aesthetic fit but is unconfirmed.",
+    "seed": true
+  },
+  {
+    "name": "Love Rock Apparel (Loverock Apparel?)",
+    "website": "unverified",
+    "instagram": "@loverock_apparel (probable, unconfirmed)",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Unverified seeds (not clustered)",
+    "styleTags": [
+      "graphic tees",
+      "hoodies"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "SEED - PARTIALLY FOUND. Most likely the IG account @loverock_apparel (~46K followers, bio not seen). A 'loverock apparel' page exists on TikTok Shop. @loversrockapparel is a different small Den Bosch account. No website confirmed.",
+    "seed": true
+  },
+  {
+    "name": "Hellstar",
+    "website": "unverified",
+    "instagram": "@hellstar (probable)",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "washed heavyweight hoodies",
+      "graphic",
+      "grunge"
+    ],
+    "priceRange": "USD 70-395 (hoodies ~250-375)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2020 by Sean Holland & Joseph 'Juice' Pendleton. Grew through social media and limited drops. Heavily counterfeited - official domain not confirmed (hellxstar.com / hellstarofficialstore.net NOT verified).",
+    "seed": false
+  },
+  {
+    "name": "Warren Lotas",
+    "website": "unverified",
+    "instagram": "@warrenlotas",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "punk graphics",
+      "horror",
+      "washed hoodies",
+      "preorders"
+    ],
+    "priceRange": "USD ~135-300 hoodies (retail)",
+    "drops": "yes (timed drops / preorders)",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Began in Boston and is now based in LA (Melrose Place store). Wikipedia gives a 2018 founding date.",
+    "seed": false
+  },
+  {
+    "name": "Godspeed",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "New York (unverified)",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "washed hoodies",
+      "studded logo",
+      "graphic",
+      "vintage wash"
+    ],
+    "priceRange": "USD ~170-270 (retail ref: Chrome Motto hoodie USD 218)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Many washed-hoodie colourways on resale sites. City and official site not confirmed in search.",
+    "seed": false
+  },
+  {
+    "name": "Broken Planet Market",
+    "website": "brokenplanet.com",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "washed hoodies",
+      "sustainable",
+      "graphic",
+      "timed drops"
+    ],
+    "priceRange": "GBP ~110-195 (hoodies)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded in 2020 by Lukas Zvikas & Indre Narbutaite, on Wardour St. Several lookalike domains (brokenplanetstore.com, brokenplanet.uk, brokenplanetcom.uk) are NOT official.",
+    "seed": false
+  },
+  {
+    "name": "Vertabrae",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Atlanta",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "washed sweatpants",
+      "big leg print",
+      "graphic"
+    ],
+    "priceRange": "USD ~160 (est. retail); resale 150-400",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Grailed: founded 2019 by Dyeland '2Fly' London in Atlanta (not LA).",
+    "seed": false
+  },
+  {
+    "name": "Paly (Paly Hollywood)",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "distressed knits",
+      "spray-paint graphics",
+      "trucker caps",
+      "DIY grunge"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2020 by James Franco & Kyle Lindgren. Featured in Complex's grunge edit; stocked on HBX.",
+    "seed": false
+  },
+  {
+    "name": "Greer Street",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "unverified",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "army/war graphics",
+      "graphic hoodies",
+      "zip-ups"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Grailed: American brand founded 2022. War/army motifs (bulletproof-vest hoodie, rifle and flag prints) make it very close to Peace In War.",
+    "seed": false
+  },
+  {
+    "name": "Represent",
+    "website": "representclo.com",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "Manchester (unverified)",
+    "cluster": "Washed Grunge & Distressed Graphics",
+    "styleTags": [
+      "distressed graphic hoodies",
+      "washed",
+      "Owners Club",
+      "heavyweight"
+    ],
+    "priceRange": "GBP ~160-180 hoodies (RRP)",
+    "drops": "seasonal / unverified",
+    "shopify": "likely",
+    "confidence": "high",
+    "notes": "Larger brand, but its distressed washed hoodies are the same look. Shopify-specific .oembed collection URLs seen.",
+    "seed": false
+  },
+  {
+    "name": "Unknown London",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "rhinestone graphics",
+      "dagger/gothic motifs",
+      "heavyweight hoodies",
+      "varsity"
+    ],
+    "priceRange": "mid-range ($$), exact unverified",
+    "drops": "yes (timed drops)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Cofounded by Callum Vineer & Joe Granger (directory says 2012). Overlaps with the gothic cluster.",
+    "seed": false
+  },
+  {
+    "name": "Sp5der",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Atlanta / Los Angeles",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "rhinestone web",
+      "neon",
+      "graphic hoodies",
+      "Y2K"
+    ],
+    "priceRange": "USD 200-250 hoodies (retail)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded by Young Thug in 2019. Rhinestone web/logo hoodies.",
+    "seed": false
+  },
+  {
+    "name": "Praying",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles (per one source; unverified)",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "rhinestone slogan hoodies",
+      "ironic slogans",
+      "Y2K"
+    ],
+    "priceRange": "~USD 165 (rhinestone hoodie)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2020 by Alex Haddad & Skylar Newman. Rhinestone slogan hoodies ('God's Favorite'). Stocked on HBX and SSENSE.",
+    "seed": false
+  },
+  {
+    "name": "Stolen Arts",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Houston, TX",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "rhinestone belts",
+      "character bling",
+      "hoodies"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2020 by Darrian Scott. Bedazzled character belts; Complex Shop co-sign.",
+    "seed": false
+  },
+  {
+    "name": "FDR Studios",
+    "website": "fdrstudios.com",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "washed boxy hoodies",
+      "cyber Y2K",
+      "rhinestone/pearl zip hoodies",
+      "big hood",
+      "flare pants"
+    ],
+    "priceRange": "USD ~59-69",
+    "drops": "yes (monthly drops)",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "Low price and free global shipping suggest an online-only label. Origin unknown.",
+    "seed": false
+  },
+  {
+    "name": "Jaded London",
+    "website": "jadedldn.com",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "rhinestone/studded denim",
+      "flared jeans",
+      "grunge Y2K"
+    ],
+    "priceRange": "GBP ~60-85 jeans",
+    "drops": "unverified",
+    "shopify": "likely",
+    "confidence": "medium",
+    "notes": "More of a fast-fashion-scale brand (sold at ASOS and Urban Outfitters) but strongly on-aesthetic. Shopify-specific .oembed URLs seen.",
+    "seed": false
+  },
+  {
+    "name": "Psychworld",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Rhinestone, Y2K & Bootleg Pop",
+    "styleTags": [
+      "neon palettes",
+      "graphic hoodies",
+      "puffers",
+      "Y2K rave"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes (elusive releases)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Debuted 2018. Founded by DJ/producer Zack Bia.",
+    "seed": false
+  },
+  {
+    "name": "Vale Forever (Vale)",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Gothic / Punk / Dark",
+    "styleTags": [
+      "gothic typography",
+      "oversized",
+      "graffiti prints",
+      "vintage wash"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Grailed: founded 2014 by 1stbrain & Dontnojess. Heavily counterfeited, with whole fake webshops (per The Attic), so the official site is not confirmed.",
+    "seed": false
+  },
+  {
+    "name": "Ryder Studios",
+    "website": "ryderstudios.us",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Gothic / Punk / Dark",
+    "styleTags": [
+      "devil/bat hoodies",
+      "spiked zip hoodies",
+      "350gsm french terry",
+      "dark graphics"
+    ],
+    "priceRange": "USD 111-180",
+    "drops": "yes (dated IG drops)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "IG presence confirmed (handle not shown in results). Location unknown.",
+    "seed": false
+  },
+  {
+    "name": "Revenge",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Gothic / Punk / Dark",
+    "styleTags": [
+      "flame/skull graphics",
+      "dark",
+      "hoodies"
+    ],
+    "priceRange": "~USD 195 (hoodie)",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2016. Its web store was reportedly closed, so it is mostly sold on resale sites. Check that it is still active.",
+    "seed": false
+  },
+  {
+    "name": "Midnight Studios",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Gothic / Punk / Dark",
+    "styleTags": [
+      "punk",
+      "safety pins",
+      "anti-aesthetic"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded by Shane Gonzales. Complex (2026) says it is on indefinite hiatus. Its successor label is Alice Hollywood.",
+    "seed": false
+  },
+  {
+    "name": "Enfants Riches Deprimes (ERD)",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Gothic / Punk / Dark",
+    "styleTags": [
+      "punk",
+      "distressed hoodies",
+      "nihilist luxury"
+    ],
+    "priceRange": "USD ~1,490+ / GBP 1,215-1,315 hoodies",
+    "drops": "limited distribution",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Aspirational, luxury-tier reference brand. Founded 2012 by Henri Alexander Levy.",
+    "seed": false
+  },
+  {
+    "name": "ANCELLM",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Japan",
+    "city": "Kojima, Okayama",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "dyed damage hoodies",
+      "aging as design",
+      "denim"
+    ],
+    "priceRange": "~USD 390 (damage hoodie)",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2021 by Kazuya Yamachika.",
+    "seed": false
+  },
+  {
+    "name": "Saint Michael",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Japan",
+    "city": "unverified",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "hand-distressed vintage tees",
+      "dirt accents",
+      "cracked graphics",
+      "punk scrawl"
+    ],
+    "priceRange": "premium; exact unverified",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2020 by Yuta Hosokawa (READYMADE) & Cali DeWitt. Made in Japan.",
+    "seed": false
+  },
+  {
+    "name": "SUGARHILL",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Japan",
+    "city": "Tokyo",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "flared denim",
+      "Okayama selvedge",
+      "distressed denim",
+      "workwear"
+    ],
+    "priceRange": "JPY 33,000-77,000 (~USD 220-520) flared denim",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2016 by Rikuya Hayashi.",
+    "seed": false
+  },
+  {
+    "name": "Kapital",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Japan",
+    "city": "Kojima, Okayama",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "boro",
+      "patchwork",
+      "distressed denim"
+    ],
+    "priceRange": "unverified",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 1985 by Toshikiyo Hirata. A heritage reference brand.",
+    "seed": false
+  },
+  {
+    "name": "Thug Club",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "South Korea",
+    "city": "Seoul",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "distressed washed zip hoodies",
+      "studded",
+      "punk military",
+      "matching sets"
+    ],
+    "priceRange": "KRW ~178,000+ / ~USD 295-390 hoodies",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2018 by Yeong Min Cho ('Thug Min') & Jiyool Kwon. Adidas collabs. Also a gothic/punk crossover.",
+    "seed": false
+  },
+  {
+    "name": "Sculptor",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "South Korea",
+    "city": "Seoul",
+    "cluster": "Japanese & Korean Craft-Distressed",
+    "styleTags": [
+      "Y2K",
+      "vintage grunge",
+      "washed denim",
+      "DIY bootcut"
+    ],
+    "priceRange": "KRW ~139,000 (~USD 100) denim",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Has a Hongdae flagship.",
+    "seed": false
+  },
+  {
+    "name": "No/Faith Studios",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Germany",
+    "city": "Cologne",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "flared jeans",
+      "Japanese selvedge",
+      "leather",
+      "double knee"
+    ],
+    "priceRange": "USD ~114-330 denim",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded by Luis Dobbelgarten (around 2020, not confirmed). PUMA partnership covered by Hypebeast in 2026.",
+    "seed": false
+  },
+  {
+    "name": "Gallery Dept.",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "flared painted/distressed denim",
+      "G-Time flare",
+      "vintage"
+    ],
+    "priceRange": "USD ~2,500 list for flared jeans",
+    "drops": "no / seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Aspirational luxury reference for the flared-denim look.",
+    "seed": false
+  },
+  {
+    "name": "Who Decides War",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "unverified",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "stained-glass denim",
+      "embroidered/flame denim",
+      "patchwork"
+    ],
+    "priceRange": "USD ~470 hoodie; denim well above that",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2016 by Everard 'Ev Bravado' Best.",
+    "seed": false
+  },
+  {
+    "name": "Skitzo Worldwide",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "Manchester",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "bold colourful denim",
+      "textured",
+      "one-off pieces"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2018 by Muli Simpasa (Complex 'Brand to Watch', 2023).",
+    "seed": false
+  },
+  {
+    "name": "Protect LDN",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "baggy jeans",
+      "Y2K",
+      "vintage workwear",
+      "sweats"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes (exclusive drops)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Founded 2022 by Peter Fagnoni & Egor Erkin.",
+    "seed": false
+  },
+  {
+    "name": "Minus Two",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "unverified",
+    "city": "unverified",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "baggy Y2K cargo jeans",
+      "graffiti graphics"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "Official site and origin not confirmed. minustwocargostore.com is a third-party 'store' that looks unofficial, so do not use it.",
+    "seed": false
+  },
+  {
+    "name": "BAGGY",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "unverified",
+    "cluster": "Flared & Archive Denim",
+    "styleTags": [
+      "Japanese selvedge bootcut denim",
+      "slub denim",
+      "canvas work jackets"
+    ],
+    "priceRange": "~USD 62 (bootcut denim)",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "Only source is the indexexplore.com indie-brand index.",
+    "seed": false
+  },
+  {
+    "name": "Entire Studios",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Los Angeles",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "510gsm heavyweight hoodies",
+      "dropped shoulder",
+      "organic cotton",
+      "minimal"
+    ],
+    "priceRange": "USD ~205-290 (Heavy Hood)",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2020 by Sebastian Hunt & Dylan James Richards.",
+    "seed": false
+  },
+  {
+    "name": "Cole Buxton",
+    "website": "colebuxton.com",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "heavyweight 420gsm",
+      "athletic essentials",
+      "minimal logo"
+    ],
+    "priceRange": "GBP 170-195 hoodies",
+    "drops": "seasonal",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2014 by Cole Buxton & Jonny Wilson.",
+    "seed": false
+  },
+  {
+    "name": "Akimbo Club",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "USA",
+    "city": "Salt Lake City, UT (Complex) / LA (Grailed) - conflicting",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "boxy cropped zip hoodies",
+      "14oz/450gsm heavyweight",
+      "faded colours",
+      "vintage"
+    ],
+    "priceRange": "~USD 140 (Perfect Hoodie)",
+    "drops": "yes (sells out fast)",
+    "shopify": "unknown",
+    "confidence": "medium",
+    "notes": "Started as a vintage seller. Collabs with Eric Emanuel and Tyrrell Winston.",
+    "seed": false
+  },
+  {
+    "name": "Scuffers",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Spain",
+    "city": "Madrid",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "heavyweight logo hoodies",
+      "oversized",
+      "knitwear"
+    ],
+    "priceRange": "mid-range ($$), exact unverified",
+    "drops": "yes",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded 2018 by Jaime Cruz & Javier Lopez. Stores in Madrid, Barcelona and Valencia.",
+    "seed": false
+  },
+  {
+    "name": "SUVENE",
+    "website": "suvene.de",
+    "instagram": "unverified",
+    "country": "Germany",
+    "city": "unverified",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "clean modern",
+      "heavyweight basics"
+    ],
+    "priceRange": "unverified",
+    "drops": "unverified",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "Has a Trustpilot profile for suvene.de. Product details (French terry, raw denim) come only from the indexexplore index and are unconfirmed.",
+    "seed": false
+  },
+  {
+    "name": "Corteiz",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "UK",
+    "city": "London",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "guarded password drops",
+      "Alcatraz logo",
+      "cargos",
+      "hoodies"
+    ],
+    "priceRange": "GBP ~115-120 / USD ~125-147 hoodies (retail)",
+    "drops": "yes (password-gated)",
+    "shopify": "unknown",
+    "confidence": "high",
+    "notes": "Founded by Clint419. The best-known example of the secretive drop model. Official domain not confirmed in results.",
+    "seed": false
+  },
+  {
+    "name": "99Based",
+    "website": "unverified",
+    "instagram": "unverified",
+    "country": "Germany",
+    "city": "Augsburg",
+    "cluster": "Clean Heavyweight Basics",
+    "styleTags": [
+      "oversized",
+      "star logo",
+      "jeans",
+      "hoodies"
+    ],
+    "priceRange": "unverified",
+    "drops": "yes (limited, no restock)",
+    "shopify": "unknown",
+    "confidence": "low",
+    "notes": "Grailed gives Augsburg. Most other web sources are SEO pages.",
+    "seed": false
+  }
+]
