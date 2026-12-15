@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lurk прототип</title>
-<meta name="claude:search" content="Прототип мобильного приложения для поиска одежды: официальные магазины со скидками, ресейл и похожие вещи от инди и Instagram-брендов. Есть лента рекомендаций, календарь дропов, избранное с уведомлениями о цене и расчёт цены с доставкой и налогами. Похоже на Lyst или Shop, чёрно-белый интерфейс с красными ценниками.">
+<meta name="claude:search" content="Прототип мобильного приложения для поиска одежды: официальные магазины со скидками, ресейл и похожие вещи от инди и Instagram-брендов. Есть лента рекомендаций, календарь дропов, избранное с уведомлениями о цене и расчёт цены с доставкой и налогами. Похоже на Lyst или Shop. Чёрно-белый интерфейс с цветными ценниками, в настройках можно выбрать светлую или тёмную тему и акцентный цвет.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -16,6 +16,7 @@
    LAYOUT one phone-width app column with top search and bottom tab bar; on wide screens it sits centred on a grey field */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--out:light-dark(#e9e8e4,#000);--ink:light-dark(#0c0c0c,#f1f1f1);--mut:light-dark(#6a6a6a,#9a9a9a);--line:light-dark(#e5e5e5,#262626);--sur:light-dark(#f4f3f1,#161616);--red:#e8321e;--ok:light-dark(#0a7d4f,#3ccf8e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--out);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
@@ -48,12 +49,17 @@ nav.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1
 select.chip{appearance:none;padding-right:12px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .card{background:none;border:0;padding:0;text-align:left;cursor:pointer;display:block;width:100%}
+.tile,.hero{background:light-dark(var(--t),color-mix(in srgb,var(--t) 13%,#161616))}
 .tile{aspect-ratio:4/5;border-radius:12px;position:relative;overflow:hidden;display:grid;place-items:center}
 .tile svg.g{width:74%;height:74%}
+svg.g{stroke:light-dark(#000,#8c8c8c)}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:6px}
+.seg.s2{margin-top:0}
 .tag{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font:800 12px/1 Archivo,sans-serif;padding:5px 7px;border-radius:5px}
 .tag.k{background:#0c0c0c}
 .heart{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.85);display:grid;place-items:center;cursor:pointer}
 .heart svg{width:18px;height:18px;fill:none;stroke:#0c0c0c;stroke-width:2}
+.grab .heart svg{stroke:var(--ink)}
 .heart.on svg{fill:var(--red);stroke:var(--red)}
 .cb{font-weight:600;font-size:13px;margin-top:8px}
 .cn{font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -174,7 +180,9 @@ const DROPS=[[0,'20:00','Divine Lyfe','Новая коллекция'],[1,'19:00
 const C={EE:['Эстония','EU','EUR',.24],FI:['Финляндия','EU','EUR',.255],DE:['Германия','EU','EUR',.19],FR:['Франция','EU','EUR',.2],GB:['Великобритания','UK','GBP',.2],US:['США','US','USD',0]};
 const RATE={EUR:1,GBP:.86,USD:1.08},SYM={EUR:'€',GBP:'£',USD:'$'};
 const SYN={худи:'hoodie',кофта:'hoodie',толстовка:'hoodie',кроссовки:'sneaker',кроссы:'sneaker',ботинки:'boot',сапоги:'boot',штаны:'pants',джинсы:'pants',брюки:'pants',куртка:'jacket',пиджак:'jacket',футболка:'tee',свитер:'tee'};
-let S={liked:['Rick Owens','Chrome Hearts','Alurehope'],fav:[],alerts:{},country:'EE',auth:false,remind:[]};
+let S={liked:['Rick Owens','Chrome Hearts','Alurehope'],fav:[],alerts:{},country:'EE',auth:false,remind:[],mode:'system',accent:'red'};
+const ACC={red:['Красный','#e8321e'],blue:['Синий','#2b59ff'],orange:['Оранжевый','#f26a00'],pink:['Розовый','#e5367f'],green:['Зелёный','#14935a']};
+function applyTheme(){const r=document.documentElement;if(S.mode==='system')r.removeAttribute('data-mode');else r.dataset.mode=S.mode;r.style.setProperty('--red',(ACC[S.accent]||ACC.red)[1])}
 try{Object.assign(S,JSON.parse(localStorage.getItem('lurk')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
 let tab='home',seg='shop',photo=null;
@@ -184,7 +192,7 @@ const cur=()=>C[S.country][2];
 const fmt=v=>{const c=cur();return Math.round(v*RATE[c]).toLocaleString('ru-RU')+' '+SYM[c]};
 function landed(o){const [,, p,, r, sh]=o;const [, reg,, vat]=C[S.country];const base=p+sh;if(r===reg)return {t:base,tax:0};const duty=reg==='US'?base*.1:base*.12;const v=(base+duty)*vat;return {t:base+duty+v,tax:duty+v}}
 const url=(s,q)=>{const u=SITES[s][1];return u.endsWith('=')?u+encodeURIComponent(q):u};
-const art=(k,c,t,cls='tile')=>`<div class="${cls}" style="background:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg></div>`;
+const art=(k,c,t,cls='tile')=>`<div class="${cls}" style="--t:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg></div>`;
 const heartSvg='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
 function best(p,ty){const os=p.o.filter(o=>(!ty||o[1]===ty)&&(!S.auth||AUTH[o[0]]||o[6]));if(!os.length)return null;return os.map(o=>({o,l:landed(o).t})).sort((a,b)=>a.l-b.l)[0]}
 function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math.round((1-o[2]/o[3])*100):0;
@@ -221,7 +229,9 @@ function search(){const q=$('q').value;let body='';
 function drops(){let last=-1;return `<h2>Дропы</h2><p class="sub">Время по твоему часовому поясу. Напомним за 15 минут до старта.</p>`+DROPS.map((d,i)=>{const h=d[0]!==last?`<div class="day">${dayLabel(d[0])}</div>`:'';last=d[0];return h+dropRow(d,i)}).join('')}
 function favs(){const list=P.filter(p=>S.fav.includes(p.id));return `<h2>Избранное</h2>`+(list.length?`<div class="grid">${list.map(p=>{const a=S.alerts[p.id];return card(p).replace('</button></div>',`${a?`<div class="cn" style="color:var(--red)">Уведомим, если ≤ ${fmt(a)}</div>`:''}</button></div>`)}).join('')}</div>`:`<div class="empty">Нажми на сердечко у вещи, и мы будем следить за её ценой во всех магазинах и на ресейле.</div>`)}
 function profile(){const brands=[...new Set(P.map(p=>p.b.replace(' DRKSHDW','').replace(' ACG','')).concat(INDIE.slice(0,8).filter(x=>x.v).map(x=>x.b)))];
- return `<h2>Профиль</h2><div class="row"><label for="cty">Страна доставки</label><select id="cty" class="chip">${Object.entries(C).map(([k,v])=>`<option value="${k}"${k===S.country?' selected':''}>${v[0]} · ${v[2]}</option>`).join('')}</select></div>
+ return `<h2>Оформление</h2><div class="row" style="border:0;padding-bottom:4px"><label>Тема</label></div><div class="seg s2" role="group" aria-label="Тема">${[['system','Как в системе'],['light','Светлая'],['dark','Тёмная']].map(([k,l])=>`<button data-mode="${k}" aria-pressed="${S.mode===k}">${l}</button>`).join('')}</div>
+ <div class="row" style="border:0;padding-bottom:4px"><label>Акцентный цвет</label></div><div class="filters" style="margin-top:0">${Object.entries(ACC).map(([k,[l,c]])=>`<button class="chip" data-acc="${k}" aria-pressed="${S.accent===k}"><span class="swatch" style="background:${c}"></span>${l}</button>`).join('')}</div>
+ <h2>Профиль</h2><div class="row"><label for="cty">Страна доставки</label><select id="cty" class="chip">${Object.entries(C).map(([k,v])=>`<option value="${k}"${k===S.country?' selected':''}>${v[0]} · ${v[2]}</option>`).join('')}</select></div>
  <p class="sub" style="margin-top:8px">Цены показываем «под ключ»: с доставкой, пошлиной и НДС твоей страны (примерный расчёт).</p>
  <h2>Любимые бренды</h2><div class="filters">${brands.map(b=>`<button class="chip" data-like="${esc(b)}" aria-pressed="${S.liked.includes(b)}">${esc(b)}</button>`).join('')}</div>
  <p class="note">Это прототип: цены, наличие, дропы и время проверки — демо-данные. Ссылки ведут на настоящие сайты магазинов (для eBay, StockX, GOAT, Vestiaire и Nike — сразу на поиск этой модели). Инди-бренды: 45 найденных, ссылки показаны только там, где сайт или Instagram подтверждён.</p>`}
@@ -237,7 +247,7 @@ const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>']
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
  $('m').innerHTML={home,search,drops,favs,profile}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-p],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-p],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc]');if(!t)return;
  if(t.dataset.go){e.preventDefault();tab=t.dataset.go;render()}
  else if(t.dataset.tab){tab=t.dataset.tab;render();$('m').scrollTop=0}
  else if(t.dataset.seg){seg=t.dataset.seg;render()}
@@ -247,13 +257,15 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data
  else if(t.dataset.alert){const id=t.dataset.alert,v=parseFloat($('al').value);if(!(v>0)){toast('Введи цену');return}S.alerts[id]=v/RATE[cur()];if(!S.fav.includes(id))S.fav.push(id);save();toast('Уведомим, когда будет ≤ '+fmt(S.alerts[id]));render()}
  else if(t.dataset.r){const i=+t.dataset.r;S.remind=S.remind.includes(i)?S.remind.filter(x=>x!==i):[...S.remind,i];save();render()}
  else if(t.dataset.like){const b=t.dataset.like;S.liked=S.liked.includes(b)?S.liked.filter(x=>x!==b):[...S.liked,b];save();render()}
- else if('auth' in t.dataset){S.auth=!S.auth;save();render()}});
+ else if('auth' in t.dataset){S.auth=!S.auth;save();render()}
+ else if(t.dataset.mode){S.mode=t.dataset.mode;save();applyTheme();render()}
+ else if(t.dataset.acc){S.accent=t.dataset.acc;save();applyTheme();render()}});
 $('sh').addEventListener('click',e=>{if(e.target.id==='sh')$('sh').classList.remove('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('sh').classList.remove('open')});
 document.addEventListener('change',e=>{if(e.target.id==='cty'){S.country=e.target.value;save();render()}});
 $('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
 $('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
-render();
+applyTheme();render();
 }
 </script>
 </body>
