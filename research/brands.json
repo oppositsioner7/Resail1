@@ -29,10 +29,40 @@
   ]
  },
  {
+  "name": "10.Deep",
+  "aliases": [
+   "10 Deep"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1995",
+  "designer": "Scott Sasso",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Longstanding NYC label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "1017 ALYX 9SM",
   "aliases": [
    "ALYX",
-   "Alyx Studio"
+   "Alyx Studio",
+   "ALYX Studio"
   ],
   "parent": "",
   "country": "Italy",
@@ -44,7 +74,9 @@
    "techwear",
    "street",
    "luxury",
-   "dark"
+   "dark",
+   "avant",
+   "minimal"
   ],
   "priceTier": "$$$$",
   "status": "active",
@@ -56,7 +88,8 @@
   "confidence": "high",
   "notes": "Rollercoaster-buckle hardware; founded by US designer, produced in Italy.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "usa.json"
   ]
  },
  {
@@ -187,6 +220,36 @@
   ]
  },
  {
+  "name": "3.Paradis",
+  "aliases": [
+   "3.PARADIS",
+   "3 Paradis"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "2013",
+  "designer": "Emeric Tchatchoua",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "street",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "French-Canadian label with Montreal roots, shows at Paris Fashion Week",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "3sixteen",
   "aliases": [],
   "parent": "",
@@ -211,6 +274,36 @@
   "notes": "Japanese-fabric denim and basics.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "424",
+  "aliases": [
+   "Fourtwofour",
+   "424 on Fairfax"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Guillermo Andrade",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "luxury",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Fairfax store/label, also known as Fourtwofour on Fairfax",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -301,6 +394,33 @@
   "notes": "Icelandic fishermen's outerwear turned gorpcore staple.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "74isWar",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Atlanta",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex 2026 brands to know; got a big look via Corteiz collab pieces for its 2025 US pop-up tour; past-referencing look.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -582,6 +702,33 @@
   ]
  },
  {
+  "name": "Abasi Rosborough",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2013",
+  "designer": "Abdul Abasi, Greg Rosborough",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Reengineered tailoring",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Acne Studios",
   "aliases": [
    "Acne"
@@ -705,33 +852,115 @@
   ]
  },
  {
-  "name": "Adidas Yeezy",
-  "aliases": [
-   "Yeezy",
-   "Yeezy Boost"
-  ],
-  "parent": "Adidas",
+  "name": "Advisory Board Crystals",
+  "aliases": [],
+  "parent": "",
   "country": "USA",
   "city": "",
-  "founded": "2015",
-  "designer": "Kanye West",
-  "segment": "sneakers-footwear",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
   "tags": [
-   "footwear",
+   "graphic",
    "street",
-   "sport"
+   "basics"
   ],
-  "priceTier": "$$$",
-  "status": "defunct",
-  "archiveValue": "medium",
-  "whereSold": "resale-only",
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
   "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: named among independent labels in a 2026 roundup.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Aelfric Eden",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2014",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "punk",
+   "washed",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "aelfriceden.com",
   "instagram": "",
   "fakeStoreWarning": true,
   "confidence": "high",
-  "notes": "Partnership ended 2022; now traded on resale; heavily faked.",
+  "notes": "Search: brand site says founded LA 2014; manufactured mainly in China; budget pre-distressed hoodies and washed graphic tees. Many fake 'official shop' domains.",
   "_src": [
-   "technical-footwear-heritage.json"
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Aesthetic of Resistance",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "gothic",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Homegrown lists it among Indian opiumcore labels.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Affliction",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Seal Beach",
+  "founded": "2005",
+  "designer": "Todd Beard, Eric Foss",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "graphic",
+   "gothic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "afflictionclothing.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K MMA-gothic tees, revived via TikTok",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -790,6 +1019,37 @@
   "notes": "Patchworked deadstock/vintage menswear with Indian-Nigerian heritage.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Aimé Leon Dore",
+  "aliases": [
+   "ALD",
+   "Aime Leon Dore"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2014",
+  "designer": "Teddy Santis",
+  "segment": "us-street",
+  "tags": [
+   "preppy",
+   "vintage",
+   "street",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "aimeleondore.com",
+  "instagram": "aimeleondore",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Queens-rooted; LVMH-backed; New Balance collabs",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -970,6 +1230,36 @@
   ]
  },
  {
+  "name": "Alexander Wang",
+  "aliases": [
+   "T by Alexander Wang"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2005",
+  "designer": "Alexander Wang",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "street",
+   "dark",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "alexanderwang.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "2010s downtown cool; H&M collab 2014",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "ALICE auaa",
   "aliases": [
    "Alice Auaa"
@@ -997,6 +1287,33 @@
   "notes": "Gothic/avant label of the Harajuku scene",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Alltimers",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "NYC humor-graphics skate brand",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -1119,6 +1436,37 @@
   ]
  },
  {
+  "name": "Amiri",
+  "aliases": [
+   "Mike Amiri"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2014",
+  "designer": "Mike Amiri",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "denim",
+   "punk",
+   "leather",
+   "rhinestone"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "amiri.com",
+  "instagram": "amiri",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Distressed rocker denim and MA-1 sneakers; widely faked",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "ANCELLM",
   "aliases": [],
   "parent": "",
@@ -1190,7 +1538,9 @@
   "tags": [
    "korea",
    "minimal",
-   "street"
+   "street",
+   "avant",
+   "denim"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -1202,7 +1552,8 @@
   "confidence": "high",
   "notes": "Korean streetwear with Scandinavian influence.",
   "_src": [
-   "asia-street.json"
+   "asia-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -1325,6 +1676,60 @@
   ]
  },
  {
+  "name": "Anna Sui",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Anna Sui",
+  "segment": "us-designer",
+  "tags": [
+   "y2k",
+   "vintage",
+   "grunge"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "90s boho-rock; popular Y2K resale",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Anonymous Club",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: NSS Magazine names it with Heliot Emil and No Faith as Opium-style labels. Origin not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "ANREALAGE",
   "aliases": [
    "Anrealage"
@@ -1379,6 +1784,35 @@
   "notes": "Small Russian skate/street label tied to CREAM magazine.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Anti Social Social Club",
+  "aliases": [
+   "ASSC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Neek Lurk",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "antisocialsocialclub.com",
+  "instagram": "antisocialsocialclub",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hype-era drops brand",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -1587,7 +2021,8 @@
   "confidence": "high",
   "notes": "Grew from Arternative (2009); renamed Arte Antwerp in 2016 with first store.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -1798,7 +2233,35 @@
   "confidence": "medium",
   "notes": "Franco-Swiss streetwear co-founded by rapper Orelsan; company registered in Switzerland.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Awake NY",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2012",
+  "designer": "Angelo Baque",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "awakeny",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Ex-Supreme brand director",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -1827,6 +2290,92 @@
   "_src": [
    "europe-street.json",
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "AZVA",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "sport",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex rising brand; Justin Bieber seen in its shorts. Country not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Babylon LA",
+  "aliases": [
+   "Babylon",
+   "Babylon LA"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Lee Spielman, Garrett Stevenson",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "punk",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Trash Talk members' skate/hardcore label",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Badblood",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Korean graphic streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -1913,6 +2462,33 @@
   "notes": "Christophe Decarnin-era (2006-2011) biker jeans and embellished jackets resold",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Band of Outsiders",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2004",
+  "designer": "Scott Sternberg",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "tailoring",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Closed 2015; later revived briefly under new owners",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -2160,6 +2736,36 @@
   ]
  },
  {
+  "name": "Been Trill",
+  "aliases": [
+   "#BEENTRILL#"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Virgil Abloh, Heron Preston, Matthew Williams, Justin Saunders",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "rave",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Early-2010s DJ collective label, later licensed to PacSun",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Belstaff",
   "aliases": [
    "Trialmaster"
@@ -2247,6 +2853,60 @@
   ]
  },
  {
+  "name": "Betsey Johnson",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1978",
+  "designer": "Betsey Johnson",
+  "segment": "us-designer",
+  "tags": [
+   "y2k",
+   "punk",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K and punk-party archive",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Better Gift Shop",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Vancouver",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: named among independent labels in a 2026 roundup. City from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Beyond Closet",
   "aliases": [
    "BEYOND CLOSET"
@@ -2276,6 +2936,33 @@
   ]
  },
  {
+  "name": "Bianca Chandon",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2013",
+  "designer": "Alex Olson",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "preppy",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "biancachandon.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Pro skater's disco-inspired label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Bianca Saunders",
   "aliases": [],
   "parent": "",
@@ -2300,6 +2987,35 @@
   "notes": "Twisted-seam menswear exploring Black masculinity; ANDAM 2021 winner.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Billionaire Boys Club",
+  "aliases": [
+   "BBC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2003",
+  "designer": "Pharrell Williams, Nigo",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "bbcicecream.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Astronaut graphics; early 2000s pieces collected",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -2423,10 +3139,39 @@
   ]
  },
  {
+  "name": "BlackCraft Cult",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: affordable occult/goth graphic streetwear.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "BlackEyePatch",
   "aliases": [
    "Black Eye Patch",
-   "BEP"
+   "BEP",
+   "BlackEyePatch"
   ],
   "parent": "",
   "country": "Japan",
@@ -2449,7 +3194,8 @@
   "confidence": "medium",
   "notes": "Started as an anonymous Shibuya sticker project; 'Handle With Care' graphics.",
   "_src": [
-   "asia-street.json"
+   "asia-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -2690,6 +3436,34 @@
   ]
  },
  {
+  "name": "Bode",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2016",
+  "designer": "Emily Adams Bode Aujla",
+  "segment": "us-designer",
+  "tags": [
+   "vintage",
+   "craft",
+   "artisanal",
+   "preppy"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "bode.com",
+  "instagram": "bode",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Garments from antique textiles and quilts",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Boris Bidjan Saberi",
   "aliases": [
    "BBS",
@@ -2720,6 +3494,39 @@
   "_src": [
    "europe-designer.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Born x Raised",
+  "aliases": [
+   "BxR",
+   "Bornxraised",
+   "BornxRaised"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2013",
+  "designer": "Chris 'Spanto' Printup, 2Tone",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "skate",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "bornxraised.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Venice Beach; some sources cite 2011-12",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -2902,6 +3709,37 @@
   ]
  },
  {
+  "name": "Brain Dead",
+  "aliases": [
+   "Braindead"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2014",
+  "designer": "Kyle Ng, Ed Davis",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "punk",
+   "skate",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "wearebraindead.com",
+  "instagram": "wearebraindead",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Punk-zine graphics, Fairfax store",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Bravest Studios",
   "aliases": [],
   "parent": "",
@@ -2927,6 +3765,62 @@
   "notes": "SEED. Founded by Andrew Xu (2019/2020). IG @bravest ('Bravest Studios New York', ~685K). Its FAQ says braveststudios.com is the only official webstore; braveststudiosco.com is not confirmed. Shopify-style /policies/ URL seen. Larger, more established than other seeds.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Bricks & Wood",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Kacey Lynch",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: named among independent labels in a 2026 roundup; South Central LA brand (founder from general knowledge).",
+  "_src": [
+   "indie-insta-2.json",
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Brigade",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex says 2025 was its breakout year (revived pillbox hat, strongest collection). Few other details found.",
+  "_src": [
+   "indie-insta-2.json",
+   "usa.json"
   ]
  },
  {
@@ -2959,6 +3853,34 @@
   "_src": [
    "indie-brands.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Bstroy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Atlanta",
+  "founded": "2013",
+  "designer": "Brick Owens, Dieter Grams",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "street",
+   "washed",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Conceptual streetwear; also NYC-based",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -3049,6 +3971,33 @@
   ]
  },
  {
+  "name": "Butter Goods",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Skate/streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Buzz Rickson's",
   "aliases": [
    "Buzz Ricksons"
@@ -3109,6 +4058,98 @@
   "_src": [
    "europe-designer.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Cactus Plant Flea Market",
+  "aliases": [
+   "CPFM"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Cynthia Lu",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "artisanal",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "drops-only",
+  "website": "cactusplantfleamarket.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Puff-print drops; Nike and McDonald's collabs; fakes common",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Calvin Klein",
+  "aliases": [
+   "CK",
+   "Calvin Klein Jeans",
+   "Calvin Klein Collection"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1968",
+  "designer": "Calvin Klein, Barry Schwartz",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "basics",
+   "denim",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "calvinklein.com",
+  "instagram": "calvinklein",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "90s minimal and CK Jeans pieces collected",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Calvin Klein 205W39NYC",
+  "aliases": [
+   "CK 205W39NYC",
+   "Calvin Klein Raf Simons"
+  ],
+  "parent": "Calvin Klein",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2017",
+  "designer": "Raf Simons",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "archive",
+   "luxury",
+   "minimal"
+  ],
+  "priceTier": "$$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Raf Simons era runway line 2017-2018",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -3263,22 +4304,24 @@
   "city": "Paris",
   "founded": "",
   "designer": "",
-  "segment": "fr-underground",
+  "segment": "indie-insta",
   "tags": [
    "graphic",
    "street",
+   "punk",
    "basics"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Cheeky erotic-illustration graphics on streetwear and swimwear.",
+  "confidence": "medium",
+  "notes": "Cheeky erotic-illustration graphics. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
+   "indie-insta-2.json",
    "europe-street.json"
   ]
  },
@@ -3376,6 +4419,60 @@
   "notes": "Founded mid-1990s (1994/1996 sources differ); ancestor of m.a+, A1923, LUC; closed around 2006, later revival attempts",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Carrots",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Anwar Carrots",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Carrot-logo LA label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Carsicko",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "2021",
+  "designer": "Owen Otasowie",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Search: founded by ex-Wolves/Club Brugge footballer Owen Otasowie; heart logo, oversized graphics, pop-ups and limited drops. Many SEO 'official' lookalike pages exist.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -3649,6 +4746,37 @@
   ]
  },
  {
+  "name": "Cherry LA",
+  "aliases": [
+   "Cherry Los Angeles"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2017",
+  "designer": "Joseph Perez, David Levy",
+  "segment": "indie-insta",
+  "tags": [
+   "vintage",
+   "workwear",
+   "denim",
+   "graphic",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Search: Americana/workwear streetwear with distressed denim and vintage-tee graphics; debuted at Fairfax pop-up 2018; stocked by MR PORTER, Harrods.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Children of the Discordance",
   "aliases": [
    "COTD",
@@ -3678,6 +4806,7 @@
   "notes": "Patchwork vintage-bandana and remake streetwear.",
   "_src": [
    "asia-street.json",
+   "indie-insta-2.json",
    "japan-avant.json"
   ]
  },
@@ -3709,6 +4838,33 @@
   "notes": "I.T Group casual street label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Christian Audigier",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Christian Audigier",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Y2K rhinestone tees",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -3767,6 +4923,37 @@
   "notes": "Antwerp knitwear-focused designer",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Chrome Hearts",
+  "aliases": [
+   "CH"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1988",
+  "designer": "Richard Stark, Laurie Lynn Stark",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "gothic",
+   "leather",
+   "punk",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "chromehearts.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Sterling silver, leather and cross-motif apparel; sold in own stores, not online; heavily counterfeited",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -3953,6 +5140,88 @@
   ]
  },
  {
+  "name": "Coach",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1941",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [
+   "leather",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "coach.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage leather bags strong on resale",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Cold Culture",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "Madrid",
+  "founded": "2021",
+  "designer": "Andrés Varela, Martina Merry",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "washed",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Search: Gen-Z Madrid label started online with EUR 3k; washed oversized hoodies, bold logos; own stores in London, Milan, Paris, Amsterdam, Berlin, Barcelona.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Cold Laundry",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "street",
+   "minimal"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "UK heavyweight basics label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Cole Buxton",
   "aliases": [],
   "parent": "",
@@ -3979,6 +5248,33 @@
   "_src": [
    "indie-brands.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Collina Strada",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2008",
+  "designer": "Hillary Taymour",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "craft",
+   "rave"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "collinastrada.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Eco-minded, psychedelic prints",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -4389,6 +5685,33 @@
   ]
  },
  {
+  "name": "Cop Copine",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "gothic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Parisian label of dark colourways, deconstruction and gothic femininity.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Coperni",
   "aliases": [],
   "parent": "",
@@ -4682,6 +6005,60 @@
   ]
  },
  {
+  "name": "Crooks & Castles",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2002",
+  "designer": "Dennis Calvero, Robert Mac",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "2000s LA streetwear",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Cyberdog",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "1994",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rave",
+   "y2k",
+   "techwear"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Camden cyber/rave clothing store-brand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "D-Antidote",
   "aliases": [
    "D.ANTIDOTE"
@@ -4735,6 +6112,34 @@
   "notes": "African-heritage-inspired streetwear; began as a blog (~2008), clothing from ~2012.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Dairiku",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "japan",
+   "denim",
+   "vintage",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Known for flared/'Flare Denim' pants and 70s-inspired pieces. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -4851,6 +6256,33 @@
   "notes": "Tuscan artisanal footwear; signature upper wrapping the whole heel",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Denim Tears",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2019",
+  "designer": "Tremaine Emory",
+  "segment": "us-street",
+  "tags": [
+   "denim",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "denimtears.com",
+  "instagram": "denimtears",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Cotton-wreath Levi's; counterfeit stores common",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -5030,6 +6462,35 @@
   ]
  },
  {
+  "name": "Diamond Supply Co.",
+  "aliases": [
+   "Diamond"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1998",
+  "designer": "Nick Tershay",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "diamondsupplyco.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tiffany-blue skate brand",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Dickies",
   "aliases": [
    "874"
@@ -5112,6 +6573,62 @@
   "notes": "Y2K denim revival; Glenn Martens CD since 2020",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Dime",
+  "aliases": [
+   "Dime MTL"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "",
+  "designer": "Antoine Asselin, Phil Lavoie",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "dimemtl.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Montreal skate crew turned brand",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Dion Lee",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "2009",
+  "designer": "Dion Lee",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "minimal",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Corsetry and technical tailoring",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -5348,6 +6865,35 @@
   ]
  },
  {
+  "name": "Disturbia",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Northumberland",
+  "founded": "2003",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "grunge",
+   "dark",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "disturbia.co.uk",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Search: family-owned UK gothic/punk/grunge label; sells direct only, no wholesale; spaces in East London and Northumberland.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Divine Lyfe",
   "aliases": [],
   "parent": "",
@@ -5373,6 +6919,36 @@
   "notes": "SEED. Own site describes 'luxury streetwear - bold designs, grunge aesthetics, Y2K-inspired fashion'. No IG, price or location found.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "DKNY",
+  "aliases": [
+   "Donna Karan",
+   "Donna Karan New York"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1989",
+  "designer": "Donna Karan",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "y2k",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "dkny.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Diffusion of Donna Karan New York (1984)",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -5405,6 +6981,33 @@
   "notes": "Y2K-era pieces popular on resale; D&G diffusion line ended 2012",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Dolly Noire",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Italian streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -5531,6 +7134,35 @@
   ]
  },
  {
+  "name": "Drew House",
+  "aliases": [
+   "drew"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2019",
+  "designer": "Justin Bieber, Ryan Good",
+  "segment": "us-street",
+  "tags": [
+   "basics",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "thehouseofdrew.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Smiley-face fleece; Bieber later distanced himself",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Dries Van Noten",
   "aliases": [
    "DVN",
@@ -5591,6 +7223,36 @@
   "notes": "Rick Owens denim/jersey diffusion line; DRKSHDW Ramones sneakers widely resold and faked",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Dropdead",
+  "aliases": [
+   "Drop Dead Clothing"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Sheffield",
+  "founded": "2005",
+  "designer": "Oliver Sykes",
+  "segment": "indie-insta",
+  "tags": [
+   "punk",
+   "graphic",
+   "y2k",
+   "gothic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search lists it as alternative streetwear; founded by Bring Me the Horizon singer (general knowledge).",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -5682,6 +7344,90 @@
   "notes": "Seoul military/workwear-inspired menswear.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Eckhaus Latta",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2011",
+  "designer": "Mike Eckhaus, Zoe Latta",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "knit",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "eckhauslatta.com",
+  "instagram": "eckhauslatta",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Bicoastal LA/NY label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Ecko Unltd",
+  "aliases": [
+   "Ecko"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1993",
+  "designer": "Marc Ecko",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rhino logo; Y2K archive",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Ed Hardy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2004",
+  "designer": "Christian Audigier (license of Don Ed Hardy art)",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K tattoo-art revival on resale",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -5884,6 +7630,37 @@
   ]
  },
  {
+  "name": "Enfants Riches Déprimés",
+  "aliases": [
+   "ERD"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2012",
+  "designer": "Henri Alexander Levy",
+  "segment": "us-designer",
+  "tags": [
+   "punk",
+   "grunge",
+   "luxury",
+   "archive",
+   "graphic"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "enfantsrichesdeprimes.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "American founder, started in LA, now Paris-based; tiny runs, heavily faked",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Enfin Levé",
   "aliases": [
    "Enfin Leve",
@@ -5911,6 +7688,34 @@
   "notes": "Experimental numbered techwear collections; base reported variously as Berlin/Poland/France.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Engineered Garments",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1999",
+  "designer": "Daiki Suzuki",
+  "segment": "us-designer",
+  "tags": [
+   "workwear",
+   "military",
+   "outdoor",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "engineeredgarments.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Japanese-owned (Nepenthes), designed in NYC",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -5969,6 +7774,62 @@
   "notes": "Founded 2020 by Sebastian Hunt & Dylan James Richards.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Eric Emanuel",
+  "aliases": [
+   "EE"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Eric Emanuel",
+  "segment": "us-street",
+  "tags": [
+   "sport",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "ericemanuel.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mesh basketball shorts drops",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "ERL",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Eli Russell Linnetz",
+  "segment": "us-designer",
+  "tags": [
+   "vintage",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Venice Beach surf nostalgia; Dover Street Market backed",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -6205,6 +8066,66 @@
   "notes": "Low price and free global shipping suggest an online-only label. Origin unknown.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Fear of God",
+  "aliases": [
+   "FOG"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2013",
+  "designer": "Jerry Lorenzo",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "basics",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "fearofgod.com",
+  "instagram": "fearofgod",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Mainline collections; early collections sought after",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Fear of God Essentials",
+  "aliases": [
+   "Essentials",
+   "FOG Essentials"
+  ],
+  "parent": "Fear of God",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2018",
+  "designer": "Jerry Lorenzo",
+  "segment": "us-street",
+  "tags": [
+   "basics",
+   "street",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Diffusion line; among most counterfeited items, fake 'official' sites common",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -6505,6 +8426,34 @@
   ]
  },
  {
+  "name": "Freshjive",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1989",
+  "designer": "Rick Klotz",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "rave",
+   "skate",
+   "archive"
+  ],
+  "priceTier": "$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Pioneering LA brand",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Frizmworks",
   "aliases": [
    "FRIZMWORKS"
@@ -6531,6 +8480,121 @@
   "notes": "Seoul vintage-workwear menswear.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "FTP",
+  "aliases": [
+   "Fuck The Population"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "street",
+   "dark"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Budget alternative to Warren Lotas in style guides; LA skate/graphic brand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "FUBU",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1992",
+  "designer": "Daymond John, J. Alexander Martin, Keith Perrin, Carlton Brown",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "sport",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "For Us By Us; Queens",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Fucking Awesome",
+  "aliases": [
+   "FA",
+   "F*cking Awesome"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2001",
+  "designer": "Jason Dill",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Dill and Anthony Van Engelen; photo-collage graphics",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "FUCT",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1990",
+  "designer": "Erik Brunetti",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "punk",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "fuct.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Early 90s pieces highly collected; Iancu v. Brunetti trademark case",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -6595,28 +8659,36 @@
  },
  {
   "name": "Gallery Dept.",
-  "aliases": [],
+  "aliases": [
+   "Gallery Department",
+   "GD"
+  ],
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2017",
+  "designer": "Josué Thomas",
+  "segment": "us-designer",
   "tags": [
+   "washed",
    "denim",
+   "artisanal",
+   "graphic",
+   "vintage",
    "grunge",
    "y2k"
   ],
-  "priceTier": "",
+  "priceTier": "$$$",
   "status": "active",
-  "archiveValue": "low",
-  "whereSold": "drops-only",
-  "website": "",
-  "instagram": "",
-  "fakeStoreWarning": false,
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "gallerydept.com",
+  "instagram": "gallerydept",
+  "fakeStoreWarning": true,
   "confidence": "high",
-  "notes": "Aspirational luxury reference for the flared-denim look.",
+  "notes": "Paint-splattered reworked flares; first piece sold 2016; fakes common",
   "_src": [
+   "usa.json",
    "indie-brands.json"
   ]
  },
@@ -6646,6 +8718,33 @@
   "notes": "Dramatic dark architectural pieces; label activity sporadic in recent years",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Garuda SS",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "gothic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Homegrown lists it among Indian labels doing opiumcore streetwear.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -6714,27 +8813,30 @@
    "GBS"
   ],
   "parent": "",
-  "country": "Italy",
-  "city": "Cavarzere",
-  "founded": "",
+  "country": "USA",
+  "city": "Boston",
+  "founded": "1980",
   "designer": "Geoffrey B. Small",
-  "segment": "eu-avant",
+  "segment": "us-designer",
   "tags": [
+   "avant",
    "artisanal",
-   "craft",
    "tailoring",
+   "dark",
+   "craft",
    "vintage"
   ],
   "priceTier": "$$$$",
   "status": "active",
-  "archiveValue": "medium",
-  "whereSold": "retailers",
+  "archiveValue": "high",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "American-born designer handmaking limited editions in the Veneto",
+  "notes": "American avant-garde tailor, based in Italy since the 1990s",
   "_src": [
+   "usa.json",
    "europe-designer.json"
   ]
  },
@@ -6891,10 +8993,12 @@
  },
  {
   "name": "Godspeed",
-  "aliases": [],
+  "aliases": [
+   "Godspeed"
+  ],
   "parent": "",
   "country": "USA",
-  "city": "",
+  "city": "New York",
   "founded": "",
   "designer": "",
   "segment": "indie-insta",
@@ -6904,7 +9008,7 @@
    "street",
    "graphic"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "drops-only",
@@ -6914,7 +9018,8 @@
   "confidence": "medium",
   "notes": "Many washed-hoodie colourways on resale sites. City and official site not confirmed in search.",
   "_src": [
-   "indie-brands.json"
+   "indie-brands.json",
+   "usa.json"
   ]
  },
  {
@@ -6945,6 +9050,36 @@
   "notes": "Japanese sportswear maker (TNF licensee in Japan); premium technical line.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Golf Wang",
+  "aliases": [
+   "Golf",
+   "Golf le Fleur"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2011",
+  "designer": "Tyler, the Creator",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "preppy",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "golfwang.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Also Golf le Fleur",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -7083,7 +9218,8 @@
   "tags": [
    "korea",
    "street",
-   "graphic"
+   "graphic",
+   "dark"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -7095,7 +9231,8 @@
   "confidence": "low",
   "notes": "Seoul streetwear label.",
   "_src": [
-   "asia-street.json"
+   "asia-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -7155,6 +9292,34 @@
   ]
  },
  {
+  "name": "Greedy Unit",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York (Brooklyn)",
+  "founded": "2020",
+  "designer": "Dimelojc",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "denim",
+   "graphic",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Search: Complex readers' best streetwear brand of 2025; DIY NY style, trashed/faded baggy jeans. A Product Hunt 'official store' page looks unofficial - website not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Greer Street",
   "aliases": [],
   "parent": "",
@@ -7180,6 +9345,35 @@
   "notes": "Grailed: American brand founded 2022. War/army motifs (bulletproof-vest hoodie, rifle and flag prints) make it very close to Peace In War.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Greg Lauren",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2011",
+  "designer": "Greg Lauren",
+  "segment": "us-designer",
+  "tags": [
+   "artisanal",
+   "vintage",
+   "military",
+   "washed",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "greglauren.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Patchwork reconstructed military and canvas",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -7299,6 +9493,36 @@
   ]
  },
  {
+  "name": "Guess",
+  "aliases": [
+   "Guess Jeans",
+   "Guess Originals"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1981",
+  "designer": "Marciano brothers",
+  "segment": "us-street",
+  "tags": [
+   "denim",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "guess.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Y2K/90s denim; Guess Originals collabs",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Guidi",
   "aliases": [
    "Guidi & Rosellini",
@@ -7331,6 +9555,33 @@
   ]
  },
  {
+  "name": "Gypsy Sport",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2012",
+  "designer": "Rio Uribe",
+  "segment": "us-designer",
+  "tags": [
+   "street",
+   "avant",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Queer streetwear label; current activity unclear",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "h.NAOTO",
   "aliases": [
    "h.naoto",
@@ -7359,6 +9610,33 @@
   "notes": "Harajuku gothic/punk label",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Haculla",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Harif Guzman",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: streetwear built on street artist Harif Guzman's 'Dark Ages' characters, designed with Jon Koon; black/white graphics, chenille appliqué; Lane Crawford, Harvey Nichols.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -7479,6 +9757,63 @@
   ]
  },
  {
+  "name": "Happy Memories Don't Die",
+  "aliases": [
+   "HMDD"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2019",
+  "designer": "Jack Manson, Jyde Manson",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "vintage",
+   "sport",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: brothers' LA label sold via exclusive drops; vintage-feel dirtbike jerseys, basketball shorts, studded sweatpants.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Head of State",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2016",
+  "designer": "Taofeek Abijako",
+  "segment": "us-designer",
+  "tags": [
+   "graphic",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nigerian-born designer, CFDA-recognized",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Head Porter",
   "aliases": [
    "HEAD PORTER",
@@ -7566,35 +9901,41 @@
   "confidence": "high",
   "notes": "Brothers' label with carabiner hardware, industrial, techy aesthetic; founding year varies by source.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
   "name": "Hellstar",
-  "aliases": [],
+  "aliases": [
+   "Hellstar Studios",
+   "Hell Star"
+  ],
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
+  "founded": "2020",
+  "designer": "Sean Holland, Joseph Pendleton",
   "segment": "indie-insta",
   "tags": [
    "grunge",
    "washed",
    "street",
-   "graphic"
+   "graphic",
+   "rhinestone"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "drops-only",
-  "website": "",
+  "website": "hellstar.com",
   "instagram": "",
   "fakeStoreWarning": true,
   "confidence": "high",
   "notes": "Founded 2020 by Sean Holland & Joseph 'Juice' Pendleton. Grew through social media and limited drops. Heavily counterfeited - official domain not confirmed (hellxstar.com / hellstarofficialstore.net NOT verified).",
   "_src": [
-   "indie-brands.json"
+   "indie-brands.json",
+   "usa.json"
   ]
  },
  {
@@ -7716,6 +10057,60 @@
   ]
  },
  {
+  "name": "Heron Preston",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2017",
+  "designer": "Heron Preston",
+  "segment": "us-designer",
+  "tags": [
+   "street",
+   "graphic",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "heronpreston.com",
+  "instagram": "heronpreston",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Former Been Trill member; NYC sanitation (DSNY) collab",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Hidden Season",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "street",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: refreshed everyday staples (sweats, polos, jackets, pants); Complex 2026 brands to know. Country not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Hide and Seek",
   "aliases": [
    "HIDE AND SEEK",
@@ -7744,6 +10139,35 @@
   "notes": "Japanese Americana-leaning streetwear label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Hockey",
+  "aliases": [
+   "Hockey Skateboards"
+  ],
+  "parent": "Fucking Awesome",
+  "country": "USA",
+  "city": "",
+  "founded": "2015",
+  "designer": "Jason Dill, Anthony Van Engelen",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Sister brand to Fucking Awesome (sources cite 2014-15)",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -7863,6 +10287,36 @@
   ]
  },
  {
+  "name": "Hood By Air",
+  "aliases": [
+   "HBA"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2006",
+  "designer": "Shayne Oliver, Raul Lopez",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "hoodbyair.com",
+  "instagram": "hoodbyair",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Paused 2017, relaunched 2024; 2010s pieces highly collected",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Hoodrich",
   "aliases": [
    "Hoodrich OG"
@@ -7918,6 +10372,61 @@
   "notes": "Androgynous Scandi workwear-tailoring.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "House of Errors",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "2019",
+  "designer": "Fully",
+  "segment": "indie-insta",
+  "tags": [
+   "avant",
+   "leather",
+   "sport",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Brighton-raised founder Fully started the IG in Nov 2019 after buying a sewing machine; layered leather Topo jacket; sales doubling yearly since 2022.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "HUF",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "2002",
+  "designer": "Keith Hufnagel",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "hufworldwide.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Now owned by Japan's TSI",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -8045,6 +10554,34 @@
   ]
  },
  {
+  "name": "Hypland",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "washed",
+   "street",
+   "grunge"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: style guides cite distressed oversized hoodies with provocative vivid prints. Origin not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Hysteric Glamour",
   "aliases": [
    "HYSTERIC GLAMOUR",
@@ -8080,6 +10617,122 @@
   "_src": [
    "asia-street.json",
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "I.AM.GIA",
+  "aliases": [
+   "IAMGIA"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "Alana Pallister",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K-leaning Australian womenswear label popular on Instagram. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "IAB Studio",
+  "aliases": [
+   "I.A.B. Studio"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Hyped Seoul label known for queue-only drops. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Ice Cream",
+  "aliases": [
+   "BBC Ice Cream"
+  ],
+  "parent": "Billionaire Boys Club",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2004",
+  "designer": "Pharrell Williams, Nigo",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "y2k",
+   "footwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Skate sister label of BBC",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Idle Time",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: named in same Dec 2025 article with PeaceInWar/Greer Street. Name is generic - verify before linking.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -8143,6 +10796,33 @@
   "notes": "Maniac Corporation label named after the Hendrix song; cult 2000s rock pieces",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "IHatestars",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "grunge"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: named (Dec 2025 article) with PeaceInWar, Greer Street and Idle Time as indie labels doing Black Friday drops. No other details found; verify official store.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -8437,6 +11117,33 @@
   ]
  },
  {
+  "name": "Jason Demaci",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Jason Demaci",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "luxury",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex FW25 rising brands; founder aims to build 'America's next great luxury house'.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Jean Paul Gaultier",
   "aliases": [
    "JPG",
@@ -8495,6 +11202,61 @@
   "notes": "Minimalist house now OTB-owned; Raf Simons era (2005-2012) collected",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "JJJJound",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "2006",
+  "designer": "Justin Saunders",
+  "segment": "us-street",
+  "tags": [
+   "minimal",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "jjjjound.com",
+  "instagram": "jjjjound",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Moodboard-turned-label; minimal collabs (New Balance, Reebok)",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "John Elliott",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2012",
+  "designer": "John Elliott",
+  "segment": "us-designer",
+  "tags": [
+   "basics",
+   "luxury",
+   "denim",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "johnelliott.com",
+  "instagram": "johnelliottco",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Elevated fleece and denim",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -8557,6 +11319,33 @@
   "notes": "Air Jordan line since 1985; core of sneaker resale.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Juicy Couture",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1997",
+  "designer": "Pamela Skaist-Levy, Gela Nash-Taylor",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "juicycouture.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Velour tracksuits; began 1994 as Travis Jeans",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -8812,6 +11601,33 @@
   ]
  },
  {
+  "name": "Karl Kani",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1989",
+  "designer": "Karl Kani",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "denim",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "90s hip-hop baggy denim",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "KIDILL",
   "aliases": [
    "Kidill"
@@ -8826,7 +11642,9 @@
    "punk",
    "grunge",
    "avant",
-   "japan"
+   "japan",
+   "graphic",
+   "dark"
   ],
   "priceTier": "$$$",
   "status": "active",
@@ -8838,7 +11656,62 @@
   "confidence": "high",
   "notes": "Tailored punk label showing in Paris",
   "_src": [
-   "japan-avant.json"
+   "japan-avant.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Kids of Immigrants",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Complex 'brands to watch'. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "KidSuper",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2010",
+  "designer": "Colm Dillane",
+  "segment": "us-designer",
+  "tags": [
+   "graphic",
+   "artisanal",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "kidsuper.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Brooklyn; painterly prints, shows in Paris",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -8900,6 +11773,34 @@
   "_src": [
    "europe-street.json",
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Killstar",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: goth streetwear grouped with Disturbia and Tripp NYC. UK origin from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -8993,6 +11894,34 @@
   ]
  },
  {
+  "name": "Kith",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2011",
+  "designer": "Ronnie Fieg",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "sport",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "kith.com",
+  "instagram": "kith",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Retailer and label; heavy collab output",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Klättermusen",
   "aliases": [
    "Klattermusen"
@@ -9081,6 +12010,33 @@
   "notes": "Couture-craft meets football and street culture; Christelle Kocher also worked with Maison Lemarié.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Kody Phillips",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2015",
+  "designer": "Kody Phillips",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "street",
+   "workwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: known for wavy-paneled jeans and cargos; Complex FW25 'rising brands'.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -9201,6 +12157,36 @@
   ]
  },
  {
+  "name": "Ksubi",
+  "aliases": [
+   "Tsubi"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "1999",
+  "designer": "Dan Single, George Gorrow",
+  "segment": "us-street",
+  "tags": [
+   "denim",
+   "punk",
+   "grunge",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "ksubi.com",
+  "instagram": "ksubi",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Originally Tsubi; skinny distressed denim",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "KUON",
   "aliases": [
    "Kuon"
@@ -9244,7 +12230,9 @@
   "tags": [
    "korea",
    "avant",
-   "street"
+   "street",
+   "graphic",
+   "washed"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -9256,7 +12244,8 @@
   "confidence": "low",
   "notes": "Seoul conceptual streetwear.",
   "_src": [
-   "asia-street.json"
+   "asia-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -9555,6 +12544,33 @@
   "notes": "Perugia avant-garde leather label",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Lazy Oaf",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "2001",
+  "designer": "Gemma Shiel",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Playful cartoon-graphic London label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -9946,6 +12962,63 @@
   ]
  },
  {
+  "name": "LRG",
+  "aliases": [
+   "Lifted Research Group"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1999",
+  "designer": "Jonas Bevacqua, Robert Wright",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Lifted Research Group",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Luar",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2011",
+  "designer": "Raul Lopez",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "avant",
+   "street",
+   "leather"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "HBA co-founder's label; Ana bag",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Ludovic de Saint Sernin",
   "aliases": [
    "LDSS"
@@ -10068,6 +13141,33 @@
   ]
  },
  {
+  "name": "Madhappy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2017",
+  "designer": "Peiman Raf, Noah Raf, Mason Spector, Joshua Sitt",
+  "segment": "us-street",
+  "tags": [
+   "basics",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "madhappy.com",
+  "instagram": "madhappy",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Optimistic fleece; LVMH-backed",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Madness",
   "aliases": [
    "MADNESS"
@@ -10134,22 +13234,24 @@
   "city": "Seoul",
   "founded": "",
   "designer": "",
-  "segment": "asia-contemporary",
+  "segment": "indie-insta",
   "tags": [
    "korea",
-   "skate",
-   "graphic"
+   "street",
+   "graphic",
+   "skate"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "official-site",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Seoul skate/street label.",
+  "confidence": "medium",
+  "notes": "Korean street/skate label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
+   "indie-insta-2.json",
    "asia-street.json"
   ]
  },
@@ -10339,6 +13441,34 @@
   ]
  },
  {
+  "name": "Marc Jacobs",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1984",
+  "designer": "Marc Jacobs",
+  "segment": "us-designer",
+  "tags": [
+   "grunge",
+   "y2k",
+   "luxury",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "marcjacobs.com",
+  "instagram": "marcjacobs",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "1993 Perry Ellis grunge and Heaven line relevant to archive buyers",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Marcelo Burlon County of Milan",
   "aliases": [
    "County of Milan",
@@ -10459,6 +13589,34 @@
   ]
  },
  {
+  "name": "Marino Infantry",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Baltimore",
+  "founded": "2007",
+  "designer": "A$AP Ant",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "skate",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Grailed): independent hip-hop/skate label from A$AP Mob circle; Y2K pop-culture graphics, Vlone collabs; mostly found on resale.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Marithé + François Girbaud",
   "aliases": [
    "Girbaud",
@@ -10490,6 +13648,67 @@
   ]
  },
  {
+  "name": "Mark McNairy New Amsterdam",
+  "aliases": [
+   "Mark McNairy",
+   "McNairy"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Mark McNairy",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "footwear",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Irreverent prep; ex-J.Press creative director",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Market",
+  "aliases": [
+   "Chinatown Market"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2016",
+  "designer": "Mike Cherman",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "vintage",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Renamed from Chinatown Market in 2021",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Marni",
   "aliases": [],
   "parent": "",
@@ -10515,6 +13734,35 @@
   "notes": "Eccentric Milanese house, OTB-owned",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Married to the Mob",
+  "aliases": [
+   "MTTM"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2004",
+  "designer": "Leah McSweeney",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Women's streetwear pioneer",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -10905,25 +14153,57 @@
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2014",
+  "designer": "Shane Gonzales",
+  "segment": "us-street",
   "tags": [
-   "dark",
    "punk",
+   "rave",
+   "graphic",
+   "archive",
+   "dark",
    "gothic"
   ],
-  "priceTier": "",
-  "status": "active",
-  "archiveValue": "low",
-  "whereSold": "drops-only",
+  "priceTier": "$$",
+  "status": "hiatus",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "medium",
-  "notes": "Founded by Shane Gonzales. Complex (2026) says it is on indefinite hiatus. Its successor label is Alice Hollywood.",
+  "confidence": "high",
+  "notes": "Punk-inspired; ASAP Rocky Midnight Rave parties; on indefinite hiatus",
   "_src": [
+   "usa.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Minga London",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "2014",
+  "designer": "Luísa Vilaça",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "grunge",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "mingalondon.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: began as hand-dyed tees sold on eBay; 90s/Y2K alt, grunge, festival wear; own site since 2016.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -10960,26 +14240,28 @@
   ],
   "parent": "",
   "country": "Poland",
-  "city": "Warsaw",
-  "founded": "2014",
-  "designer": "Natalia Maczek, Tomasz Wirski",
-  "segment": "eu-street",
+  "city": "Kraków",
+  "founded": "2011",
+  "designer": "Natalia Maczek",
+  "segment": "indie-insta",
   "tags": [
-   "street",
    "rave",
+   "street",
+   "dark",
    "graphic",
    "sport"
   ],
   "priceTier": "$$",
   "status": "active",
   "archiveValue": "medium",
-  "whereSold": "mixed",
+  "whereSold": "retailers",
   "website": "",
   "instagram": "misbhv",
   "fakeStoreWarning": false,
-  "confidence": "medium",
-  "notes": "Post-communist rave-influenced streetwear; founded in Kraków, now Warsaw; founding year 2014/2015 in sources.",
+  "confidence": "high",
+  "notes": "Search: started as club T-shirts; Thomas Wirski creative director; Forbes PL (June 2026) reports founder sold the business.",
   "_src": [
+   "indie-insta-2.json",
    "europe-street.json"
   ]
  },
@@ -10993,23 +14275,52 @@
   "city": "Seoul",
   "founded": "",
   "designer": "",
-  "segment": "asia-contemporary",
+  "segment": "indie-insta",
   "tags": [
    "korea",
    "street",
+   "y2k",
    "graphic"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "official-site",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Seoul street label.",
+  "confidence": "medium",
+  "notes": "Seoul Y2K/street label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
+   "indie-insta-2.json",
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Mishka",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2003",
+  "designer": "Mikhail Bortnik, Greg Rivera",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Keep Watch eyeball; Brooklyn",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -11038,6 +14349,33 @@
   "notes": "Vintage-inspired workwear and military; Sugar Cane collabs.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Mister Green",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Ariel Stark-Benz",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "craft",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "mistergreen.la",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Cannabis lifestyle brand and shop",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -11154,6 +14492,36 @@
   "notes": "Popular Korean casual label (87MM family).",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Mnml",
+  "aliases": [
+   "MNML LA"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "street",
+   "basics",
+   "grunge"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "mnml.la",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: LA brand pushing bootcut/flare and zipper-flare denim as streetwear staples; affordable.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -11384,6 +14752,35 @@
   ]
  },
  {
+  "name": "Motel Rocks",
+  "aliases": [
+   "Motel"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "vintage",
+   "grunge"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Y2K/90s-revival womenswear brand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Mountain Research",
   "aliases": [
    "General Research"
@@ -11562,6 +14959,7 @@
  {
   "name": "Naked & Famous Denim",
   "aliases": [
+   "N&F",
    "Naked & Famous"
   ],
   "parent": "",
@@ -11569,22 +14967,24 @@
   "city": "Montreal",
   "founded": "2008",
   "designer": "Brandon Svarc",
-  "segment": "workwear-heritage",
+  "segment": "us-street",
   "tags": [
    "denim",
    "craft",
+   "workwear",
    "graphic"
   ],
   "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "mixed",
-  "website": "",
+  "whereSold": "retailers",
+  "website": "nakedandfamousdenim.com",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "high",
-  "notes": "Experimental fabric selvedge denim.",
+  "notes": "Japanese selvedge with novelty fabrics",
   "_src": [
+   "usa.json",
    "technical-footwear-heritage.json"
   ]
  },
@@ -11622,7 +15022,8 @@
    "The North Face Purple Label",
    "TNF Purple Label",
    "Purple Label",
-   "nanamica"
+   "nanamica",
+   "RLPL"
   ],
   "parent": "The North Face",
   "country": "Japan",
@@ -11636,7 +15037,9 @@
    "japan",
    "techwear",
    "basics",
-   "preppy"
+   "preppy",
+   "luxury",
+   "tailoring"
   ],
   "priceTier": "$$$",
   "status": "active",
@@ -11649,7 +15052,8 @@
   "notes": "Gore-Tex-heavy city/outdoor wear; runs The North Face Purple Label.",
   "_src": [
    "asia-street.json",
-   "technical-footwear-heritage.json"
+   "technical-footwear-heritage.json",
+   "usa.json"
   ]
  },
  {
@@ -12217,6 +15621,35 @@
   ]
  },
  {
+  "name": "Noah",
+  "aliases": [
+   "Noah NYC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2015",
+  "designer": "Brendon Babenzien, Estelle Bailey-Babenzien",
+  "segment": "us-street",
+  "tags": [
+   "preppy",
+   "skate",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "noahny.com",
+  "instagram": "noahclothing",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Ex-Supreme creative director; original Noah ran 2002-2007",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Noir Kei Ninomiya",
   "aliases": [
    "Noir",
@@ -12277,6 +15710,34 @@
   "notes": "Utilitarian designer casualwear",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Noon Goons",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2016",
+  "designer": "Kurt Narmore",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "punk",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "noongoons.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "SoCal surf-punk; Rick Klotz design involvement",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -12342,23 +15803,24 @@
   "country": "Spain",
   "city": "Barcelona",
   "founded": "2018",
-  "designer": "Bruno Casanovas, Alex Benlloch",
-  "segment": "eu-street",
+  "designer": "Bruno Casanovas, Álex Benlloch",
+  "segment": "indie-insta",
   "tags": [
    "street",
-   "graphic",
-   "basics"
+   "basics",
+   "graphic"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "official-site",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "medium",
-  "notes": "Gen-Z Spanish streetwear; started as 'New Polynesia'; Barcelona/Madrid ties.",
+  "confidence": "high",
+  "notes": "Search: dorm-room-founded Barcelona streetwear label, founder-owned, ~USD 30M revenue by 2023 (unverified); flagship stores, NY debut 2026.",
   "_src": [
+   "indie-insta-2.json",
    "europe-street.json"
   ]
  },
@@ -12426,6 +15888,36 @@
   ]
  },
  {
+  "name": "OAK NYC",
+  "aliases": [
+   "OAK"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [
+   "dark",
+   "minimal",
+   "basics",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Dark minimal 2010s label and store, folded 2019",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Oakley",
   "aliases": [
    "Oakley Software"
@@ -12485,6 +15977,64 @@
   ]
  },
  {
+  "name": "Obey",
+  "aliases": [
+   "Obey Clothing"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2001",
+  "designer": "Shepard Fairey",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "obeyclothing.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Street-art graphics",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "October's Very Own",
+  "aliases": [
+   "OVO"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Toronto",
+  "founded": "2011",
+  "designer": "Drake, Oliver El-Khatib, Noah Shebib",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "octobersveryown.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Drake's owl-logo label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Octopus",
   "aliases": [
    "Octopus Brand"
@@ -12514,6 +16064,37 @@
   ]
  },
  {
+  "name": "Off-White",
+  "aliases": [
+   "Off-White c/o Virgil Abloh",
+   "OW"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "2012",
+  "designer": "Virgil Abloh",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "off---white.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "American founder Virgil Abloh, HQ Milan; Virgil-era (to 2021) pieces most sought after; widely faked",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Olaf Hussein",
   "aliases": [
    "OLAF"
@@ -12540,7 +16121,8 @@
   "confidence": "medium",
   "notes": "Refined streetwear with sleek branding; cult following in Europe and Asia.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -12632,6 +16214,92 @@
   ]
  },
  {
+  "name": "Online Ceramics",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2016",
+  "designer": "Elijah Funk, Alix Ross",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "washed",
+   "vintage",
+   "rave",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "onlineceramics.com",
+  "instagram": "onlineceramics",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Psychedelic hand-dyed graphic tees",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Only NY",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2007",
+  "designer": "Ian Hylton",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "onlyny.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NYC outdoors-meets-street",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Opening Ceremony",
+  "aliases": [
+   "OC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2002",
+  "designer": "Humberto Leon, Carol Lim",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Influential NYC store/label; stores closed 2020, brand sold",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Ordinary People",
   "aliases": [
    "ORDINARY PEOPLE"
@@ -12658,6 +16326,33 @@
   "notes": "Seoul menswear label shown internationally.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Organic Garmentz",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "\"Doctor Garmentz\"",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: playful, kitschy pieces (cycling jerseys); founder documents brand to 183K+ TikTok followers. Country not confirmed.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -12813,6 +16508,38 @@
   ]
  },
  {
+  "name": "P.A.M.",
+  "aliases": [
+   "Perks and Mini",
+   "PAM"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "2000",
+  "designer": "Misha Hollenbach, Shauna Toohey",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "avant",
+   "rave",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Perks and Mini; psychedelic art-streetwear",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Palace",
   "aliases": [
    "Palace Skateboards",
@@ -12872,30 +16599,35 @@
   ]
  },
  {
-  "name": "Paly",
-  "aliases": [],
+  "name": "Paly Hollywood",
+  "aliases": [
+   "Paly"
+  ],
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2020",
+  "designer": "James Franco, Kyle Lindgren",
+  "segment": "us-street",
   "tags": [
+   "vintage",
+   "preppy",
+   "street",
    "grunge",
    "washed",
-   "street",
    "graphic"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "drops-only",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Founded 2020 by James Franco & Kyle Lindgren. Featured in Complex's grunge edit; stocked on HBX.",
+  "notes": "Breakout 2025 rapper-uniform brand",
   "_src": [
+   "usa.json",
    "indie-brands.json"
   ]
  },
@@ -12982,6 +16714,33 @@
   "notes": "Iranian-print streetwear evolving into utility/outdoor.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Pastelle",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Kanye West",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "archive",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Kanye's late-2000s label, never released; samples surfaced on Grailed 2016",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -13133,6 +16892,115 @@
   ]
  },
  {
+  "name": "Personsoul",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "avant",
+   "china",
+   "grunge"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: cited as emerging Opium-style label.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Petals and Peacocks",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "luxury"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: listed as premium Broken Planet alternative with elevated materials. City from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Peter Do",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2018",
+  "designer": "Peter Do",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "luxury"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Also served as Helmut Lang creative director 2023-24",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Phat Farm",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1992",
+  "designer": "Russell Simmons",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "preppy",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K hip-hop prep",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Philipp Plein",
   "aliases": [],
   "parent": "",
@@ -13174,7 +17042,9 @@
   "tags": [
    "street",
    "graphic",
-   "gothic"
+   "gothic",
+   "dark",
+   "y2k"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -13186,7 +17056,8 @@
   "confidence": "low",
   "notes": "Italian dark graphic streetwear label.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -13215,6 +17086,33 @@
   "notes": "Own label after Celine; sold through limited online drops",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Piet",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "São Paulo",
+  "founded": "",
+  "designer": "Pedro Andrade",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: leading Brazilian streetwear label tipped by Complex for a big international boost. City/founder from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -13282,7 +17180,8 @@
   "name": "Places+Faces",
   "aliases": [
    "P+F",
-   "Places + Faces"
+   "Places + Faces",
+   "Places Plus Faces"
   ],
   "parent": "",
   "country": "United Kingdom",
@@ -13293,7 +17192,8 @@
   "tags": [
    "street",
    "graphic",
-   "basics"
+   "basics",
+   "rave"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -13305,7 +17205,8 @@
   "confidence": "high",
   "notes": "Began as a nightlife photography site; 3D-logo hoodies.",
   "_src": [
-   "europe-street.json"
+   "europe-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -13335,6 +17236,36 @@
   "notes": "Young Taiwanese label tied to the underground scene.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Pleasures",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Alex James",
+  "segment": "us-street",
+  "tags": [
+   "punk",
+   "graphic",
+   "rave",
+   "grunge",
+   "gothic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "pleasuresnow.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Post-punk band graphics",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -13394,6 +17325,37 @@
   "notes": "Tennessee-made chore coats and overalls.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Polo Sport",
+  "aliases": [
+   "Polo Sport Ralph Lauren"
+  ],
+  "parent": "Ralph Lauren",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1993",
+  "designer": "Ralph Lauren",
+  "segment": "us-designer",
+  "tags": [
+   "sport",
+   "y2k",
+   "vintage",
+   "archive",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "90s sportswear sub-line; revived only as capsule reissues",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -13695,6 +17657,92 @@
   ]
  },
  {
+  "name": "Proenza Schouler",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2002",
+  "designer": "Jack McCollough, Lazaro Hernandez",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "luxury",
+   "tailoring"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "proenzaschouler.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Womenswear; PS1 bag",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Profound",
+  "aliases": [
+   "Profound Aesthetic",
+   "Profound Co"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2008",
+  "designer": "Faraz Zaidi",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "luxury"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Founded as Profound Aesthetic",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Project G/R",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "dark",
+   "avant",
+   "korea",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: cited as emerging Opium-style label alongside No/Faith Studios and Personsoul.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Pronounce",
   "aliases": [
    "PRONOUNCE"
@@ -13779,6 +17827,34 @@
   ]
  },
  {
+  "name": "Public School",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2008",
+  "designer": "Dao-Yi Chow, Maxwell Osborne",
+  "segment": "us-designer",
+  "tags": [
+   "dark",
+   "minimal",
+   "street",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "hiatus",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mid-2010s CFDA winner; largely dormant",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Puma",
   "aliases": [
    "Speedcat"
@@ -13805,6 +17881,33 @@
   "notes": "Mostro and Speedcat revived; Rombaut and other designer collabs.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Puppets and Puppets",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2020",
+  "designer": "Carly Mark",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Surreal accessories (cookie bags)",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -13863,6 +17966,91 @@
   "notes": "Long-running quirky Seoul designer label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Pyer Moss",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2013",
+  "designer": "Kerby Jean-Raymond",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "hiatus",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "pyermoss",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Paused regular collections in 2020s",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Pyrex Vision",
+  "aliases": [
+   "Pyrex",
+   "Pyrex 23"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2012",
+  "designer": "Virgil Abloh",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Precursor to Off-White; printed Champion/Ralph flannels; closed 2012-13; many fakes on resale",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "R13",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2009",
+  "designer": "Chris Leba",
+  "segment": "us-designer",
+  "tags": [
+   "grunge",
+   "punk",
+   "denim",
+   "washed"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "r13.com",
+  "instagram": "r13",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Kurt Cobain-style grunge flannels and denim",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -13927,6 +18115,33 @@
   ]
  },
  {
+  "name": "Rag & Bone",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2002",
+  "designer": "Marcus Wainwright, David Neville",
+  "segment": "us-designer",
+  "tags": [
+   "denim",
+   "basics",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "rag-bone.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Contemporary denim and basics",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Rains",
   "aliases": [],
   "parent": "",
@@ -13951,6 +18166,39 @@
   "notes": "Minimal rainwear and bags.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Ralph Lauren",
+  "aliases": [
+   "Polo",
+   "Polo Ralph Lauren",
+   "RL"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1967",
+  "designer": "Ralph Lauren",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "vintage",
+   "archive",
+   "tailoring",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "ralphlauren.com",
+  "instagram": "ralphlauren",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Polo; vintage Polo (Stadium, Snow Beach, Lo-Life era) is a big resale category",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -14010,6 +18258,34 @@
   "notes": "Brand/concept-store hybrid stocked across Chinese cities.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Rank 45",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "sport",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: small LA label with distressed denim, varsity hoodies, cracked-graphic tees; a retailer guide could not verify it is still operating.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -14218,6 +18494,33 @@
   ]
  },
  {
+  "name": "Reigning Champ",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Vancouver",
+  "founded": "2007",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "basics",
+   "sport",
+   "knit"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "reigningchamp.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Made-in-Canada fleece",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Reinvigorate",
   "aliases": [],
   "parent": "",
@@ -14281,19 +18584,23 @@
  },
  {
   "name": "Revenge",
-  "aliases": [],
+  "aliases": [
+   "Revenge x Storm"
+  ],
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
   "founded": "",
-  "designer": "",
+  "designer": "Ian Connor",
   "segment": "indie-insta",
   "tags": [
    "dark",
    "punk",
-   "gothic"
+   "gothic",
+   "graphic",
+   "footwear"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "drops-only",
@@ -14303,7 +18610,63 @@
   "confidence": "medium",
   "notes": "Founded 2016. Its web store was reportedly closed, so it is mostly sold on resale sites. Check that it is still active.",
   "_src": [
-   "indie-brands.json"
+   "indie-brands.json",
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Rhude",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "Rhuigi Villaseñor",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "rhude.com",
+  "instagram": "rhude",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Founder departed 2024",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Richer Poorer",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "washed",
+   "minimal"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Logo-free washed cotton tees and fleece. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -14426,6 +18789,33 @@
   ]
  },
  {
+  "name": "Riot Society",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: appears in 'edgy streetwear' alternative guides; budget graphic tees. Not the 'RIOT' user seed.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "ripvanwinkle",
   "aliases": [
    "Rip Van Winkle",
@@ -14512,7 +18902,8 @@
   "confidence": "high",
   "notes": "Shenzhen streetwear started by six college students (咆哮野兽).",
   "_src": [
-   "asia-street.json"
+   "asia-street.json",
+   "indie-insta-2.json"
   ]
  },
  {
@@ -14547,6 +18938,33 @@
   ]
  },
  {
+  "name": "Robert Geller",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2007",
+  "designer": "Robert Geller",
+  "segment": "us-designer",
+  "tags": [
+   "dark",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "German-born NYC menswear designer, also Gustav von Aschenbach line",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Roberto Cavalli",
   "aliases": [
    "Just Cavalli"
@@ -14574,6 +18992,87 @@
   "notes": "Y2K animal prints and Just Cavalli diffusion popular on resale",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Rocawear",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1999",
+  "designer": "Jay-Z, Damon Dash, Kareem Burke",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "street",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K hip-hop archive; licensed",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Rock & Republic",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2002",
+  "designer": "Michael Ball",
+  "segment": "us-street",
+  "tags": [
+   "denim",
+   "y2k",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K premium denim; name now licensed",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Rodarte",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2005",
+  "designer": "Kate Mulleavy, Laura Mulleavy",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "gothic",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Pasadena-born sisters' couture-leaning label",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -14719,6 +19218,92 @@
   "notes": "Late-1980s/90s romantic draping, archive interest",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Rowing Blazers",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2017",
+  "designer": "Jack Carlson",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "vintage",
+   "knit"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "rowingblazers.com",
+  "instagram": "rowingblazers",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Rugby shirts and blazers, Ivy revival",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "RRL",
+  "aliases": [
+   "Double RL",
+   "RRL Ralph Lauren"
+  ],
+  "parent": "Ralph Lauren",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1993",
+  "designer": "Ralph Lauren",
+  "segment": "us-designer",
+  "tags": [
+   "workwear",
+   "denim",
+   "vintage",
+   "archive",
+   "leather"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "rrl",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Double RL; Americana workwear and selvedge denim sub-line",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Ruefulrueful",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "grunge"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: named in same Dec 2025 article as PeaceInWar/Greer Street indie drops. Few details; verify.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -15111,6 +19696,33 @@
   ]
  },
  {
+  "name": "Sandy Liang",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2014",
+  "designer": "Sandy Liang",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Downtown girly-preppy womenswear",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Sankuanz",
   "aliases": [
    "SANKUANZ",
@@ -15160,6 +19772,7 @@
    "street",
    "craft",
    "graphic",
+   "vintage",
    "avant"
   ],
   "priceTier": "$$$",
@@ -15173,6 +19786,7 @@
   "notes": "Mixes Japanese traditional motifs with streetwear.",
   "_src": [
    "asia-street.json",
+   "indie-insta-2.json",
    "japan-avant.json"
   ]
  },
@@ -15354,6 +19968,33 @@
   ]
  },
  {
+  "name": "Sean John",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1998",
+  "designer": "Sean Combs",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "street",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K hip-hop archive; brand sold in 2020s",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Sean Suen",
   "aliases": [
    "SEAN SUEN"
@@ -15411,6 +20052,65 @@
   "notes": "Travel/anthropology-inspired leather and archival pieces (founded early 2000s)",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Sicko",
+  "aliases": [
+   "Sicko Born From Pain",
+   "Born From Pain"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Ian Connor",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "grunge",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Ian Connor's label; founder faces widely publicised misconduct allegations. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json",
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Siki Im",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2009",
+  "designer": "Siki Im",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "dark",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Architect-turned-designer; current status unclear",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -15500,6 +20200,36 @@
   ]
  },
  {
+  "name": "Sinclair",
+  "aliases": [
+   "Sinclair Global"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2020",
+  "designer": "Andrew Brooks",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: founded NYC 2020 by ex-trader Andrew Brooks; elevated cut-and-sew sets, flannels, 'Sinclair University' capsules.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Situationist",
   "aliases": [],
   "parent": "",
@@ -15583,6 +20313,118 @@
   ]
  },
  {
+  "name": "Sky High Farm Goods",
+  "aliases": [
+   "Sky High Farm"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Dan Colen",
+  "segment": "us-street",
+  "tags": [
+   "workwear",
+   "graphic",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Apparel from artist Dan Colen's charity farm",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Slums",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "vintage",
+   "craft",
+   "street",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: rising NYC brand making one-of-one caps decorated with vintage brooches and pins.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Slvrlake",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "vintage",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Newer denim label praised for bootcut silhouettes (search mention); city from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "SMFK",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "china",
+   "street",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Chinese streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Snow Peak",
   "aliases": [
    "snowpeak"
@@ -15639,6 +20481,33 @@
   "notes": "Woo Youngmi's original Seoul menswear label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Song for the Mute",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "2009",
+  "designer": "Lyna Ty, Melvin Tanaya",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Artisanal menswear; adidas collabs",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -15732,29 +20601,34 @@
  },
  {
   "name": "Sp5der",
-  "aliases": [],
+  "aliases": [
+   "Sp5der Worldwide",
+   "Spider Worldwide",
+   "Spider"
+  ],
   "parent": "",
   "country": "USA",
   "city": "Atlanta / Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2019",
+  "designer": "Young Thug",
+  "segment": "us-street",
   "tags": [
    "rhinestone",
+   "graphic",
    "y2k",
-   "street",
-   "graphic"
+   "street"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
-  "archiveValue": "low",
+  "archiveValue": "medium",
   "whereSold": "drops-only",
   "website": "",
   "instagram": "",
-  "fakeStoreWarning": false,
+  "fakeStoreWarning": true,
   "confidence": "high",
-  "notes": "Founded by Young Thug in 2019. Rhinestone web/logo hoodies.",
+  "notes": "Web-print hoodies; launched as Spider Worldwide; many counterfeit shops",
   "_src": [
+   "usa.json",
    "indie-brands.json"
   ]
  },
@@ -15876,6 +20750,33 @@
   ]
  },
  {
+  "name": "Stampd",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2011",
+  "designer": "Chris Stamp",
+  "segment": "us-street",
+  "tags": [
+   "minimal",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "stampd.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Clean LA streetwear",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Stan Ray",
   "aliases": [],
   "parent": "",
@@ -15928,6 +20829,33 @@
   "notes": "German-born Antwerp designer with a long-running store there",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Stile De Amor",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: listed in Complex FW25 rising brands and 'brands to watch'. Few details found.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -16086,6 +21014,35 @@
   ]
  },
  {
+  "name": "Stray Rats",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Miami",
+  "founded": "2010",
+  "designer": "Julian Consuegra",
+  "segment": "us-street",
+  "tags": [
+   "punk",
+   "graphic",
+   "skate",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Miami hardcore-punk roots; New Balance collabs",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Stressmama",
   "aliases": [
    "STRESSMAMA"
@@ -16142,6 +21099,37 @@
   "notes": "First of the Osaka 5 repro-denim makers.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Stüssy",
+  "aliases": [
+   "Stussy"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Laguna Beach",
+  "founded": "1980",
+  "designer": "Shawn Stussy",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "skate",
+   "graphic",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "stussy.com",
+  "instagram": "stussy",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Original surf-skate streetwear; 80s-90s vintage collected",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -16317,6 +21305,37 @@
   ]
  },
  {
+  "name": "Supreme",
+  "aliases": [
+   "Sup",
+   "SupremeNYC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1994",
+  "designer": "James Jebbia",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "drops-only",
+  "website": "supremenewyork.com",
+  "instagram": "supremenewyork",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Weekly drops; box logo; owned by EssilorLuxottica since 2024; fake shops common",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Surface to Air",
   "aliases": [
    "STA"
@@ -16406,29 +21425,32 @@
  {
   "name": "Syna World",
   "aliases": [
+   "SYNA",
    "Syna"
   ],
   "parent": "",
   "country": "United Kingdom",
   "city": "London",
-  "founded": "",
+  "founded": "2023",
   "designer": "Central Cee",
-  "segment": "eu-street",
+  "segment": "indie-insta",
   "tags": [
    "street",
    "graphic",
+   "sport",
    "basics"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
-  "archiveValue": "low",
+  "archiveValue": "medium",
   "whereSold": "drops-only",
-  "website": "",
+  "website": "syna.store",
   "instagram": "",
   "fakeStoreWarning": true,
-  "confidence": "medium",
-  "notes": "Rapper Central Cee's label; drop-driven.",
+  "confidence": "high",
+  "notes": "Search: Central Cee's label (launched May 2023); BAPE, Nike, PAF, G-Shock collabs. Official shop syna.store; counterfeit sites use the name.",
   "_src": [
+   "indie-insta-2.json",
    "europe-street.json"
   ]
  },
@@ -16616,6 +21638,33 @@
   ]
  },
  {
+  "name": "Taller de Rafa",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York (Bronx)",
+  "founded": "",
+  "designer": "Valverde siblings",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "workwear",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: 'Rafa's Workshop', brother-sister duo; automotive/mechanic theme. Complex 2026 brands to know.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "TAMME",
   "aliases": [
    "Tamme"
@@ -16702,6 +21751,33 @@
   "notes": "Crowdfunded workwear-inspired menswear.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Telfar",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2005",
+  "designer": "Telfar Clemens",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "basics",
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "telfar.net",
+  "instagram": "telfarglobal",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Shopping bag drops; counterfeit bags exist",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -16795,6 +21871,33 @@
   "notes": "Cult Tokyo biker/workwear label sold in tiny quantities; current status unconfirmed.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "The Hundreds",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2003",
+  "designer": "Bobby Kim, Ben Shenassafar",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "thehundreds.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Adam Bomb logo",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -16922,6 +22025,34 @@
   ]
  },
  {
+  "name": "The Row",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2006",
+  "designer": "Mary-Kate Olsen, Ashley Olsen",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "luxury",
+   "tailoring",
+   "knit"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "therow.com",
+  "instagram": "therow",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Quiet-luxury reference brand",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "The Viridi-anne",
   "aliases": [
    "Viridi-anne",
@@ -16955,6 +22086,33 @@
   ]
  },
  {
+  "name": "Thesupermade",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: cited as an example of viral-first Instagram/TikTok drop brands. Few details.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "thisisneverthat",
   "aliases": [
    "TNT",
@@ -16983,6 +22141,64 @@
   "notes": "OG Seoul streetwear label; New Balance/Gore-Tex collabs.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Thom Browne",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2001",
+  "designer": "Thom Browne",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "preppy",
+   "luxury",
+   "knit",
+   "avant"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "thombrowne.com",
+  "instagram": "thombrowne",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Shrunken grey suits and four-bar stripe",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Thrasher",
+  "aliases": [
+   "Thrasher Magazine"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "1981",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Skate magazine; flame logo apparel, vintage collected",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -17139,6 +22355,33 @@
   ]
  },
  {
+  "name": "Todd Snyder",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2011",
+  "designer": "Todd Snyder",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "preppy",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "toddsnyder.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "American menswear; owned by American Eagle",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "TOGA",
   "aliases": [
    "Toga Archives",
@@ -17168,6 +22411,67 @@
   "notes": "Western-hardware boots and avant pieces; Toga Virilis men's line",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Tom Ford",
+  "aliases": [
+   "TF"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2005",
+  "designer": "Tom Ford",
+  "segment": "us-designer",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "tomford.com",
+  "instagram": "tomford",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Founder left 2023, brand owned by Estée Lauder; his Gucci/YSL era is separately archived",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
+  "name": "Tommy Hilfiger",
+  "aliases": [
+   "Tommy Jeans",
+   "Tommy"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1985",
+  "designer": "Tommy Hilfiger",
+  "segment": "us-designer",
+  "tags": [
+   "preppy",
+   "vintage",
+   "y2k",
+   "sport",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "tommy.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "90s flag logo and hip-hop era pieces collected",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -17292,6 +22596,61 @@
   ]
  },
  {
+  "name": "Tripp NYC",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "punk",
+   "gothic",
+   "y2k",
+   "dark"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: grouped with goth streetwear; bold retro-punk bondage pants and chains.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "True Religion",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2002",
+  "designer": "Jeffrey Lubell, Kym Gold",
+  "segment": "us-street",
+  "tags": [
+   "denim",
+   "y2k",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "truereligion.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Horseshoe-pocket Y2K denim",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Tsumori Chisato",
   "aliases": [
    "TSUMORI CHISATO"
@@ -17378,6 +22737,35 @@
   "notes": "Shanghai designer known for draped, textured fabrics; shows in Milan.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Undefeated",
+  "aliases": [
+   "UNDFTD"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2002",
+  "designer": "Eddie Cruz, James Bond",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "sport",
+   "footwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "undefeated.com",
+  "instagram": "undefeatedinc",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Sneaker boutique and label",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -17479,6 +22867,36 @@
   ]
  },
  {
+  "name": "Union LA",
+  "aliases": [
+   "Union",
+   "Union Los Angeles"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1989",
+  "designer": "James Jebbia, Mary Ann Fusco; owned by Chris Gibbs",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "unionlosangeles.com",
+  "instagram": "unionlosangeles",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Started in NYC 1989; LA store and in-house label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Universal Works",
   "aliases": [],
   "parent": "",
@@ -17538,6 +22956,33 @@
   ]
  },
  {
+  "name": "Unravel Project",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Ben Taverniti",
+  "segment": "us-designer",
+  "tags": [
+   "denim",
+   "luxury",
+   "washed"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Distressed luxury streetwear; produced in Italy (New Guards)",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Unused",
   "aliases": [
    "UNUSED"
@@ -17565,6 +23010,36 @@
   "notes": "Understated Tokyo label known for quality basics and denim.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Unvain Studios",
+  "aliases": [
+   "UNVAIN"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "Berlin",
+  "founded": "2020",
+  "designer": "Robert Friedrichs",
+  "segment": "indie-insta",
+  "tags": [
+   "minimal",
+   "avant",
+   "tailoring",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: fast-rising Berlin label, brutalist/minimal architectural silhouettes; AW26 runway debut at Berlin Fashion Week.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -17715,6 +23190,33 @@
   ]
  },
  {
+  "name": "Vaquera",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2013",
+  "designer": "Patric DiCaprio, Bryn Taubensee",
+  "segment": "us-designer",
+  "tags": [
+   "avant",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Subversive NYC label",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Veilance",
   "aliases": [
    "Arc'teryx Veilance"
@@ -17838,25 +23340,28 @@
   "parent": "",
   "country": "USA",
   "city": "Atlanta",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2019",
+  "designer": "Dyeland '2Fly' London",
+  "segment": "us-street",
   "tags": [
+   "sport",
+   "basics",
+   "street",
    "grunge",
    "washed",
-   "street",
    "graphic"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "drops-only",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Grailed: founded 2019 by Dyeland '2Fly' London in Atlanta (not LA).",
+  "notes": "Atlanta rap-scene sweatsuits",
   "_src": [
+   "usa.json",
    "indie-brands.json"
   ]
  },
@@ -18008,6 +23513,33 @@
   ]
  },
  {
+  "name": "Vision of Super",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Italian label known for flame graphics. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Visvim",
   "aliases": [
    "visvim",
@@ -18105,6 +23637,35 @@
   ]
  },
  {
+  "name": "Vlone",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2011",
+  "designer": "A$AP Bari",
+  "segment": "us-street",
+  "tags": [
+   "graphic",
+   "street",
+   "archive",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "vlone.co",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Big-V logo; early ASAP-era pieces sought after; fakes common",
+  "_src": [
+   "usa.json",
+   "indie-insta-2.json"
+  ]
+ },
+ {
   "name": "Volchok",
   "aliases": [
    "Волчок"
@@ -18158,6 +23719,33 @@
   "notes": "Experimental-material clothing (graphene, solar-charged jackets).",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Von Dutch",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1999",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K trucker hats",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -18283,6 +23871,33 @@
   ]
  },
  {
+  "name": "Wardrobe.NYC",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2016",
+  "designer": "Christine Centenera, Josh Goot",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "basics",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Founded by Australians; capsule wardrobe concept",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Warehouse & Co.",
   "aliases": [
    "Warehouse",
@@ -18319,25 +23934,29 @@
   "parent": "",
   "country": "USA",
   "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "founded": "2018",
+  "designer": "Warren Lotas",
+  "segment": "us-street",
   "tags": [
+   "graphic",
+   "punk",
+   "gothic",
+   "footwear",
    "grunge",
    "washed",
-   "street",
-   "graphic"
+   "street"
   ],
-  "priceTier": "",
+  "priceTier": "$$",
   "status": "active",
-  "archiveValue": "low",
+  "archiveValue": "medium",
   "whereSold": "drops-only",
-  "website": "",
+  "website": "warrenlotas.com",
   "instagram": "warrenlotas",
-  "fakeStoreWarning": false,
+  "fakeStoreWarning": true,
   "confidence": "high",
-  "notes": "Began in Boston and is now based in LA (Melrose Place store). Wikipedia gives a 2018 founding date.",
+  "notes": "Horror graphics; began in Boston as BILL by Warren Lotas",
   "_src": [
+   "usa.json",
    "indie-brands.json"
   ]
  },
@@ -18350,25 +23969,55 @@
   "country": "France",
   "city": "Paris",
   "founded": "2012",
-  "designer": "",
-  "segment": "fr-underground",
+  "designer": "Johann Liebel, Xiang Fang Ye",
+  "segment": "indie-insta",
   "tags": [
-   "street",
    "skate",
+   "street",
+   "punk",
    "graphic",
    "grunge"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
-  "whereSold": "official-site",
+  "whereSold": "mixed",
   "website": "wasted.fr",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "medium",
-  "notes": "Paris skate-inspired streetwear with gothic/tattoo graphics.",
+  "confidence": "high",
+  "notes": "Search: independent Paris skate label with band-merch-style, punk-influenced prints.",
   "_src": [
+   "indie-insta-2.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Wasted Youth",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Verdy",
+  "segment": "indie-insta",
+  "tags": [
+   "japan",
+   "punk",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Verdy's punk-graphic label; heavy resale demand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -18426,6 +24075,33 @@
   "notes": "Cabaret-flavoured Paris womenswear label from an ex-Gaultier designer.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Well Engineered",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "street",
+   "craft"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: upstart NYC label dropping crystallized fitted caps (Complex rhinestone-trend piece).",
+  "_src": [
+   "indie-insta-2.json"
   ]
  },
  {
@@ -18551,29 +24227,64 @@
  },
  {
   "name": "Who Decides War",
-  "aliases": [],
+  "aliases": [
+   "WDW",
+   "Ev Bravado",
+   "Murder Bravado"
+  ],
   "parent": "",
   "country": "USA",
-  "city": "",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
+  "city": "New York",
+  "founded": "2018",
+  "designer": "Everard Best (Ev Bravado), Téla D'Amore",
+  "segment": "us-designer",
   "tags": [
    "denim",
+   "craft",
+   "artisanal",
+   "vintage",
    "grunge",
    "y2k"
   ],
-  "priceTier": "",
+  "priceTier": "$$$",
   "status": "active",
-  "archiveValue": "low",
-  "whereSold": "drops-only",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
   "website": "",
-  "instagram": "",
+  "instagram": "whodecideswar",
   "fakeStoreWarning": false,
   "confidence": "high",
-  "notes": "Founded 2016 by Everard 'Ev Bravado' Best.",
+  "notes": "Rebranded from Ev Bravado label (2016); stained-glass patchwork denim",
   "_src": [
+   "usa.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Willy Chavarria",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2015",
+  "designer": "Willy Chavarria",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "street",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "willychavarria.com",
+  "instagram": "willychavarria",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Chicano-influenced oversized tailoring",
+  "_src": [
+   "usa.json"
   ]
  },
  {
@@ -18930,6 +24641,36 @@
   ]
  },
  {
+  "name": "X-Large",
+  "aliases": [
+   "XLarge",
+   "XLARGE"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1991",
+  "designer": "Eli Bonerz, Adam Silverman",
+  "segment": "us-street",
+  "tags": [
+   "street",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Beastie Boys-linked; now run from Japan",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Xander Zhou",
   "aliases": [
    "XANDER ZHOU"
@@ -19089,6 +24830,101 @@
   ]
  },
  {
+  "name": "Yardsale",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "London skate label with Y2K aesthetic. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "_src": [
+   "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Yeezy",
+  "aliases": [
+   "YZY",
+   "Yeezy Season",
+   "Kanye West",
+   "Yeezy",
+   "Yeezy Boost"
+  ],
+  "parent": "Adidas",
+  "country": "USA",
+  "city": "",
+  "founded": "2015",
+  "designer": "Kanye West (Ye)",
+  "segment": "us-designer",
+  "tags": [
+   "minimal",
+   "basics",
+   "dark",
+   "footwear",
+   "archive",
+   "street",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "yeezy.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Yeezy Season runway (2015-2018) and adidas era (ended 2022); many fake Yeezy sites",
+  "_src": [
+   "usa.json",
+   "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Yeezy Gap",
+  "aliases": [
+   "YZY GAP",
+   "Yeezy Gap Engineered by Balenciaga"
+  ],
+  "parent": "Yeezy",
+  "country": "USA",
+  "city": "",
+  "founded": "2020",
+  "designer": "Kanye West (Ye)",
+  "segment": "us-designer",
+  "tags": [
+   "basics",
+   "minimal",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Gap partnership 2020-2022 incl. 'Engineered by Balenciaga'",
+  "_src": [
+   "usa.json"
+  ]
+ },
+ {
   "name": "Yohji Yamamoto",
   "aliases": [
    "Yohji",
@@ -19243,6 +25079,33 @@
   "notes": "Shanghai label of washed, layered artisanal menswear; favoured by the dark-avant crowd.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Zoo York",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1993",
+  "designer": "Eli Gesner, Rodney Smith, Adam Schatz",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Now a licensed mass brand; 90s pieces collected",
+  "_src": [
+   "usa.json"
   ]
  },
  {
