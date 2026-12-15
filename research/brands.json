@@ -1,5 +1,35 @@
 [
  {
+  "name": "(Di)vision",
+  "aliases": [
+   "Division",
+   "Di vision"
+  ],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "avant",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nordics/Denmark: splices classic streetwear silhouettes; worn by Kendall Jenner.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "032c",
   "aliases": [
    "032c Apparel"
@@ -307,6 +337,36 @@
   ]
  },
  {
+  "name": "45 Str.",
+  "aliases": [
+   "45 Str",
+   "45 Street"
+  ],
+  "parent": "",
+  "country": "Bulgaria",
+  "city": "Sofia",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Bulgaria: independent Sofia streetwear made with local producers.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "45R",
   "aliases": [
    "45rpm",
@@ -580,6 +640,36 @@
   ]
  },
  {
+  "name": "A. Roege Hove",
+  "aliases": [
+   "A Roege Hove",
+   "ARH"
+  ],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "Amalie Røge Hove",
+  "segment": "eu-avant",
+  "tags": [
+   "knit",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Denmark: slinky experimental knitwear; Copenhagen Fashion Week.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "A.F. Vandevorst",
   "aliases": [
    "AF Vandevorst"
@@ -790,6 +880,33 @@
   ]
  },
  {
+  "name": "Adam Kost",
+  "aliases": [],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founded": "",
+  "designer": "Adam Kost",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Czechia: rare Czech menswear-focused designer (Hypebeast).",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Ader Error",
   "aliases": [
    "ADER",
@@ -936,6 +1053,33 @@
   ]
  },
  {
+  "name": "Afends",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Byron Bay",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: named among frontrunner AU/NZ streetwear brands.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Affliction",
   "aliases": [],
   "parent": "",
@@ -991,6 +1135,35 @@
   "notes": "Paris streetwear label popular with French youth.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Agnė Kuzmickaitė",
+  "aliases": [
+   "Agne Kuzmickaite"
+  ],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "2013",
+  "designer": "Agnė Kuzmickaitė",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Baltics/Lithuania: sustainability-focused Vilnius label; London Fashion Week and Vilnius FW.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -1050,6 +1223,33 @@
   "notes": "Queens-rooted; LVMH-backed; New Balance collabs",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Ajabeng",
+  "aliases": [],
+  "parent": "",
+  "country": "Ghana",
+  "city": "Accra",
+  "founded": "",
+  "designer": "Travis Obeng-Casper",
+  "segment": "indie-insta",
+  "tags": [
+   "minimal",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Ghana: minimalist menswear.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -1198,6 +1398,33 @@
   ]
  },
  {
+  "name": "Aleksandras Pogrebnojus",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Aleksandras Pogrebnojus",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Lithuania: recurring Lithuanian designer name; style not verified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Alexander McQueen",
   "aliases": [
    "McQueen",
@@ -1287,6 +1514,33 @@
   "notes": "Gothic/avant label of the Harajuku scene",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Alix Higgins",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "Alix Higgins",
+  "segment": "eu-avant",
+  "tags": [
+   "graphic",
+   "y2k",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Australia: digital-culture, emotionally charged printed clothing; AAFW (Dazed).",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -1467,6 +1721,33 @@
   ]
  },
  {
+  "name": "Amongst Few",
+  "aliases": [],
+  "parent": "",
+  "country": "United Arab Emirates",
+  "city": "Dubai",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Middle East/UAE: one of few regional streetwear labels with an international following.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "ANCELLM",
   "aliases": [],
   "parent": "",
@@ -1640,6 +1921,60 @@
   "notes": "Bold-print Shanghai designer label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Anh Tuan",
+  "aliases": [],
+  "parent": "",
+  "country": "Hungary",
+  "city": "Budapest",
+  "founded": "2006",
+  "designer": "Luu Anh Tuan",
+  "segment": "eu-luxury",
+  "tags": [
+   "leather",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Hungary: leather bags and accessories by a Vietnamese-Hungarian designer.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Anita Hirlekar",
+  "aliases": [],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "founded": "",
+  "designer": "Anita Hirlekar",
+  "segment": "eu-avant",
+  "tags": [
+   "craft",
+   "artisanal",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Iceland: Reykjavik Fashion Festival designer; style tags general knowledge.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -2087,6 +2422,35 @@
   ]
  },
  {
+  "name": "ATAFO",
+  "aliases": [
+   "Mai Atafo"
+  ],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "Mai Atafo",
+  "segment": "indie-insta",
+  "tags": [
+   "tailoring",
+   "luxury",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Nigeria: menswear tailoring label.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "ato",
   "aliases": [
    "ATO"
@@ -2205,6 +2569,33 @@
   "notes": "Fabric-first minimal menswear",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "AVAVAV",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Florence",
+  "founded": "",
+  "designer": "Beate Karlsson",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nordics link: Florence-based label run by Stockholm-born Beate Karlsson; viral tripping-model show.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -2349,6 +2740,33 @@
   "_src": [
    "usa.json",
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Backdoor Market",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "skate",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Latvia: Riga streetwear brand and cultural space mixing art and extreme sports.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -2583,6 +3001,36 @@
   ]
  },
  {
+  "name": "Barragán",
+  "aliases": [
+   "Barragan",
+   "Victor Barragan"
+  ],
+  "parent": "",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "founded": "",
+  "designer": "Victor Barragán",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Mexico: Victor Barragán, Mexican designer named in Mexican brand lists.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Battenwear",
   "aliases": [
    "Batten Sportswear"
@@ -2609,6 +3057,35 @@
   "notes": "Founder trained under Daiki Suzuki; 70s outdoor-inspired.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Baé by Katya Shehurina",
+  "aliases": [
+   "Bae by Katya Shehurina"
+  ],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "",
+  "designer": "Katya Shehurina",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Latvia: called one of the most established Latvian brands; Riga Fashion Week regular.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -3884,6 +4361,33 @@
   ]
  },
  {
+  "name": "BUCKETBOX",
+  "aliases": [],
+  "parent": "",
+  "country": "Saudi Arabia",
+  "city": "Riyadh",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Middle East/Saudi: humorous Riyadh-pride streetwear.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Burberry",
   "aliases": [
    "Burberry Prorsum"
@@ -4209,6 +4713,33 @@
   ]
  },
  {
+  "name": "Campillo",
+  "aliases": [],
+  "parent": "",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "founded": "",
+  "designer": "Patricio Campillo",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "craft",
+   "leather"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Mexico: charro heritage in contemporary menswear.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Canada Goose",
   "aliases": [],
   "parent": "",
@@ -4233,6 +4764,33 @@
   "notes": "Expedition parkas; frequent target of fake online stores.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Candice",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: oversized graphic hoodies with Y2K internet nostalgia.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -4294,6 +4852,35 @@
   "notes": "European streetwear licence of Carhartt; fake WIP web shops exist.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Carmen Secăreanu",
+  "aliases": [
+   "Carmen Secareanu"
+  ],
+  "parent": "",
+  "country": "Romania",
+  "city": "Bucharest",
+  "founded": "2002",
+  "designer": "Carmen Secăreanu",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "CEE/Romania: conceptual voice in contemporary Romanian design.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -4535,6 +5122,33 @@
   "notes": "Sk8thing and Toby Feltwell's dystopian-graphic label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Cecilie Bahnsen",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "Cecilie Bahnsen",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Denmark: sculptural voluminous dresses; from general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -4841,6 +5455,61 @@
   ]
  },
  {
+  "name": "Chopova Lowena",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "Emma Chopova, Laura Lowena",
+  "segment": "eu-avant",
+  "tags": [
+   "punk",
+   "craft",
+   "sport",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "CEE/Bulgaria link: Bulgarian folklore meets 80s climbing; LVMH Prize finalist.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Christian Aks",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "Christian Aks",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: Oslo Runway 2024 highlight; style not verified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Christian Audigier",
   "aliases": [],
   "parent": "",
@@ -4926,6 +5595,60 @@
   ]
  },
  {
+  "name": "Christie Brown",
+  "aliases": [],
+  "parent": "",
+  "country": "Ghana",
+  "city": "Accra",
+  "founded": "2008",
+  "designer": "Aisha Ayensu Obuobi",
+  "segment": "indie-insta",
+  "tags": [
+   "luxury",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/Ghana: Accra womenswear house founded 2008.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Christopher Esber",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "Christopher Esber",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Australia: cut-out minimalist eveningwear; general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Chrome Hearts",
   "aliases": [
    "CH"
@@ -4954,6 +5677,33 @@
   "notes": "Sterling silver, leather and cross-motif apparel; sold in own stores, not online; heavily counterfeited",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Cintamani",
+  "aliases": [],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Iceland: Icelandic outdoor wear brand cited alongside 66North.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -6174,6 +6924,33 @@
   ]
  },
  {
+  "name": "Daniel Radu",
+  "aliases": [],
+  "parent": "",
+  "country": "Romania",
+  "city": "Bucharest",
+  "founded": "",
+  "designer": "Daniel Radu",
+  "segment": "eu-street",
+  "tags": [
+   "sport",
+   "street",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: young brand exploring sportswear x high fashion (MBBFW 2025).",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Daniel W. Fletcher",
   "aliases": [],
   "parent": "",
@@ -6229,6 +7006,33 @@
   ]
  },
  {
+  "name": "Deadwood",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "leather",
+   "vintage",
+   "punk"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Sweden: recycled-leather jackets; from general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Del Carlo",
   "aliases": [
    "Roberto Del Carlo"
@@ -6256,6 +7060,33 @@
   "notes": "Tuscan artisanal footwear; signature upper wrapping the whole heel",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Dendezeiro",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "Salvador",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "craft",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Brazil: experimental label on Afro-Brazilian identity.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -6491,6 +7322,33 @@
   ]
  },
  {
+  "name": "Dice Kayek",
+  "aliases": [],
+  "parent": "",
+  "country": "Turkey",
+  "city": "Istanbul",
+  "founded": "",
+  "designer": "Ece Ege, Ayşe Ege",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Middle East/Turkey: one of the first Turkish brands on the Paris Fashion Week calendar.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Dickies",
   "aliases": [
    "874"
@@ -6573,6 +7431,36 @@
   "notes": "Y2K denim revival; Glenn Martens CD since 2020",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Dilara Findikoglu",
+  "aliases": [
+   "Dilara Fındıkoğlu"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "Dilara Fındıkoğlu",
+  "segment": "eu-avant",
+  "tags": [
+   "gothic",
+   "dark",
+   "punk",
+   "avant"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Turkey link: Istanbul-born CSM grad; occult/punk corsetry; LVMH semifinalist 2017.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -6952,6 +7840,35 @@
   ]
  },
  {
+  "name": "DOCC",
+  "aliases": [
+   "Dreams of Conceptual Content"
+  ],
+  "parent": "",
+  "country": "South Africa",
+  "city": "Johannesburg",
+  "founded": "",
+  "designer": "Nokana Mojapelo",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "workwear",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/South Africa: construction-work-inspired streetwear; Nike collab.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Dolce & Gabbana",
   "aliases": [
    "D&G",
@@ -7008,6 +7925,33 @@
   "notes": "Italian streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Double Rainbouu",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: print-heavy label known for pop-ups and online drops.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -7317,6 +8261,33 @@
   ]
  },
  {
+  "name": "E.A. 1/1 S.V.",
+  "aliases": [],
+  "parent": "",
+  "country": "Croatia",
+  "city": "Zagreb",
+  "founded": "2002",
+  "designer": "Silvio Vujičić",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "artisanal",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Croatia: experimental Zagreb studio/label with Silvio Vujičić; may be more research than retail.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Eastlogue",
   "aliases": [
    "EASTLOGUE"
@@ -7574,6 +8545,35 @@
   ]
  },
  {
+  "name": "Ella&Il",
+  "aliases": [
+   "Ella & Il"
+  ],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: returning to Oslo Runway 2026.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Emis",
   "aliases": [
    "EMIS"
@@ -7600,6 +8600,33 @@
   "notes": "Caps and accessories brand popular in Korea.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Emma Mulholland on Holiday",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "Emma Mulholland",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "y2k",
+   "rave"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: nostalgic, disco-leaning high-octane designs.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -7774,6 +8801,33 @@
   "notes": "Founded 2020 by Sebastian Hunt & Dylan James Richards.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Envelope1976",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Norway: Oslo Runway regular, on 2026 schedule.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -8041,6 +9095,33 @@
   ]
  },
  {
+  "name": "Fantasy Violence",
+  "aliases": [],
+  "parent": "",
+  "country": "Argentina",
+  "city": "",
+  "founded": "",
+  "designer": "NGLY",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "LatAm/Argentina: artist NGLY streetwear (Remezcla list).",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "FDR Studios",
   "aliases": [],
   "parent": "",
@@ -8126,6 +9207,33 @@
   "notes": "Diffusion line; among most counterfeited items, fake 'official' sites common",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Feben",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "Feben Vemmenby",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Sweden: Stockholm emerging designer cited by SSENSE.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -8426,6 +9534,35 @@
   ]
  },
  {
+  "name": "Free The Youth",
+  "aliases": [
+   "FTY"
+  ],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/Nigeria: VogueWorld 100 pick; Nike, Daily Paper, Foot Locker collabs.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Freshjive",
   "aliases": [],
   "parent": "",
@@ -8480,6 +9617,35 @@
   "notes": "Seoul vintage-workwear menswear.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Fruché",
+  "aliases": [
+   "Fruche"
+  ],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "Frank Aghuno",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "craft",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Nigeria: self-taught designer with worldwide following.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -8805,6 +9971,36 @@
   "notes": "Milan logo streetwear; acronym of 'God Can't Destroy Streetwear'.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Geedup Co.",
+  "aliases": [
+   "Geedup",
+   "Geedup Co"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: graphic-heavy streetwear; Nike, Carhartt WIP, Umbro collabs.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -9434,6 +10630,35 @@
   ]
  },
  {
+  "name": "Grundahl's",
+  "aliases": [
+   "Grundahls"
+  ],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "leather",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Denmark: asymmetric cuts, irregular silhouettes, wool and leather contrasts.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Gucci",
   "aliases": [],
   "parent": "",
@@ -9552,6 +10777,35 @@
   "notes": "Tuscan family tannery and shoemaker; horse-leather back-zip boots are a staple of the avant-garde wardrobe",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Guild",
+  "aliases": [
+   "GUILD"
+  ],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "craft",
+   "artisanal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: clothes and hats for men and women made in Estonia, sold in own Tallinn shop.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -9726,6 +10980,35 @@
   ]
  },
  {
+  "name": "HAL Studios",
+  "aliases": [
+   "HAL STUDIOS"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "techwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: explores subcultures, art and technology.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Han Kjøbenhavn",
   "aliases": [
    "Han Kjobenhavn",
@@ -9874,6 +11157,33 @@
   "notes": "90s Ura-Harajuku skate/street shop-brand; partner in Real Mad Hectic and Mad Foot!",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Hedvig",
+  "aliases": [],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "craft",
+   "artisanal",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Finland: romantic take on Finnish fashion per Vogue Scandinavia.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -10142,6 +11452,60 @@
   ]
  },
  {
+  "name": "Hildur Yeoman",
+  "aliases": [],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "founded": "",
+  "designer": "Hildur Yeoman",
+  "segment": "eu-avant",
+  "tags": [
+   "graphic",
+   "craft",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "hilduryeoman.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nordics/Iceland: print-led womenswear sold via own site and Yeoman store.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Hindamme",
+  "aliases": [],
+  "parent": "",
+  "country": "Saudi Arabia",
+  "city": "",
+  "founded": "",
+  "designer": "Mohammed Khoja",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "craft",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Middle East/Saudi: blends Eastern and Western aesthetics.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Hockey",
   "aliases": [
    "Hockey Skateboards"
@@ -10168,6 +11532,36 @@
   "notes": "Sister brand to Fucking Awesome (sources cite 2014-15)",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Hodakova",
+  "aliases": [
+   "HODAKOVA"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "2021",
+  "designer": "Ellen Hodakova Larsson",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "artisanal",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nordics/Sweden: deadstock/upcycled avant-garde; first Swedish LVMH Prize winner; SSENSE.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -10252,6 +11646,35 @@
   "notes": "Often called France's first hip-hop/streetwear brand; now relaxed casualwear.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "HoMie",
+  "aliases": [
+   "Homie"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: affordable streetwear/urban label.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -10620,6 +12043,89 @@
   ]
  },
  {
+  "name": "HÆRVÆRK",
+  "aliases": [
+   "Haervaerk"
+  ],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Denmark: eccentric streetwear (Hypebeast 2017); current status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "I Love Ugly",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "founded": "",
+  "designer": "Valentin Ozich, Barnaby Marshall",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: helped put New Zealand on the streetwear map.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "i-gle",
+  "aliases": [],
+  "parent": "",
+  "country": "Croatia",
+  "city": "Zagreb",
+  "founded": "",
+  "designer": "Nataša Mihaljčišin",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "archive",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Croatia: Zagreb designer label, no longer operating.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "I.AM.GIA",
   "aliases": [
    "IAMGIA"
@@ -10826,6 +12332,33 @@
   ]
  },
  {
+  "name": "Ilag",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "2020",
+  "designer": "Renate Nipe",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Norway: one of Oslo's newest brands, founded 2020.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "IM MEN",
   "aliases": [
    "IM Men Issey Miyake"
@@ -10852,6 +12385,33 @@
   "notes": "Current Issey Miyake menswear line",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Ioana Ciolacu",
+  "aliases": [],
+  "parent": "",
+  "country": "Romania",
+  "city": "Bucharest",
+  "founded": "",
+  "designer": "Ioana Ciolacu",
+  "segment": "eu-luxury",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: LCF graduate, ex-Stella McCartney; Bucharest womenswear.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11034,6 +12594,33 @@
   ]
  },
  {
+  "name": "IVANMAN",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "Berlin",
+  "founded": "",
+  "designer": "Ivan Mandžukić",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Croatia link: Croatian-born Berlin menswear designer, shown in Ljubljana.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Jacquemus",
   "aliases": [],
   "parent": "",
@@ -11058,6 +12645,33 @@
   "notes": "Le Chiquito micro-bag; many fake 'sale' webshops",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Jade Cropper",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "Jade Cropper",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "y2k",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Sweden: emerging label shown at Copenhagen Fashion Week; Hypebae Swedish picks.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11086,6 +12700,36 @@
   "notes": "More of a fast-fashion-scale brand (sold at ASOS and Urban Outfitters) but strongly on-aesthetic. Shopify-specific .oembed URLs seen.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Jan Černý",
+  "aliases": [
+   "Jan Cerny",
+   "CERNY"
+  ],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founded": "",
+  "designer": "Jan Černý",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Czechia: first Czech IFM graduate; stocked at THE ROOM by Basmatee.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11144,6 +12788,33 @@
   ]
  },
  {
+  "name": "Je Suis Belle",
+  "aliases": [],
+  "parent": "",
+  "country": "Hungary",
+  "city": "Budapest",
+  "founded": "2005",
+  "designer": "Dalma Dévényi, Tibor Kiss",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "craft",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Hungary: playful womenswear.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Jean Paul Gaultier",
   "aliases": [
    "JPG",
@@ -11174,6 +12845,35 @@
   "notes": "1990s mesh prints and Femme/Homme archive are top Y2K grails; guest-designer couture since 2020",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Jenny Hytönen",
+  "aliases": [
+   "Jenny Hytonen"
+  ],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "Jenny Hytönen",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Finland: featured in NSS Magazine Finnish designers roundup; style not verified.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11229,6 +12929,33 @@
   "notes": "Moodboard-turned-label; minimal collabs (New Balance, Reebok)",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Johanna Ortiz",
+  "aliases": [],
+  "parent": "",
+  "country": "Colombia",
+  "city": "Cali",
+  "founded": "",
+  "designer": "Johanna Ortiz",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "LatAm/Colombia: ruffled resortwear; general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11448,6 +13175,36 @@
   ]
  },
  {
+  "name": "Juozas Statkevičius",
+  "aliases": [
+   "Juozas Statkevicius",
+   "Statkevičius"
+  ],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Juozas Statkevičius",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: one of the country's best-known designers; style tags from general knowledge.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Juun.J",
   "aliases": [
    "JUUN.J",
@@ -11574,6 +13331,33 @@
   ]
  },
  {
+  "name": "Karen Walker",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "founded": "",
+  "designer": "Karen Walker",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "minimal",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: the country's best-known designer overseas; New Zealand Four.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Karhu",
   "aliases": [],
   "parent": "",
@@ -11625,6 +13409,121 @@
   "notes": "90s hip-hop baggy denim",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Karla Špetić",
+  "aliases": [
+   "Karla Spetic"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "Karla Špetić",
+  "segment": "eu-avant",
+  "tags": [
+   "craft",
+   "tailoring",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: Melbourne designer noted for thoughtful craftsmanship.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Kauppi",
+  "aliases": [
+   "Sasu Kauppi"
+  ],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "Sasu Kauppi",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Finland: streetwear-led label with subcultural attitude (Pre-Helsinki 2013); current status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Kenneth Ize",
+  "aliases": [],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "Kenneth Ize",
+  "segment": "eu-avant",
+  "tags": [
+   "craft",
+   "artisanal",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/Nigeria: aso-oke handwoven luxury with SW Nigeria artisans.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Kestas Rimdžius",
+  "aliases": [
+   "Kestas Rimdzius",
+   "Kęstutis Rimdžius"
+  ],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Kęstutis Rimdžius",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: ~25 years in the industry; showed at Vilnius Fashion Week 2025.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -11922,6 +13821,33 @@
   ]
  },
  {
+  "name": "Kloke",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "dark",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Australia: minimalist label; general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Klättermusen",
   "aliases": [
    "Klattermusen"
@@ -11948,6 +13874,33 @@
   "notes": "Swedish technical gear with distinctive design language.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "KML",
+  "aliases": [],
+  "parent": "",
+  "country": "Saudi Arabia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Middle East/Saudi: LVMH Prize recognition and Paris runways.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -12013,6 +13966,33 @@
   ]
  },
  {
+  "name": "Kodama",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: sustainable unisex streetwear designed and made in Melbourne.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Kody Phillips",
   "aliases": [],
   "parent": "",
@@ -12067,6 +14047,33 @@
   "notes": "Junichi Abe's hybrid menswear; Kolor Beacon sub-line",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Kowtow",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Wellington",
+  "founded": "",
+  "designer": "Dayne Johnston (head designer)",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "NZ: circular, plastic-free label; ex-Zambesi Dayne Johnston head designer since 2023.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -12127,6 +14134,33 @@
   "notes": "Belgian designer's own Paris label, closed around 2015; also led Dior Homme 2007-2018",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Kriss Soonik",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "",
+  "founded": "",
+  "designer": "Kriss Soonik",
+  "segment": "indie-insta",
+  "tags": [
+   "luxury",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: silk, satin and chiffon pieces made in Estonia; stocked on Wolf & Badger.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -12432,6 +14466,35 @@
   ]
  },
  {
+  "name": "LAFORMELA",
+  "aliases": [
+   "La Formela"
+  ],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Czechia: Czech-Slovak label, closed Prague FW FW18 with Footshop.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Lanvin",
   "aliases": [],
   "parent": "",
@@ -12512,6 +14575,33 @@
   "notes": "Skater-owned footwear by Polar Skate Co. founder.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Latimmier",
+  "aliases": [],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "Ervin Latimer",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nordics/Finland: Ervin Latimer's menswear; Pitti Uomo guest, led Helsinki's new wave.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -12662,6 +14752,60 @@
   "notes": "'Anfractuous Distortion' 3D pattern cutting; started in Heidelberg, garments handmade in Berlin atelier",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Les Benjamins",
+  "aliases": [],
+  "parent": "",
+  "country": "Turkey",
+  "city": "Istanbul",
+  "founded": "",
+  "designer": "Bünyamin Aydin",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "luxury"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Middle East/Turkey: luxury streetwear on Middle Eastern identity; Dubai Mall flagship.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Les Vacances d'Irina",
+  "aliases": [],
+  "parent": "",
+  "country": "Romania",
+  "city": "Bucharest",
+  "founded": "2017",
+  "designer": "Irina Moroșanu",
+  "segment": "indie-insta",
+  "tags": [
+   "minimal",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: Bucharest label founded 2017, sold worldwide.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -12819,6 +14963,89 @@
   "notes": "Line by Yohji's daughter Limi Yamamoto, listed under the Yohji group",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Lisa Folawiyo",
+  "aliases": [],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "Lisa Folawiyo",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Nigeria: first-wave African designer with international acclaim.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Lisa Yang",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "Lisa Yang",
+  "segment": "eu-luxury",
+  "tags": [
+   "knit",
+   "minimal",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Sweden: cashmere knitwear label named by SSENSE among Stockholm emerging brands.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Livid",
+  "aliases": [
+   "Livid Jeans"
+  ],
+  "parent": "",
+  "country": "Norway",
+  "city": "Trondheim",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "workwear",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Norway: denim/menswear label (Livid Jeans) at Oslo Runway 2024.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -13078,6 +15305,33 @@
   ]
  },
  {
+  "name": "Luxe Hapsal",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Haapsalu",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "craft",
+   "artisanal",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: pieces designed and manufactured in Haapsalu.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "m.a+",
   "aliases": [
    "MA+",
@@ -13197,6 +15451,33 @@
   ]
  },
  {
+  "name": "MagicLinen",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: linen clothing/home brand cited for international sales.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Magliano",
   "aliases": [],
   "parent": "",
@@ -13222,6 +15503,35 @@
   "notes": "Romantic, offbeat Italian menswear drawing on 1980s counterculture",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "MAGNEA",
+  "aliases": [
+   "Magnea Einarsdottir"
+  ],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "founded": "",
+  "designer": "Magnea Einarsdóttir",
+  "segment": "eu-avant",
+  "tags": [
+   "knit",
+   "craft",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Iceland: experimental knitwear; Reykjavik Fashion Festival.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -13357,6 +15667,35 @@
   ]
  },
  {
+  "name": "Maison Quintanar Nicolete",
+  "aliases": [
+   "MQN"
+  ],
+  "parent": "",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "founded": "2020",
+  "designer": "Nicole Quintanar",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "LatAm/Mexico: Mexico City label founded 2020.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Makia",
   "aliases": [],
   "parent": "",
@@ -13438,6 +15777,33 @@
   "notes": "Swiss mountaineering brand founded as a rope maker.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Mancandy",
+  "aliases": [],
+  "parent": "",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "founded": "",
+  "designer": "Andrés Jiménez",
+  "segment": "eu-avant",
+  "tags": [
+   "street",
+   "avant",
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Mexico: gender-fluid streetwear in latex, nylon, denim and leather.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -13525,6 +15891,90 @@
   "notes": "Daisy-logo Korean womenswear label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Mareunrol's",
+  "aliases": [
+   "Mareunrols"
+  ],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "2005",
+  "designer": "Marite Mastiņa, Rolands Pēterkops",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "dark",
+   "tailoring",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Baltics/Latvia: theatrical, 'supernatural' Riga label by a designer couple; covered by Dazed and FvF.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Maria Queen Maria",
+  "aliases": [],
+  "parent": "",
+  "country": "Bulgaria",
+  "city": "Sofia",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "dark",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Bulgaria: described as the only Bulgarian deconstructed/avant-garde brand (Calvert Journal).",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Marimo",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "2010",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: luxury slow-fashion label with Tallinn design store, operating since 2010.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -13796,6 +16246,33 @@
   ]
  },
  {
+  "name": "Martina Spetlova",
+  "aliases": [],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "",
+  "founded": "",
+  "designer": "Martina Spetlova",
+  "segment": "eu-avant",
+  "tags": [
+   "leather",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Czechia: buzzy Czech label per W Magazine; leather-weaving detail from general knowledge.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Martine Rose",
   "aliases": [],
   "parent": "",
@@ -14063,6 +16540,63 @@
   ]
  },
  {
+  "name": "MAX DRAMA",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Raimedas Latvys",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Lithuania: Raimedas Latvys label, show at Vilnius Town Hall (VFW 2025); style not verified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "MaXhosa Africa",
+  "aliases": [
+   "MaXhosa",
+   "Maxhosa by Laduma"
+  ],
+  "parent": "",
+  "country": "South Africa",
+  "city": "",
+  "founded": "",
+  "designer": "Laduma Ngxokolo",
+  "segment": "indie-insta",
+  "tags": [
+   "knit",
+   "graphic",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/South Africa: mohair/wool knitwear from Xhosa beadwork patterns.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "McQ Alexander McQueen",
   "aliases": [
    "McQ"
@@ -14145,6 +16679,33 @@
   "notes": "Danish minimal menswear with deadstock fabrics.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Michael Olestad",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "Michael Olestad",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "leather",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: footwear label in Hypebae Norwegian list (2018).",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -14722,6 +17283,33 @@
   ]
  },
  {
+  "name": "Moreporks",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: rugged, nostalgic streetwear; camp caps, workshirts, rugby shirts.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Moschino",
   "aliases": [
    "Love Moschino"
@@ -14893,6 +17481,61 @@
   "notes": "Thierry Mugler 1980s-90s couture and sculpted archive highly sought",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Murlong Cres",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: Oslo Runway NEXT 2024 talent tipped by Vogue Scandinavia.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Mutimer",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "workwear",
+   "graphic",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: workwear, essentials and graphics streetwear.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -15140,6 +17783,33 @@
   ]
  },
  {
+  "name": "Natalija Jansone",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "",
+  "designer": "Natalija Jansone",
+  "segment": "indie-insta",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Latvia: Riga Fashion Week 2026 designer; style not verified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Needles",
   "aliases": [
    "NEEDLES",
@@ -15263,6 +17933,35 @@
   ]
  },
  {
+  "name": "NEO Design",
+  "aliases": [
+   "NEO"
+  ],
+  "parent": "",
+  "country": "Serbia",
+  "city": "Belgrade",
+  "founded": "",
+  "designer": "Nevena Ivanović",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Serbia: sustainability-focused; shows at Belgrade and Ljubljana fashion weeks.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Nerdy",
   "aliases": [
    "NERDY"
@@ -15289,6 +17988,33 @@
   "notes": "Korean sporty streetwear (tracksuits).",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Never Enough",
+  "aliases": [],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Czechia: Prague streetwear brand; Alphonse Mucha Foundation collaboration.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -15594,6 +18320,33 @@
   ]
  },
  {
+  "name": "Nixi Killick",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "Nixi Killick",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "rave",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: RMIT grad collection noticed by Lady Gaga.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "No/Faith Studios",
   "aliases": [],
   "parent": "",
@@ -15680,6 +18433,63 @@
   "notes": "Black sculptural womenswear under the CDG umbrella",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "NOM*d",
+  "aliases": [
+   "NOMd",
+   "NOM D"
+  ],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Dunedin",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "dark",
+   "knit",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: dark knitwear label, one of the \"New Zealand Four\" at LFW 1999.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Nomen Nescio",
+  "aliases": [],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "dark",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Finland: black-only unisex label; from general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -15794,6 +18604,60 @@
   "notes": "Began as a streetwear store (2004); own line from 2009; Scandi minimal.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Norwegian Rain",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Bergen",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "tailoring",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: tailored rainwear; from general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Not Perfect Linen",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: linen clothing brand with international reach.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -16064,6 +18928,33 @@
   ]
  },
  {
+  "name": "Odivi",
+  "aliases": [],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Prague",
+  "founded": "",
+  "designer": "Iva Burkertová",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Czechia: blends streetwear and high fashion (W Magazine); status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Off-White",
   "aliases": [
    "Off-White c/o Virgil Abloh",
@@ -16092,6 +18983,33 @@
   "notes": "American founder Virgil Abloh, HQ Milan; Virgil-era (to 2021) pieces most sought after; widely faked",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "OHMY",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Ugne Martinaityte",
+  "segment": "indie-insta",
+  "tags": [
+   "sport",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: comfort-led sport-chic ready-to-wear; on Wolf & Badger.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -16181,6 +19099,33 @@
   "notes": "CloudTec runners; Loewe collab; fake web stores reported.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "One Wolf",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "2012",
+  "designer": "Agnese Narņicka",
+  "segment": "eu-street",
+  "tags": [
+   "minimal",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Baltics/Latvia: unisex ready-to-wear mixing functionality and asceticism; Riga boutique.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -16300,6 +19245,33 @@
   ]
  },
  {
+  "name": "Orange Culture",
+  "aliases": [],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "Adebayo Oke-Lawal",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/Nigeria: bold-colour, gender-fluid menswear; major Nigerian name.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Ordinary People",
   "aliases": [
    "ORDINARY PEOPLE"
@@ -16415,6 +19387,33 @@
   "notes": "Vintage-inspired fatigues and denim.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Osklen",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "Rio de Janeiro",
+  "founded": "",
+  "designer": "Oskar Metsavaht",
+  "segment": "indie-insta",
+  "tags": [
+   "minimal",
+   "basics",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "LatAm/Brazil: general knowledge, no search hit.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -16540,6 +19539,33 @@
   ]
  },
  {
+  "name": "PACE",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "São Paulo",
+  "founded": "",
+  "designer": "Felipe Matayoshi, Juliana Matayoshi",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Brazil: established streetwear; Asics and Budweiser collabs.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Palace",
   "aliases": [
    "Palace Skateboards",
@@ -16596,6 +19622,33 @@
   "notes": "LA skate culture via Milan; heavily counterfeited.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Palmwine Icecream",
+  "aliases": [],
+  "parent": "",
+  "country": "Ghana",
+  "city": "Accra",
+  "founded": "",
+  "designer": "Kusi Kubi",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Ghana: Ghanaian-British designer Kusi Kubi label.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -16862,6 +19915,35 @@
   ]
  },
  {
+  "name": "Pearl Octopuss.y",
+  "aliases": [
+   "Pearl Octopussy"
+  ],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic",
+   "denim"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: Oslo Runway regular; style tags general knowledge.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Pendleton",
   "aliases": [
    "Pendleton Woolen Mills"
@@ -16944,6 +20026,33 @@
   "notes": "Search: listed as premium Broken Planet alternative with elevated materials. City from general knowledge.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Petar Petrov",
+  "aliases": [],
+  "parent": "",
+  "country": "Austria",
+  "city": "Vienna",
+  "founded": "",
+  "designer": "Petar Petrov",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Bulgaria link: Bulgarian-born, Vienna-based designer of modern timeless pieces.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -17296,6 +20405,33 @@
   "notes": "Garment-pleated womenswear line",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Pohjanheimo",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "minimal",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Estonia: small sustainable label named in a slow-fashion roundup; details unverified.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -17827,6 +20963,33 @@
   ]
  },
  {
+  "name": "Public Makes Image",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "",
+  "founded": "2016",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Latvia: urban lifestyle brand founded 2016 (2018 coverage); current status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Public School",
   "aliases": [],
   "parent": "",
@@ -18026,6 +21189,33 @@
   ]
  },
  {
+  "name": "Qasimi",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "2015",
+  "designer": "Khalid Al Qasimi",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "military",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Middle East/UAE link: London-based label by Emirati Khalid Al Qasimi.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "R13",
   "aliases": [],
   "parent": "",
@@ -18051,6 +21241,36 @@
   "notes": "Kurt Cobain-style grunge flannels and denim",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Racer Worldwide",
+  "aliases": [
+   "Racer"
+  ],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "2017",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "washed",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: streetwear label started by Tallinn teenagers in 2017; strong Grailed presence.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -18232,6 +21452,62 @@
   ]
  },
  {
+  "name": "Ramona Bizbac",
+  "aliases": [],
+  "parent": "",
+  "country": "Romania",
+  "city": "",
+  "founded": "",
+  "designer": "Ramona Bizbac",
+  "segment": "indie-insta",
+  "tags": [
+   "artisanal",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: slow fashion with natural materials and artisanal techniques.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Ramunė Piekautaitė",
+  "aliases": [
+   "Ramune Piekautaite"
+  ],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Ramunė Piekautaitė",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: established Lithuanian designer name; style tags general knowledge.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Randomevent",
   "aliases": [
    "RANDOMEVENT"
@@ -18346,6 +21622,33 @@
   "notes": "Biker/rocker-influenced Japanese label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Rave Review",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "artisanal",
+   "vintage",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Sweden: upcycling label from secondhand textiles; Stockholm Fashion Week.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -18491,6 +21794,33 @@
   "notes": "Pump, Instapump Fury and Question collected.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Reet Aus",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "",
+  "designer": "Reet Aus",
+  "segment": "eu-avant",
+  "tags": [
+   "artisanal",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Baltics/Estonia: upcycling pioneer making collections from industrial textile waste.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -18965,6 +22295,33 @@
   ]
  },
  {
+  "name": "Robert Kalinkin",
+  "aliases": [],
+  "parent": "",
+  "country": "Lithuania",
+  "city": "Vilnius",
+  "founded": "",
+  "designer": "Robert Kalinkin",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Lithuania: showed at ELLE Iconic Night, Vilnius Fashion Week 2025.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Roberto Cavalli",
   "aliases": [
    "Just Cavalli"
@@ -19138,6 +22495,35 @@
   ]
  },
  {
+  "name": "Roksanda",
+  "aliases": [
+   "Roksanda Ilincic"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "Roksanda Ilinčić",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Serbia link: Serbian-born London designer, color-block eveningwear.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Rolf Ekroth",
   "aliases": [],
   "parent": "",
@@ -19162,6 +22548,34 @@
   "notes": "Finnish menswear with nostalgic sport and knit references.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Romance Was Born",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "2005",
+  "designer": "Anna Plunkett, Luke Sales",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "graphic",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "romancewasborn.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Australia: theatrical label held in NGA and Powerhouse collections.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -19221,6 +22635,33 @@
   ]
  },
  {
+  "name": "Rothschild",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Denmark: tailoring expertise in an avant-garde space.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Rowing Blazers",
   "aliases": [],
   "parent": "",
@@ -19245,6 +22686,33 @@
   "notes": "Rugby shirts and blazers, Ivy revival",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "ROXWEAR",
+  "aliases": [],
+  "parent": "",
+  "country": "Kazakhstan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Central Asia: popular Kazakh streetwear with bright colours and bold prints.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -19304,6 +22772,33 @@
   "notes": "Search: named in same Dec 2025 article as PeaceInWar/Greer Street indie drops. Few details; verify.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Rufat Ismayil",
+  "aliases": [],
+  "parent": "",
+  "country": "Azerbaijan",
+  "city": "Baku",
+  "founded": "",
+  "designer": "Rufat Ismayil",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Azerbaijan: Baku's best-known designer; dressed Adele and Jennifer Lopez.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -19609,6 +23104,33 @@
   ]
  },
  {
+  "name": "Samuji",
+  "aliases": [],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "",
+  "designer": "Samu-Jussi Koski",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "basics",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Finland: understated urban womenswear focused on sustainability; current status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Samurai Jeans",
   "aliases": [
    "Samurai"
@@ -19666,6 +23188,33 @@
   "notes": "Seoul gorpcore/technical streetwear label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Sanayi 313",
+  "aliases": [],
+  "parent": "",
+  "country": "Turkey",
+  "city": "Istanbul",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "footwear",
+   "luxury",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Middle East/Turkey: Istanbul accessories/slippers; picked up by Matchesfashion.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -19875,6 +23424,35 @@
   ]
  },
  {
+  "name": "SAVVA",
+  "aliases": [
+   "Sigrid Savva"
+  ],
+  "parent": "",
+  "country": "Estonia",
+  "city": "",
+  "founded": "",
+  "designer": "Sigrid Savva",
+  "segment": "indie-insta",
+  "tags": [
+   "artisanal",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: Sigrid Savva label, sustainability focus; showcased at Berlin Fashion Week 2025.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Schott NYC",
   "aliases": [
    "Schott",
@@ -20021,6 +23599,60 @@
   "notes": "Beijing menswear designer shown in Paris and Florence.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Selam Fessahaye",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "Selam Fessahaye",
+  "segment": "eu-avant",
+  "tags": [
+   "graphic",
+   "craft",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Sweden: Stockholm designer named among Swedish emerging scene.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "SFTM",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "sport",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Australia: androgynous duo, '90s sportswear meets avant; George St flagship.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -20227,6 +23859,33 @@
   "notes": "Search: founded NYC 2020 by ex-trader Andrew Brooks; elevated cut-and-sew sets, flannels, 'Sinclair University' capsules.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Sindiso Khumalo",
+  "aliases": [],
+  "parent": "",
+  "country": "South Africa",
+  "city": "Cape Town",
+  "founded": "",
+  "designer": "Sindiso Khumalo",
+  "segment": "indie-insta",
+  "tags": [
+   "craft",
+   "artisanal",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/South Africa: hand-woven/embroidered textiles; Zulu and Ndebele heritage.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -20750,6 +24409,33 @@
   ]
  },
  {
+  "name": "STAMM",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Denmark: bold, architectural streetwear.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Stampd",
   "aliases": [],
   "parent": "",
@@ -20802,6 +24488,62 @@
   "notes": "Texas painter pants and fatigues; big in Japan.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Stege",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "",
+  "founded": "",
+  "designer": "Stella Garbert",
+  "segment": "indie-insta",
+  "tags": [
+   "artisanal",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: Stella Garbert label shown in Estonian showcase at Berlin Fashion Week 2025.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "STEiNUNN",
+  "aliases": [
+   "Steinunn"
+  ],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "founded": "2000",
+  "designer": "Steinunn Sigurðardóttir",
+  "segment": "eu-luxury",
+  "tags": [
+   "knit",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Iceland: founded 2000 by one of the country's most respected designers.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -21069,6 +24811,33 @@
   "notes": "Vietnamese streetwear label expanding to Thailand.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Studio 189",
+  "aliases": [],
+  "parent": "",
+  "country": "Ghana",
+  "city": "Accra",
+  "founded": "",
+  "designer": "Abrima Erwiah, Rosario Dawson",
+  "segment": "indie-insta",
+  "tags": [
+   "artisanal",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Ghana: artisan-made social enterprise.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -21393,6 +25162,33 @@
   ]
  },
  {
+  "name": "Sviests",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "",
+  "designer": "Sergey Hatanzeisky",
+  "segment": "indie-insta",
+  "tags": [
+   "avant",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Latvia: Sergey Hatanzeisky label at Riga Fashion Week 2026; style not verified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Swagger",
   "aliases": [
    "SWAGGER"
@@ -21638,6 +25434,33 @@
   ]
  },
  {
+  "name": "Talented",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "2012",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "military",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Latvia: Riga ready-to-wear with classic and military aesthetic; on Wolf & Badger.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Taller de Rafa",
   "aliases": [],
   "parent": "",
@@ -21662,6 +25485,33 @@
   "notes": "Search: 'Rafa's Workshop', brother-sister duo; automotive/mechanic theme. Complex 2026 brands to know.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Tallinn Dolls",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Estonia: described as one of the best-known Estonian fashion brands, ties to Estonian art; style unverified.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -21695,6 +25545,33 @@
   ]
  },
  {
+  "name": "Tamyr",
+  "aliases": [],
+  "parent": "",
+  "country": "Kazakhstan",
+  "city": "Almaty",
+  "founded": "2023",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Central Asia: urban x nomadic style; called one of the most sought-after Kazakh brands.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Tao Comme des Garçons",
   "aliases": [
    "Tao",
@@ -21724,6 +25601,33 @@
   "notes": "Original Tao line ran 2005-2011; name revived in 2022 replacing Tricot",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Tarinii",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Nordics/Norway: Oslo Runway NEXT 2024 talent tipped by Vogue Scandinavia.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -21930,6 +25834,33 @@
   ]
  },
  {
+  "name": "The Nomad Child",
+  "aliases": [],
+  "parent": "",
+  "country": "Kazakhstan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Central Asia: eco-minded streetwear rooted in nomadic concepts.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "The North Face",
   "aliases": [
    "TNF",
@@ -22083,6 +26014,60 @@
   "notes": "Monochrome drapey menswear with a cult following",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Thebe Magugu",
+  "aliases": [],
+  "parent": "",
+  "country": "South Africa",
+  "city": "Johannesburg",
+  "founded": "",
+  "designer": "Thebe Magugu",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "artisanal",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Africa/South Africa: first African LVMH Prize winner (2019).",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "THEMIS",
+  "aliases": [],
+  "parent": "",
+  "country": "Armenia",
+  "city": "Yerevan",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Armenia: shown at Yerevan Fashion Week 2025; style not verified.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -22443,6 +26428,62 @@
   ]
  },
  {
+  "name": "Tom Wood",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "craft",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Norway: Oslo jewelry (signet rings) and accessories label in multiple lists.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "Tomcsanyi",
+  "aliases": [
+   "TOMCSANYI"
+  ],
+  "parent": "",
+  "country": "Hungary",
+  "city": "Budapest",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Hungary: premium label inspired by Eastern-Central European socialism.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Tommy Hilfiger",
   "aliases": [
    "Tommy Jeans",
@@ -22475,6 +26516,33 @@
   ]
  },
  {
+  "name": "Tony Delfino",
+  "aliases": [],
+  "parent": "",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "founded": "2011",
+  "designer": "Smithe One",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LatAm/Mexico: artist-led streetwear with printed-art hoodies and tees.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Tornado Mart",
   "aliases": [
    "TORNADO MART",
@@ -22503,6 +26571,35 @@
   "notes": "Onii-kei/rock label sold in Marui (Spic International); slim flared 2000s silhouettes",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Totême",
+  "aliases": [
+   "Toteme"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "",
+  "designer": "Elin Kling, Karl Lindman",
+  "segment": "eu-luxury",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Nordics/Sweden: minimalist Stockholm label credited with raising its profile (SSENSE).",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -22681,6 +26778,35 @@
   ]
  },
  {
+  "name": "Tudor Halațiu",
+  "aliases": [
+   "Tudor Halatiu"
+  ],
+  "parent": "",
+  "country": "Romania",
+  "city": "",
+  "founded": "",
+  "designer": "Tudor Halațiu",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "craft",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: young designer known for extravagant visual power.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "UGG",
   "aliases": [
    "Ugg Australia"
@@ -22737,6 +26863,33 @@
   "notes": "Shanghai designer known for draped, textured fabrics; shows in Milan.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Una Berzina",
+  "aliases": [],
+  "parent": "",
+  "country": "Latvia",
+  "city": "Riga",
+  "founded": "",
+  "designer": "Una Berzina",
+  "segment": "indie-insta",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Baltics/Latvia: designer label on the Riga Fashion Week 2026 schedule; style not verified.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -23366,6 +27519,33 @@
   ]
  },
  {
+  "name": "Veta",
+  "aliases": [],
+  "parent": "",
+  "country": "Estonia",
+  "city": "Tallinn",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "knit",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baltics/Estonia: small-batch collections from own sewing and knitting production in Tallinn.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Vetements",
   "aliases": [
    "VTMNTS",
@@ -23513,6 +27693,35 @@
   ]
  },
  {
+  "name": "VIMÄNA",
+  "aliases": [
+   "Vimana"
+  ],
+  "parent": "",
+  "country": "Kazakhstan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Central Asia: Kazakh denim brand adding tailoring to streetwear staples.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Vision of Super",
   "aliases": [],
   "parent": "",
@@ -23637,6 +27846,35 @@
   ]
  },
  {
+  "name": "Viviers Studio",
+  "aliases": [
+   "Viviers"
+  ],
+  "parent": "",
+  "country": "South Africa",
+  "city": "Johannesburg",
+  "founded": "",
+  "designer": "Lezanne Viviers",
+  "segment": "indie-insta",
+  "tags": [
+   "artisanal",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/South Africa: new-luxe, artisanal approach.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Vlone",
   "aliases": [],
   "parent": "",
@@ -23663,6 +27901,35 @@
   "_src": [
    "usa.json",
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "VOL (Vestiaire d'un Oiseau Libre)",
+  "aliases": [
+   "VOL"
+  ],
+  "parent": "",
+  "country": "Romania",
+  "city": "Bucharest",
+  "founded": "2020",
+  "designer": "Bianca Taban",
+  "segment": "eu-avant",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "CEE/Romania: tipped by FashionUnited at MBBFW 2025.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -23809,6 +28076,35 @@
   "notes": "Rockabilly/reggae-flavoured Nakameguro label; Hawaiian shirts, 'Guilty Parties'.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Waffles N Cream",
+  "aliases": [
+   "WNC"
+  ],
+  "parent": "",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Africa/Nigeria: arguably the most recognisable African streetwear name.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -24018,6 +28314,33 @@
   "notes": "Verdy's punk-graphic label; heavy resale demand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "WE YONIC",
+  "aliases": [],
+  "parent": "",
+  "country": "Bulgaria",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "street",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "CEE/Bulgaria: streetwear mixing communist aesthetics and folk elements.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -24521,6 +28844,60 @@
   ]
  },
  {
+  "name": "Working Style",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "tailoring",
+   "preppy",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: one of the country's leading menswear brands.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
+  "name": "WORLD",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "NZ: New Zealand Four label at LFW 1999; current status unverified.",
+  "_src": [
+   "regions.json"
+  ]
+ },
+ {
   "name": "Wrangler",
   "aliases": [
    "Blue Bell"
@@ -24638,6 +29015,33 @@
   "notes": "Military-inspired Ura-Harajuku label (pronounced 'double taps').",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Wynn Hamlyn",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "",
+  "founded": "",
+  "designer": "Wynn Crawshaw",
+  "segment": "eu-avant",
+  "tags": [
+   "knit",
+   "minimal",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ: shown at Australian Fashion Week (Dazed).",
+  "_src": [
+   "regions.json"
   ]
  },
  {
@@ -25049,6 +29453,34 @@
   "notes": "Designer label; limited reliable info found",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Zambesi",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "Auckland",
+  "founded": "1979",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "dark",
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "NZ: long-running dark-leaning label, one of the \"New Zealand Four\" at LFW 1999.",
+  "_src": [
+   "regions.json"
   ]
  },
  {
