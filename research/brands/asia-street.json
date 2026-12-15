@@ -1,0 +1,3548 @@
+[
+ {
+  "name": "A Bathing Ape",
+  "aliases": [
+   "BAPE",
+   "Bape",
+   "Bapesta",
+   "BAPY",
+   "Baby Milo",
+   "Nowhere"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1993",
+  "designer": "Nigo",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "bape.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Ura-Harajuku pioneer; I.T Group owned since 2011; early-2000s camo/Shark/Bapesta pieces are grails; many scam 'official' sites."
+ },
+ {
+  "name": "AAPE by A Bathing Ape",
+  "aliases": [
+   "AAPE"
+  ],
+  "parent": "A Bathing Ape",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Lower-priced diffusion line of BAPE, mainly sold in Asia."
+ },
+ {
+  "name": "Human Made",
+  "aliases": [
+   "HUMAN MADE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Nigo",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "vintage",
+   "graphic",
+   "workwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "humanmade.jp",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Nigo's vintage-Americana label (heart logo); brand publicly warns of counterfeit websites."
+ },
+ {
+  "name": "Neighborhood",
+  "aliases": [
+   "NBHD",
+   "NEIGHBORHOOD",
+   "Luker by Neighborhood"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1994",
+  "designer": "Shinsuke Takizawa",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "military",
+   "leather",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Ura-Harajuku stalwart blending biker, military and Americana; 2000s pieces sought after."
+ },
+ {
+  "name": "WTAPS",
+  "aliases": [
+   "Wtaps",
+   "Double Taps"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1996",
+  "designer": "Tetsu Nishiyama",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "military",
+   "workwear",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Military-inspired Ura-Harajuku label (pronounced 'double taps')."
+ },
+ {
+  "name": "Descendant",
+  "aliases": [
+   "DESCENDANT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Tetsu Nishiyama",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tetsu Nishiyama's relaxed casualwear label, sister to WTAPS."
+ },
+ {
+  "name": "Forty Percent Against Rights",
+  "aliases": [
+   "FPAR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Tetsu Nishiyama",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Tetsu Nishiyama's graphic side label; output sporadic."
+ },
+ {
+  "name": "Fragment Design",
+  "aliases": [
+   "fragment",
+   "Fragment",
+   "FRGMT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Hiroshi Fujiwara",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hiroshi Fujiwara's collab-only design studio (lightning bolt); Nike, Jordan, Louis Vuitton, Moncler collabs."
+ },
+ {
+  "name": "Goodenough",
+  "aliases": [
+   "GOODENOUGH",
+   "Good Enough",
+   "GDEH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1990",
+  "designer": "Hiroshi Fujiwara",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "hiatus",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Fujiwara's first label, foundational to Japanese streetwear; dormant with occasional revivals."
+ },
+ {
+  "name": "Electric Cottage",
+  "aliases": [
+   "E.C."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hiroshi Fujiwara",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Early-90s Fujiwara-related label; rare archive pieces."
+ },
+ {
+  "name": "Head Porter",
+  "aliases": [
+   "HEAD PORTER",
+   "Head Porter Plus"
+  ],
+  "parent": "Porter",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "craft",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Yoshida & Co. bag line with Ura-Hara collabs; closed and rebranded as Ramidus around 2018."
+ },
+ {
+  "name": "Ramidus",
+  "aliases": [
+   "RAMIDUS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "craft",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Successor bag brand to Head Porter."
+ },
+ {
+  "name": "Porter",
+  "aliases": [
+   "Yoshida Porter",
+   "Yoshida & Co.",
+   "Yoshida Kaban",
+   "PORTER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1962",
+  "designer": "Kichizo Yoshida",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "craft",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "yoshidakaban.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Yoshida & Co. bag brand, endless streetwear collabs; Tanker series iconic."
+ },
+ {
+  "name": "SOPH.",
+  "aliases": [
+   "SOPHNET.",
+   "Sophnet",
+   "SOPH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1998",
+  "designer": "Hirofumi Kiyonaga",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Parent company of SOPHNET., uniform experiment and F.C.Real Bristol."
+ },
+ {
+  "name": "uniform experiment",
+  "aliases": [
+   "UE",
+   "uniform experiment"
+  ],
+  "parent": "SOPH.",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hirofumi Kiyonaga",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "SOPH. line with Hiroshi Fujiwara as creative input; graphic collabs."
+ },
+ {
+  "name": "F.C.Real Bristol",
+  "aliases": [
+   "F.C.R.B.",
+   "FCRB",
+   "F.C.Real Bristol",
+   "Bristol"
+  ],
+  "parent": "SOPH.",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hirofumi Kiyonaga",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Football-inspired SOPH. line, Nike-backed early on."
+ },
+ {
+  "name": "Mastermind Japan",
+  "aliases": [
+   "MMJ",
+   "mastermind JAPAN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1997",
+  "designer": "Masaaki Honma",
+  "segment": "japan-street",
+  "tags": [
+   "luxury",
+   "dark",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Skull-and-crossbones luxury streetwear; original line ended 2013; heavily counterfeited."
+ },
+ {
+  "name": "Mastermind World",
+  "aliases": [
+   "MMW",
+   "Mastermind Tokyo",
+   "mastermind WORLD"
+  ],
+  "parent": "Mastermind Japan",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Masaaki Honma",
+  "segment": "japan-street",
+  "tags": [
+   "luxury",
+   "dark",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Continuation of Mastermind Japan (also Mastermind Tokyo)."
+ },
+ {
+  "name": "Wacko Maria",
+  "aliases": [
+   "WACKO MARIA",
+   "Guilty Parties"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2005",
+  "designer": "Atsuhiko Mori, Keiji Ishizuka",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "wackomaria.co.jp",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Rockabilly/reggae-flavoured Nakameguro label; Hawaiian shirts, 'Guilty Parties'."
+ },
+ {
+  "name": "Needles",
+  "aliases": [
+   "NEEDLES",
+   "Rebuild by Needles",
+   "Nepenthes"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Keizo Shimizu",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "craft",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nepenthes label famous for butterfly-logo track pants and Rebuild remake line."
+ },
+ {
+  "name": "Visvim",
+  "aliases": [
+   "visvim",
+   "VISVIM",
+   "F.I.L."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2001",
+  "designer": "Hiroki Nakamura",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "craft",
+   "artisanal",
+   "vintage",
+   "footwear"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "visvim.tv",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hiroki Nakamura's artisanal Americana/folk label; FBT and Christo shoes, ICT line."
+ },
+ {
+  "name": "Bounty Hunter",
+  "aliases": [
+   "BXH",
+   "BOUNTY HUNTER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1995",
+  "designer": "Hikaru Iwanaga",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "punk",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Ura-Harajuku pioneer of punk graphics and designer vinyl toys."
+ },
+ {
+  "name": "Hectic",
+  "aliases": [
+   "HECTIC",
+   "Mad Foot!"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "skate",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "90s Ura-Harajuku skate/street shop-brand; partner in Real Mad Hectic and Mad Foot!"
+ },
+ {
+  "name": "Real Mad Hectic",
+  "aliases": [
+   "RMH",
+   "REAL MAD HECTIC"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Nigo",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "90s collaborative label between Nigo and Hectic; rare archive."
+ },
+ {
+  "name": "Swagger",
+  "aliases": [
+   "SWAGGER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "90s Ura-Harajuku streetwear label."
+ },
+ {
+  "name": "Cav Empt",
+  "aliases": [
+   "C.E",
+   "CE",
+   "Cav Empt"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2011",
+  "designer": "Sk8thing, Toby Feltwell",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "rave"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "cavempt.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Sk8thing and Toby Feltwell's dystopian-graphic label."
+ },
+ {
+  "name": "Hide and Seek",
+  "aliases": [
+   "HIDE AND SEEK",
+   "Hide & Seek"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese Americana-leaning streetwear label."
+ },
+ {
+  "name": "BlackEyePatch",
+  "aliases": [
+   "Black Eye Patch",
+   "BEP"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Started as an anonymous Shibuya sticker project; 'Handle With Care' graphics."
+ },
+ {
+  "name": "Unused",
+  "aliases": [
+   "UNUSED"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "minimal",
+   "vintage",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Understated Tokyo label known for quality basics and denim."
+ },
+ {
+  "name": "Hysteric Glamour",
+  "aliases": [
+   "HYSTERIC GLAMOUR",
+   "Hysteric",
+   "HYS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1984",
+  "designer": "Nobuhiko Kitamura",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "graphic",
+   "y2k",
+   "archive",
+   "grunge"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "hystericglamour.jp",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Rock/pin-up graphic label; 90s-00s pieces highly collected."
+ },
+ {
+  "name": "Tenderloin",
+  "aliases": [
+   "TENDERLOIN",
+   "T-Loin"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "workwear",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Cult Tokyo biker/workwear label sold in tiny quantities; current status unconfirmed."
+ },
+ {
+  "name": "Cootie Productions",
+  "aliases": [
+   "COOTIE",
+   "Cootie"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Chicano/West Coast-influenced Tokyo label."
+ },
+ {
+  "name": "Rats",
+  "aliases": [
+   "RATS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "leather",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Biker/rocker-influenced Japanese label."
+ },
+ {
+  "name": "Challenger",
+  "aliases": [
+   "CHALLENGER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "leather",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Biker-culture streetwear label tied to the Tokyo moto scene."
+ },
+ {
+  "name": "Roen",
+  "aliases": [
+   "ROEN",
+   "Roen by Hiroyuki Takahashi"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "Hiroyuki Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "dark",
+   "japan",
+   "rhinestone",
+   "gothic",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skull-motif rock-luxe label popular in 2000s Japan."
+ },
+ {
+  "name": "Glamb",
+  "aliases": [
+   "GLAMB"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "dark",
+   "japan",
+   "street",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Rock-styled Japanese casual label."
+ },
+ {
+  "name": "Wind and Sea",
+  "aliases": [
+   "WIND AND SEA",
+   "WDS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2018",
+  "designer": "Takashi Kumagai",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Typography-driven Tokyo label that began as a vintage boutique."
+ },
+ {
+  "name": "Ennoy",
+  "aliases": [
+   "ennoy",
+   "ENNOY"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "basics",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Logo daily-wear label tied to an appointment-only Yutenji store; hard-to-get drops."
+ },
+ {
+  "name": "Readymade",
+  "aliases": [
+   "READYMADE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "military",
+   "washed",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Remakes vintage military fabric into luxury streetwear."
+ },
+ {
+  "name": "Saint Michael",
+  "aliases": [
+   "SAINT Mxxxxxx",
+   "Saint Mxxxxxx",
+   "SAINT MICHAEL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "washed",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heavily distressed vintage-style graphic tees and outerwear."
+ },
+ {
+  "name": "Ambush",
+  "aliases": [
+   "AMBUSH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2008",
+  "designer": "Yoon Ahn, Verbal",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "ambushdesign.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Started as jewelry; Yoon Ahn later Dior Men jewelry director."
+ },
+ {
+  "name": "Sasquatchfabrix.",
+  "aliases": [
+   "Sasquatchfabrix",
+   "SASQUATCHfabrix."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Daisuke Yokoyama",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mixes Japanese traditional motifs with streetwear."
+ },
+ {
+  "name": "White Mountaineering",
+  "aliases": [
+   "WM",
+   "White Mountaineering"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Yosuke Aizawa",
+  "segment": "japan-street",
+  "tags": [
+   "outdoor",
+   "japan",
+   "street",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Outdoor-meets-street label, shows in Paris."
+ },
+ {
+  "name": "Facetasm",
+  "aliases": [
+   "FACETASM"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Hiromichi Ochiai",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "avant",
+   "japan",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Deconstructed layered streetwear shown in Tokyo and Paris."
+ },
+ {
+  "name": "Children of the Discordance",
+  "aliases": [
+   "COTD"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2011",
+  "designer": "Hideaki Shikama",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "vintage",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Patchwork vintage-bandana and remake streetwear."
+ },
+ {
+  "name": "Doublet",
+  "aliases": [
+   "doublet"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2012",
+  "designer": "Masayuki Ino",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "avant",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Playful conceptual streetwear; LVMH Prize winner 2018."
+ },
+ {
+  "name": "Applebum",
+  "aliases": [
+   "APPLEBUM"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Hip-hop graphic tees and caps."
+ },
+ {
+  "name": "Evisen Skateboards",
+  "aliases": [
+   "Evisen"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "skate",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Japanese skate brand with playful graphics."
+ },
+ {
+  "name": "Tightbooth",
+  "aliases": [
+   "TIGHTBOOTH",
+   "TBPR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "skate",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Osaka skate brand and production crew."
+ },
+ {
+  "name": "Original Fake",
+  "aliases": [
+   "OriginalFake",
+   "KAWS Original Fake"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "KAWS",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "KAWS x Medicom Toy label and Aoyama store (2006-2013); companion-character pieces collectible."
+ },
+ {
+  "name": "nanamica",
+  "aliases": [
+   "Nanamica",
+   "The North Face Purple Label"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Eiichiro Homma",
+  "segment": "japan-street",
+  "tags": [
+   "outdoor",
+   "minimal",
+   "japan",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "nanamica.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Gore-Tex-heavy city/outdoor wear; runs The North Face Purple Label."
+ },
+ {
+  "name": "Beams Plus",
+  "aliases": [
+   "BEAMS PLUS",
+   "BEAMS+"
+  ],
+  "parent": "BEAMS",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1999",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "preppy",
+   "vintage",
+   "japan",
+   "workwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "BEAMS' American-heritage menswear line."
+ },
+ {
+  "name": "Nexus VII",
+  "aliases": [
+   "NEXUSVII",
+   "Nexusvii"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "military",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Parody/military graphic Tokyo label of the 2000s."
+ },
+ {
+  "name": "Devilock",
+  "aliases": [
+   "DEVILOCK"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "90s/00s Tokyo street-punk label."
+ },
+ {
+  "name": "Bedwin & The Heartbreakers",
+  "aliases": [
+   "BEDWIN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "preppy",
+   "vintage",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Americana/preppy Tokyo label with Ura-Hara collabs."
+ },
+ {
+  "name": "BoTT",
+  "aliases": [
+   "BOTT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Newer Tokyo label known for its logos."
+ },
+ {
+  "name": "Black Weirdos",
+  "aliases": [
+   "BLACK WEIRDOS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Tokyo streetwear label with skate/hip-hop graphics."
+ },
+ {
+  "name": "Undercoverism",
+  "aliases": [
+   "UNDERCOVERISM"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "avant",
+   "street",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Jun Takahashi's men's street/diffusion line of Undercover; main line belongs in japan-avant."
+ },
+ {
+  "name": "Ader Error",
+  "aliases": [
+   "ADER",
+   "ADERERROR"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2014",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "adererror.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Collective-run Seoul label known for primary colours and logo play; widely counterfeited online."
+ },
+ {
+  "name": "Post Archive Faction",
+  "aliases": [
+   "PAF",
+   "POST ARCHIVE FACTION"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2018",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "techwear",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Numbered-release technical/deconstructed label; Off-White collab."
+ },
+ {
+  "name": "Thug Club",
+  "aliases": [
+   "THUG CLUB",
+   "Thugclub"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2018",
+  "designer": "Jiyool Kwon, Yeong Min Cho",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "leather",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hip-hop and motorcycle-inspired; Itaewon flagship 2023, adidas Superstar collab."
+ },
+ {
+  "name": "Andersson Bell",
+  "aliases": [
+   "ANDERSSON BELL"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2014",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Korean streetwear with Scandinavian influence."
+ },
+ {
+  "name": "Juun.J",
+  "aliases": [
+   "JUUN.J",
+   "Juun J"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2007",
+  "designer": "Jung Wook-jun",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Pioneer of Korean menswear in Paris; oversized tailoring/street."
+ },
+ {
+  "name": "Wooyoungmi",
+  "aliases": [
+   "WOOYOUNGMI"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2002",
+  "designer": "Woo Youngmi",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "tailoring",
+   "luxury",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "wooyoungmi.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Paris-shown Korean menswear house; sister label Solid Homme."
+ },
+ {
+  "name": "Solid Homme",
+  "aliases": [
+   "SOLID HOMME"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Woo Youngmi",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Woo Youngmi's original Seoul menswear label."
+ },
+ {
+  "name": "thisisneverthat",
+  "aliases": [
+   "TNT",
+   "thisisneverthat"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2010",
+  "designer": "Jongkyu Choi, Nadan Cho, Inwook Park",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "thisisneverthat.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "OG Seoul streetwear label; New Balance/Gore-Tex collabs."
+ },
+ {
+  "name": "Kijun",
+  "aliases": [
+   "KIJUN"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2018",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul label balancing classic and modern; stocked by SSENSE."
+ },
+ {
+  "name": "MMLG",
+  "aliases": [
+   "Mmlg",
+   "87MM"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Popular Korean casual label (87MM family)."
+ },
+ {
+  "name": "Ajobyajo",
+  "aliases": [
+   "AJOBYAJO"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul streetwear label popular with K-pop idols."
+ },
+ {
+  "name": "San San Gear",
+  "aliases": [
+   "SAN SAN GEAR",
+   "Sansangear"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "techwear",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul gorpcore/technical streetwear label."
+ },
+ {
+  "name": "Grailz",
+  "aliases": [
+   "GRAILZ"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul streetwear label."
+ },
+ {
+  "name": "Matin Kim",
+  "aliases": [
+   "MATIN KIM"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Minimalist womenswear-leaning streetwear, hugely popular in Seoul."
+ },
+ {
+  "name": "Emis",
+  "aliases": [
+   "EMIS"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Caps and accessories brand popular in Korea."
+ },
+ {
+  "name": "Nerdy",
+  "aliases": [
+   "NERDY"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "sport",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Korean sporty streetwear (tracksuits)."
+ },
+ {
+  "name": "Covernat",
+  "aliases": [
+   "COVERNAT"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "preppy",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Korean casual/Americana brand."
+ },
+ {
+  "name": "Mahagrid",
+  "aliases": [
+   "MAHAGRID"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "skate",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul skate/street label."
+ },
+ {
+  "name": "Kirsh",
+  "aliases": [
+   "KIRSH"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Cherry-logo casual label."
+ },
+ {
+  "name": "Wooalong",
+  "aliases": [
+   "WOOALONG"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Korean casual label."
+ },
+ {
+  "name": "Mischief",
+  "aliases": [
+   "MISCHIEF"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul street label."
+ },
+ {
+  "name": "99%IS-",
+  "aliases": [
+   "99 percent is",
+   "99%IS"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2012",
+  "designer": "Bajowoo",
+  "segment": "asia-contemporary",
+  "tags": [
+   "punk",
+   "korea",
+   "avant",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul punk label by Bajowoo; worn by G-Dragon and K-pop stars."
+ },
+ {
+  "name": "Blindness",
+  "aliases": [
+   "BLINDNESS"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Shin Kyu-yong, Park Ji-sun",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "rhinestone",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Gender-fluid Seoul label known for pearls and embellishment."
+ },
+ {
+  "name": "Beyond Closet",
+  "aliases": [
+   "BEYOND CLOSET"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2008",
+  "designer": "Ko Tae-yong",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "preppy",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul men's label with dog-logo graphics."
+ },
+ {
+  "name": "D-Antidote",
+  "aliases": [
+   "D.ANTIDOTE"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Park Hwan-sung",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul streetwear label shown at Seoul Fashion Week."
+ },
+ {
+  "name": "Kusikohc",
+  "aliases": [
+   "KUSIKOHC"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul conceptual streetwear."
+ },
+ {
+  "name": "We11done",
+  "aliases": [
+   "WE11DONE",
+   "Welldone"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "street",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul luxury streetwear label."
+ },
+ {
+  "name": "Hyein Seo",
+  "aliases": [
+   "HYEIN SEO"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Hyein Seo",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "street",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Antwerp-trained Seoul designer; slogan street pieces."
+ },
+ {
+  "name": "Eastlogue",
+  "aliases": [
+   "EASTLOGUE"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "workwear",
+   "military",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul military/workwear-inspired menswear."
+ },
+ {
+  "name": "Frizmworks",
+  "aliases": [
+   "FRIZMWORKS"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Seoul vintage-workwear menswear."
+ },
+ {
+  "name": "Pushbutton",
+  "aliases": [
+   "PUSHBUTTON"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Park Seung-gun",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Long-running quirky Seoul designer label."
+ },
+ {
+  "name": "Vivastudio",
+  "aliases": [
+   "VIVASTUDIO"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Korean casual streetwear label."
+ },
+ {
+  "name": "Graffitionmind",
+  "aliases": [
+   "GRAFFITIONMIND"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Korean graphic streetwear label."
+ },
+ {
+  "name": "CPGN Studio",
+  "aliases": [
+   "CPGN"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Unisex, ageless Korean apparel."
+ },
+ {
+  "name": "Mardi Mercredi",
+  "aliases": [
+   "MARDI MERCREDI"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Daisy-logo Korean womenswear label."
+ },
+ {
+  "name": "Sculptor",
+  "aliases": [
+   "SCULPTOR"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Y2K-leaning Seoul streetwear, mainly womenswear."
+ },
+ {
+  "name": "Bmuet(te)",
+  "aliases": [
+   "BMUETTE",
+   "Byungmun Seo"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul conceptual street label."
+ },
+ {
+  "name": "Münn",
+  "aliases": [
+   "MUNN",
+   "Munn"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Han Hyun-min",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul deconstructed menswear label."
+ },
+ {
+  "name": "Ordinary People",
+  "aliases": [
+   "ORDINARY PEOPLE"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "korea",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seoul menswear label shown internationally."
+ },
+ {
+  "name": "Sankuanz",
+  "aliases": [
+   "SANKUANZ",
+   "上官喆"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Xiamen",
+  "founded": "",
+  "designer": "Shangguan Zhe",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "avant",
+   "street",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shangguan Zhe's Xiamen label, shown in London/Paris; founding year varies by source (2008/2013)."
+ },
+ {
+  "name": "Xander Zhou",
+  "aliases": [
+   "XANDER ZHOU"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Beijing",
+  "founded": "2007",
+  "designer": "Xander Zhou",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "avant",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Futurist menswear; first Chinese menswear designer at London Fashion Week Men's."
+ },
+ {
+  "name": "Feng Chen Wang",
+  "aliases": [
+   "FCW",
+   "FENG CHEN WANG"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "London",
+  "founded": "2015",
+  "designer": "Feng Chen Wang",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "avant",
+   "street",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Fujian-born, London-based; deconstructed hybrid garments, Nike/Converse collabs."
+ },
+ {
+  "name": "Angel Chen",
+  "aliases": [
+   "ANGEL CHEN"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Shanghai",
+  "founded": "",
+  "designer": "Angel Chen",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Bold-print Shanghai designer label."
+ },
+ {
+  "name": "Pronounce",
+  "aliases": [
+   "PRONOUNCE"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Shanghai",
+  "founded": "",
+  "designer": "Yushan Li, Jun Zhou",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shanghai/Milan menswear mixing Chinese craft with tailoring."
+ },
+ {
+  "name": "Ponder.er",
+  "aliases": [
+   "PONDER.ER",
+   "Ponderer"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Chinese designer streetwear label; details unverified."
+ },
+ {
+  "name": "Roaringwild",
+  "aliases": [
+   "ROARINGWILD",
+   "咆哮野兽"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Shenzhen",
+  "founded": "2010",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Shenzhen streetwear started by six college students (咆哮野兽)."
+ },
+ {
+  "name": "CLOT",
+  "aliases": [
+   "Clot",
+   "JUICE",
+   "Juice Store"
+  ],
+  "parent": "",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "founded": "2003",
+  "designer": "Edison Chen, Kevin Poon",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "china",
+   "graphic",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Edison Chen and Kevin Poon's label/store (JUICE); Nike 'Silk' and 'Kiss of Death' collabs."
+ },
+ {
+  "name": "Randomevent",
+  "aliases": [
+   "RANDOMEVENT"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "Younker Hong",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Brand/concept-store hybrid stocked across Chinese cities."
+ },
+ {
+  "name": "Samuel Gui Yang",
+  "aliases": [
+   "SAMUEL GUI YANG"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "London",
+  "founded": "",
+  "designer": "Samuel Gui Yang",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "London-based Chinese designer label."
+ },
+ {
+  "name": "Ziggy Chen",
+  "aliases": [
+   "ZIGGY CHEN"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Shanghai",
+  "founded": "",
+  "designer": "Ziggy Chen",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "artisanal",
+   "dark",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shanghai label of washed, layered artisanal menswear; favoured by the dark-avant crowd."
+ },
+ {
+  "name": "Uma Wang",
+  "aliases": [
+   "UMA WANG"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Shanghai",
+  "founded": "",
+  "designer": "Uma Wang",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "artisanal",
+   "dark",
+   "knit"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shanghai designer known for draped, textured fabrics; shows in Milan."
+ },
+ {
+  "name": "Private Policy",
+  "aliases": [
+   "PRIVATE POLICY"
+  ],
+  "parent": "",
+  "country": "United States",
+  "city": "New York",
+  "founded": "",
+  "designer": "Siying Qu, Haoran Li",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "New York label by Chinese founders, socially themed streetwear."
+ },
+ {
+  "name": "Garçon by Garçon",
+  "aliases": [
+   "Garcon by Garcon",
+   "GBG"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Chinese designer streetwear label; details unverified."
+ },
+ {
+  "name": "Li-Ning",
+  "aliases": [
+   "LI-NING",
+   "China Li-Ning",
+   "李宁"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Beijing",
+  "founded": "1990",
+  "designer": "Li Ning",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "sport",
+   "street",
+   "footwear"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "lining.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Chinese sportswear giant; 'China Li-Ning' line went street after 2018 Paris shows."
+ },
+ {
+  "name": "Sean Suen",
+  "aliases": [
+   "SEAN SUEN"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Beijing",
+  "founded": "",
+  "designer": "Sean Suen",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Beijing menswear designer shown in Paris and Florence."
+ },
+ {
+  "name": "Chen Peng",
+  "aliases": [
+   "CHEN PENG"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "Chen Peng",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "avant",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Sculptural down-jacket label."
+ },
+ {
+  "name": "Bipolar",
+  "aliases": [
+   "BIPOLAR"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Changsha",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "china",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Changsha streetwear label."
+ },
+ {
+  "name": "Chocoolate",
+  "aliases": [
+   "CHOCOOLATE",
+   ":CHOCOOLATE"
+  ],
+  "parent": "",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "I.T Group casual street label."
+ },
+ {
+  "name": "Madness",
+  "aliases": [
+   "MADNESS"
+  ],
+  "parent": "",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "founded": "",
+  "designer": "Shawn Yue",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "military"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shawn Yue's Hong Kong streetwear label."
+ },
+ {
+  "name": "Fingercroxx",
+  "aliases": [
+   "FINGERCROXX"
+  ],
+  "parent": "",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "china"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Long-running Hong Kong street label."
+ },
+ {
+  "name": "Wisdom",
+  "aliases": [
+   "WISDOM"
+  ],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "Taipei",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "military",
+   "street",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Taipei post-militaria streetwear."
+ },
+ {
+  "name": "Plateau Studio",
+  "aliases": [
+   "PLATEAU STUDIO"
+  ],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Young Taiwanese label tied to the underground scene."
+ },
+ {
+  "name": "Lusive",
+  "aliases": [
+   "LUSIVE"
+  ],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Bold Taiwanese streetwear label."
+ },
+ {
+  "name": "Goopimade",
+  "aliases": [
+   "GOOPiMADE",
+   "GOOPI"
+  ],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "techwear",
+   "street",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Taiwanese techwear credited with popularising oversized techwear fits."
+ },
+ {
+  "name": "SSAP",
+  "aliases": [
+   "SSAP"
+  ],
+  "parent": "",
+  "country": "Thailand",
+  "city": "Bangkok",
+  "founded": "",
+  "designer": "Mel Sangsomsap",
+  "segment": "asia-contemporary",
+  "tags": [
+   "craft",
+   "artisanal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Thai indigo-dyed streetwear, compared to Visvim."
+ },
+ {
+  "name": "Vanorn",
+  "aliases": [
+   "VANORN",
+   "Vanorn Bangkok"
+  ],
+  "parent": "",
+  "country": "Thailand",
+  "city": "Bangkok",
+  "founded": "2010",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "denim",
+   "craft"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Bangkok label with Thai folk motifs and parody logos."
+ },
+ {
+  "name": "Takara Wong",
+  "aliases": [
+   "TAKARA WONG"
+  ],
+  "parent": "",
+  "country": "Thailand",
+  "city": "Bangkok",
+  "founded": "2015",
+  "designer": "Thakorn Wannawong",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rebellious subculture-inspired Thai label."
+ },
+ {
+  "name": "Carnival",
+  "aliases": [
+   "CARNIVAL",
+   "Carnival Bangkok"
+  ],
+  "parent": "",
+  "country": "Thailand",
+  "city": "Bangkok",
+  "founded": "",
+  "designer": "Anupong Kuttikul",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Bangkok streetwear store and house brand at the heart of Thai hype culture."
+ },
+ {
+  "name": "DirtyCoins",
+  "aliases": [
+   "DIRTYCOINS",
+   "Dirty Coins"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Leading Vietnamese streetwear label, ships worldwide."
+ },
+ {
+  "name": "5THEWAY",
+  "aliases": [
+   "5TW"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Well-known Vietnamese streetwear label."
+ },
+ {
+  "name": "Hades",
+  "aliases": [
+   "HADES Studio"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "dark"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Vietnamese streetwear label with mainstream stores."
+ },
+ {
+  "name": "Stressmama",
+  "aliases": [
+   "STRESSMAMA"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Vietnamese streetwear label expanding to Thailand."
+ }
+]

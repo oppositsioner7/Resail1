@@ -1,0 +1,3969 @@
+[
+ {
+  "name": "Acronym",
+  "aliases": [
+   "ACRNM",
+   "Acronym GmbH"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "Berlin",
+  "founded": "1994",
+  "designer": "Errolson Hugh, Michaela Sachenbacher",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "archive",
+   "dark",
+   "military"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "official-site",
+  "website": "acrnm.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Berlin techwear pioneer; Errolson Hugh also led Stone Island Shadow Project and Nike ACG (2014-18)."
+ },
+ {
+  "name": "Arc'teryx",
+  "aliases": [
+   "Arcteryx",
+   "Arc",
+   "Dead Bird"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "North Vancouver",
+  "founded": "1989",
+  "designer": "Dave Lane",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "sport",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "arcteryx.com",
+  "instagram": "arcteryx",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Gorpcore cornerstone (Amer Sports); Made in Canada pieces prized; brand publishes counterfeit-site warnings."
+ },
+ {
+  "name": "Veilance",
+  "aliases": [
+   "Arc'teryx Veilance"
+  ],
+  "parent": "Arc'teryx",
+  "country": "Canada",
+  "city": "Vancouver",
+  "founded": "2009",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "minimal",
+   "tailoring",
+   "luxury"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Arc'teryx urban minimalist line; early seasons heavily collected on resale."
+ },
+ {
+  "name": "Arc'teryx System_A",
+  "aliases": [
+   "System A",
+   "SYSTEM_A"
+  ],
+  "parent": "Arc'teryx",
+  "country": "Canada",
+  "city": "",
+  "founded": "2021",
+  "designer": "Taka Kasuga",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Experimental Arc'teryx sub-line blending outdoor tech with streetwear."
+ },
+ {
+  "name": "Arc'teryx LEAF",
+  "aliases": [
+   "LEAF",
+   "Law Enforcement and Armed Forces"
+  ],
+  "parent": "Arc'teryx",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "military",
+   "techwear",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Military/tactical line; Alpha and Atom LT LEAF jackets sought on resale."
+ },
+ {
+  "name": "Stone Island Shadow Project",
+  "aliases": [
+   "SISP",
+   "Shadow Project"
+  ],
+  "parent": "Stone Island",
+  "country": "Italy",
+  "city": "",
+  "founded": "2008",
+  "designer": "Errolson Hugh",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "archive",
+   "dark",
+   "military"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Experimental Stone Island line co-created with Errolson Hugh; Hugh-era pieces collected; current status unverified."
+ },
+ {
+  "name": "Nike ACG",
+  "aliases": [
+   "ACG",
+   "All Conditions Gear"
+  ],
+  "parent": "Nike",
+  "country": "USA",
+  "city": "Beaverton",
+  "founded": "1989",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "archive",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "90s vintage and Errolson Hugh-era (2014-18) ACG pieces highly collected."
+ },
+ {
+  "name": "And Wander",
+  "aliases": [
+   "and wander",
+   "andwander"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2011",
+  "designer": "Keita Ikeuchi, Mihoko Mori",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "techwear",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Japanese design-led hiking label by ex-Issey Miyake designers."
+ },
+ {
+  "name": "Goldwin",
+  "aliases": [
+   "Goldwin 0"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Toyama",
+  "founded": "1950",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "sport",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Japanese sportswear maker (TNF licensee in Japan); premium technical line."
+ },
+ {
+  "name": "Snow Peak",
+  "aliases": [
+   "snowpeak"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Sanjo",
+  "founded": "1958",
+  "designer": "Yukio Yamai",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "snowpeak.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Niigata camping-gear maker with sought-after apparel line."
+ },
+ {
+  "name": "The North Face",
+  "aliases": [
+   "TNF",
+   "Steep Tech",
+   "Nuptse"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "1966",
+  "designer": "Douglas Tompkins, Susie Tompkins",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "street",
+   "archive",
+   "vintage",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "thenorthface.com",
+  "instagram": "thenorthface",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "90s Nuptse, Steep Tech and Mountain Light vintage highly traded; heavy counterfeiting."
+ },
+ {
+  "name": "The North Face Purple Label",
+  "aliases": [
+   "TNF Purple Label",
+   "Purple Label"
+  ],
+  "parent": "The North Face",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Eiichiro Homma (nanamica)",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Japan-only line produced by nanamica."
+ },
+ {
+  "name": "The North Face Summit Series",
+  "aliases": [
+   "Summit Series",
+   "TNF Summit"
+  ],
+  "parent": "The North Face",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Expedition-grade TNF line; vintage Summit Series gear collected."
+ },
+ {
+  "name": "Patagonia",
+  "aliases": [
+   "Patagucci"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Ventura",
+  "founded": "1973",
+  "designer": "Yvon Chouinard",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "archive",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "patagonia.com",
+  "instagram": "patagonia",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Vintage Retro-X, Snap-T and Made in USA fleece popular on resale."
+ },
+ {
+  "name": "Montbell",
+  "aliases": [
+   "mont-bell",
+   "mont bell"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1975",
+  "designer": "Isamu Tatsuno",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Japanese ultralight outdoor maker; affordable gorpcore staple."
+ },
+ {
+  "name": "Maharishi",
+  "aliases": [
+   "MHI"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "1994",
+  "designer": "Hardy Blechman",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "military",
+   "street",
+   "archive",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Military-inspired label known for embroidered Snopants and camo research."
+ },
+ {
+  "name": "Nemen",
+  "aliases": [
+   "NEMEN"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "2012",
+  "designer": "Leonardo Fasolo",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Garment-dyed technical outerwear rooted in the Massimo Osti tradition."
+ },
+ {
+  "name": "Riot Division",
+  "aliases": [
+   "RIOTDIVISION"
+  ],
+  "parent": "",
+  "country": "Ukraine",
+  "city": "Kyiv",
+  "founded": "2010",
+  "designer": "Oleg Moroz",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "military",
+   "dark",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "riotdivision.tech",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Affordable modular urban techwear from Kyiv."
+ },
+ {
+  "name": "Enfin Levé",
+  "aliases": [
+   "Enfin Leve",
+   "enfin levé"
+  ],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "avant",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Experimental numbered techwear collections; base reported variously as Berlin/Poland/France."
+ },
+ {
+  "name": "White Mountaineering",
+  "aliases": [
+   "WM"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Yosuke Aizawa",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "techwear",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Outdoor-meets-fashion label; frequent collabs with Adidas, Moncler, Danner."
+ },
+ {
+  "name": "Gramicci",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1982",
+  "designer": "Mike Graham",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "basics",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Climbing pants with gusset and integrated belt."
+ },
+ {
+  "name": "Oakley",
+  "aliases": [
+   "Oakley Software"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Foothill Ranch",
+  "founded": "1975",
+  "designer": "Jim Jannard",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "sport",
+   "y2k",
+   "archive",
+   "techwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "oakley.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Y2K-era sunglasses and footwear highly collected; sunglasses widely counterfeited."
+ },
+ {
+  "name": "Oakley Factory Team",
+  "aliases": [
+   "Factory Team"
+  ],
+  "parent": "Oakley",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Kyle Ng",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "y2k",
+   "techwear",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Oakley sub-line with Brain Dead's Kyle Ng reviving Y2K designs."
+ },
+ {
+  "name": "Napapijri",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Aosta",
+  "founded": "1987",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Known for the Skidoo anorak; owned by VF Corp."
+ },
+ {
+  "name": "Mammut",
+  "aliases": [],
+  "parent": "",
+  "country": "Switzerland",
+  "city": "Seon",
+  "founded": "1862",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "sport",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Swiss mountaineering brand founded as a rope maker."
+ },
+ {
+  "name": "Norrøna",
+  "aliases": [
+   "Norrona"
+  ],
+  "parent": "",
+  "country": "Norway",
+  "city": "Oslo",
+  "founded": "1929",
+  "designer": "Jørgen Jørgensen",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Norwegian technical outerwear, bold colourways."
+ },
+ {
+  "name": "Klättermusen",
+  "aliases": [
+   "Klattermusen"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Åre",
+  "founded": "1975",
+  "designer": "Peter Askulv",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Swedish technical gear with distinctive design language."
+ },
+ {
+  "name": "Haglöfs",
+  "aliases": [
+   "Haglofs"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "",
+  "founded": "1914",
+  "designer": "Wiktor Haglöf",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "sport",
+   "techwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Swedish outdoor heritage brand."
+ },
+ {
+  "name": "ROA",
+  "aliases": [
+   "ROA Hiking"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "2015",
+  "designer": "Maurizio Quaglia, Luca Benini",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "footwear",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Fashion-forward hiking footwear co-founded with Slam Jam's Luca Benini."
+ },
+ {
+  "name": "Satisfy",
+  "aliases": [
+   "Satisfy Running"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2015",
+  "designer": "Brice Partouche",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "sport",
+   "washed",
+   "minimal",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "satisfyrunning.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Culture-driven running apparel; founder previously ran April77."
+ },
+ {
+  "name": "District Vision",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2015",
+  "designer": "Max Vallot, Tom Daly",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "sport",
+   "outdoor",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Running eyewear and apparel with wellness focus."
+ },
+ {
+  "name": "Descente Allterrain",
+  "aliases": [
+   "Mizusawa Down",
+   "Allterrain"
+  ],
+  "parent": "Descente",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "japan",
+   "outdoor",
+   "minimal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Descente's technical line, known for Mizusawa Down jackets."
+ },
+ {
+  "name": "Moncler Grenoble",
+  "aliases": [
+   "Grenoble"
+  ],
+  "parent": "Moncler",
+  "country": "Italy",
+  "city": "",
+  "founded": "2010",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "luxury",
+   "sport"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Moncler's performance ski line; Moncler widely counterfeited."
+ },
+ {
+  "name": "Canada Goose",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Toronto",
+  "founded": "1957",
+  "designer": "Sam Tick",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "luxury",
+   "basics"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "canadagoose.com",
+  "instagram": "canadagoose",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Expedition parkas; frequent target of fake online stores."
+ },
+ {
+  "name": "Nanga",
+  "aliases": [
+   "NANGA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Maibara",
+  "founded": "1941",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "nanga.jp",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Shiga down specialist (roots in Yokota Sewing, 1941); down jackets since 2002."
+ },
+ {
+  "name": "CMF Outdoor Garment",
+  "aliases": [
+   "Comfy Outdoor Garment",
+   "CMF"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Makoto Okuya",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "techwear",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Founded by Lost Hills (Harajuku) owner; eclectic technical outerwear."
+ },
+ {
+  "name": "Tilak",
+  "aliases": [
+   "Poutnik by Tilak"
+  ],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "Šumperk",
+  "founded": "1986",
+  "designer": "Roman Kamler",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Czech family-made outerwear; Mission Workshop collabs collected."
+ },
+ {
+  "name": "Guerrilla Group",
+  "aliases": [
+   "Guerilla Group",
+   "Guerrilla-Group"
+  ],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "military",
+   "dark",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "ACRNM-influenced military techwear; origin listed as Taiwan or Shanghai."
+ },
+ {
+  "name": "Krakatau",
+  "aliases": [
+   "KRAKATAU"
+  ],
+  "parent": "",
+  "country": "Russia",
+  "city": "St. Petersburg",
+  "founded": "1999",
+  "designer": "LX Krakatau",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "St. Petersburg technical outerwear label; stores in Russia and Amsterdam."
+ },
+ {
+  "name": "Outlier",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2008",
+  "designer": "Abe Burmeister, Tyler Clemens",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "minimal",
+   "basics",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "outlier.nyc",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Performance-fabric urban clothing sold in direct drops."
+ },
+ {
+  "name": "66°North",
+  "aliases": [
+   "66 North",
+   "Sjóklæðagerðin"
+  ],
+  "parent": "",
+  "country": "Iceland",
+  "city": "Reykjavík",
+  "founded": "1926",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "workwear",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "66north.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Icelandic fishermen's outerwear turned gorpcore staple."
+ },
+ {
+  "name": "Columbia Sportswear",
+  "aliases": [
+   "Columbia",
+   "Columbia PFG"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Portland",
+  "founded": "1938",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "columbia.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "90s vintage fleeces and Bugaboo jackets common on resale."
+ },
+ {
+  "name": "Fjällräven",
+  "aliases": [
+   "Fjallraven",
+   "Kånken"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Örnsköldsvik",
+  "founded": "1960",
+  "designer": "Åke Nordin",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "basics",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Kånken bag widely counterfeited."
+ },
+ {
+  "name": "Nanamica",
+  "aliases": [
+   "nanamica"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Eiichiro Homma",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Gore-Tex city wear; also produces TNF Purple Label."
+ },
+ {
+  "name": "Mountain Research",
+  "aliases": [
+   "General Research"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Setsumasa Kobayashi",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "archive",
+   "military"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Successor to General Research; 90s GR archive highly collected."
+ },
+ {
+  "name": "Hyke",
+  "aliases": [
+   "HYKE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "japan",
+   "minimal",
+   "military"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heritage/military-inspired; TNF x Hyke collabs."
+ },
+ {
+  "name": "Ten c",
+  "aliases": [
+   "TEN C"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "2010",
+  "designer": "Alessandro Pungetti, Paul Harvey",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "military",
+   "minimal",
+   "outdoor"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Ex-Stone Island team; garment-dyed OJJ fabric outerwear."
+ },
+ {
+  "name": "Vollebak",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "2015",
+  "designer": "Steve Tidball, Nick Tidball",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Experimental-material clothing (graphene, solar-charged jackets)."
+ },
+ {
+  "name": "Burton [ak]",
+  "aliases": [
+   "Burton AK",
+   "[ak]"
+  ],
+  "parent": "Burton",
+  "country": "USA",
+  "city": "Burlington",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "techwear",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Burton's premium technical snowboard line; ACRNM collabs exist."
+ },
+ {
+  "name": "Nike",
+  "aliases": [
+   "Swoosh"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Beaverton",
+  "founded": "1964",
+  "designer": "Phil Knight, Bill Bowerman",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "street",
+   "footwear",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "nike.com",
+  "instagram": "nike",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Founded as Blue Ribbon Sports; most traded brand on StockX/GOAT; rampant fake stores."
+ },
+ {
+  "name": "Jordan Brand",
+  "aliases": [
+   "Air Jordan",
+   "Jumpman",
+   "AJ"
+  ],
+  "parent": "Nike",
+  "country": "USA",
+  "city": "Beaverton",
+  "founded": "1984",
+  "designer": "Peter Moore, Tinker Hatfield",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "street",
+   "footwear",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "jumpman23",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Air Jordan line since 1985; core of sneaker resale."
+ },
+ {
+  "name": "Nike SB",
+  "aliases": [
+   "SB Dunk"
+  ],
+  "parent": "Nike",
+  "country": "USA",
+  "city": "Beaverton",
+  "founded": "2002",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "skate",
+   "footwear",
+   "street",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Skateboarding division; early-2000s SB Dunks are grails."
+ },
+ {
+  "name": "Adidas",
+  "aliases": [
+   "adidas Originals",
+   "Three Stripes"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "Herzogenaurach",
+  "founded": "1949",
+  "designer": "Adolf Dassler",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "street",
+   "footwear",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "adidas.com",
+  "instagram": "adidas",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Samba, Gazelle, Superstar; major collab/resale volume."
+ },
+ {
+  "name": "Adidas Yeezy",
+  "aliases": [
+   "Yeezy",
+   "Yeezy Boost"
+  ],
+  "parent": "Adidas",
+  "country": "USA",
+  "city": "",
+  "founded": "2015",
+  "designer": "Kanye West",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "street",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Partnership ended 2022; now traded on resale; heavily faked."
+ },
+ {
+  "name": "New Balance",
+  "aliases": [
+   "NB",
+   "Made in USA",
+   "Made in UK"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Boston",
+  "founded": "1906",
+  "designer": "William J. Riley",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "newbalance.com",
+  "instagram": "newbalance",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "990-series and Made in USA/UK runners; strong collab resale."
+ },
+ {
+  "name": "Asics",
+  "aliases": [
+   "ASICS",
+   "GEL-Kayano"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Kobe",
+  "founded": "1949",
+  "designer": "Kihachiro Onitsuka",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "japan",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "asics.com",
+  "instagram": "asics",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "GEL runners revived via Kiko Kostadinov and other collabs."
+ },
+ {
+  "name": "Onitsuka Tiger",
+  "aliases": [
+   "Mexico 66"
+  ],
+  "parent": "Asics",
+  "country": "Japan",
+  "city": "Kobe",
+  "founded": "1949",
+  "designer": "Kihachiro Onitsuka",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "japan",
+   "sport",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Asics heritage label; Mexico 66 heavily counterfeited."
+ },
+ {
+  "name": "Salomon",
+  "aliases": [
+   "Salomon Advanced",
+   "XT-6"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Annecy",
+  "founded": "1947",
+  "designer": "François Salomon",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "outdoor",
+   "footwear",
+   "techwear",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "salomon.com",
+  "instagram": "salomon",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Trail shoes (XT-6, ACS Pro) central to gorpcore; also apparel; documented fake shops."
+ },
+ {
+  "name": "Hoka",
+  "aliases": [
+   "HOKA ONE ONE"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Annecy",
+  "founded": "2009",
+  "designer": "Nicolas Mermoud, Jean-Luc Diard",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "hoka.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Maximal-cushion runners; owned by Deckers."
+ },
+ {
+  "name": "Mizuno",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1906",
+  "designer": "Rihachi Mizuno",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "japan",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Wave Prophecy/Rider runners trending in Y2K sneaker culture."
+ },
+ {
+  "name": "Saucony",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Kutztown",
+  "founded": "1898",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Jazz/Shadow retro runners; collab-driven."
+ },
+ {
+  "name": "Reebok",
+  "aliases": [
+   "Instapump Fury"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Bolton",
+  "founded": "1958",
+  "designer": "Joe Foster, Jeff Foster",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "vintage",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "reebok.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Pump, Instapump Fury and Question collected."
+ },
+ {
+  "name": "Puma",
+  "aliases": [
+   "Speedcat"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "Herzogenaurach",
+  "founded": "1948",
+  "designer": "Rudolf Dassler",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "puma.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Mostro and Speedcat revived; Rombaut and other designer collabs."
+ },
+ {
+  "name": "Converse",
+  "aliases": [
+   "Chuck Taylor",
+   "Chuck 70"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Malden",
+  "founded": "1908",
+  "designer": "Marquis Mills Converse",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "basics",
+   "vintage",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "converse.com",
+  "instagram": "converse",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Vintage Made in USA Chucks and CDG Play collabs on resale."
+ },
+ {
+  "name": "Vans",
+  "aliases": [
+   "Off The Wall"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Anaheim",
+  "founded": "1966",
+  "designer": "Paul Van Doren",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "skate",
+   "footwear",
+   "street",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "vans.com",
+  "instagram": "vans",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Skate staple; Vault and collab pairs resell well."
+ },
+ {
+  "name": "Vans Vault",
+  "aliases": [
+   "Vault by Vans",
+   "OG"
+  ],
+  "parent": "Vans",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "skate",
+   "footwear",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Premium Vans line used for designer collabs."
+ },
+ {
+  "name": "On",
+  "aliases": [
+   "On Running",
+   "On Cloud"
+  ],
+  "parent": "",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "founded": "2010",
+  "designer": "Olivier Bernhard, David Allemann, Caspar Coppetti",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "CloudTec runners; Loewe collab; fake web stores reported."
+ },
+ {
+  "name": "Merrell",
+  "aliases": [
+   "Merrell 1TRL"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1981",
+  "designer": "Randy Merrell",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "outdoor",
+   "footwear",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hiking shoes reborn via 1TRL fashion line."
+ },
+ {
+  "name": "Diadora",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Caerano di San Marco",
+  "founded": "1948",
+  "designer": "Marcello Danieli",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Italian made Heritage line; retro runners."
+ },
+ {
+  "name": "Karhu",
+  "aliases": [],
+  "parent": "",
+  "country": "Finland",
+  "city": "Helsinki",
+  "founded": "1916",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Finnish running brand; Fusion and Synchron retros."
+ },
+ {
+  "name": "Clarks Originals",
+  "aliases": [
+   "Wallabee",
+   "Desert Boot"
+  ],
+  "parent": "Clarks",
+  "country": "UK",
+  "city": "Street",
+  "founded": "1825",
+  "designer": "Cyrus Clark, James Clark",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "vintage",
+   "basics",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Wallabee and Desert Boot; strong hip-hop and collab history."
+ },
+ {
+  "name": "Dr. Martens",
+  "aliases": [
+   "Docs",
+   "DMs",
+   "Doc Martens",
+   "1460"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Wollaston",
+  "founded": "1960",
+  "designer": "R. Griggs (Klaus Märtens design)",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "punk",
+   "leather",
+   "grunge",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "drmartens.com",
+  "instagram": "drmartensofficial",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Made in England and vintage pairs sought; many documented fake stores."
+ },
+ {
+  "name": "Red Wing Shoes",
+  "aliases": [
+   "Red Wing Heritage"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Red Wing",
+  "founded": "1905",
+  "designer": "Charles Beckman",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Iron Ranger and Moc Toe heritage boots."
+ },
+ {
+  "name": "Wolverine 1000 Mile",
+  "aliases": [
+   "1000 Mile"
+  ],
+  "parent": "Wolverine",
+  "country": "USA",
+  "city": "Rockford",
+  "founded": "1914",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Heritage Horween-leather boot line from Wolverine (est. 1883)."
+ },
+ {
+  "name": "Paraboot",
+  "aliases": [
+   "Michael",
+   "Chambord"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Saint-Jean-de-Moirans",
+  "founded": "1908",
+  "designer": "Rémy Richard-Pontvert",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "leather",
+   "craft",
+   "preppy"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Norwegian-welted Michael and Chambord shoes."
+ },
+ {
+  "name": "Tricker's",
+  "aliases": [
+   "Trickers"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Northampton",
+  "founded": "1829",
+  "designer": "Joseph Tricker",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "leather",
+   "craft",
+   "preppy"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Northampton country boots and brogues."
+ },
+ {
+  "name": "Grenson",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "Rushden",
+  "founded": "1866",
+  "designer": "William Green",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "leather",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Goodyear-welted English shoes and boots."
+ },
+ {
+  "name": "Common Projects",
+  "aliases": [
+   "CP",
+   "Achilles Low"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2004",
+  "designer": "Prathan Poopat, Flavio Girolami",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "minimal",
+   "luxury",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Italian-made minimalist Achilles sneaker."
+ },
+ {
+  "name": "Axel Arigato",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "2014",
+  "designer": "Max Svärdh, Albin Johansson",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Scandinavian minimalist sneakers."
+ },
+ {
+  "name": "Birkenstock",
+  "aliases": [
+   "Boston",
+   "Arizona"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "1774",
+  "designer": "Johann Adam Birkenstock",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "basics",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "birkenstock.com",
+  "instagram": "birkenstock",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Boston clog and designer collabs resell; widely faked."
+ },
+ {
+  "name": "Suicoke",
+  "aliases": [
+   "SUICOKE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "japan",
+   "outdoor",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vibram-soled sandals; frequent fashion collabs."
+ },
+ {
+  "name": "Hender Scheme",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Ryo Kashiwazaki",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "japan",
+   "leather",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hand-made leather 'manual industrial products' sneaker homages."
+ },
+ {
+  "name": "Camper",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "Inca",
+  "founded": "1975",
+  "designer": "Lorenzo Fluxà",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "camper.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Mallorcan shoemaker; Pelotas and quirky designs."
+ },
+ {
+  "name": "CamperLab",
+  "aliases": [
+   "Camper Lab"
+  ],
+  "parent": "Camper",
+  "country": "Spain",
+  "city": "",
+  "founded": "",
+  "designer": "Achilles Ion Gabriel",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "avant",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Camper's experimental line; Achilles Ion Gabriel creative direction."
+ },
+ {
+  "name": "UGG",
+  "aliases": [
+   "Ugg Australia"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1978",
+  "designer": "Brian Smith",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "y2k",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Deckers-owned; designer collabs; one of the most counterfeited footwear brands."
+ },
+ {
+  "name": "Timberland",
+  "aliases": [
+   "Timbs",
+   "6-Inch Boot"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Stratham",
+  "founded": "1952",
+  "designer": "Nathan Swartz",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "outdoor",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "timberland.com",
+  "instagram": "timberland",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Yellow 6-inch boot; hip-hop icon; collab pairs resell."
+ },
+ {
+  "name": "Crocs",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2002",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Clogs driven by collabs (Balenciaga, Salehe Bembury)."
+ },
+ {
+  "name": "Moon Boot",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Montebelluna",
+  "founded": "1969",
+  "designer": "Giancarlo Zanatta",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "outdoor",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Après-ski icon by Tecnica Group."
+ },
+ {
+  "name": "Diemme",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Montebelluna",
+  "founded": "1992",
+  "designer": "Dennis Signor, Maico Signor",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "outdoor",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Montebelluna-made hiking boots (Roccia Vet)."
+ },
+ {
+  "name": "Last Resort AB",
+  "aliases": [
+   "LRAB"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "2018",
+  "designer": "Pontus Alv, Sami Tolppi",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "skate",
+   "footwear",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skater-owned footwear by Polar Skate Co. founder."
+ },
+ {
+  "name": "Rombaut",
+  "aliases": [
+   "ROMBAUT"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2013",
+  "designer": "Mats Rombaut",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "avant",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vegan avant-garde footwear by Belgian designer; Puma collab 2025."
+ },
+ {
+  "name": "Both",
+  "aliases": [
+   "BOTH Paris"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2016",
+  "designer": "George Zhu",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rubber-focused footwear (Gao runner, Tyres boots)."
+ },
+ {
+  "name": "Li-Ning",
+  "aliases": [
+   "Li Ning"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "Beijing",
+  "founded": "1990",
+  "designer": "Li Ning",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "sport",
+   "footwear",
+   "china",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Chinese sportswear major; Way of Wade line."
+ },
+ {
+  "name": "Moonstar",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Kurume",
+  "founded": "1873",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "japan",
+   "craft",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Kurume vulcanised sneaker factory."
+ },
+ {
+  "name": "Danner",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Portland",
+  "founded": "1932",
+  "designer": "Charles Danner",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "outdoor",
+   "workwear",
+   "leather"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Danner Light hiking boot; Portland-made line."
+ },
+ {
+  "name": "Blundstone",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Hobart",
+  "founded": "1870",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tasmanian elastic-sided Chelsea boot."
+ },
+ {
+  "name": "Vibram FiveFingers",
+  "aliases": [
+   "Vibram",
+   "Furoshiki"
+  ],
+  "parent": "Vibram",
+  "country": "Italy",
+  "city": "Albizzate",
+  "founded": "1937",
+  "designer": "Vitale Bramani",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "outdoor",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Toe shoes adopted by avant-garde fashion crowd."
+ },
+ {
+  "name": "Alden",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Middleborough",
+  "founded": "1884",
+  "designer": "Charles H. Alden",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "leather",
+   "preppy",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Shell cordovan shoes; limited retailer makeups resell."
+ },
+ {
+  "name": "Viberg",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Victoria",
+  "founded": "1931",
+  "designer": "Edward Viberg",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Hand-made Service Boot; heritage boot cult favourite."
+ },
+ {
+  "name": "White's Boots",
+  "aliases": [
+   "Whites"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Spokane",
+  "founded": "1853",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Handmade logger and smokejumper boots."
+ },
+ {
+  "name": "Wesco",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Scappoose",
+  "founded": "1918",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "workwear",
+   "leather",
+   "craft"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Custom Boss engineer boots; huge in Japan."
+ },
+ {
+  "name": "Carhartt WIP",
+  "aliases": [
+   "Carhartt Work In Progress",
+   "WIP"
+  ],
+  "parent": "Carhartt",
+  "country": "Germany",
+  "city": "Weil am Rhein",
+  "founded": "1989",
+  "designer": "Edwin Faeh, Salomée Faeh",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "street",
+   "skate",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "carhartt-wip.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "European streetwear licence of Carhartt; fake WIP web shops exist."
+ },
+ {
+  "name": "Carhartt",
+  "aliases": [
+   "Carhartt Detroit"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Detroit",
+  "founded": "1889",
+  "designer": "Hamilton Carhartt",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "vintage",
+   "denim",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "carhartt.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Vintage Detroit jackets, chore coats and faded duck highly traded."
+ },
+ {
+  "name": "Dickies",
+  "aliases": [
+   "874"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Fort Worth",
+  "founded": "1922",
+  "designer": "C.N. Williamson, E.E. Dickie",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "skate",
+   "basics",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "dickies.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "874 work pant; skate staple."
+ },
+ {
+  "name": "Levi's",
+  "aliases": [
+   "Levi Strauss & Co.",
+   "Levis",
+   "501",
+   "Big E"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "1853",
+  "designer": "Levi Strauss",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "vintage",
+   "workwear",
+   "basics",
+   "archive"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "levi.com",
+  "instagram": "levis",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Big E, 501XX and Type I-III vintage are grails."
+ },
+ {
+  "name": "Levi's Vintage Clothing",
+  "aliases": [
+   "LVC"
+  ],
+  "parent": "Levi's",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "1999",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "vintage",
+   "workwear",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Historically accurate archive reproductions."
+ },
+ {
+  "name": "Lee",
+  "aliases": [
+   "Lee 101",
+   "Storm Rider"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Salina",
+  "founded": "1889",
+  "designer": "Henry David Lee",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage 101 and Storm Rider jackets collected."
+ },
+ {
+  "name": "Wrangler",
+  "aliases": [
+   "Blue Bell"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Greensboro",
+  "founded": "1947",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Western denim; vintage Blue Bell pieces sought."
+ },
+ {
+  "name": "Ben Davis",
+  "aliases": [
+   "Gorilla"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "1935",
+  "designer": "Ben Davis",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "skate",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Gorilla-logo work shirts and pants."
+ },
+ {
+  "name": "Filson",
+  "aliases": [
+   "Mackinaw Cruiser"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Seattle",
+  "founded": "1897",
+  "designer": "Clinton C. Filson",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "outdoor",
+   "vintage",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "filson.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tin Cloth and Mackinaw wool; vintage pieces collected."
+ },
+ {
+  "name": "Barbour",
+  "aliases": [
+   "Bedale",
+   "Beaufort"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "South Shields",
+  "founded": "1894",
+  "designer": "John Barbour",
+  "segment": "workwear-heritage",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "preppy",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "barbour.com",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Waxed jackets; vintage Made in England pieces; frequent fake-store target."
+ },
+ {
+  "name": "Belstaff",
+  "aliases": [
+   "Trialmaster"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Stoke-on-Trent",
+  "founded": "1924",
+  "designer": "Eli Belovitch, Harry Grosberg",
+  "segment": "workwear-heritage",
+  "tags": [
+   "leather",
+   "vintage",
+   "outdoor",
+   "military"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Waxed moto jackets; vintage Trialmaster sought."
+ },
+ {
+  "name": "Schott NYC",
+  "aliases": [
+   "Schott",
+   "Perfecto"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1913",
+  "designer": "Irving Schott, Jack Schott",
+  "segment": "workwear-heritage",
+  "tags": [
+   "leather",
+   "vintage",
+   "punk",
+   "military"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Perfecto biker jacket; punk icon."
+ },
+ {
+  "name": "Alpha Industries",
+  "aliases": [
+   "MA-1"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Knoxville",
+  "founded": "1959",
+  "designer": "Samuel Gelber",
+  "segment": "workwear-heritage",
+  "tags": [
+   "military",
+   "vintage",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Military contractor behind the MA-1 flight jacket."
+ },
+ {
+  "name": "Champion",
+  "aliases": [
+   "Reverse Weave"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Rochester",
+  "founded": "1919",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "sport",
+   "vintage",
+   "basics",
+   "archive"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage Reverse Weave sweatshirts highly traded."
+ },
+ {
+  "name": "Russell Athletic",
+  "aliases": [
+   "Russell"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Alexander City",
+  "founded": "1902",
+  "designer": "Benjamin Russell",
+  "segment": "workwear-heritage",
+  "tags": [
+   "sport",
+   "vintage",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Inventor of the sweatshirt; vintage blanks popular."
+ },
+ {
+  "name": "Pendleton",
+  "aliases": [
+   "Pendleton Woolen Mills"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Pendleton",
+  "founded": "1863",
+  "designer": "Thomas Kay",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "knit",
+   "outdoor",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Wool board shirts and blankets; vintage common on resale."
+ },
+ {
+  "name": "L.L.Bean",
+  "aliases": [
+   "LL Bean",
+   "Bean Boot"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Freeport",
+  "founded": "1912",
+  "designer": "Leon Leonwood Bean",
+  "segment": "workwear-heritage",
+  "tags": [
+   "outdoor",
+   "preppy",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "llbean.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Bean Boot and vintage Norwegian sweaters."
+ },
+ {
+  "name": "Eddie Bauer",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Seattle",
+  "founded": "1920",
+  "designer": "Eddie Bauer",
+  "segment": "workwear-heritage",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage down (Skyliner) and Ford-era pieces."
+ },
+ {
+  "name": "Woolrich",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Woolrich",
+  "founded": "1830",
+  "designer": "John Rich II",
+  "segment": "workwear-heritage",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Arctic parka and buffalo-check heritage."
+ },
+ {
+  "name": "Woolrich Woolen Mills",
+  "aliases": [
+   "WWM"
+  ],
+  "parent": "Woolrich",
+  "country": "USA",
+  "city": "",
+  "founded": "2006",
+  "designer": "Daiki Suzuki",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "outdoor",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Daiki Suzuki/Mark McNairy-era line, now resale-only."
+ },
+ {
+  "name": "orSlow",
+  "aliases": [
+   "Orslow"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "2005",
+  "designer": "Ichiro Nakatsu",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "denim",
+   "japan",
+   "vintage",
+   "military"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage-inspired fatigues and denim."
+ },
+ {
+  "name": "The Real McCoy's",
+  "aliases": [
+   "Real McCoys",
+   "Joe McCoy"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "1987",
+  "designer": "Hitoshi Tsujimoto",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "military",
+   "japan",
+   "craft",
+   "leather"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Museum-grade military and leather reproductions."
+ },
+ {
+  "name": "Buzz Rickson's",
+  "aliases": [
+   "Buzz Ricksons"
+  ],
+  "parent": "Toyo Enterprise",
+  "country": "Japan",
+  "city": "",
+  "founded": "1993",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "military",
+   "vintage",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Flight-jacket reproductions (MA-1, A-2)."
+ },
+ {
+  "name": "Iron Heart",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "2003",
+  "designer": "Shinichi Haraki",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "workwear",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Heavyweight denim with motorcycle roots."
+ },
+ {
+  "name": "Momotaro Jeans",
+  "aliases": [
+   "Momotaro"
+  ],
+  "parent": "Japan Blue Group",
+  "country": "Japan",
+  "city": "Kojima",
+  "founded": "2006",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Kojima selvedge with Going to Battle stripes."
+ },
+ {
+  "name": "Pure Blue Japan",
+  "aliases": [
+   "PBJ"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Okayama",
+  "founded": "1997",
+  "designer": "Mitsuharu Iwanaga",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Slubby textured indigo denim."
+ },
+ {
+  "name": "Studio D'Artisan",
+  "aliases": [
+   "SDA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1979",
+  "designer": "Shigeharu Tagaki",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "First of the Osaka 5 repro-denim makers."
+ },
+ {
+  "name": "Samurai Jeans",
+  "aliases": [
+   "Samurai"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1997",
+  "designer": "Hideki Nogami",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heavy denim; grows its own cotton in Hyogo."
+ },
+ {
+  "name": "Warehouse & Co.",
+  "aliases": [
+   "Warehouse",
+   "Dubbleworks"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1995",
+  "designer": "Kenichi Shiotani, Koji Shiotani",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "vintage",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Osaka 5 brand; detailed 1940s-50s reproductions."
+ },
+ {
+  "name": "Full Count",
+  "aliases": [
+   "Fullcount"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1992",
+  "designer": "Mikiharu Tsujita",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Osaka 5 brand known for Zimbabwe cotton denim."
+ },
+ {
+  "name": "Sugar Cane",
+  "aliases": [
+   "Sugar Cane & Co."
+  ],
+  "parent": "Toyo Enterprise",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Toyo Enterprise denim/workwear line since the 1970s."
+ },
+ {
+  "name": "Denime",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1988",
+  "designer": "Shuji Hayashi",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Osaka 5 brand; 66-model reproductions."
+ },
+ {
+  "name": "Evisu",
+  "aliases": [
+   "Evis"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Osaka",
+  "founded": "1991",
+  "designer": "Hidehiko Yamane",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "street",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "high",
+  "notes": "Painted-gull denim; Y2K pieces resurging; heavily counterfeited."
+ },
+ {
+  "name": "Edwin",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1947",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Major Japanese denim maker; EU line popular."
+ },
+ {
+  "name": "Blue Blue Japan",
+  "aliases": [
+   "BLUE BLUE JAPAN"
+  ],
+  "parent": "Hollywood Ranch Market",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "japan",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Hand-dyed indigo and sashiko pieces."
+ },
+ {
+  "name": "Nigel Cabourn",
+  "aliases": [
+   "Cabourn"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Newcastle",
+  "founded": "1971",
+  "designer": "Nigel Cabourn",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "military",
+   "outdoor",
+   "workwear",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage-archive-driven outerwear (Everest parka)."
+ },
+ {
+  "name": "Universal Works",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "2008",
+  "designer": "David Keyte",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "British workwear-inspired menswear."
+ },
+ {
+  "name": "Battenwear",
+  "aliases": [
+   "Batten Sportswear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2011",
+  "designer": "Shinya Hasegawa",
+  "segment": "workwear-heritage",
+  "tags": [
+   "outdoor",
+   "vintage",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Founder trained under Daiki Suzuki; 70s outdoor-inspired."
+ },
+ {
+  "name": "Story mfg.",
+  "aliases": [
+   "Story MFG",
+   "STORYMFG"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Brighton",
+  "founded": "2013",
+  "designer": "Saeed Al-Rubeyi, Katy Al-Rubeyi",
+  "segment": "workwear-heritage",
+  "tags": [
+   "craft",
+   "artisanal",
+   "washed",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Slow fashion with natural dyes, made in India."
+ },
+ {
+  "name": "Stan Ray",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1972",
+  "designer": "Earl Beard",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "military",
+   "basics",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "stanray.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Texas painter pants and fatigues; big in Japan."
+ },
+ {
+  "name": "Pointer Brand",
+  "aliases": [
+   "L.C. King"
+  ],
+  "parent": "L.C. King Manufacturing",
+  "country": "USA",
+  "city": "Bristol",
+  "founded": "1913",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "denim",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tennessee-made chore coats and overalls."
+ },
+ {
+  "name": "Rogue Territory",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2008",
+  "designer": "Kiya Babzani",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "workwear",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LA-made raw selvedge denim."
+ },
+ {
+  "name": "3sixteen",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2003",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "basics",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Japanese-fabric denim and basics."
+ },
+ {
+  "name": "Naked & Famous Denim",
+  "aliases": [
+   "Naked & Famous"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "2008",
+  "designer": "Brandon Svarc",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Experimental fabric selvedge denim."
+ },
+ {
+  "name": "Taylor Stitch",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "2008",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "basics",
+   "denim"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Crowdfunded workwear-inspired menswear."
+ },
+ {
+  "name": "Mister Freedom",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Christophe Loiron",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "workwear",
+   "military",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vintage-inspired workwear and military; Sugar Cane collabs."
+ },
+ {
+  "name": "Tender Co.",
+  "aliases": [
+   "Tender"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "2010",
+  "designer": "William Kroll",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "craft",
+   "denim",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "British-made workwear with natural dyes."
+ },
+ {
+  "name": "Nudie Jeans",
+  "aliases": [
+   "Nudie"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Gothenburg",
+  "founded": "2001",
+  "designer": "Maria Erixon",
+  "segment": "workwear-heritage",
+  "tags": [
+   "denim",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Organic raw denim; free repairs."
+ },
+ {
+  "name": "Vetra",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "1927",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "workwear",
+   "basics",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "French bleu de travail jackets."
+ }
+]
