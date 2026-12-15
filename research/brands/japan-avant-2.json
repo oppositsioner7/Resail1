@@ -1,0 +1,3045 @@
+[
+ {
+  "name": "JohnUNDERCOVER",
+  "aliases": [
+   "John Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Men's second line of Undercover launched AW13; parody/horror graphic tees"
+ },
+ {
+  "name": "SueUNDERCOVER",
+  "aliases": [
+   "Sue Undercover",
+   "Su by Undercover",
+   "SueUndercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Women's second line of Undercover launched AW13 alongside JohnUNDERCOVER"
+ },
+ {
+  "name": "the Shepherd UNDERCOVER",
+  "aliases": [
+   "The Shepherd Undercover",
+   "Shepherd Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2016",
+  "designer": "Jun Takahashi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Seasonless, toned-down Undercover menswear line (coats, shirts, loose trousers)"
+ },
+ {
+  "name": "Undercover MADSTORE",
+  "aliases": [
+   "MADSTORE",
+   "Madstore Undercover",
+   "UC Madstore"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Accessible graphic-tee/jacket diffusion sold in limited drops at Japanese stores and Dover Street Market"
+ },
+ {
+  "name": "Gyakusou",
+  "aliases": [
+   "Nike Gyakusou",
+   "Nike x Undercover Gyakusou",
+   "Undercover Gyakusou"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Jun Takahashi",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "sport",
+   "techwear",
+   "japan",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Long-running Nike x Undercover running line (start dated 2010 or 2011 by different sources)"
+ },
+ {
+  "name": "UU (Uniqlo x Undercover)",
+  "aliases": [
+   "UU",
+   "Uniqlo UU",
+   "Undercover for Uniqlo",
+   "Uniqlo x Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2011",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "basics",
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Uniqlo collaboration line; first drop ~2011-12, adult line ended FW12, kids UU seen 2015"
+ },
+ {
+  "name": "UG (GU x Undercover)",
+  "aliases": [
+   "UG",
+   "GU x Undercover",
+   "GU Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2025",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "basics",
+   "japan",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "GU and Undercover's joint label launched 2025 after GU collabs since FW21"
+ },
+ {
+  "name": "AFFA",
+  "aliases": [
+   "Anarchy Forever Forever Anarchy",
+   "A.F.F.A."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1994",
+  "designer": "Hiroshi Fujiwara, Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "street",
+   "japan",
+   "archive",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Fujiwara x Takahashi punk project with irregular scarce drops; 2000s pieces exist, later rebranded/hiatus per sources"
+ },
+ {
+  "name": "Christopher Nemeth",
+  "aliases": [
+   "Nemeth"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Christopher Nemeth",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "archive",
+   "artisanal",
+   "craft",
+   "punk"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "London artist-designer who moved to Tokyo in 1986 (rope, mail-bag upcycling); d. 2010, family keeps Omotesando store"
+ },
+ {
+  "name": "Seditionaries",
+  "aliases": [
+   "Seditionaries Westwood",
+   "Seditionaries McLaren"
+  ],
+  "parent": "Vivienne Westwood",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "1976",
+  "designer": "Vivienne Westwood, Malcolm McLaren",
+  "segment": "eu-avant",
+  "tags": [
+   "punk",
+   "archive",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "King's Road punk label/shop 1976-80; collected by Jun Takahashi and Hiroshi Fujiwara; many reproductions circulate"
+ },
+ {
+  "name": "Kenzo",
+  "aliases": [
+   "KENZO",
+   "Kenzo Paris",
+   "Kenzo by Nigo"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1970",
+  "designer": "Kenzo Takada; Nigo (artistic director)",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "graphic",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Founded by Kenzo Takada; Nigo artistic director since 2021. General knowledge, not verified by search"
+ },
+ {
+  "name": "MILK",
+  "aliases": [
+   "Milk Harajuku"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1970",
+  "designer": "Hitomi Okawa",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "archive",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Pioneering Harajuku boutique-label; Okawa still head designer"
+ },
+ {
+  "name": "MILKBOY",
+  "aliases": [
+   "Milkboy",
+   "Milk Boy"
+  ],
+  "parent": "MILK",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1974",
+  "designer": "Hitomi Okawa",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Menswear counterpart to MILK, launch date given as 1974 or 1990 by sources"
+ },
+ {
+  "name": "Super Lovers",
+  "aliases": [
+   "SUPER LOVERS",
+   "Superlovers"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1988",
+  "designer": "Yasuharu Tanaka",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic",
+   "vintage",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heart-logo Harajuku label, 'From Tokyo with love'; relaunched 2019 as donation-based brand"
+ },
+ {
+  "name": "Lovers House",
+  "aliases": [
+   "LOVERS HOUSE"
+  ],
+  "parent": "Super Lovers",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Super Lovers junior line with Ken & Mary characters, early-90s Harajuku hit"
+ },
+ {
+  "name": "Girls Don't Cry",
+  "aliases": [
+   "GDC",
+   "Girls Dont Cry"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2017",
+  "designer": "Verdy",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Verdy's tribute label (named after The Cure); mostly limited drops and collabs"
+ },
+ {
+  "name": "X-girl",
+  "aliases": [
+   "XGIRL",
+   "X girl"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1993",
+  "designer": "Kim Gordon, Daisy von Furth",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "y2k",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "X-Large spin-off; sold to a Japanese company ~1998, now run as a Japanese girls' streetwear brand"
+ },
+ {
+  "name": "Hysteric Mini",
+  "aliases": [
+   "HYSTERIC MINI"
+  ],
+  "parent": "Hysteric Glamour",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Hysteric Glamour kids line; General knowledge, not verified by search"
+ },
+ {
+  "name": "Cune",
+  "aliases": [
+   "CUNE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese graphic label known for rabbit motif; General knowledge, not verified by search"
+ },
+ {
+  "name": "A Store Robot",
+  "aliases": [
+   "A STORE ROBOT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Harajuku punk shop/label with Westwood-style bondage and punk reproductions; General knowledge, not verified by search"
+ },
+ {
+  "name": "Phenomenon",
+  "aliases": [
+   "PHENOMENON",
+   "PHENOMENON Tokyo"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2004",
+  "designer": "Takeshi 'Big-O' Osumi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Named after Biggie's 'Rap Phenomenon'; Osumi left 2016 after MCM group took over, revived 2022"
+ },
+ {
+  "name": "Mistergentleman",
+  "aliases": [
+   "MISTERGENTLEMAN",
+   "Mr. Gentleman",
+   "Mr Gentleman"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2012",
+  "designer": "Takeshi Osumi, Yuichi Yoshii",
+  "segment": "japan-street",
+  "tags": [
+   "tailoring",
+   "street",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tailoring-meets-street label; FW21 last collection with Osumi (d. 2021)"
+ },
+ {
+  "name": "Whiz Limited",
+  "aliases": [
+   "WHIZ",
+   "whiz limited"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2000",
+  "designer": "Hiroaki Shitano",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Juvenile Hall Rollcall",
+  "aliases": [
+   "JHR",
+   "JUVENILE HALL ROLLCALL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo rock/street label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Black Peace Now",
+  "aliases": [
+   "BPN",
+   "Peace Now"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2001",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Gothic/punk Harajuku brand, closed 2013; shops shared with sister label Peace Now"
+ },
+ {
+  "name": "Moi-même-Moitié",
+  "aliases": [
+   "Moi-meme-Moitie",
+   "Moi meme Moitie"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1999",
+  "designer": "Mana",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "japan",
+   "dark",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Founded by Malice Mizer guitarist Mana; androgynous gothic aristocrat style"
+ },
+ {
+  "name": "Sex Pot Revenge",
+  "aliases": [
+   "SEX POT ReVeNGe",
+   "Sexpot Revenge",
+   "SPR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Staple Japanese goth/punk/rock label of the 2000s-2010s"
+ },
+ {
+  "name": "Algonquins",
+  "aliases": [
+   "ALGONQUINS",
+   "Algonquin"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Harajuku gothic-punk and punk-lolita brand"
+ },
+ {
+  "name": "Hellcat Punks",
+  "aliases": [
+   "HELLCATPUNKS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named alongside Sex Pot Revenge as a Japanese goth/punk staple; details unverified"
+ },
+ {
+  "name": "Putumayo",
+  "aliases": [
+   "PUTUMAYO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Harajuku punk/goth label seen in street snaps; General knowledge, not verified by search"
+ },
+ {
+  "name": "Atelier Boz",
+  "aliases": [
+   "ATELIER BOZ"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "dark",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Dark Harajuku gothic label seen in street snaps; details unverified"
+ },
+ {
+  "name": "Atelier Pierrot",
+  "aliases": [
+   "ATELIER PIERROT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "dark",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Gothic label seen in Harajuku street snaps; details unverified"
+ },
+ {
+  "name": "Ozz Croce",
+  "aliases": [
+   "OZZ CROCE",
+   "Ozz On Japan",
+   "OZZ ON"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese gothic/punk label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Deorart",
+  "aliases": [
+   "DEORART"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Unisex gothic/punk label; details unverified"
+ },
+ {
+  "name": "Glad News",
+  "aliases": [
+   "GLAD NEWS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seen in Harajuku gothic street snaps; details unverified"
+ },
+ {
+  "name": "Alice and the Pirates",
+  "aliases": [
+   "Alice and the Pirates",
+   "AatP"
+  ],
+  "parent": "Baby, the Stars Shine Bright",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Gothic/pirate-lolita sister line of Baby, the Stars Shine Bright; General knowledge, not verified by search"
+ },
+ {
+  "name": "Diet Butcher Slim Skin",
+  "aliases": [
+   "DIET BUTCHER",
+   "DBSS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hisashi Fukatami",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "tailoring",
+   "japan",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Slim punk-street tailoring; founding given as 1997 or 2002; relaunched as DIET BUTCHER 2021"
+ },
+ {
+  "name": "junhashimoto",
+  "aliases": [
+   "Jun Hashimoto",
+   "JUNHASHIMOTO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2008",
+  "designer": "Jun Hashimoto",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "'Japanese Classico' rock-luxe menswear"
+ },
+ {
+  "name": "wjk",
+  "aliases": [
+   "WJK"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Jun Hashimoto",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Jun Hashimoto's earlier rock-mode label; current status unclear"
+ },
+ {
+  "name": "Roar",
+  "aliases": [
+   "roarguns",
+   "Roar Guns",
+   "ROAR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "rhinestone",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rock'n'roll label known for rhinestone two-guns graphics and silver hardware"
+ },
+ {
+  "name": "Lounge Lizard",
+  "aliases": [
+   "LOUNGE LIZARD"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo rock-mode menswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Vanquish",
+  "aliases": [
+   "VANQUISH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo street/mode label; General knowledge, not verified by search"
+ },
+ {
+  "name": "1piu1uguale3",
+  "aliases": [
+   "1PIU1UGUALE3",
+   "1 piu 1 uguale 3"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock-luxe menswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Lithium Homme",
+  "aliases": [
+   "LITHIUM HOMME"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "dark",
+   "tailoring",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Japanese rock-mode menswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Rude Gallery",
+  "aliases": [
+   "RUDE GALLERY"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock/punk label; General knowledge, not verified by search"
+ },
+ {
+  "name": "AKM",
+  "aliases": [
+   "akm"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "denim"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock-luxe denim/leather label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Garcia Marquez Gauche",
+  "aliases": [
+   "gmg",
+   "GARCIA MARQUEZ"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo graphic label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Nude:mm",
+  "aliases": [
+   "NUDE:MASAHIKO MARUYAMA",
+   "Nude Masahiko Maruyama"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Masahiko Maruyama",
+  "segment": "japan-avant",
+  "tags": [
+   "dark",
+   "tailoring",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "NOMA t.d.",
+  "aliases": [
+   "NOMA td",
+   "noma t.d."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Factotum",
+  "aliases": [
+   "FACTOTUM"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yuji Arimura",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2015 winner; designer from general knowledge"
+ },
+ {
+  "name": "Neon Sign",
+  "aliases": [
+   "NEON SIGN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2009",
+  "designer": "Asuka Hayashi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Oversized layered menswear; womenswear added later"
+ },
+ {
+  "name": "Name.",
+  "aliases": [
+   "NAME.",
+   "Name"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Noriyuki Shimizu",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Started by pattern-maker Shimizu with director Ryo Kaise; Tokyo Fashion Award winner"
+ },
+ {
+  "name": "Yoke",
+  "aliases": [
+   "YOKE",
+   "YOKE Tokyo"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2018",
+  "designer": "Norio Terada",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "knit",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Concept 'connect'; shows in Paris and Tokyo"
+ },
+ {
+  "name": "tanakadaisuke",
+  "aliases": [
+   "Tanaka Daisuke",
+   "TANAKADAISUKE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2021",
+  "designer": "Daisuke Tanaka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "avant",
+   "rhinestone"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Embroidery/beadwork romantic label, debuted AW21 at Rakuten Fashion Week Tokyo"
+ },
+ {
+  "name": "Midorikawa",
+  "aliases": [
+   "MIDORIKAWA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2017",
+  "designer": "Taku Midorikawa",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Menswear by Bunka graduate Taku Midorikawa"
+ },
+ {
+  "name": "Ka na ta",
+  "aliases": [
+   "KA NA TA",
+   "kanata"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2005",
+  "designer": "Tetsuro Kato",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "craft",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "hiatus",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Paused activity after SS24"
+ },
+ {
+  "name": "Ujoh",
+  "aliases": [
+   "UJOH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2009",
+  "designer": "Mitsuru Nishizaki, Aco Nishizaki",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Men's line launched 2019"
+ },
+ {
+  "name": "Akira Naka",
+  "aliases": [
+   "AKIRA NAKA",
+   "AKIRANAKA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Akira Naka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "knit",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "JieDa",
+  "aliases": [
+   "JIEDA",
+   "Jieda"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Hiroyuki Fujita",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "denim",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tokyo Fashion Award 2019 winner; Fujita also runs select shop Kikunobu"
+ },
+ {
+  "name": "SHINYAKOZUKA",
+  "aliases": [
+   "Shinya Kozuka"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Shinya Kozuka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "workwear",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "CSM graduate; LVMH Prize semi-finalist; store Small Trades opened 2022"
+ },
+ {
+  "name": "Kozaburo",
+  "aliases": [
+   "KOZABURO"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Kozaburo Akasaka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "artisanal",
+   "denim"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Brooklyn-based Japanese designer (CSM) using traditional Japanese fabrics and craft"
+ },
+ {
+  "name": "Keisuke Yoshida",
+  "aliases": [
+   "KEISUKEYOSHIDA",
+   "KEISUKE YOSHIDA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Keisuke Yoshida",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Debuted AW15 at Tokyo New Age"
+ },
+ {
+  "name": "Chika Kisada",
+  "aliases": [
+   "CHIKA KISADA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Chika Kisada",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "avant",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "'Elegance of ballet, energy of punk'"
+ },
+ {
+  "name": "Rekisami",
+  "aliases": [
+   "REKISAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Chika Kisada",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "avant",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Chika Kisada's earlier label before her namesake line"
+ },
+ {
+  "name": "Pugment",
+  "aliases": [
+   "PUGMENT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Karin Imafuky, Masahiro Otani",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Art-fashion practice connecting clothing and society"
+ },
+ {
+  "name": "Hatra",
+  "aliases": [
+   "HATRA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Keisuke Nagami",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "techwear",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tokyo Fashion Award 2025 winner"
+ },
+ {
+  "name": "kotohayokozawa",
+  "aliases": [
+   "Kotoha Yokozawa",
+   "KOTOHAYOKOZAWA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Kotoha Yokozawa",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Womenswear label"
+ },
+ {
+  "name": "Tender Person",
+  "aliases": [
+   "TENDER PERSON",
+   "TENDERPERSON"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Yuto Yashige, Bianca",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Started at Bunka Fashion College"
+ },
+ {
+  "name": "BODYSONG.",
+  "aliases": [
+   "Bodysong"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2012",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Improvised graphic streetwear; Tokyo Fashion Award 2018; designer/founding year differ by source (Shunsuke Aoki / 2010)"
+ },
+ {
+  "name": "Digawel",
+  "aliases": [
+   "DIGAWEL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Kohei Nishimura",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nakameguro flagship; Tokyo Fashion Award 2018"
+ },
+ {
+  "name": "F/CE.",
+  "aliases": [
+   "FCE",
+   "F/CE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2018; recycled-nylon collabs with Digawel"
+ },
+ {
+  "name": "SOE",
+  "aliases": [
+   "soe"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2018 winner"
+ },
+ {
+  "name": "Postelegant",
+  "aliases": [
+   "POSTELEGANT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner"
+ },
+ {
+  "name": "Rainmaker",
+  "aliases": [
+   "RAINMAKER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Kyoto",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner; Kyoto base from general knowledge"
+ },
+ {
+  "name": "Cinoh",
+  "aliases": [
+   "CINOH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner"
+ },
+ {
+  "name": "Nobuyuki Matsui",
+  "aliases": [
+   "NOBUYUKI MATSUI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Nobuyuki Matsui",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner"
+ },
+ {
+  "name": "Anei",
+  "aliases": [
+   "ANEI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner"
+ },
+ {
+  "name": "Yuki Hashimoto",
+  "aliases": [
+   "YUKI HASHIMOTO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yuki Hashimoto",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2020 winner"
+ },
+ {
+  "name": "Meanswhile",
+  "aliases": [
+   "MEANSWHILE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Reported among Tokyo Fashion Award 2020 winners (unconfirmed)"
+ },
+ {
+  "name": "Masu",
+  "aliases": [
+   "MASU"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Fetico",
+  "aliases": [
+   "FETICO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "dark",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Murral",
+  "aliases": [
+   "MURRAL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Jenny Fax",
+  "aliases": [
+   "JENNY FAX"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Tokyo womenswear with subversive cute aesthetic; General knowledge, not verified by search"
+ },
+ {
+  "name": "Matsufuji",
+  "aliases": [
+   "MATSUFUJI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Taichi Murakami",
+  "aliases": [
+   "TAICHI MURAKAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Taichi Murakami",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "knit",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Knitwear label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Dulcamara",
+  "aliases": [
+   "DULCAMARA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Sise",
+  "aliases": [
+   "SISE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Beautiful People",
+  "aliases": [
+   "BEAUTIFUL PEOPLE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Hidenori Kumakiri",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "John Lawrence Sullivan",
+  "aliases": [
+   "JOHN LAWRENCE SULLIVAN",
+   "JLS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Arashi Yanagawa",
+  "segment": "japan-avant",
+  "tags": [
+   "tailoring",
+   "dark",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Sharp rock/punk tailoring; General knowledge, not verified by search"
+ },
+ {
+  "name": "Theatre Products",
+  "aliases": [
+   "THEATRE PRODUCTS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "1990s Tokyo designer label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Mintdesigns",
+  "aliases": [
+   "mint designs",
+   "MINTDESIGNS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2001",
+  "designer": "Hokuto Katsui, Nao Yagi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Somarta",
+  "aliases": [
+   "SOMARTA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Tamae Hirokawa",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "knit",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seamless 'skin' knit series; General knowledge, not verified by search"
+ },
+ {
+  "name": "Matohu",
+  "aliases": [
+   "MATOHU"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2005",
+  "designer": "Hiroyuki Horihata, Makiko Sekiguchi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Hisui",
+  "aliases": [
+   "HISUI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hiroko Ito",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Aguri Sagimori",
+  "aliases": [
+   "AGURI SAGIMORI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Aguri Sagimori",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo avant label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Kei Kagami",
+  "aliases": [
+   "KEI KAGAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "London",
+  "founded": "",
+  "designer": "Kei Kagami",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "London-based Japanese avant tailoring; General knowledge, not verified by search"
+ },
+ {
+  "name": "Ezumi",
+  "aliases": [
+   "EZUMI",
+   "Yasutoshi Ezumi"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yasutoshi Ezumi",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Nozomi Ishiguro",
+  "aliases": [
+   "NOZOMI ISHIGURO",
+   "Nozomi Ishiguro Haute Couture"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Nozomi Ishiguro",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "archive",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo avant label by a CDG alum; General knowledge, not verified by search"
+ },
+ {
+  "name": "G.V.G.V.",
+  "aliases": [
+   "GVGV",
+   "g.v.g.v."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search"
+ },
+ {
+  "name": "Phingerin",
+  "aliases": [
+   "PHINGERIN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Discovered",
+  "aliases": [
+   "DISCOVERED"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Ethosens",
+  "aliases": [
+   "ETHOSENS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Ne-net",
+  "aliases": [
+   "ne-net",
+   "Nya Ne-net"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Playful graphic label (Nya cat motif) from Issey Miyake group's A-net; General knowledge, not verified by search"
+ },
+ {
+  "name": "Mercibeaucoup",
+  "aliases": [
+   "mercibeaucoup,"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Eri Utsugi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "A-net group label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Is-ness",
+  "aliases": [
+   "IS-NESS",
+   "isness"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Sapeur",
+  "aliases": [
+   "SAPEur",
+   "SAPEUR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Mindseeker",
+  "aliases": [
+   "MINDSEEKER",
+   "mindseeker"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "TTT_MSW",
+  "aliases": [
+   "TTT MSW"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Hombre Niño",
+  "aliases": [
+   "HOMBRE NINO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Bal",
+  "aliases": [
+   "BAL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search"
+ },
+ {
+  "name": "Pherrow's",
+  "aliases": [
+   "PHERROW'S",
+   "Pherrows"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "workwear",
+   "denim",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese reproduction-vintage label; General knowledge, not verified by search"
+ },
+ {
+  "name": "Hed Mayner",
+  "aliases": [
+   "HED MAYNER"
+  ],
+  "parent": "",
+  "country": "Israel",
+  "city": "Tel Aviv",
+  "founded": "",
+  "designer": "Hed Mayner",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Oversized volume tailoring often grouped with Japanese avant; General knowledge, not verified by search"
+ },
+ {
+  "name": "Kanghyuk",
+  "aliases": [
+   "KANGHYUK"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Kanghyuk Choi",
+  "segment": "asia-contemporary",
+  "tags": [
+   "avant",
+   "korea",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Reworks car airbag fabrics; General knowledge, not verified by search"
+ }
+]

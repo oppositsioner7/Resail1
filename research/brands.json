@@ -217,6 +217,36 @@
   ]
  },
  {
+  "name": "1piu1uguale3",
+  "aliases": [
+   "1PIU1UGUALE3",
+   "1 piu 1 uguale 3"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock-luxe menswear; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "20471120",
   "aliases": [
    "2047 1120",
@@ -578,6 +608,36 @@
   ]
  },
  {
+  "name": "A Store Robot",
+  "aliases": [
+   "A STORE ROBOT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Harajuku punk shop/label with Westwood-style bondage and punk reproductions; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "A-Cold-Wall*",
   "aliases": [
    "ACW",
@@ -819,6 +879,64 @@
   ]
  },
  {
+  "name": "Abrand",
+  "aliases": [
+   "A Brand"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Aussie denim label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Acme de la Vie",
+  "aliases": [
+   "ADLV"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul graphic-print streetwear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Acne Studios",
   "aliases": [
    "Acne"
@@ -904,6 +1022,34 @@
   "notes": "CEE/Czechia: rare Czech menswear-focused designer (Hypebeast).",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Adam Small",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Adam Small",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "street",
+   "washed",
+   "grunge"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Complex): LA designer known for signature distressed denim and cadet hats.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -1025,6 +1171,33 @@
   ]
  },
  {
+  "name": "Aeliza",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named in Hypebeast 2022 British brands list; no details found.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Aesthetic of Resistance",
   "aliases": [],
   "parent": "",
@@ -1064,7 +1237,8 @@
   "tags": [
    "street",
    "basics",
-   "skate"
+   "skate",
+   "washed"
   ],
   "priceTier": "$",
   "status": "active",
@@ -1076,7 +1250,40 @@
   "confidence": "medium",
   "notes": "Australia: named among frontrunner AU/NZ streetwear brands.",
   "_src": [
-   "regions.json"
+   "regions.json",
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "AFFA",
+  "aliases": [
+   "Anarchy Forever Forever Anarchy",
+   "A.F.F.A."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1994",
+  "designer": "Hiroshi Fujiwara, Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "street",
+   "japan",
+   "archive",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Fujiwara x Takahashi punk project with irregular scarce drops; 2000s pieces exist, later rebranded/hiatus per sources",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -1164,6 +1371,35 @@
   "notes": "Baltics/Lithuania: sustainability-focused Vilnius label; London Fashion Week and Vilnius FW.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Aguri Sagimori",
+  "aliases": [
+   "AGURI SAGIMORI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Aguri Sagimori",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo avant label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -1282,6 +1518,34 @@
   ]
  },
  {
+  "name": "Akademiks",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "denim",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s hip-hop denim/streetwear, Y2K resale.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Akimbo Club",
   "aliases": [],
   "parent": "",
@@ -1306,6 +1570,65 @@
   "notes": "Started as a vintage seller. Collabs with Eric Emanuel and Tyrrell Winston.",
   "_src": [
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Akira Naka",
+  "aliases": [
+   "AKIRA NAKA",
+   "AKIRANAKA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Akira Naka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "knit",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "AKM",
+  "aliases": [
+   "akm"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "denim"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock-luxe denim/leather label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -1487,6 +1810,66 @@
   ]
  },
  {
+  "name": "Algonquins",
+  "aliases": [
+   "ALGONQUINS",
+   "Algonquin"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Harajuku gothic-punk and punk-lolita brand",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Alice and the Pirates",
+  "aliases": [
+   "Alice and the Pirates",
+   "AatP"
+  ],
+  "parent": "Baby, the Stars Shine Bright",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Gothic/pirate-lolita sister line of Baby, the Stars Shine Bright; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "ALICE auaa",
   "aliases": [
    "Alice Auaa"
@@ -1514,6 +1897,34 @@
   "notes": "Gothic/avant label of the Harajuku scene",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Alien Body",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "grunge",
+   "rave",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: first entry in Yahoo '23 underground clothing brands'; 90s aesthetic noticed by Marc Jacobs.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -1895,6 +2306,35 @@
   ]
  },
  {
+  "name": "Anei",
+  "aliases": [
+   "ANEI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Angel Chen",
   "aliases": [
    "ANGEL CHEN"
@@ -2148,6 +2588,34 @@
   "notes": "Hype-era drops brand",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Antik Denim",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "y2k",
+   "vintage",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s embroidered-pocket denim, now mostly resale.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -2422,6 +2890,36 @@
   ]
  },
  {
+  "name": "Askyurself",
+  "aliases": [
+   "Ask Yurself"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "vintage",
+   "graphic",
+   "street",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Grailed designer page exists; reworked vintage-style tees (general knowledge). Details unverified.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "ATAFO",
   "aliases": [
    "Mai Atafo"
@@ -2448,6 +2946,64 @@
   "notes": "Africa/Nigeria: menswear tailoring label.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Atelier Boz",
+  "aliases": [
+   "ATELIER BOZ"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "dark",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Dark Harajuku gothic label seen in street snaps; details unverified",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Atelier Pierrot",
+  "aliases": [
+   "ATELIER PIERROT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "dark",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Gothic label seen in Harajuku street snaps; details unverified",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -2824,6 +3380,35 @@
   ]
  },
  {
+  "name": "Bal",
+  "aliases": [
+   "BAL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Balenciaga",
   "aliases": [],
   "parent": "",
@@ -3031,6 +3616,33 @@
   ]
  },
  {
+  "name": "Barrow",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Turin",
+  "founded": "2016",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "General knowledge: Turin streetwear est. 2016.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Battenwear",
   "aliases": [
    "Batten Sportswear"
@@ -3117,6 +3729,35 @@
   "notes": "BEAMS' American-heritage menswear line.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Beautiful People",
+  "aliases": [
+   "BEAUTIFUL PEOPLE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Hidenori Kumakiri",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -3555,6 +4196,35 @@
   ]
  },
  {
+  "name": "Birth of Royal Child",
+  "aliases": [
+   "BORC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: named a standout in Complex's best streetwear brands 2025.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Black Comme des Garçons",
   "aliases": [
    "Black CDG",
@@ -3583,6 +4253,37 @@
   "notes": "Unisex lower-priced line started during the 2008 recession",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Black Peace Now",
+  "aliases": [
+   "BPN",
+   "Peace Now"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2001",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Gothic/punk Harajuku brand, closed 2013; shops shared with sister label Peace Now",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -3938,6 +4639,36 @@
   "notes": "Garments from antique textiles and quilts",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "BODYSONG.",
+  "aliases": [
+   "Bodysong"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2012",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Improvised graphic streetwear; Tokyo Fashion Award 2018; designer/founding year differ by source (Shunsuke Aoki / 2010)",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -4713,6 +5444,33 @@
   ]
  },
  {
+  "name": "Camphor Wood",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "grunge",
+   "knit"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Musinsa newsroom): grunge-inspired knitwear/shirts; Musinsa Empty pop-up 2025.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Campillo",
   "aliases": [],
   "parent": "",
@@ -4776,11 +5534,11 @@
   "designer": "",
   "segment": "indie-insta",
   "tags": [
-   "graphic",
    "y2k",
+   "graphic",
    "street"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "official-site",
@@ -4788,8 +5546,9 @@
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Australia: oversized graphic hoodies with Y2K internet nostalgia.",
+  "notes": "Search (Man of Many): oversized graphic hoodies, Y2K internet nostalgia.",
   "_src": [
+   "indie-insta-3.json",
    "regions.json"
   ]
  },
@@ -5243,6 +6002,35 @@
   ]
  },
  {
+  "name": "CHANCECHANCE",
+  "aliases": [
+   "Chance Chance"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2013",
+  "designer": "Kim Chan",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "punk",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: launched 2013 by Kim Chan, streetwear + punk + dandy.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Chanel",
   "aliases": [],
   "parent": "",
@@ -5331,6 +6119,33 @@
   ]
  },
  {
+  "name": "Chemical Black",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "rave",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: UK goth/cyber clothing.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Chen Peng",
   "aliases": [
    "CHEN PENG"
@@ -5388,6 +6203,35 @@
   "notes": "Search: Americana/workwear streetwear with distressed denim and vintage-tee graphics; debuted at Fairfax pop-up 2018; stocked by MR PORTER, Harrods.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Chika Kisada",
+  "aliases": [
+   "CHIKA KISADA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Chika Kisada",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "avant",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "'Elegance of ballet, energy of punk'",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -5649,6 +6493,37 @@
   ]
  },
  {
+  "name": "Christopher Nemeth",
+  "aliases": [
+   "Nemeth"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Christopher Nemeth",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "archive",
+   "artisanal",
+   "craft",
+   "punk"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "London artist-designer who moved to Tokyo in 1986 (rope, mail-bag upcycling); d. 2010, family keeps Omotesando store",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Chrome Hearts",
   "aliases": [
    "CH"
@@ -5677,6 +6552,35 @@
   "notes": "Sterling silver, leather and cross-motif apparel; sold in own stores, not online; heavily counterfeited",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Cinoh",
+  "aliases": [
+   "CINOH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -5765,6 +6669,33 @@
   "notes": "1980s power-shoulder leather archive",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Clints",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Manchester",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "footwear",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Hypebeast): Manchester label, Patta collab Stepper sneaker 2022.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -6491,6 +7422,35 @@
   ]
  },
  {
+  "name": "copson",
+  "aliases": [
+   "Copson"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Hypebeast 2019 emerging UK list.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Corteiz",
   "aliases": [
    "CRTZ",
@@ -6698,6 +7658,33 @@
   ]
  },
  {
+  "name": "Critic",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Korea Times): early Musinsa streetwear label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Crocs",
   "aliases": [],
   "parent": "",
@@ -6779,6 +7766,120 @@
   "notes": "2000s LA streetwear",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Cult of Individuality",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA distressed/biker denim brand.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Cune",
+  "aliases": [
+   "CUNE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese graphic label known for rabbit motif; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Current Mood",
+  "aliases": [],
+  "parent": "Dolls Kill",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "rave",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Dolls Kill in-house Y2K/rave label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "CVTVLIST",
+  "aliases": [
+   "Catalyst"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "vintage",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA vintage-washed heavyweight basics.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -6890,6 +7991,33 @@
   "notes": "Known for flared/'Flare Denim' pants and 70s-inspired pieces. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Daisy Street",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "grunge",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Y2K/grunge womenswear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -7063,6 +8191,36 @@
   ]
  },
  {
+  "name": "Demonia",
+  "aliases": [
+   "DemoniaCult",
+   "Demonia Cult"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "footwear"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Impericon): DemoniaCult among best-known goth labels; platform boots.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Dendezeiro",
   "aliases": [],
   "parent": "",
@@ -7144,6 +8302,35 @@
   ]
  },
  {
+  "name": "Deorart",
+  "aliases": [
+   "DEORART"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Unisex gothic/punk label; details unverified",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Descendant",
   "aliases": [
    "DESCENDANT"
@@ -7202,6 +8389,34 @@
   "notes": "Descente's technical line, known for Mizusawa Down jackets.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Devil Fashion",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "dark",
+   "china"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: gothic/punk garments sold online.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -7431,6 +8646,96 @@
   "notes": "Y2K denim revival; Glenn Martens CD since 2020",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Diet Butcher Slim Skin",
+  "aliases": [
+   "DIET BUTCHER",
+   "DBSS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hisashi Fukatami",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "tailoring",
+   "japan",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Slim punk-street tailoring; founding given as 1997 or 2002; relaunched as DIET BUTCHER 2021",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Diet Starts Monday",
+  "aliases": [
+   "DSM"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA graphic streetwear label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Digawel",
+  "aliases": [
+   "DIGAWEL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Kohei Nishimura",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Nakameguro flagship; Tokyo Fashion Award 2018",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -7726,6 +9031,35 @@
   ]
  },
  {
+  "name": "Discovered",
+  "aliases": [
+   "DISCOVERED"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "District Vision",
   "aliases": [],
   "parent": "",
@@ -7901,6 +9235,34 @@
   ]
  },
  {
+  "name": "Dolls Kill",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "San Francisco",
+  "founded": "2011",
+  "designer": "Shoddy Lynn, Bobby Farahi",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "rave",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "General knowledge: alt e-tailer with in-house labels (Current Mood, Widow); named in alt-fashion guides.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Dolly Noire",
   "aliases": [],
   "parent": "",
@@ -7925,6 +9287,33 @@
   "notes": "Italian streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Domrebel",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "rhinestone",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: crystal/graphic hoodies and tees.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -8017,6 +9406,33 @@
   "notes": "Made in England and vintage pairs sought; many documented fake stores.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Drama Call",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "Manchester",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Hypebeast): reworks slogans in iconic type, celebrates Northern dialect.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -8261,6 +9677,35 @@
   ]
  },
  {
+  "name": "Dulcamara",
+  "aliases": [
+   "DULCAMARA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "E.A. 1/1 S.V.",
   "aliases": [],
   "parent": "",
@@ -8456,6 +9901,33 @@
   ]
  },
  {
+  "name": "Egnarts",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: in HBX 'Korean streetwear labels you need to know' (2024), worn by Jennie.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Egonlab",
   "aliases": [
    "EGONlab",
@@ -8571,6 +10043,65 @@
   "notes": "Nordics/Norway: returning to Oslo Runway 2026.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Elwood",
+  "aliases": [
+   "Elwood Clothing"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Listed in Discobrands LA streetwear roundup; washed basics (general knowledge).",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Embellish",
+  "aliases": [
+   "Embellish NYC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "denim",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Grailed designer page with denim exists; known for rhinestone-embellished jeans/hoodies (general knowledge).",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -8831,6 +10362,36 @@
   ]
  },
  {
+  "name": "EPTM",
+  "aliases": [
+   "EPTM."
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "y2k",
+   "basics",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA label known for flare track pants and baggy denim.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Eric Emanuel",
   "aliases": [
    "EE"
@@ -8911,6 +10472,35 @@
   "notes": "Retro tailoring label by Portuguese-American duo; Paris/Porto based.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Ethosens",
+  "aliases": [
+   "ETHOSENS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -9001,6 +10591,36 @@
   ]
  },
  {
+  "name": "Ezumi",
+  "aliases": [
+   "EZUMI",
+   "Yasutoshi Ezumi"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yasutoshi Ezumi",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "F.C.Real Bristol",
   "aliases": [
    "F.C.R.B.",
@@ -9030,6 +10650,36 @@
   "notes": "Football-inspired SOPH. line, Nike-backed early on.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "F/CE.",
+  "aliases": [
+   "FCE",
+   "F/CE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2018; recycled-nylon collabs with Digawel",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -9065,6 +10715,35 @@
   ]
  },
  {
+  "name": "Factotum",
+  "aliases": [
+   "FACTOTUM"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yuji Arimura",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2015 winner; designer from general knowledge",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "FAGASSENT",
   "aliases": [
    "Fagassent"
@@ -9092,6 +10771,61 @@
   "notes": "Dark avant-garde menswear, designer from Okayama",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Faith Connexion",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "grunge",
+   "denim",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: distressed, embellished rock/grunge luxury streetwear; current status unclear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Fallett",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul graphic streetwear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -9293,6 +11027,35 @@
   "notes": "Fujian-born, London-based; deconstructed hybrid garments, Nike/Converse collabs.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Fetico",
+  "aliases": [
+   "FETICO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "dark",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -9499,6 +11262,33 @@
   "notes": "Tetsu Nishiyama's graphic side label; output sporadic.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Fragile Minds",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "dark"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: independent brand exploring fragility.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -9764,6 +11554,33 @@
   ]
  },
  {
+  "name": "Full Circle Energy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: LA premium fleece in washed muted colourways, mental-health advocacy.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Full Count",
   "aliases": [
    "Fullcount"
@@ -9824,6 +11641,36 @@
   ]
  },
  {
+  "name": "G.V.G.V.",
+  "aliases": [
+   "GVGV",
+   "g.v.g.v."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Gallery Dept.",
   "aliases": [
    "Gallery Department",
@@ -9856,6 +11703,36 @@
   "_src": [
    "usa.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Garcia Marquez Gauche",
+  "aliases": [
+   "gmg",
+   "GARCIA MARQUEZ"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo graphic label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -9988,18 +11865,20 @@
   "tags": [
    "street",
    "graphic",
+   "avant",
    "sport"
   ],
   "priceTier": "$$",
   "status": "active",
-  "archiveValue": "medium",
-  "whereSold": "drops-only",
+  "archiveValue": "low",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Australia: graphic-heavy streetwear; Nike, Carhartt WIP, Umbro collabs.",
+  "notes": "Search: flagship in Darlinghurst; graphic-heavy streetwear.",
   "_src": [
+   "indie-insta-3.json",
    "regions.json"
   ]
  },
@@ -10066,6 +11945,36 @@
   ]
  },
  {
+  "name": "Girls Don't Cry",
+  "aliases": [
+   "GDC",
+   "Girls Dont Cry"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2017",
+  "designer": "Verdy",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Verdy's tribute label (named after The Cure); mostly limited drops and collabs",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Givenchy",
   "aliases": [],
   "parent": "",
@@ -10091,6 +12000,62 @@
   "notes": "Riccardo Tisci era (2005-2017) prints and Rottweiler graphics widely resold",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "GJG Denim",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Faire wholesale rhinestone bootcut jeans 'hand-crafted in our Los Angeles factory'.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Glad News",
+  "aliases": [
+   "GLAD NEWS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seen in Harajuku gothic street snaps; details unverified",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -10121,6 +12086,33 @@
   "notes": "Rock-styled Japanese casual label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Glowny",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "y2k",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul Y2K womenswear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -10372,6 +12364,33 @@
   ]
  },
  {
+  "name": "Grace in LA",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "washed"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Boot Barn lists Grace in LA distressed flare-leg jeans; known for embellished pockets.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Graffitionmind",
   "aliases": [
    "GRAFFITIONMIND"
@@ -10600,6 +12619,33 @@
   ]
  },
  {
+  "name": "Grind London",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "2008",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Highsnobiety): operating since 2008.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Ground Y",
   "aliases": [
    "GroundY"
@@ -10806,6 +12852,38 @@
   "notes": "Baltics/Estonia: clothes and hats for men and women made in Estonia, sold in own Tallinn shop.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Gyakusou",
+  "aliases": [
+   "Nike Gyakusou",
+   "Nike x Undercover Gyakusou",
+   "Undercover Gyakusou"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Jun Takahashi",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "sport",
+   "techwear",
+   "japan",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Long-running Nike x Undercover running line (start dated 2010 or 2011 by different sources)",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -11070,6 +13148,66 @@
   ]
  },
  {
+  "name": "Hastamuerte",
+  "aliases": [
+   "Hasta Muerte"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "Mario Tovar",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "denim",
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Pacsun stocks rhinestone tees and Spider Flare Rhinestone Jeans ($130); Snipes interview with founder Mario Tovar (Mexican-born, California-raised).",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Hatra",
+  "aliases": [
+   "HATRA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Keisuke Nagami",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "techwear",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tokyo Fashion Award 2025 winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Head of State",
   "aliases": [],
   "parent": "",
@@ -11160,6 +13298,35 @@
   ]
  },
  {
+  "name": "Hed Mayner",
+  "aliases": [
+   "HED MAYNER"
+  ],
+  "parent": "",
+  "country": "Israel",
+  "city": "Tel Aviv",
+  "founded": "",
+  "designer": "Hed Mayner",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Oversized volume tailoring often grouped with Japanese avant; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Hedvig",
   "aliases": [],
   "parent": "",
@@ -11213,6 +13380,64 @@
   "_src": [
    "europe-street.json",
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Hell Bunny",
+  "aliases": [
+   "Hellbunny"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "vintage",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Impericon): well-known gothic label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Hellcat Punks",
+  "aliases": [
+   "HELLCATPUNKS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named alongside Sex Pot Revenge as a Japanese goth/punk staple; details unverified",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -11334,6 +13559,33 @@
   "notes": "Playful Copenhagen designer with own boutiques",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Heresy",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Hypebeast 2019 emerging UK brands; folklore/occult graphics (general knowledge).",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -11506,6 +13758,35 @@
   ]
  },
  {
+  "name": "Hisui",
+  "aliases": [
+   "HISUI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Hiroko Ito",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Hockey",
   "aliases": [
    "Hockey Skateboards"
@@ -11621,6 +13902,35 @@
   ]
  },
  {
+  "name": "Hombre Niño",
+  "aliases": [
+   "HOMBRE NINO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Homecore",
   "aliases": [],
   "parent": "",
@@ -11646,6 +13956,33 @@
   "notes": "Often called France's first hip-hop/streetwear brand; now relaxed casualwear.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Homerun",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex 2026 'to know' list; has an official Supreme collaboration. Origin unverified.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -12043,6 +14380,36 @@
   ]
  },
  {
+  "name": "Hysteric Mini",
+  "aliases": [
+   "HYSTERIC MINI"
+  ],
+  "parent": "Hysteric Glamour",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Hysteric Glamour kids line; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "HÆRVÆRK",
   "aliases": [
    "Haervaerk"
@@ -12083,7 +14450,8 @@
   "tags": [
    "street",
    "basics",
-   "minimal"
+   "minimal",
+   "dark"
   ],
   "priceTier": "$$",
   "status": "active",
@@ -12095,7 +14463,8 @@
   "confidence": "medium",
   "notes": "NZ: helped put New Zealand on the streetwear map.",
   "_src": [
-   "regions.json"
+   "regions.json",
+   "indie-insta-3.json"
   ]
  },
  {
@@ -12212,6 +14581,33 @@
   "notes": "Skate sister label of BBC",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "ICHPIG",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "2010",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "craft",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: founded 2010 by two brothers; local manufacturing.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -12388,6 +14784,33 @@
   ]
  },
  {
+  "name": "Insilence",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul minimal menswear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Ioana Ciolacu",
   "aliases": [],
   "parent": "",
@@ -12442,6 +14865,34 @@
   ]
  },
  {
+  "name": "Iron Fist",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "punk",
+   "gothic",
+   "graphic",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s LA punk/skull graphics; now mostly resale.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Iron Heart",
   "aliases": [],
   "parent": "",
@@ -12467,6 +14918,36 @@
   "notes": "Heavyweight denim with motorcycle roots.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Is-ness",
+  "aliases": [
+   "IS-NESS",
+   "isness"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -12618,6 +15099,33 @@
   "notes": "CEE/Croatia link: Croatian-born Berlin menswear designer, shown in Ljubljana.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Jacker",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2011",
+  "designer": "Thomas Ferre",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: French label founded 2011 by Thomas Ferre.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -12848,6 +15356,35 @@
   ]
  },
  {
+  "name": "Jenny Fax",
+  "aliases": [
+   "JENNY FAX"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Tokyo womenswear with subversive cute aesthetic; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Jenny Hytönen",
   "aliases": [
    "Jenny Hytonen"
@@ -12874,6 +15411,37 @@
   "notes": "Nordics/Finland: featured in NSS Magazine Finnish designers roundup; style not verified.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "JieDa",
+  "aliases": [
+   "JIEDA",
+   "Jieda"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Hiroyuki Fujita",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "denim",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tokyo Fashion Award 2019 winner; Fujita also runs select shop Kikunobu",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -13017,6 +15585,67 @@
   ]
  },
  {
+  "name": "John Lawrence Sullivan",
+  "aliases": [
+   "JOHN LAWRENCE SULLIVAN",
+   "JLS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2003",
+  "designer": "Arashi Yanagawa",
+  "segment": "japan-avant",
+  "tags": [
+   "tailoring",
+   "dark",
+   "punk",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Sharp rock/punk tailoring; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "JohnUNDERCOVER",
+  "aliases": [
+   "John Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Men's second line of Undercover launched AW13; parody/horror graphic tees",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Jordan Brand",
   "aliases": [
    "Air Jordan",
@@ -13046,6 +15675,34 @@
   "notes": "Air Jordan line since 1985; core of sneaker resale.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Jordan Craig",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: affordable distressed/stacked denim and sets sold through urban retailers.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -13106,6 +15763,37 @@
   "notes": "Dark layered menswear; 2000s gas-mask/ambient era seasons prized",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "junhashimoto",
+  "aliases": [
+   "Jun Hashimoto",
+   "JUNHASHIMOTO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2008",
+  "designer": "Jun Hashimoto",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "'Japanese Classico' rock-luxe menswear",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -13236,6 +15924,37 @@
   ]
  },
  {
+  "name": "Juvenile Hall Rollcall",
+  "aliases": [
+   "JHR",
+   "JUVENILE HALL ROLLCALL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo rock/street label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "JW Anderson",
   "aliases": [
    "J.W. Anderson"
@@ -13263,6 +15982,69 @@
   "notes": "Gender-fluid London label; designer now at Dior",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Ka na ta",
+  "aliases": [
+   "KA NA TA",
+   "kanata"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2005",
+  "designer": "Tetsuro Kato",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "craft",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "hiatus",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Paused activity after SS24",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "KANGHYUK",
+  "aliases": [
+   "Kanghyuk",
+   "KANGHYUK"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "Kanghyuk Choi",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "avant",
+   "craft",
+   "techwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "General knowledge: Choi Kanghyuk, upcycled airbag-fabric pieces.",
+  "_src": [
+   "indie-insta-3.json",
+   "japan-avant-2.json"
   ]
  },
  {
@@ -13470,6 +16252,92 @@
   ]
  },
  {
+  "name": "KDNK",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1998",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "washed"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Faire wholesale listing for rhinestone flare jeans; 'a little piece of Los Angeles', est. 1998.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Kei Kagami",
+  "aliases": [
+   "KEI KAGAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "London",
+  "founded": "",
+  "designer": "Kei Kagami",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "London-based Japanese avant tailoring; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Keisuke Yoshida",
+  "aliases": [
+   "KEISUKEYOSHIDA",
+   "KEISUKE YOSHIDA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Keisuke Yoshida",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Debuted AW15 at Tokyo New Age",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Kenneth Ize",
   "aliases": [],
   "parent": "",
@@ -13494,6 +16362,38 @@
   "notes": "Africa/Nigeria: aso-oke handwoven luxury with SW Nigeria artisans.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Kenzo",
+  "aliases": [
+   "KENZO",
+   "Kenzo Paris",
+   "Kenzo by Nigo"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1970",
+  "designer": "Kenzo Takada; Nigo (artistic director)",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "graphic",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Founded by Kenzo Takada; Nigo artistic director since 2021. General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -13975,11 +16875,11 @@
   "designer": "",
   "segment": "indie-insta",
   "tags": [
+   "street",
    "basics",
-   "minimal",
-   "street"
+   "minimal"
   ],
-  "priceTier": "$$",
+  "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "official-site",
@@ -13987,8 +16887,9 @@
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Australia: sustainable unisex streetwear designed and made in Melbourne.",
+  "notes": "Search: sustainable unisex streetwear designed and made in Melbourne.",
   "_src": [
+   "indie-insta-3.json",
    "regions.json"
   ]
  },
@@ -14050,6 +16951,36 @@
   ]
  },
  {
+  "name": "kotohayokozawa",
+  "aliases": [
+   "Kotoha Yokozawa",
+   "KOTOHAYOKOZAWA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Kotoha Yokozawa",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Womenswear label",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Kowtow",
   "aliases": [],
   "parent": "",
@@ -14074,6 +17005,36 @@
   "notes": "NZ: circular, plastic-free label; ex-Zambesi Dayne Johnston head designer since 2023.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Kozaburo",
+  "aliases": [
+   "KOZABURO"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "Kozaburo Akasaka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "artisanal",
+   "denim"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Brooklyn-based Japanese designer (CSM) using traditional Japanese fabrics and craft",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -14103,6 +17064,34 @@
   "notes": "St. Petersburg technical outerwear label; stores in Russia and Amsterdam.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Kreepsville 666",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "graphic",
+   "dark"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: horror-punk prints and accessories.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -14495,6 +17484,35 @@
   ]
  },
  {
+  "name": "Laguna Beach Jean Co.",
+  "aliases": [
+   "Laguna Beach Jean Company"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Laguna Beach",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: crystal-embellished pocket denim, Y2K resale staple.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Lanvin",
   "aliases": [],
   "parent": "",
@@ -14546,6 +17564,33 @@
   "notes": "Eclectic Berlin streetwear noted at Berlin Fashion Week 2017.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Last Pick",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named in Hypebeast '8 British brands to keep on your radar' (2022); no details found.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -14778,7 +17823,8 @@
   "confidence": "high",
   "notes": "Middle East/Turkey: luxury streetwear on Middle Eastern identity; Dubai Mall flagship.",
   "_src": [
-   "regions.json"
+   "regions.json",
+   "indie-insta-3.json"
   ]
  },
  {
@@ -14935,6 +17981,35 @@
   ]
  },
  {
+  "name": "LIFUL",
+  "aliases": [
+   "Liful"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Korea Times): early Musinsa streetwear label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "LIMI feu",
   "aliases": [
    "Limi Feu",
@@ -14963,6 +18038,34 @@
   "notes": "Line by Yohji's daughter Limi Yamamoto, listed under the Yohji group",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Lip Service",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "rave",
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA goth/clubwear label since the 1980s.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -15020,6 +18123,35 @@
   ]
  },
  {
+  "name": "Lithium Homme",
+  "aliases": [
+   "LITHIUM HOMME"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "dark",
+   "tailoring",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Japanese rock-mode menswear; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Livid",
   "aliases": [
    "Livid Jeans"
@@ -15046,6 +18178,35 @@
   "notes": "Nordics/Norway: denim/menswear label (Livid Jeans) at Oslo Runway 2024.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "LMC",
+  "aliases": [
+   "Layer Media Club"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul graphic streetwear on Musinsa.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -15077,6 +18238,33 @@
   ]
  },
  {
+  "name": "Lonely Ghost",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Pacsun calls it feelings-first streetwear rooted in online captions; TikTok-popular.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Lost & Found Ria Dunn",
   "aliases": [
    "Lost and Found Ria Dunn"
@@ -15104,6 +18292,37 @@
   "notes": "Canadian designer with Italian HQ and production; black/grey industrial palette",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Lostshdws",
+  "aliases": [
+   "Lost Shadows",
+   "LOSTSHDWS"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Nashville",
+  "founded": "2021",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "workwear",
+   "washed",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Discobrands - handcrafted workwear-inspired streetwear from Nashville; Complex - emerged 2021.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -15166,26 +18385,95 @@
   ]
  },
  {
-  "name": "Love Rock Apparel",
-  "aliases": [],
+  "name": "Lounge Lizard",
+  "aliases": [
+   "LOUNGE LIZARD"
+  ],
   "parent": "",
-  "country": "unverified",
-  "city": "",
+  "country": "Japan",
+  "city": "Tokyo",
   "founded": "",
   "designer": "",
-  "segment": "indie-insta",
-  "tags": [],
-  "priceTier": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "tailoring",
+   "street"
+  ],
+  "priceTier": "$$",
   "status": "unknown",
   "archiveValue": "low",
-  "whereSold": "drops-only",
+  "whereSold": "mixed",
   "website": "",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "low",
-  "notes": "SEED - PARTIALLY FOUND. Most likely the IG account @loverock_apparel (~46K followers, bio not seen). A 'loverock apparel' page exists on TikTok Shop. @loversrockapparel is a different small Den Bosch account. No website confirmed.",
+  "notes": "2000s Tokyo rock-mode menswear; General knowledge, not verified by search",
   "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Loverock Apparel",
+  "aliases": [
+   "Love Rock Apparel",
+   "loverock",
+   "love rock"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "y2k",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "loverockapparel.com",
+  "instagram": "loverock_apparel",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User seed confirmed: IG @loverock_apparel (~46K), site loverockapparel.com links IG/TikTok; also TikTok Shop. Lookalike IG @loveerockk is not official.",
+  "_src": [
+   "indie-insta-3.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Lovers House",
+  "aliases": [
+   "LOVERS HOUSE"
+  ],
+  "parent": "Super Lovers",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Super Lovers junior line with Ken & Mary characters, early-90s Harajuku hit",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -15720,6 +19008,33 @@
   "notes": "Helsinki maritime-inspired streetwear.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Malelions",
+  "aliases": [],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Dutch streetwear label.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -16303,6 +19618,35 @@
   ]
  },
  {
+  "name": "Mary Wyatt",
+  "aliases": [
+   "Mary Wyatt London"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "artisanal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search (Impericon): listed among gothic labels.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Masaki Matsushima",
   "aliases": [
    "MASAKI MATSUSHIMA"
@@ -16481,6 +19825,35 @@
   ]
  },
  {
+  "name": "Masu",
+  "aliases": [
+   "MASU"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Matin Kim",
   "aliases": [
    "MATIN KIM"
@@ -16537,6 +19910,64 @@
   "notes": "Montreal-born duo (ex-Fecal Matter), Paris label since 2025, Rick Owens-mentored.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Matohu",
+  "aliases": [
+   "MATOHU"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2005",
+  "designer": "Hiroyuki Horihata, Makiko Sekiguchi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Matsufuji",
+  "aliases": [
+   "MATSUFUJI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -16623,6 +20054,91 @@
   "notes": "Diffusion line; status after 2020 reboot unclear",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Meanswhile",
+  "aliases": [
+   "MEANSWHILE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "outdoor",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Reported among Tokyo Fashion Award 2020 winners (unconfirmed)",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Mennace",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: UK online streetwear basics.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Mercibeaucoup",
+  "aliases": [
+   "mercibeaucoup,"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Eri Utsugi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "A-net group label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -16740,6 +20256,127 @@
   ]
  },
  {
+  "name": "Midorikawa",
+  "aliases": [
+   "MIDORIKAWA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2017",
+  "designer": "Taku Midorikawa",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Menswear by Bunka graduate Taku Midorikawa",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "MILK",
+  "aliases": [
+   "Milk Harajuku"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1970",
+  "designer": "Hitomi Okawa",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "archive",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Pioneering Harajuku boutique-label; Okawa still head designer",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "MILKBOY",
+  "aliases": [
+   "Milkboy",
+   "Milk Boy"
+  ],
+  "parent": "MILK",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1974",
+  "designer": "Hitomi Okawa",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Menswear counterpart to MILK, launch date given as 1974 or 1990 by sources",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Mindseeker",
+  "aliases": [
+   "MINDSEEKER",
+   "mindseeker"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "dark"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Minga London",
   "aliases": [],
   "parent": "",
@@ -16765,6 +20402,36 @@
   "notes": "Search: began as hand-dyed tees sold on eBay; 90s/Y2K alt, grunge, festival wear; own site since 2016.",
   "_src": [
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Mintdesigns",
+  "aliases": [
+   "mint designs",
+   "MINTDESIGNS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2001",
+  "designer": "Hokuto Katsui, Nao Yagi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -16885,6 +20552,35 @@
   ]
  },
  {
+  "name": "Miss Me",
+  "aliases": [
+   "Miss Me Jeans"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2001",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Urban Outfitters sells Miss Me embellished rhinestone bootcut jeans; Y2K fleur-de-lis pocket styles common on resale.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Mister Freedom",
   "aliases": [],
   "parent": "",
@@ -16937,6 +20633,37 @@
   "notes": "Cannabis lifestyle brand and shop",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Mistergentleman",
+  "aliases": [
+   "MISTERGENTLEMAN",
+   "Mr. Gentleman",
+   "Mr Gentleman"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2012",
+  "designer": "Takeshi Osumi, Yuichi Yoshii",
+  "segment": "japan-street",
+  "tags": [
+   "tailoring",
+   "street",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Tailoring-meets-street label; FW21 last collection with Osumi (d. 2021)",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -17086,6 +20813,37 @@
   ]
  },
  {
+  "name": "Moi-même-Moitié",
+  "aliases": [
+   "Moi-meme-Moitie",
+   "Moi meme Moitie"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1999",
+  "designer": "Mana",
+  "segment": "japan-street",
+  "tags": [
+   "gothic",
+   "japan",
+   "dark",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Founded by Malice Mizer guitarist Mana; androgynous gothic aristocrat style",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Momotaro Jeans",
   "aliases": [
    "Momotaro"
@@ -17112,6 +20870,36 @@
   "notes": "Kojima selvedge with Going to Battle stripes.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Monarchy",
+  "aliases": [
+   "Monarchy Collection"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s rhinestone/foil graphic tees and hoodies; resale.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -17511,6 +21299,35 @@
   ]
  },
  {
+  "name": "Murral",
+  "aliases": [
+   "MURRAL"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Womenswear; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Mutimer",
   "aliases": [],
   "parent": "",
@@ -17600,6 +21417,34 @@
   ]
  },
  {
+  "name": "Nahmias",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Doni Nahmias",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "washed",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "General knowledge: Doni Nahmias' LA label, embroidered/washed elevated streetwear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Naked & Famous Denim",
   "aliases": [
    "N&F",
@@ -17656,6 +21501,63 @@
   "notes": "Kurdish-Swedish sibling label",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Name.",
+  "aliases": [
+   "NAME.",
+   "Name"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2010",
+  "designer": "Noriyuki Shimizu",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Started by pattern-maker Shimizu with director Ryo Kaise; Tokyo Fashion Award winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Nana Judy",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "washed",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Aussie streetwear basics.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -17810,6 +21712,36 @@
   ]
  },
  {
+  "name": "Ne-net",
+  "aliases": [
+   "ne-net",
+   "Nya Ne-net"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Playful graphic label (Nya cat motif) from Issey Miyake group's A-net; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Needles",
   "aliases": [
    "NEEDLES",
@@ -17904,6 +21836,33 @@
   ]
  },
  {
+  "name": "Neithers",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "workwear",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul vintage-workwear label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Nemen",
   "aliases": [
    "NEMEN"
@@ -17962,6 +21921,36 @@
   ]
  },
  {
+  "name": "Neon Sign",
+  "aliases": [
+   "NEON SIGN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2009",
+  "designer": "Asuka Hayashi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Oversized layered menswear; womenswear added later",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Nerdy",
   "aliases": [
    "NERDY"
@@ -17988,6 +21977,35 @@
   "notes": "Korean sporty streetwear (tracksuits).",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Neuw Denim",
+  "aliases": [
+   "Neuw"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "grunge"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: rock-inspired denim label.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -18078,6 +22096,65 @@
   "notes": "Parody/military graphic Tokyo label of the 2000s.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Nicce",
+  "aliases": [
+   "NICCE London"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: logo streetwear sold in UK chains.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "niceghostclub",
+  "aliases": [
+   "Nice Ghost Club"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2020",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Fashionsnap): unisex label est. 2020 printing retro/Y2K/subculture motifs.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -18403,6 +22480,89 @@
   ]
  },
  {
+  "name": "Nobuyuki Matsui",
+  "aliases": [
+   "NOBUYUKI MATSUI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Nobuyuki Matsui",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Noctex",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Vancouver",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Vancouver gothic label, organic, made locally.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "NOFS",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Weak source: named alongside Geedup as tonal/print-heavy Aussie streetwear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Noir Kei Ninomiya",
   "aliases": [
    "Noir",
@@ -18463,6 +22623,36 @@
   "notes": "NZ: dark knitwear label, one of the \"New Zealand Four\" at LFW 1999.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "NOMA t.d.",
+  "aliases": [
+   "NOMA td",
+   "noma t.d."
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -18661,6 +22851,37 @@
   ]
  },
  {
+  "name": "Nozomi Ishiguro",
+  "aliases": [
+   "NOZOMI ISHIGURO",
+   "Nozomi Ishiguro Haute Couture"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Nozomi Ishiguro",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "archive",
+   "japan",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo avant label by a CDG alum; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Nude Project",
   "aliases": [],
   "parent": "",
@@ -18686,6 +22907,36 @@
   "_src": [
    "indie-insta-2.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Nude:mm",
+  "aliases": [
+   "NUDE:MASAHIKO MARUYAMA",
+   "Nude Masahiko Maruyama"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Masahiko Maruyama",
+  "segment": "japan-avant",
+  "tags": [
+   "dark",
+   "tailoring",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -18925,6 +23176,33 @@
   "notes": "Italian rap/trap-linked streetwear with octopus logo.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Odd Studio",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul unisex streetwear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -19507,6 +23785,64 @@
   ]
  },
  {
+  "name": "OY",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul youth graphic label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Ozz Croce",
+  "aliases": [
+   "OZZ CROCE",
+   "Ozz On Japan",
+   "OZZ ON"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese gothic/punk label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "P.A.M.",
   "aliases": [
    "Perks and Mini",
@@ -19563,6 +23899,33 @@
   "notes": "LatAm/Brazil: established streetwear; Asics and Budweiser collabs.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Pain or Pleasure",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul graphic streetwear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -19770,6 +24133,36 @@
   ]
  },
  {
+  "name": "Pass~Port",
+  "aliases": [
+   "Passport",
+   "Pass Port"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "2009",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: Sydney skate brand started 2009.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Pastelle",
   "aliases": [],
   "parent": "",
@@ -19944,6 +24337,33 @@
   ]
  },
  {
+  "name": "Pegador",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: German washed oversized basics.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Pendleton",
   "aliases": [
    "Pendleton Woolen Mills"
@@ -19971,6 +24391,33 @@
   "notes": "Wool board shirts and blankets; vintage common on resale.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "People's Liberation",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "y2k",
+   "rhinestone"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s LA embellished premium denim; resale.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -20110,6 +24557,68 @@
   ]
  },
  {
+  "name": "Phenomenon",
+  "aliases": [
+   "PHENOMENON",
+   "PHENOMENON Tokyo"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2004",
+  "designer": "Takeshi 'Big-O' Osumi",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan",
+   "archive"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Named after Biggie's 'Rap Phenomenon'; Osumi left 2016 after MCM group took over, revived 2022",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Pherrow's",
+  "aliases": [
+   "PHERROW'S",
+   "Pherrows"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "vintage",
+   "workwear",
+   "denim",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese reproduction-vintage label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Philipp Plein",
   "aliases": [],
   "parent": "",
@@ -20135,6 +24644,35 @@
   "notes": "German designer; skull/rhinestone flash; low archive value but strong search demand",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "Phingerin",
+  "aliases": [
+   "PHINGERIN"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -20316,6 +24854,35 @@
   "_src": [
    "europe-street.json",
    "indie-insta-2.json"
+  ]
+ },
+ {
+  "name": "Plantworld Studio",
+  "aliases": [
+   "Plantworld"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: small independent label with cult following.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -20645,6 +25212,35 @@
   "notes": "Numbered-release technical/deconstructed label; Off-White collab.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Postelegant",
+  "aliases": [
+   "POSTELEGANT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -21018,6 +25614,35 @@
   ]
  },
  {
+  "name": "Pugment",
+  "aliases": [
+   "PUGMENT"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Karin Imafuky, Masahiro Otani",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Art-fashion practice connecting clothing and society",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Puma",
   "aliases": [
    "Speedcat"
@@ -21044,6 +25669,34 @@
   "notes": "Mostro and Speedcat revived; Rombaut and other designer collabs.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Punk Rave",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "Guangzhou",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "punk",
+   "dark",
+   "china"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Alt-fashion staple sold via goth retailers (general knowledge).",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -21103,6 +25756,37 @@
   ]
  },
  {
+  "name": "Purple Brand",
+  "aliases": [
+   "PURPLE",
+   "Purple Jeans"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "luxury",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, no search hit: premium distressed/coated denim label popular in the flare-jeans scene.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Pushbutton",
   "aliases": [
    "PUSHBUTTON"
@@ -21129,6 +25813,35 @@
   "notes": "Long-running quirky Seoul designer label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Putumayo",
+  "aliases": [
+   "PUTUMAYO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan"
+  ],
+  "priceTier": "$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Harajuku punk/goth label seen in street snaps; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -21213,6 +25926,60 @@
   "notes": "Middle East/UAE link: London-based label by Emirati Khalid Al Qasimi.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Quality Blanks",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: washed heavyweight blanks.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Quotrell",
+  "aliases": [],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Dutch streetwear basics.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -21359,6 +26126,35 @@
   "notes": "Contemporary denim and basics",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Rainmaker",
+  "aliases": [
+   "RAINMAKER"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Kyoto",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2019 winner; Kyoto base from general knowledge",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -21652,25 +26448,35 @@
   ]
  },
  {
-  "name": "RDB Studios",
-  "aliases": [],
+  "name": "RBD Studios",
+  "aliases": [
+   "RDB Studios",
+   "Relentless By Design",
+   "rbdstudios"
+  ],
   "parent": "",
-  "country": "unverified",
+  "country": "USA",
   "city": "",
   "founded": "",
   "designer": "",
   "segment": "indie-insta",
-  "tags": [],
-  "priceTier": "",
-  "status": "unknown",
+  "tags": [
+   "street",
+   "denim",
+   "washed",
+   "grunge"
+  ],
+  "priceTier": "$$",
+  "status": "active",
   "archiveValue": "low",
-  "whereSold": "drops-only",
-  "website": "",
-  "instagram": "",
+  "whereSold": "official-site",
+  "website": "rbdstudios.store",
+  "instagram": "rbdstudioss",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "SEED - NOT FOUND. No search result mentions rdbstudios.store or an 'RDB Studios' clothing label. 'RDB LA' (@rdbla) is an LA car customization shop, not a match. The name may be misspelled. Ask the user for the IG handle.",
+  "confidence": "medium",
+  "notes": "Likely the user's 'РБД студиос' (Cyrillic RBD): search shows rbdstudios.store and @rbdstudioss ('Relentless By Design', jeans). User recalled it as RDB / @rdbstudios.store, LA — city not confirmed.",
   "_src": [
+   "indie-insta-3.json",
    "indie-brands.json"
   ]
  },
@@ -21706,6 +26512,33 @@
   ]
  },
  {
+  "name": "Real Bad Man",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "vintage",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA graphic/vintage-inspired label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Real Mad Hectic",
   "aliases": [
    "RMH",
@@ -21734,6 +26567,36 @@
   "notes": "90s collaborative label between Nigo and Hectic; rare archive.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Red Monkey",
+  "aliases": [
+   "Red Monkey Company"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s hip-hop denim with rhinestone/embroidered back pockets.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -21879,6 +26742,35 @@
   ]
  },
  {
+  "name": "Rekisami",
+  "aliases": [
+   "REKISAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2007",
+  "designer": "Chika Kisada",
+  "segment": "japan-avant",
+  "tags": [
+   "punk",
+   "avant",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Chika Kisada's earlier label before her namesake line",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Represent",
   "aliases": [
    "Represent Clo",
@@ -21910,6 +26802,62 @@
   "_src": [
    "europe-street.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Rest & Recreation",
+  "aliases": [
+   "Rest and Recreation"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "y2k",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul womenswear with Y2K sporty feel.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Restyle",
+  "aliases": [],
+  "parent": "",
+  "country": "Poland",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (Impericon): emphasis on Victorian goth and cyberpunk.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -22064,29 +27012,6 @@
   ]
  },
  {
-  "name": "RIOT",
-  "aliases": [],
-  "parent": "",
-  "country": "unverified",
-  "city": "",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
-  "tags": [],
-  "priceTier": "",
-  "status": "unknown",
-  "archiveValue": "low",
-  "whereSold": "drops-only",
-  "website": "",
-  "instagram": "",
-  "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "SEED - AMBIGUOUS. Several unrelated 'Riot' labels exist: RIOT CLUB (riotclub.framer.website, 'heavyweight staples and limited drops', USD 58-216), Riot Clothing (@_riot_clothing_official, ~110 followers), Riot Act Apparel (riotact.shop, protest graphics), Riot (riot.com.im, Isle of Man custom). RIOT CLUB is the closest aesthetic fit but is unconfirmed.",
-  "_src": [
-   "indie-brands.json"
-  ]
- },
- {
   "name": "Riot Division",
   "aliases": [
    "RIOTDIVISION",
@@ -22116,6 +27041,40 @@
   "_src": [
    "technical-footwear-heritage.json",
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "Riot Hill",
+  "aliases": [
+   "RIOT HILL",
+   "Riot Hill LLC",
+   "RIOT"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2018",
+  "designer": "Jordan Fresher",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "punk",
+   "dark",
+   "military",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "riot__hill",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Probable match for user seed 'RIOT'. Founded 2018 by Perth-born Jordan Fresher; The Weeknd wore and backed it; Genesis P-Orridge collab (Hypebeast).",
+  "_src": [
+   "indie-insta-3.json",
+   "indie-brands.json"
   ]
  },
  {
@@ -22203,6 +27162,38 @@
   "notes": "Fashion-forward hiking footwear co-founded with Slam Jam's Luca Benini.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Roar",
+  "aliases": [
+   "roarguns",
+   "Roar Guns",
+   "ROAR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "rhinestone",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rock'n'roll label known for rhinestone two-guns graphics and silver hardware",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -22352,6 +27343,36 @@
   ]
  },
  {
+  "name": "Robin's Jean",
+  "aliases": [
+   "Robins Jeans"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Robert Chavez",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA crystal-studded and wing-pocket premium jeans.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Rocawear",
   "aliases": [],
   "parent": "",
@@ -22403,6 +27424,34 @@
   "notes": "Y2K premium denim; name now licensed",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Rock Revival",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "rhinestone",
+   "y2k",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: embellished flap-pocket and rhinestone bootcut jeans widely resold as Y2K denim.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -22551,6 +27600,35 @@
   ]
  },
  {
+  "name": "Rolla's",
+  "aliases": [
+   "Rollas"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "vintage",
+   "washed"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Aussie retro denim incl. flares.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Romance Was Born",
   "aliases": [],
   "parent": "",
@@ -22576,6 +27654,33 @@
   "notes": "Australia: theatrical label held in NGA and Powerhouse collections.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Romantic Crown",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul casual streetwear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -22745,6 +27850,65 @@
   "notes": "Double RL; Americana workwear and selvedge denim sub-line",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "RTA",
+  "aliases": [
+   "RTA Brand"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "leather",
+   "street",
+   "washed"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: stocked on SSENSE and Complex Shop; LA distressed denim/leather label (details general knowledge).",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Rude Gallery",
+  "aliases": [
+   "RUDE GALLERY"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock/punk label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -23010,6 +28174,35 @@
   ]
  },
  {
+  "name": "Saint Lorenzo Denem",
+  "aliases": [
+   "Saint Lorenzo"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named in a Complex 'streetwear brands to watch' headline; denim-focused. Details unverified.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Saint Michael",
   "aliases": [
    "SAINT Mxxxxxx",
@@ -23041,6 +28234,34 @@
   "_src": [
    "indie-brands.json",
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Saint Vanity",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Atlanta",
+  "founded": "2022",
+  "designer": "Antuan Felton",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "washed",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": true,
+  "confidence": "medium",
+  "notes": "Search (Complex): Atlanta label by Antuan Felton, 2022; many SEO spam 'Saint Vanity clothing' sites suggest lookalike stores.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -23301,6 +28522,36 @@
   "notes": "Shangguan Zhe's Xiamen label, shown in London/Paris; founding year varies by source (2008/2013).",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Sapeur",
+  "aliases": [
+   "SAPEur",
+   "SAPEUR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "graphic",
+   "japan"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -23602,6 +28853,37 @@
   ]
  },
  {
+  "name": "Seditionaries",
+  "aliases": [
+   "Seditionaries Westwood",
+   "Seditionaries McLaren"
+  ],
+  "parent": "Vivienne Westwood",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "1976",
+  "designer": "Vivienne Westwood, Malcolm McLaren",
+  "segment": "eu-avant",
+  "tags": [
+   "punk",
+   "archive",
+   "vintage",
+   "graphic"
+  ],
+  "priceTier": "$$$$",
+  "status": "defunct",
+  "archiveValue": "high",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "King's Road punk label/shop 1976-80; collected by Jun Takahashi and Hiroshi Fujiwara; many reproductions circulate",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Selam Fessahaye",
   "aliases": [],
   "parent": "",
@@ -23626,6 +28908,38 @@
   "notes": "Nordics/Sweden: Stockholm designer named among Swedish emerging scene.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Sex Pot Revenge",
+  "aliases": [
+   "SEX POT ReVeNGe",
+   "Sexpot Revenge",
+   "SPR"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "punk",
+   "gothic",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Staple Japanese goth/punk/rock label of the 2000s-2010s",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -23684,6 +28998,36 @@
   "notes": "Travel/anthropology-inspired leather and archival pieces (founded early 2000s)",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "SHINYAKOZUKA",
+  "aliases": [
+   "Shinya Kozuka"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Shinya Kozuka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "workwear",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "CSM graduate; LVMH Prize semi-finalist; store Small Trades opened 2022",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -23889,6 +29233,65 @@
   ]
  },
  {
+  "name": "Sinful",
+  "aliases": [
+   "Sinful by Affliction"
+  ],
+  "parent": "Affliction",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "rhinestone",
+   "gothic",
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Affliction's rhinestone/foil women's line.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Sise",
+  "aliases": [
+   "SISE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Situationist",
   "aliases": [],
   "parent": "",
@@ -24084,6 +29487,33 @@
   ]
  },
  {
+  "name": "Smoke Rise",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: budget distressed and stacked denim, urban retail chains.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Snow Peak",
   "aliases": [
    "snowpeak"
@@ -24114,6 +29544,35 @@
   ]
  },
  {
+  "name": "SOE",
+  "aliases": [
+   "soe"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2018 winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Solid Homme",
   "aliases": [
    "SOLID HOMME"
@@ -24140,6 +29599,35 @@
   "notes": "Woo Youngmi's original Seoul menswear label.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Somarta",
+  "aliases": [
+   "SOMARTA"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2006",
+  "designer": "Tamae Hirokawa",
+  "segment": "japan-avant",
+  "tags": [
+   "avant",
+   "knit",
+   "japan"
+  ],
+  "priceTier": "$$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Seamless 'skin' knit series; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -24756,6 +30244,33 @@
   ]
  },
  {
+  "name": "Strange Cvlt",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: occult/alt apparel and accessories.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Stray Rats",
   "aliases": [],
   "parent": "",
@@ -24899,6 +30414,38 @@
   "notes": "Original surf-skate streetwear; 80s-90s vintage collected",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "SueUNDERCOVER",
+  "aliases": [
+   "Sue Undercover",
+   "Su by Undercover",
+   "SueUndercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2013",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "avant",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Women's second line of Undercover launched AW13 alongside JohnUNDERCOVER",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -25074,6 +30621,38 @@
   ]
  },
  {
+  "name": "Super Lovers",
+  "aliases": [
+   "SUPER LOVERS",
+   "Superlovers"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "1988",
+  "designer": "Yasuharu Tanaka",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic",
+   "vintage",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heart-logo Harajuku label, 'From Tokyo with love'; relaunched 2019 as donation-based brand",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Supreme",
   "aliases": [
    "Sup",
@@ -25219,6 +30798,60 @@
   ]
  },
  {
+  "name": "Sweet Pants",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "street",
+   "sport"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: French sweatpants/streetwear label.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "SYC",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Named in Hypebeast 2022 British brands list; no details found.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Syna World",
   "aliases": [
    "SYNA",
@@ -25308,6 +30941,35 @@
   "notes": "Ex-Issey Miyake designer; custom-developed textiles; shows in Paris",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Taichi Murakami",
+  "aliases": [
+   "TAICHI MURAKAMI"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Taichi Murakami",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "knit",
+   "craft"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Knitwear label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -25572,6 +31234,37 @@
   ]
  },
  {
+  "name": "tanakadaisuke",
+  "aliases": [
+   "Tanaka Daisuke",
+   "TANAKADAISUKE"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2021",
+  "designer": "Daisuke Tanaka",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "craft",
+   "avant",
+   "rhinestone"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Embroidery/beadwork romantic label, debuted AW21 at Rakuten Fashion Week Tokyo",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Tao Comme des Garçons",
   "aliases": [
    "Tao",
@@ -25628,6 +31321,35 @@
   "notes": "Nordics/Norway: Oslo Runway NEXT 2024 talent tipped by Vogue Scandinavia.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Taverniti So Jeans",
+  "aliases": [
+   "Taverniti"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: 2000s LA premium denim with stitched pockets; resale.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -25746,6 +31468,37 @@
   ]
  },
  {
+  "name": "Tender Person",
+  "aliases": [
+   "TENDER PERSON",
+   "TENDERPERSON"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2014",
+  "designer": "Yuto Yashige, Bianca",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "graphic",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Started at Bunka Fashion College",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Tenderloin",
   "aliases": [
    "TENDERLOIN",
@@ -25778,6 +31531,35 @@
   ]
  },
  {
+  "name": "The Coldest Moment",
+  "aliases": [
+   "TCM"
+  ],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (SNKRDUNK 2025): signature starfish motif.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "The Hundreds",
   "aliases": [],
   "parent": "",
@@ -25802,6 +31584,34 @@
   "notes": "Adam Bomb logo",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "The Last Kult",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "artisanal",
+   "craft"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: handmade post-apocalyptic/gothic clothing made in the UK.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -25924,6 +31734,36 @@
   ]
  },
  {
+  "name": "The Ragged Priest",
+  "aliases": [
+   "Ragged Priest"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "grunge",
+   "punk",
+   "denim",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: grunge/punk denim and Y2K pieces.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "The Real McCoy's",
   "aliases": [
    "Real McCoys",
@@ -25984,6 +31824,37 @@
   ]
  },
  {
+  "name": "the Shepherd UNDERCOVER",
+  "aliases": [
+   "The Shepherd Undercover",
+   "Shepherd Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2016",
+  "designer": "Jun Takahashi",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "tailoring",
+   "basics"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Seasonless, toned-down Undercover menswear line (coats, shirts, loose trousers)",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "The Viridi-anne",
   "aliases": [
    "Viridi-anne",
@@ -26014,6 +31885,35 @@
   "notes": "Monochrome drapey menswear with a cult following",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Theatre Products",
+  "aliases": [
+   "THEATRE PRODUCTS"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "1990s Tokyo designer label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -26184,6 +32084,36 @@
   "notes": "Skate magazine; flame logo apparel, vintage collected",
   "_src": [
    "usa.json"
+  ]
+ },
+ {
+  "name": "Thrills",
+  "aliases": [
+   "Thrills Co."
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Byron Bay",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "vintage",
+   "denim",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: vintage-washed surf/street basics and denim.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -26543,6 +32473,34 @@
   ]
  },
  {
+  "name": "Tonywack",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "2012",
+  "designer": "Taewan Kim",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "punk",
+   "minimal",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search (HBX): founded 2012 by Taewan Kim; 60s-70s European punk/youth culture.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Tornado Mart",
   "aliases": [
    "TORNADO MART",
@@ -26571,6 +32529,35 @@
   "notes": "Onii-kei/rock label sold in Marui (Spic International); slim flared 2000s silhouettes",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Total Luxury Spa",
+  "aliases": [
+   "TLS"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: LA indie graphic tee/fleece label.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -26778,6 +32765,35 @@
   ]
  },
  {
+  "name": "TTT_MSW",
+  "aliases": [
+   "TTT MSW"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Tudor Halațiu",
   "aliases": [
    "Tudor Halatiu"
@@ -26807,6 +32823,38 @@
   ]
  },
  {
+  "name": "UG (GU x Undercover)",
+  "aliases": [
+   "UG",
+   "GU x Undercover",
+   "GU Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2025",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "basics",
+   "japan",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "GU and Undercover's joint label launched 2025 after GU collabs since FW21",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "UGG",
   "aliases": [
    "Ugg Australia"
@@ -26833,6 +32881,36 @@
   "notes": "Deckers-owned; designer collabs; one of the most counterfeited footwear brands.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Ujoh",
+  "aliases": [
+   "UJOH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2009",
+  "designer": "Mitsuru Nishizaki, Aco Nishizaki",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "tailoring",
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Men's line launched 2019",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -26890,6 +32968,33 @@
   "notes": "Baltics/Latvia: designer label on the Riga Fashion Week 2026 schedule; style not verified.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Unallocated",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "dark",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul dark/conceptual streetwear.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -26953,6 +33058,38 @@
   "notes": "Jun Takahashi's label; 'Scab', 'Arts & Crafts', 'But Beautiful' seasons are grails",
   "_src": [
    "japan-avant.json"
+  ]
+ },
+ {
+  "name": "Undercover MADSTORE",
+  "aliases": [
+   "MADSTORE",
+   "Madstore Undercover",
+   "UC Madstore"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2015",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "graphic",
+   "street",
+   "japan",
+   "punk"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "drops-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Accessible graphic-tee/jacket diffusion sold in limited drops at Japanese stores and Dover Street Market",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -27196,6 +33333,67 @@
   ]
  },
  {
+  "name": "UU (Uniqlo x Undercover)",
+  "aliases": [
+   "UU",
+   "Uniqlo UU",
+   "Undercover for Uniqlo",
+   "Uniqlo x Undercover"
+  ],
+  "parent": "Undercover",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2011",
+  "designer": "Jun Takahashi",
+  "segment": "japan-street",
+  "tags": [
+   "basics",
+   "japan",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "defunct",
+  "archiveValue": "low",
+  "whereSold": "resale-only",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Uniqlo collaboration line; first drop ~2011-12, adult line ended FW12, kids UU seen 2015",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
+  "name": "Valabasas",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Search: stacked, hand-distressed flare jeans (8in flares, raw hems); heavy on Poshmark/eBay/Grailed. LA base unconfirmed.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Vale Forever",
   "aliases": [],
   "parent": "",
@@ -27280,6 +33478,35 @@
   "notes": "Bangkok label with Thai folk motifs and parody logos.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "Vanquish",
+  "aliases": [
+   "VANQUISH"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "2000s Tokyo street/mode label; General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -27519,6 +33746,33 @@
   ]
  },
  {
+  "name": "Vertere Berlin",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "Berlin",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Berlin graphic streetwear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Veta",
   "aliases": [],
   "parent": "",
@@ -27660,6 +33914,33 @@
   "notes": "Toe shoes adopted by avant-garde fashion crowd.",
   "_src": [
    "technical-footwear-heritage.json"
+  ]
+ },
+ {
+  "name": "Vigoss",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "y2k",
+   "rhinestone"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Y2K distressed/embellished denim at department stores.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -28079,6 +34360,34 @@
   ]
  },
  {
+  "name": "Wacky Willy",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Seoul character-graphic streetwear.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Waffles N Cream",
   "aliases": [
    "WNC"
@@ -28317,6 +34626,33 @@
   ]
  },
  {
+  "name": "Wayward",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "skate"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Hypebeast 2019 emerging UK list.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "WE YONIC",
   "aliases": [],
   "parent": "",
@@ -28549,6 +34885,36 @@
   ]
  },
  {
+  "name": "Whiz Limited",
+  "aliases": [
+   "WHIZ",
+   "whiz limited"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2000",
+  "designer": "Hiroaki Shitano",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "japan",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge, not verified by search",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Who Decides War",
   "aliases": [
    "WDW",
@@ -28581,6 +34947,33 @@
   "_src": [
    "usa.json",
    "indie-brands.json"
+  ]
+ },
+ {
+  "name": "Widow",
+  "aliases": [],
+  "parent": "Dolls Kill",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "dark",
+   "punk"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "General knowledge: Dolls Kill in-house gothic label.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {
@@ -28642,6 +35035,33 @@
   ]
  },
  {
+  "name": "Winslow",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "washed",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Weak source (forum post): LA elevated hoodies/tees, drops announced on Instagram.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
   "name": "Wisdom",
   "aliases": [
    "WISDOM"
@@ -28668,6 +35088,35 @@
   "notes": "Taipei post-militaria streetwear.",
   "_src": [
    "asia-street.json"
+  ]
+ },
+ {
+  "name": "wjk",
+  "aliases": [
+   "WJK"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Jun Hashimoto",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "leather",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Jun Hashimoto's earlier rock-mode label; current status unclear",
+  "_src": [
+   "japan-avant-2.json"
   ]
  },
  {
@@ -29045,6 +35494,37 @@
   ]
  },
  {
+  "name": "X-girl",
+  "aliases": [
+   "XGIRL",
+   "X girl"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "1993",
+  "designer": "Kim Gordon, Daisy von Furth",
+  "segment": "japan-street",
+  "tags": [
+   "street",
+   "y2k",
+   "graphic",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "X-Large spin-off; sold to a Japanese company ~1998, now run as a Japanese girls' streetwear brand",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "X-Large",
   "aliases": [
    "XLarge",
@@ -29396,6 +35876,37 @@
   ]
  },
  {
+  "name": "Yoke",
+  "aliases": [
+   "YOKE",
+   "YOKE Tokyo"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2018",
+  "designer": "Norio Terada",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "minimal",
+   "knit",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Concept 'connect'; shows in Paris and Tokyo",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "YOSHIO KUBO",
   "aliases": [
    "Yoshio Kubo"
@@ -29456,6 +35967,62 @@
   ]
  },
  {
+  "name": "YOUHEE",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "Seoul",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "korea",
+   "grunge",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Korean label ranging feminine to grunge chic.",
+  "_src": [
+   "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Yuki Hashimoto",
+  "aliases": [
+   "YUKI HASHIMOTO"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "Yuki Hashimoto",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo Fashion Award 2020 winner",
+  "_src": [
+   "japan-avant-2.json"
+  ]
+ },
+ {
   "name": "Zambesi",
   "aliases": [],
   "parent": "",
@@ -29481,6 +36048,33 @@
   "notes": "NZ: long-running dark-leaning label, one of the \"New Zealand Four\" at LFW 1999.",
   "_src": [
    "regions.json"
+  ]
+ },
+ {
+  "name": "Zic",
+  "aliases": [],
+  "parent": "",
+  "country": "",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "sport",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Search: Complex 2026 'to know' list; hybrid garments (e.g. nylon pullover hoodie styled as bomber). Origin unverified.",
+  "_src": [
+   "indie-insta-3.json"
   ]
  },
  {

@@ -216,7 +216,7 @@ function best(p,ty){const os=p.o.filter(o=>(!ty||o[1]===ty)&&(!S.auth||AUTH[o[0]
 function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math.round((1-o[2]/o[3])*100):0;
  return `<div><button class="card" data-p="${p.id}">${art(p.k,p.c,p.t).replace('</div>',(off?`<span class="tag">−${off}%</span>`:'')+'</div>')}<div class="cb">${esc(p.b)}</div><div class="cn">${esc(p.n)}</div><div class="cp">${off?'<em>':''}от ${fmt(b.l)}${off?'</em>':''}</div><div class="cn">${p.o.filter(x=>!ty||x[1]===ty).length} предл. · ${SITES[o[0]][0]}</div></button></div>`}
 function match(q){q=q.trim().toLowerCase();if(!q)return P;const w=Object.keys(SYN).find(x=>q.includes(x));const k=w?SYN[w]:null;return P.filter(p=>{const h=(p.b+' '+p.n+' '+p.k).toLowerCase();return h.includes(q)||k===p.k||q.split(/\s+/).every(x=>h.includes(x))})}
-let BR=[],bq='',bseg='',btag='',btier='',bstat='',bshow=60,prev='home';
+let bver=false,BR=[],bq='',bseg='',btag='',btier='',bstat='',bshow=60,prev='home';
 const SEG={'japan-avant':'Японский авангард','japan-street':'Японский стритвир','asia-contemporary':'Корея, Китай и Азия','eu-avant':'Европейский авангард','eu-luxury':'Европейский люкс','eu-street':'Европейский стритвир','fr-underground':'Французский андеграунд','us-designer':'Американские дизайнеры','us-street':'Американский стритвир','indie-insta':'Instagram-бренды','techwear-outdoor':'Техвир и аутдор','sneakers-footwear':'Кроссовки и обувь','workwear-heritage':'Ворквир и денним'};
 const findBR=b=>{const k=b.toLowerCase();return BR.find(x=>x.n.toLowerCase()===k)};
 const brandTags=b=>INDIE.find(x=>x.b===b)?.tags||findBR(b)?.t||[];
@@ -226,7 +226,7 @@ const TAGRU={dark:'тёмное',avant:'авангард',luxury:'люкс',punk
 function indieRanked(tags){return INDIE.map(x=>({...x,sc:x.tags.filter(t=>tags.has(t)).length,hit:x.tags.filter(t=>tags.has(t))})).sort((a,b)=>b.sc-a.sc)}
 function brandCard(x){const links=[x.url?`<a href="${x.url}" target="_blank" rel="noopener">${esc(x.url.replace('https://',''))} ↗</a>`:'',x.ig?`<a href="https://www.instagram.com/${x.ig}/" target="_blank" rel="noopener">@${esc(x.ig)} ↗</a>`:''].filter(Boolean).join(' ');
  return `<div class="brand"><b>${esc(x.b)}</b><span class="mut">${x.city?esc(x.city)+' · ':''}${x.tags.map(t=>TAGRU[t]).join(', ')||'стиль уточняется'}</span>${x.hit&&x.hit.length?`<span class="why">Похоже на твой вкус: ${x.hit.map(t=>TAGRU[t]).join(', ')}</span>`:''}${links||`<span class="mut">${x.v?'ссылка уточняется':'бренд не подтверждён'}</span>`}</div>`}
-function bFilter(){const q=bq.trim().toLowerCase();let L=BR.filter(x=>(!bseg||x.s===bseg)&&(!btag||x.t.includes(btag))&&(!btier||x.$===btier)&&(!bstat||(bstat==='active'?x.st==='active':x.st==='defunct'||x.st==='hiatus'||x.av==='high')));
+function bFilter(){const q=bq.trim().toLowerCase();let L=BR.filter(x=>(!bver||x.cf!=='low')&&(!bseg||x.s===bseg)&&(!btag||x.t.includes(btag))&&(!btier||x.$===btier)&&(!bstat||(bstat==='active'?x.st==='active':x.st==='defunct'||x.st==='hiatus'||x.av==='high')));
  if(q){L=L.filter(x=>[x.n,x.p,x.d,...x.a].join(' ').toLowerCase().includes(q));L.sort((a,b)=>(b.n.toLowerCase().startsWith(q))-(a.n.toLowerCase().startsWith(q)))}return L}
 function bRow(x){const liked=S.liked.includes(x.n);const st=x.st==='defunct'?'закрыт':x.st==='hiatus'?'на паузе':'';const enc=encodeURIComponent(x.n);
  return `<div class="br"><div class="brh"><b>${esc(x.n)}</b><span class="tier">${esc(x.$||'')}</span></div>
@@ -243,7 +243,7 @@ function brands(){if(!BR.length)return `<button class="back" data-go="${prev}">�
  <div class="srow">${[['','Все'],...Object.entries(SEG)].map(([k,l])=>`<button class="chip" data-bseg="${k}" aria-pressed="${bseg===k}">${l}</button>`).join('')}</div>
  <div class="filters"><select class="chip" id="btag" aria-label="Стиль"><option value="">Любой стиль</option>${tags.map(t=>`<option value="${t}"${btag===t?' selected':''}>${esc(TAGRU[t]||t)}</option>`).join('')}</select>
  <select class="chip" id="btier" aria-label="Цена"><option value="">Любая цена</option>${['$','$$','$$$','$$$$'].map(t=>`<option${btier===t?' selected':''}>${t}</option>`).join('')}</select>
- <select class="chip" id="bstat" aria-label="Статус"><option value="">Любой статус</option><option value="active"${bstat==='active'?' selected':''}>Действующие</option><option value="archive"${bstat==='archive'?' selected':''}>Архив и редкости</option></select></div>
+ <select class="chip" id="bstat" aria-label="Статус"><option value="">Любой статус</option><option value="active"${bstat==='active'?' selected':''}>Действующие</option><option value="archive"${bstat==='archive'?' selected':''}>Архив и редкости</option></select><button class="chip" data-bver aria-pressed="${bver}">Только проверенные</button></div>
  <div id="blist">${bList()}</div><p class="note">$ — до 100 €, $$ — 100–300 €, $$$ — 300–800 €, $$$$ — дороже 800 € за типичную вещь.</p>`}
 const goBrands=()=>`<button class="golink" data-go="brands"><span>Каталог брендов<small>${BR.length?BR.length+' брендов: авангард, архив, стритвир, инди':'японский авангард, архив, стритвир, инди'}</small></span><span>→</span></button>`;
 function dayLabel(d){if(d===0)return 'Сегодня';if(d===1)return 'Завтра';const x=new Date();x.setDate(x.getDate()+d);return x.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}
@@ -288,9 +288,10 @@ const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>']
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
  $('m').innerHTML={home,search,drops,favs,profile,brands}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-p],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-p],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
  if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go;render();$('m').scrollTop=0}
  else if(t.dataset.bseg!==undefined){bseg=t.dataset.bseg;bshow=60;render()}
+ else if('bver' in t.dataset){bver=!bver;bshow=60;render()}
  else if('more' in t.dataset){bshow+=60;$('blist').innerHTML=bList()}
  else if(t.dataset.tab){tab=t.dataset.tab;render();$('m').scrollTop=0}
  else if(t.dataset.seg){seg=t.dataset.seg;render()}
