@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-17T14:51:03Z",
+ "ranAt": "2026-12-17T18:03:29Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -60,7 +60,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1542,
+   "products": 1544,
    "error": "",
    "currency": "GBP"
   },
@@ -68,7 +68,7 @@
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
    "ok": true,
-   "products": 417,
+   "products": 419,
    "error": "",
    "currency": "GBP"
   },
@@ -83,7 +83,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1203,
+   "products": 1204,
    "error": "",
    "currency": "USD"
   },
@@ -107,7 +107,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 713,
+   "products": 711,
    "error": "",
    "currency": "USD"
   },
@@ -147,7 +147,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 552,
+   "products": 548,
    "error": "",
    "currency": "USD"
   },
@@ -163,7 +163,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1367,
+   "products": 1364,
    "error": "",
    "currency": "USD"
   },
@@ -187,7 +187,7 @@
    "brand": "Chopova Lowena",
    "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 486,
+   "products": 501,
    "error": "",
    "currency": "GBP"
   },
@@ -203,7 +203,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1243,
+   "products": 1239,
    "error": "",
    "currency": "GBP"
   },
@@ -219,7 +219,7 @@
    "brand": "Union Los Angeles",
    "host": "store.unionlosangeles.com",
    "ok": true,
-   "products": 66,
+   "products": 65,
    "error": "",
    "currency": "USD"
   },
@@ -227,7 +227,7 @@
    "brand": "Kith",
    "host": "kith.com",
    "ok": true,
-   "products": 560,
+   "products": 559,
    "error": "",
    "currency": "USD"
   },
@@ -299,7 +299,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 471,
+   "products": 469,
    "error": "",
    "currency": "EUR"
   },
