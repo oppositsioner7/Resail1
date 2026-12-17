@@ -77,5 +77,16 @@ class Normalise(unittest.TestCase):
         self.assertEqual(shopify.kind_of({"title": "Leather boots"}), "boot")
         self.assertEqual(shopify.kind_of({"title": "Stop sign tee"}), "tee")
 
+    def test_retailer_keeps_only_taste_brands(self):
+        from vibe import Catalog
+        store = {"name": "DSM", "region": "UK", "catalog": Catalog()}
+        base = {"id": 1, "title": "Hoodie", "handle": "h", "variants": [{"available": True, "price": "300.00"}]}
+        x = shopify.normalise({**base, "vendor": "UNDERCOVER"}, None, "shop.example.com", "GBP", "t", store)
+        self.assertEqual(x["brand"], "Undercover")
+        self.assertEqual(x["store"], "DSM")
+        self.assertEqual(shopify.compact(x)["st"], "DSM")
+        self.assertIsNone(shopify.normalise({**base, "vendor": "Nike"}, None, "shop.example.com", "GBP", "t", store))
+        self.assertIsNone(shopify.normalise({**base, "vendor": "CDG Parfum", "title": "Eau de Parfum"}, None, "s", "GBP", "t", store))
+
 if __name__ == "__main__":
     unittest.main()

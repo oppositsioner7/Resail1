@@ -30,6 +30,11 @@
 - `ideas/` — сохранённые бизнес-идеи.
 - `ingest/` — загрузка реальных товаров и цен с официальных сайтов брендов (публичные каталоги Shopify):
   `python3 ingest/shopify.py`, список магазинов — `ingest/sources.json`, тесты — `python3 -m unittest discover ingest/tests`.
+- Мультибрендовые магазины (`retailers` в `ingest/sources.json`): Dover Street Market, H. Lorenzo, Union LA, Kith,
+  Notre, Bodega, Deadstock. Из них берутся только бренды «во вкусе Lurk» — японский и европейский авангард,
+  французский андеграунд, панк/дарк/архив (Undercover, CDG, Junya, Sacai, Rick Owens, Margiela, Kapital…), см. `ingest/vibe.py`.
+- Vinted: открытого API нет, а сбор данных запрещён их правилами, поэтому Lurk ведёт на поиск Vinted
+  (свежие объявления сначала) и даёт собрать свою «Ленту Vinted» из брендов и запросов.
 - `data/products/` — загруженные товары по магазинам, `data/ingest-report.json` — отчёт последней загрузки.
 - `ingest/ebay.py` — ресейл с eBay (Browse API): ищет вещи архивных брендов, отбрасывает объявления с признаками
   подделки («replica», «1:1», «inspired» и т. п.) и без названия бренда, отмечает проверку подлинности eBay.

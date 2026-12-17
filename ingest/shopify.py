@@ -25,10 +25,14 @@ import urllib.robotparser
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from vibe import Catalog  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 UA = "LurkBot/0.1 (product discovery; respects robots.txt)"
 DELAY = 1.0          # seconds between requests to the same store
 MAX_PAGES = 8        # up to 2000 products per store
+MAX_PAGES_RETAILER = 80  # multi-brand stores are large; only taste-fit brands are kept
 TIMEOUT = 20
 
 KINDS = [  # (kind, keywords) checked in order against product type + title
@@ -39,7 +43,7 @@ KINDS = [  # (kind, keywords) checked in order against product type + title
     ("pants", ["jean", "denim", "pant", "trouser", "cargo", "short", "sweatpant", "jogger", "flare"]),
     ("tee", ["tee", "t-shirt", "shirt", "top", "tank", "longsleeve", "long sleeve", "polo", "jersey", "knit", "sweater", "thermal"]),
 ]
-SKIP = ["gift card", "giftcard", "e-gift", "shipping protection", "route package", "insurance", "sticker", "donation"]
+SKIP = ["parfum", "perfume", "fragrance", "eau de ", "candle", "gift card", "giftcard", "e-gift", "shipping protection", "route package", "insurance", "sticker", "donation"]
 
 
 def get(url):
@@ -92,8 +96,15 @@ def size_option(p):
     return 1 if len(p.get("options") or []) == 1 else 0
 
 
-def normalise(p, brand, host, cur, checked):
-    """Turn one Shopify product into a Lurk product, or None if it should be skipped."""
+def normalise(p, brand, host, cur, checked, store=None):
+    """Turn one Shopify product into a Lurk product, or None if it should be skipped.
+
+    For a multi-brand retailer pass store={'name', 'region', 'catalog'}: the brand
+    then comes from the product's vendor, and only brands that fit Lurk's taste stay."""
+    if store:
+        brand = store["catalog"].vibe_brand(p.get("vendor"))
+        if not brand:
+            return None
     title = (p.get("title") or "").strip()
     if not title or any(s in title.lower() for s in SKIP):
         return None
@@ -126,11 +137,13 @@ def normalise(p, brand, host, cur, checked):
         "tags": (p.get("tags") if isinstance(p.get("tags"), list) else str(p.get("tags") or "").split(", "))[:15],
         "publishedAt": p.get("published_at") or "",
         "checkedAt": checked,
+        **({"store": store["name"], "region": store["region"]} if store else {}),
     }
 
 
-def pull(source):
-    host, brand = source["host"], source["brand"]
+def pull(source, catalog=None):
+    host, brand = source["host"], source.get("brand") or source.get("store")
+    store = {"name": source["store"], "region": source.get("region", "US"), "catalog": catalog} if source.get("store") else None
     rep = {"brand": brand, "host": host, "ok": False, "products": 0, "error": ""}
     try:
         if not allowed(host):
@@ -139,12 +152,12 @@ def pull(source):
         time.sleep(DELAY)
         cur = currency(host)
         out = []
-        for page in range(1, MAX_PAGES + 1):
+        for page in range(1, (MAX_PAGES_RETAILER if store else MAX_PAGES) + 1):
             time.sleep(DELAY)
             data = json.loads(get(f"https://{host}/products.json?limit=250&page={page}"))
             batch = data.get("products") or []
             checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            out += [x for x in (normalise(p, brand, host, cur, checked) for p in batch) if x]
+            out += [x for x in (normalise(p, brand, host, cur, checked, store) for p in batch) if x]
             if len(batch) < 250:
                 break
         rep.update(ok=True, products=len(out), currency=cur)
@@ -157,19 +170,24 @@ def pull(source):
 
 
 def compact(x):
-    return {"id": x["id"], "b": x["brand"], "n": x["title"], "k": x["kind"], "p": x["price"], "w": x["compareAt"],
-            "c": x["currency"], "s": x["sizes"][:12], "u": x["url"], "i": x["image"], "t": x["checkedAt"]}
+    out = {"id": x["id"], "b": x["brand"], "n": x["title"], "k": x["kind"], "p": x["price"], "w": x["compareAt"],
+           "c": x["currency"], "s": x["sizes"][:12], "u": x["url"], "i": x["image"], "t": x["checkedAt"]}
+    if x.get("store"):
+        out.update(st=x["store"], r=x["region"])
+    return out
 
 
 def main(argv):
-    sources = json.loads((ROOT / "ingest" / "sources.json").read_text())["shopify"]
+    cfg = json.loads((ROOT / "ingest" / "sources.json").read_text())
+    sources = cfg["shopify"] + cfg.get("retailers", [])
+    catalog = Catalog()
     if argv:
         sources = [s for s in sources if s["host"] in argv]
     outdir = ROOT / "data" / "products"
     outdir.mkdir(parents=True, exist_ok=True)
     reports = []
     for s in sources:
-        items, rep = pull(s)
+        items, rep = pull(s, catalog)
         reports.append(rep)
         print(f"{'OK  ' if rep['ok'] else 'FAIL'} {s['host']:<24} {rep['products']:>5} {rep.get('currency', '')} {rep['error']}")
         if rep["ok"]:

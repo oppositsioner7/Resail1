@@ -158,6 +158,17 @@ svg.g{stroke:light-dark(#000,#8c8c8c)}
 .qs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:13px;color:var(--mut)}
 h2 .hl{font:600 13px Inter,sans-serif;color:var(--red);margin-left:8px;text-decoration:none}
 .when{font-size:12px;color:var(--mut);margin-top:8px}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.hero{position:relative;overflow:hidden}.hero .ph{object-fit:contain}
+.th{position:relative;overflow:hidden}
+.tag{z-index:1}
+.vlink{display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:12px;padding:12px 14px;margin-top:10px;background:#09b1ba;color:#fff;text-decoration:none;font-weight:600}
+.vlink small{display:block;font-weight:400;font-size:12px;opacity:.9}
+.vrow{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;gap:8px;overflow-x:auto;padding-bottom:6px}
+.vchip{display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:8px 12px;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+.vchip i{font-style:normal;width:8px;height:8px;border-radius:50%;background:#09b1ba}
+.vchip button{border:0;background:none;color:var(--mut);padding:0 0 0 4px;cursor:pointer;font-size:12px}
+.sec{display:block;text-align:center;border:1.5px solid var(--ink);border-radius:10px;padding:10px;margin-top:10px;text-decoration:none;font-weight:600}
 </style>
 </head>
 <body>
@@ -227,7 +238,7 @@ let S={liked:['Rick Owens','Chrome Hearts','Alurehope'],fav:[],alerts:{},country
 const ACC={red:['Красный','#e8321e'],blue:['Синий','#2b59ff'],orange:['Оранжевый','#f26a00'],pink:['Розовый','#e5367f'],green:['Зелёный','#14935a']};
 function applyTheme(){const r=document.documentElement;if(S.mode==='system')r.removeAttribute('data-mode');else r.dataset.mode=S.mode;r.style.setProperty('--red',(ACC[S.accent]||ACC.red)[1])}
 try{Object.assign(S,JSON.parse(localStorage.getItem('lurk')||'{}'))}catch(e){}
-['saved','hist','qs'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
+['saved','hist','qs','vs'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
 if(Array.isArray(S.fav)&&S.fav.length){const have=new Set(S.saved.map(e=>e.k));S.fav.forEach(id=>{if(!have.has('p:'+id))S.saved.push({k:'p:'+id,at:Date.now(),s:null,cty:S.country})});S.fav=[]}
 const save=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
 let tab='home',seg='shop',photo=null;
@@ -237,7 +248,9 @@ const cur=()=>C[S.country][2];
 const fmt=v=>{const c=cur();return Math.round(v*RATE[c]).toLocaleString('ru-RU')+' '+SYM[c]};
 function landed(o){const [,, p,, r, sh]=o;const [, reg,, vat]=C[S.country];const base=p+sh;if(r===reg)return {t:base,tax:0};const duty=reg==='US'?base*.1:base*.12;const v=(base+duty)*vat;return {t:base+duty+v,tax:duty+v}}
 const url=(s,q)=>{const u=SITES[s][1];return u.endsWith('=')?u+encodeURIComponent(q):u};
-const art=(k,c,t,cls='tile')=>`<div class="${cls}" style="--t:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg></div>`;
+const art=(k,c,t,cls='tile',img)=>`<div class="${cls}" style="--t:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg>${img?`<img class="ph" src="${esc(pic(img,cls==='th'?160:cls==='hero'?900:480))}" loading="lazy" alt="" referrerpolicy="no-referrer">`:''}</div>`;
+const pic=(u,w)=>/^https:\/\/cdn\.shopify\.com\//.test(u)?u+(u.includes('?')?'&':'?')+'width='+w:u;
+document.addEventListener('error',e=>{const t=e.target;if(t&&t.classList&&t.classList.contains('ph'))t.remove()},true);
 const heartSvg='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
 function best(p,ty){const os=p.o.filter(o=>(!ty||o[1]===ty)&&(!S.auth||AUTH[o[0]]||o[6]));if(!os.length)return null;return os.map(o=>({o,l:landed(o).t})).sort((a,b)=>a.l-b.l)[0]}
 function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math.round((1-o[2]/o[3])*100):0;
@@ -251,12 +264,12 @@ let RP=[];
 const FX={EUR:1,USD:1.08,GBP:.86,CAD:1.47,AUD:1.65,NZD:1.8,JPY:165,KRW:1450,CNY:7.7,HKD:8.4,SEK:11.5,DKK:7.46,NOK:11.7,CHF:.94,PLN:4.3};
 const EUC=['Austria','Belgium','Bulgaria','Croatia','Cyprus','Czechia','Czech Republic','Denmark','Estonia','Finland','France','Germany','Greece','Hungary','Ireland','Italy','Latvia','Lithuania','Luxembourg','Malta','Netherlands','Poland','Portugal','Romania','Slovakia','Slovenia','Spain','Sweden'];
 function regionOf(b){const c=(findBR(b)?.c||'').trim();if(/^(USA|United States)/.test(c))return 'US';if(/^(UK|United Kingdom|England)/.test(c))return 'UK';if(EUC.includes(c))return 'EU';return c?'XX':'US'}
-function rLanded(x){const eur=x.p/(FX[x.c]||FX.USD);return {eur,l:landed(['','',eur,0,regionOf(x.b),15]).t,was:x.w?x.w/(FX[x.c]||FX.USD):0}}
+function rLanded(x){const eur=x.p/(FX[x.c]||FX.USD);return {eur,l:landed(['','',eur,0,x.r||regionOf(x.b),15]).t,was:x.w?x.w/(FX[x.c]||FX.USD):0}}
 function ago(t){const m=Math.max(0,Math.round((Date.now()-Date.parse(t))/6e4));if(!isFinite(m))return '';if(m<60)return m+' мин назад';const h=Math.round(m/60);if(h<48)return h+' ч назад';return Math.round(h/24)+' дн назад'}
 const PAL=[['#1b1b1b','#e7e4de'],['#3a3a3a','#e6e6e6'],['#5c5650','#ebe6df'],['#2f3d57','#e2e7ef'],['#7b2d2a','#f2e4e1'],['#6b7d5a','#e9eee3'],['#8a8174','#f1ede6'],['#4b5a6e','#e4e9ef']];
 const hsh=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
 function rcard(x,ref){const r=rLanded(x);const off=r.was?Math.round((1-x.p/x.w)*100):0;const [c,t]=PAL[hsh(x.id)%PAL.length];const k=['hoodie','tee','pants','jacket','sneaker','boot'].includes(x.k)?x.k:'tee';
- return `<div class="cw"><button class="card" data-x="${esc('r:'+x.id)}">${art(k,c,t).replace('</div>',(off?`<span class="tag">−${off}%</span>`:'<span class="tag k">в наличии</span>')+'</div>')}<div class="cb">${esc(x.b)}</div><div class="cn">${esc(x.n)}</div><div class="cp">${off?'<em>':''}${fmt(r.eur)}${off?'</em>':''}${off?`<s>${fmt(r.was)}</s>`:''}${ref?(n=>n>=2?`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`:'')(Math.round(ref/r.l)):''}</div><div class="cn">≈ ${fmt(r.l)} под ключ</div><div class="cn"><span class="live"></span>проверено ${ago(x.t)}</div></button>${hb('r:'+x.id)}</div>`}
+ return `<div class="cw"><button class="card" data-x="${esc('r:'+x.id)}">${art(k,c,t,'tile',x.i).replace(/<\/div>$/,(off?`<span class="tag">−${off}%</span>`:'<span class="tag k">в наличии</span>')+'</div>')}<div class="cb">${esc(x.b)}</div><div class="cn">${esc(x.n)}</div><div class="cp">${off?'<em>':''}${fmt(r.eur)}${off?'</em>':''}${off?`<s>${fmt(r.was)}</s>`:''}${ref?(n=>n>=2?`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`:'')(Math.round(ref/r.l)):''}</div><div class="cn">≈ ${fmt(r.l)} под ключ</div><div class="cn"><span class="live"></span>${esc(x.st||hostOf(x.u))} · ${ago(x.t)}</div></button>${hb('r:'+x.id)}</div>`}
 function rpFor(tags,kind){const liked=new Set(S.liked);return RP.map(x=>({x,sc:(liked.has(x.b)?3:0)+brandTags(x.b).filter(t=>tags.has(t)).length+(x.w?1:0)+(kind&&x.k===kind?4:0)+(hsh(x.id)%100)/1000})).sort((a,b)=>b.sc-a.sc).map(o=>o.x)}
 function rpSearch(q){const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.length)return [];const k=SYN[w.find(x=>SYN[x])]||null;return RP.filter(x=>{const h=(x.b+' '+x.n+' '+x.k).toLowerCase();return w.every(y=>h.includes(y)||(k&&SYN[y]===k&&x.k===k))})}
 let RS=[];
@@ -264,7 +277,7 @@ const EU2='AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO 
 const reg2=c=>c==='US'?'US':(c==='GB'?'UK':(EU2.includes(c)?'EU':'XX'));
 const COND={'New with tags':'новое с бирками','New without tags':'новое без бирок','New':'новое','Pre-owned':'б/у','Used':'б/у','New with defects':'новое с дефектами'};
 function rscard(x){const f=FX[x.c]||FX.USD;const eur=x.p/f,sh=x.sh==null?20:x.sh/f;const l=landed(['','',eur,0,reg2(x.lo),sh]).t;const [c,t]=PAL[hsh(x.id)%PAL.length];const k=['hoodie','tee','pants','jacket','sneaker','boot'].includes(x.k)?x.k:'tee';
- return `<div class="cw"><button class="card" data-x="${esc('s:'+x.id)}">${art(k,c,t).replace('</div>',`<span class="tag k">${esc(COND[x.co]||x.co||'ресейл')}</span></div>`)}<div class="cb">${esc(x.b)}</div><div class="cn">${esc(x.n)}</div><div class="cp">${fmt(eur)}</div><div class="cn">≈ ${fmt(l)} под ключ${x.lo?' · из '+esc(x.lo):''}</div>${x.ag?'<div class="cn" style="color:var(--ok);font-weight:600">✓ проверка подлинности</div>':''}<div class="cn"><span class="live"></span>eBay · проверено ${ago(x.t)}</div></button>${hb('s:'+x.id)}</div>`}
+ return `<div class="cw"><button class="card" data-x="${esc('s:'+x.id)}">${art(k,c,t,'tile',x.i).replace(/<\/div>$/,`<span class="tag k">${esc(COND[x.co]||x.co||'ресейл')}</span></div>`)}<div class="cb">${esc(x.b)}</div><div class="cn">${esc(x.n)}</div><div class="cp">${fmt(eur)}</div><div class="cn">≈ ${fmt(l)} под ключ${x.lo?' · из '+esc(x.lo):''}</div>${x.ag?'<div class="cn" style="color:var(--ok);font-weight:600">✓ проверка подлинности</div>':''}<div class="cn"><span class="live"></span>eBay · проверено ${ago(x.t)}</div></button>${hb('s:'+x.id)}</div>`}
 function rsSearch(q){const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.length)return [];const k=SYN[w.find(x=>SYN[x])]||null;return RS.filter(x=>(!S.auth||x.ag)&&w.every(y=>(x.b+' '+x.n+' '+x.k).toLowerCase().includes(y)||(k&&SYN[y]===k&&x.k===k)))}
 const D=window.LURK_DATA||{};
 const getJ=n=>D[n]?Promise.resolve(D[n]):fetch(n+'.json').then(r=>r.ok?r.json():Promise.reject());
@@ -275,8 +288,8 @@ const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){re
 function rsLanded(x){const f=FX[x.c]||FX.USD;const eur=x.p/f,sh=x.sh==null?null:x.sh/f;const L=landed(['','',eur,0,reg2(x.lo),sh==null?20:sh]);return {eur,sh,l:L.t,tax:L.tax}}
 function snap(k){const ty=k[0],id=k.slice(2);
  if(ty==='p'){const p=P.find(x=>x.id===id);if(!p)return null;const b=best(p);return {b:p.b,n:p.n,k:p.k,c:p.c,t:p.t,l:b?b.l:0,src:p.o.length+' предл. · сравнение цен'}}
- if(ty==='r'){const x=RPM.get(id);if(!x)return null;const [c,t]=PAL[hsh(x.id)%PAL.length];return {b:x.b,n:x.n,k:KK.includes(x.k)?x.k:'tee',c,t,l:rLanded(x).l,u:x.u,src:hostOf(x.u)}}
- if(ty==='s'){const x=RSM.get(id);if(!x)return null;const [c,t]=PAL[hsh(x.id)%PAL.length];return {b:x.b,n:x.n,k:KK.includes(x.k)?x.k:'tee',c,t,l:rsLanded(x).l,u:x.u,src:'eBay'+(x.co?' · '+(COND[x.co]||x.co):'')}}
+ if(ty==='r'){const x=RPM.get(id);if(!x)return null;const [c,t]=PAL[hsh(x.id)%PAL.length];return {b:x.b,n:x.n,k:KK.includes(x.k)?x.k:'tee',c,t,l:rLanded(x).l,u:x.u,i:x.i,src:x.st||hostOf(x.u)}}
+ if(ty==='s'){const x=RSM.get(id);if(!x)return null;const [c,t]=PAL[hsh(x.id)%PAL.length];return {b:x.b,n:x.n,k:KK.includes(x.k)?x.k:'tee',c,t,l:rsLanded(x).l,u:x.u,i:x.i,src:'eBay'+(x.co?' · '+(COND[x.co]||x.co):'')}}
  return null}
 const isSaved=k=>S.saved.some(e=>e.k===k);
 const hb=k=>`<button class="heart${isSaved(k)?' on':''}" data-sv="${esc(k)}" aria-label="Сохранить">${heartSvg}</button>`;
@@ -294,9 +307,9 @@ const hm=at=>new Date(at).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-d
 function when(at){const d=dayName(at);return (d==='Сегодня'||d==='Вчера'?d.toLowerCase():d.toLowerCase())+' в '+hm(at)}
 function scard(e){const live=snap(e.k);const s=live||e.s;if(!s)return '';const g=gone(e.k,live);const a=e.k[0]==='p'?S.alerts[e.k.slice(2)]:0;
  const down=live&&e.s&&e.s.l&&e.cty===S.country&&live.l<e.s.l*.98?e.s.l-live.l:0;
- return `<div class="cw"><button class="card" data-x="${esc(e.k)}">${art(s.k,s.c,s.t).replace('</div>',g?'<span class="tag k">нет в наличии</span></div>':down?'<span class="tag">цена ↓</span></div>':'</div>')}<div class="cb">${esc(s.b)}</div><div class="cn">${esc(s.n)}</div><div class="cp">${s.l?(e.k[0]==='p'?'от ':'≈ ')+fmt(s.l):''}</div><div class="cn">${esc(s.src||'')}</div>${down?`<div class="cn" style="color:var(--ok);font-weight:600">−${fmt(down)} с момента сохранения</div>`:''}${a?`<div class="cn" style="color:var(--red)">Уведомим, если ≤ ${fmt(a)}</div>`:''}</button>${hb(e.k)}</div>`}
+ return `<div class="cw"><button class="card" data-x="${esc(e.k)}">${art(s.k,s.c,s.t,'tile',s.i).replace(/<\/div>$/,g?'<span class="tag k">нет в наличии</span></div>':down?'<span class="tag">цена ↓</span></div>':'</div>')}<div class="cb">${esc(s.b)}</div><div class="cn">${esc(s.n)}</div><div class="cp">${s.l?(e.k[0]==='p'?'от ':'≈ ')+fmt(s.l):''}</div><div class="cn">${esc(s.src||'')}</div>${down?`<div class="cn" style="color:var(--ok);font-weight:600">−${fmt(down)} с момента сохранения</div>`:''}${a?`<div class="cn" style="color:var(--red)">Уведомим, если ≤ ${fmt(a)}</div>`:''}</button>${hb(e.k)}</div>`}
 function hrow(e){const live=snap(e.k);const s=live||e.s;if(!s)return '';const g=gone(e.k,live);
- return `<div class="hr"><button class="hrb" data-x="${esc(e.k)}">${art(s.k,s.c,s.t,'th')}<div class="hi"><b>${esc(s.b)}</b><span>${esc(s.n)}</span><span>${s.l?(e.k[0]==='p'?'от ':'≈ ')+fmt(s.l)+' · ':''}${esc(s.src||'')}${g?' · нет в наличии':''}</span><span class="ti">${hm(e.at)}${e.q?` · искал «${esc(e.q)}»`:''}${e.o?' · открывал сайт':''}</span></div></button>${hb(e.k)}<button class="hx" data-hdel="${esc(e.k)}" aria-label="Удалить из истории">✕</button></div>`}
+ return `<div class="hr"><button class="hrb" data-x="${esc(e.k)}">${art(s.k,s.c,s.t,'th',s.i)}<div class="hi"><b>${esc(s.b)}</b><span>${esc(s.n)}</span><span>${s.l?(e.k[0]==='p'?'от ':'≈ ')+fmt(s.l)+' · ':''}${esc(s.src||'')}${g?' · нет в наличии':''}</span><span class="ti">${hm(e.at)}${e.q?` · искал «${esc(e.q)}»`:''}${e.o?' · открывал сайт':''}</span></div></button>${hb(e.k)}<button class="hx" data-hdel="${esc(e.k)}" aria-label="Удалить из истории">✕</button></div>`}
 function hList(){const q=hq.trim().toLowerCase();const L=S.hist.filter(e=>{const s=snap(e.k)||e.s;return s&&(!q||[s.b,s.n,s.src,e.q].join(' ').toLowerCase().includes(q))});
  if(!L.length)return `<div class="empty">${q?'В истории такого нет. Попробуй название бренда или магазина.':'Здесь будут вещи, которые ты открывал. Если забудешь, что и где смотрел, найдёшь здесь.'}</div>`;
  let last='';return L.map(e=>{const d=dayName(e.at);const h=d!==last?`<div class="day">${d}</div>`:'';last=d;return h+hrow(e)}).join('')}
@@ -309,8 +322,8 @@ function closeSheet(){$('sh').classList.remove('open');if(tab==='home'||tab==='f
 function seenLine(k,prev){const sv=S.saved.find(e=>e.k===k);const b=[];if(prev&&Date.now()-prev.at>6e4)b.push('Ты смотрел это '+when(prev.at)+(prev.q?` (искал «${esc(prev.q)}»)`:''));if(sv)b.push('Сохранено '+when(sv.at));return b.length?`<div class="when">${b.join(' · ')}</div>`:''}
 function xsheet(k,prev){const ty=k[0],id=k.slice(2);const x=ty==='r'?RPM.get(id):RSM.get(id);const e=prev||S.saved.find(h=>h.k===k);const live=snap(k);const s=live||(e&&e.s);if(!s)return;
  let body='';
- if(x&&ty==='r'){const r=rLanded(x);const L=landed(['','',r.eur,0,regionOf(x.b),15]);const off=r.was?Math.round((1-x.p/x.w)*100):0;
-  body=`<div class="offer best"><div><span class="os">${esc(s.src)}</span><span class="ot">Сайт бренда</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)} · в наличии</div>${x.s&&x.s.length?`<div class="om">Размеры: ${x.s.map(esc).join(', ')}</div>`:''}<div class="om">${L.tax?'≈ пошлина и НДС '+fmt(L.tax):'без таможни'} · доставка ≈ ${fmt(15)}</div></div>
+ if(x&&ty==='r'){const r=rLanded(x);const L=landed(['','',r.eur,0,x.r||regionOf(x.b),15]);const off=r.was?Math.round((1-x.p/x.w)*100):0;
+  body=`<div class="offer best"><div><span class="os">${esc(s.src)}</span><span class="ot">${x.st?'Магазин':'Сайт бренда'}</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)} · в наличии</div>${x.s&&x.s.length?`<div class="om">Размеры: ${x.s.map(esc).join(', ')}</div>`:''}<div class="om">${L.tax?'≈ пошлина и НДС '+fmt(L.tax):'без таможни'} · доставка ≈ ${fmt(15)}</div></div>
   <div class="op">${fmt(L.t)}<small>${off?`<s>${fmt(r.was)}</s> `:''}цена ${fmt(r.eur)}${off?' · −'+off+'%':''}</small></div><a class="buy" href="${esc(x.u)}" data-out="${esc(k)}" target="_blank" rel="noopener">Открыть на ${esc(s.src)} ↗</a></div>`}
  else if(x&&ty==='s'){const r=rsLanded(x);
   body=`<div class="offer best"><div><span class="os">eBay</span><span class="ot">Ресейл</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)}${x.co?' · '+esc(COND[x.co]||x.co):''}${x.lo?' · из '+esc(x.lo):''}</div><div class="om">${x.ag?'<span class="ok">Проверка подлинности eBay</span> · ':''}${x.sf?'продавец: '+esc(x.sf)+'% положительных':''}</div><div class="om">${r.tax?'≈ пошлина и НДС '+fmt(r.tax)+' · ':''}${r.sh==null?'доставка уточняется (взяли ≈ 20 €)':r.sh?'доставка '+fmt(r.sh):'бесплатная доставка'}</div></div>
@@ -318,9 +331,9 @@ function xsheet(k,prev){const ty=k[0],id=k.slice(2);const x=ty==='r'?RPM.get(id)
  else body=`<div class="empty">Этой вещи нет в последней проверке: скорее всего, её купили или сняли с продажи.${s.u?` <a href="${esc(s.u)}" data-out="${esc(k)}" target="_blank" rel="noopener">Проверить ссылку ↗</a>`:''}</div>`;
  const sim=RP.length?rpFor(new Set(brandTags(s.b)),s.k).filter(y=>'r:'+y.id!==k).slice(0,8):[];
  $('sp').innerHTML=`<div class="grab"><button data-close>Закрыть</button><button class="heart ${isSaved(k)?'on':''}" data-sv="${esc(k)}" aria-label="Сохранить" style="position:static;background:var(--sur)">${heartSvg}</button></div>
- ${art(s.k,s.c,s.t,'hero')}<div class="pt">${esc(s.b)}<br>${esc(s.n)}</div><div class="sub" style="margin:4px 0 0">Цена под ключ для: ${C[S.country][0]} (примерно)</div>${seenLine(k,prev)}${body}
+ ${art(s.k,s.c,s.t,'hero',s.i)}<div class="pt">${esc(s.b)}<br>${esc(s.n)}</div><div class="sub" style="margin:4px 0 0">Цена под ключ для: ${C[S.country][0]} (примерно)</div>${seenLine(k,prev)}${body}
  ${sim.length?`<h2>Похожее</h2><div class="rail">${sim.map(y=>rcard(y)).join('')}</div>`:''}
- <p class="note">Ссылка ведёт прямо на ${ty==='s'?'объявление eBay':'сайт бренда'}. Подлинность гарантирует продавец или площадка.</p>`;
+ ${vbtn(s.b+' '+s.n)}<p class="note">Ссылка ведёт прямо на ${ty==='s'?'объявление eBay':x&&x.st?'сайт магазина '+esc(x.st):'сайт бренда'}. Подлинность гарантирует продавец или площадка.</p>`;
  $('sh').classList.add('open')}
 function loadResale(){getJ('resale').then(d=>{RS=Array.isArray(d)?d.filter(x=>x&&x.u&&/^https:\/\//.test(x.u)&&x.p>0):[];RSM=new Map(RS.map(x=>[x.id,x]));LD.s=true;render()}).catch(()=>{LD.s=true})}
 function loadProducts(){getJ('products').then(d=>{RP=Array.isArray(d)?d.filter(x=>x&&x.u&&/^https:\/\//.test(x.u)&&x.p>0):[];RPM=new Map(RP.map(x=>[x.id,x]));LD.r=true;render()}).catch(()=>{LD.r=true})}
@@ -357,14 +370,22 @@ function home(){const tags=userTags();const sale=P.filter(p=>p.o.some(o=>o[3]));
  ${S.hist.length?`<h2>Ты недавно смотрел<a class="hl" href="#" data-go="hist">вся история</a></h2><div class="rail">${S.hist.slice(0,10).map(scard).join('')}</div>`:''}
  ${goBrands()}
  <h2>Скидки сейчас <small>в официальных магазинах</small></h2><div class="rail">${sale.map(p=>card(p,'shop')).join('')}</div>
- ${RP.length?`<h2>В наличии у брендов <small>реальные цены</small></h2><div class="rail">${rpFor(tags).slice(0,14).map(x=>rcard(x)).join('')}</div>`:''}
+ ${RP.length?`<h2>В наличии сейчас <small>магазины и бренды, реальные цены</small></h2><div class="rail">${rpFor(tags).slice(0,14).map(x=>rcard(x)).join('')}</div>`:''}
+ <h2>Лента Vinted <small>свежее по твоим брендам</small></h2>${vfeed()}<p class="note">Откроется Vinted с новыми объявлениями. Свои запросы добавляй во вкладке «Ресейл».</p>
  <h2>Инди-бренды в твоём вкусе</h2><div class="rail">${inds.map(brandCard).join('')}</div>
  <h2>Ближайшие дропы</h2>${DROPS.slice(0,3).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}`}
+const VD={EE:'vinted.ee',FI:'vinted.fi',DE:'vinted.de',FR:'vinted.fr',GB:'vinted.co.uk',US:'vinted.com'};
+const vUrl=(q,max)=>`https://www.${VD[S.country]||'vinted.ee'}/catalog?search_text=${encodeURIComponent(q)}&order=newest_first${max?'&price_to='+Math.round(max):''}`;
+const vq=q=>q.replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim().split(' ').slice(0,6).join(' ');
+const vbtn=q=>`<a class="sec" href="${esc(vUrl(vq(q)))}" target="_blank" rel="noopener">Поискать б/у на Vinted ↗</a>`;
+function vfeed(){const saved=S.vs||[];const liked=S.liked.filter(b=>!saved.some(x=>x.toLowerCase()===b.toLowerCase()));
+ return `<div class="vrow">${saved.map(q=>`<a class="vchip" href="${esc(vUrl(q))}" target="_blank" rel="noopener"><i></i>${esc(q)}<button data-vdel="${esc(q)}" aria-label="Убрать из ленты">✕</button></a>`).join('')}${liked.map(b=>`<a class="vchip" href="${esc(vUrl(b))}" target="_blank" rel="noopener"><i></i>${esc(b)}</a>`).join('')}</div>`}
 function brandFor(q){const l=q.toLowerCase();let best=null;for(const x of BR){for(const n of [x.n,...(x.a||[])]){const m=n.toLowerCase();if((l===m||l.startsWith(m+' '))&&(!best||m.length>best[1]))best=[x,m.length]}}return best&&best[0]}
 function noHit(q){const br=brandFor(q);const e=encodeURIComponent(q);const shops=new Set(RP.map(x=>x.b)).size;
  const go=(u,t,d)=>`<a class="golink" style="text-decoration:none;margin-top:8px" href="${esc(u)}" target="_blank" rel="noopener"><span>${t}<small>${d}</small></span>↗</a>`;
- return `<div class="empty" style="text-align:left"><b style="color:var(--ink)">В Lurk пока нет «${esc(q)}»</b><br>Это не значит, что вещи нет нигде. Сейчас в Lurk подключены только ${shops||17} инди-брендов с реальными ценами${RS.length?'':', а ресейл eBay ещё не включён'}. Остальные цены в прототипе — пример.</div>
+ return `<div class="empty" style="text-align:left"><b style="color:var(--ink)">В Lurk пока нет «${esc(q)}»</b><br>Это не значит, что вещи нет нигде. Реальные цены в Lurk пока есть от ${shops||17} брендов из ${new Set(RP.map(x=>x.st||x.b)).size} магазинов${RS.length?'':', а ресейл eBay ещё не включён'}. Остальные цены в прототипе — пример.</div>
  <h2>Поищи прямо сейчас <small>откроется сайт площадки</small></h2>
+ ${go(vUrl(q),'Vinted','сначала новые объявления по запросу «'+esc(q)+'»')}
  ${go('https://www.ebay.com/sch/i.html?_nkw='+e,'eBay','все объявления по запросу «'+esc(q)+'»')}
  ${go('https://www.vestiairecollective.com/search/?q='+e,'Vestiaire Collective','ресейл с проверкой подлинности')}
  ${br?`<h2>Бренд</h2>`+bRow(br):''}`}
@@ -379,8 +400,8 @@ function search(){const q=$('q').value;let body='';
   `<h2>Бренды в этом стиле</h2><div class="rail">${ranked.filter(x=>x.v).slice(0,8).map(brandCard).join('')}</div>`+(q.trim()?'':'<h2>Все бренды</h2>'+goBrands())}
  else{const list=match(q).filter(p=>best(p,seg));
   const real=seg==='shop'?rpSearch(q):[];const rs=seg==='resale'?rsSearch(q):[];
-  body=(real.length?`<h2>На сайтах брендов <small>${real.length} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+
-  (seg==='resale'?`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`:'')+
+  body=(real.length?`<h2>В магазинах <small>${real.length} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+
+  (seg==='resale'?`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`+(q.trim()?`<a class="vlink" href="${esc(vUrl(q.trim()))}" target="_blank" rel="noopener"><span>Vinted: «${esc(q.trim())}»<small>свежие объявления сначала · откроется Vinted</small></span>↗</a>${(S.vs||[]).some(x=>x.toLowerCase()===q.trim().toLowerCase())?'':`<button class="sec" style="width:100%;background:none;cursor:pointer" data-vsave="${esc(q.trim())}">+ Добавить «${esc(q.trim())}» в ленту Vinted</button>`}`:`<h2>Лента Vinted <small>сначала новые</small></h2>${vfeed()}<p class="note">Твои бренды и сохранённые запросы. Нажми, и откроются свежие объявления на Vinted.</p>`):'')+
   (rs.length?`<h2>На ресейле сейчас <small>${rs.length} · eBay, реальные цены</small></h2><div class="grid">${rs.slice(0,24).map(rscard).join('')}</div><p class="note">Объявления eBay. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны. Подлинность проверяет eBay только у вещей с зелёной отметкой.</p>`+(list.length?'<h2>Другие площадки <small>демо</small></h2>':''):'')+(seg==='resale'?'':`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`)+
   ((real.length||rs.length)&&!list.length?'':list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:(q.trim()?noHit(q.trim()):`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`))}
  const rq=!q.trim()&&S.qs.length&&!photo?`<div class="qs">Недавние запросы:${S.qs.map(x=>`<button class="chip" data-qs="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:'';
@@ -406,19 +427,21 @@ function sheet(id,prev){const p=P.find(x=>x.id===id);const os=p.o.map(o=>({o,...
  ${os.map((x,i)=>{const o=x.o;const au=AUTH[o[0]]||o[6];return `<div class="offer${i?'':' best'}"><div><span class="os">${SITES[o[0]][0]}</span><span class="ot">${o[1]==='shop'?'Магазин':'Ресейл'}</span><div class="om"><span class="live"></span>Ссылка проверена ${o[7]} мин назад · размеры ${o[8]}</div><div class="om">${au?'<span class="ok">Проверка подлинности</span> · ':''}${x.tax?'вкл. пошлину и НДС '+fmt(x.tax):'без таможни'}${o[5]?' · доставка '+fmt(o[5]):''}</div></div>
   <div class="op">${fmt(x.t)}<small>${o[3]?`<s>${fmt(o[3])}</s> `:''}цена ${fmt(o[2])}</small></div><a class="buy" href="${url(o[0],p.b+' '+p.n)}" data-out="p:${id}" target="_blank" rel="noopener">${i?'Открыть':'Лучшая цена · открыть'} на ${SITES[o[0]][0]} ↗</a></div>`}).join('')}
  <div class="alert"><label for="al">Уведомить, если цена ниже</label><input id="al" type="number" inputmode="numeric" value="${S.alerts[id]?Math.round(S.alerts[id]*RATE[cur()]):Math.round(os[0].t*.85*RATE[cur()])}"><button data-alert="${id}">Следить</button></div>
- <p class="note">Подлинность гарантирует продавец или площадка. Мы показываем, где купить, и отмечаем площадки с проверкой.</p>`;
+ ${vbtn(p.b+' '+p.n)}<p class="note">Подлинность гарантирует продавец или площадка. Мы показываем, где купить, и отмечаем площадки с проверкой.</p>`;
  $('sh').classList.add('open')}
 const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'],['search','Поиск','<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/>'],['drops','Дропы','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'],['favs','Избранное','<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>'],['profile','Профиль','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6 8-6s7 1.5 8 6"/>']];
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
  $('m').innerHTML={home,search,drops,favs,profile,brands}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-x],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
  if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go==='hist'?(fseg='hist','favs'):t.dataset.go;render();$('m').scrollTop=0}
  else if(t.dataset.bseg!==undefined){bseg=t.dataset.bseg;bshow=60;render()}
  else if('bver' in t.dataset){bver=!bver;bshow=60;render()}
  else if('more' in t.dataset){bshow+=60;$('blist').innerHTML=bList()}
  else if(t.dataset.tab){tab=t.dataset.tab;render();$('m').scrollTop=0}
  else if(t.dataset.seg){seg=t.dataset.seg;render()}
+ else if(t.dataset.vsave){const q=t.dataset.vsave;S.vs=[q,...(S.vs||[]).filter(x=>x.toLowerCase()!==q.toLowerCase())].slice(0,20);save();render();toast('Добавлено в ленту Vinted')}
+ else if(t.dataset.vdel){e.preventDefault();e.stopPropagation();S.vs=(S.vs||[]).filter(x=>x!==t.dataset.vdel);save();render()}
  else if(t.dataset.x){openItem(t.dataset.x)}
  else if(t.dataset.sv){toggleSave(t.dataset.sv)}
  else if(t.dataset.out){const h=S.hist.find(e=>e.k===t.dataset.out);if(h){h.o=Date.now();save()}}
