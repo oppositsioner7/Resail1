@@ -220,6 +220,19 @@ let bver=false,BR=[],bq='',bseg='',btag='',btier='',bstat='',bshow=60,prev='home
 const SEG={'japan-avant':'Японский авангард','japan-street':'Японский стритвир','asia-contemporary':'Корея, Китай и Азия','eu-avant':'Европейский авангард','eu-luxury':'Европейский люкс','eu-street':'Европейский стритвир','fr-underground':'Французский андеграунд','us-designer':'Американские дизайнеры','us-street':'Американский стритвир','indie-insta':'Instagram-бренды','techwear-outdoor':'Техвир и аутдор','sneakers-footwear':'Кроссовки и обувь','workwear-heritage':'Ворквир и денним'};
 const findBR=b=>{const k=b.toLowerCase();return BR.find(x=>x.n.toLowerCase()===k)};
 const brandTags=b=>INDIE.find(x=>x.b===b)?.tags||findBR(b)?.t||[];
+let RP=[];
+const FX={EUR:1,USD:1.08,GBP:.86,CAD:1.47,AUD:1.65,NZD:1.8,JPY:165,KRW:1450,CNY:7.7,HKD:8.4,SEK:11.5,DKK:7.46,NOK:11.7,CHF:.94,PLN:4.3};
+const EUC=['Austria','Belgium','Bulgaria','Croatia','Cyprus','Czechia','Czech Republic','Denmark','Estonia','Finland','France','Germany','Greece','Hungary','Ireland','Italy','Latvia','Lithuania','Luxembourg','Malta','Netherlands','Poland','Portugal','Romania','Slovakia','Slovenia','Spain','Sweden'];
+function regionOf(b){const c=(findBR(b)?.c||'').trim();if(/^(USA|United States)/.test(c))return 'US';if(/^(UK|United Kingdom|England)/.test(c))return 'UK';if(EUC.includes(c))return 'EU';return c?'XX':'US'}
+function rLanded(x){const eur=x.p/(FX[x.c]||FX.USD);return {eur,l:landed(['','',eur,0,regionOf(x.b),15]).t,was:x.w?x.w/(FX[x.c]||FX.USD):0}}
+function ago(t){const m=Math.max(0,Math.round((Date.now()-Date.parse(t))/6e4));if(!isFinite(m))return '';if(m<60)return m+' мин назад';const h=Math.round(m/60);if(h<48)return h+' ч назад';return Math.round(h/24)+' дн назад'}
+const PAL=[['#1b1b1b','#e7e4de'],['#3a3a3a','#e6e6e6'],['#5c5650','#ebe6df'],['#2f3d57','#e2e7ef'],['#7b2d2a','#f2e4e1'],['#6b7d5a','#e9eee3'],['#8a8174','#f1ede6'],['#4b5a6e','#e4e9ef']];
+const hsh=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
+function rcard(x,ref){const r=rLanded(x);const off=r.was?Math.round((1-x.p/x.w)*100):0;const [c,t]=PAL[hsh(x.id)%PAL.length];const k=['hoodie','tee','pants','jacket','sneaker','boot'].includes(x.k)?x.k:'tee';
+ return `<div><a class="card" href="${esc(x.u)}" target="_blank" rel="noopener" style="text-decoration:none">${art(k,c,t).replace('</div>',(off?`<span class="tag">−${off}%</span>`:'<span class="tag k">в наличии</span>')+'</div>')}<div class="cb">${esc(x.b)}</div><div class="cn">${esc(x.n)}</div><div class="cp">${off?'<em>':''}${fmt(r.eur)}${off?'</em>':''}${off?`<s>${fmt(r.was)}</s>`:''}${ref?(n=>n>=2?`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`:'')(Math.round(ref/r.l)):''}</div><div class="cn">≈ ${fmt(r.l)} под ключ</div><div class="cn"><span class="live"></span>проверено ${ago(x.t)}</div></a></div>`}
+function rpFor(tags,kind){const liked=new Set(S.liked);return RP.map(x=>({x,sc:(liked.has(x.b)?3:0)+brandTags(x.b).filter(t=>tags.has(t)).length+(x.w?1:0)+(kind&&x.k===kind?4:0)+(hsh(x.id)%100)/1000})).sort((a,b)=>b.sc-a.sc).map(o=>o.x)}
+function rpSearch(q){const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.length)return [];const k=SYN[w.find(x=>SYN[x])]||null;return RP.filter(x=>{const h=(x.b+' '+x.n+' '+x.k).toLowerCase();return w.every(y=>h.includes(y)||(k&&SYN[y]===k&&x.k===k))})}
+function loadProducts(){fetch('products.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{RP=Array.isArray(d)?d.filter(x=>x&&x.u&&/^https:\/\//.test(x.u)&&x.p>0):[];render()}).catch(()=>{})}
 function loadBrands(){fetch('brands.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{BR=Array.isArray(d)?d:[];const have=new Set(INDIE.map(x=>x.b.toLowerCase()));BR.filter(x=>x.s==='indie-insta'&&!have.has(x.n.toLowerCase())).forEach(x=>INDIE.push({b:x.n,city:[x.ci,x.c].filter(Boolean).join(', '),url:x.w?'https://'+x.w:'',ig:x.ig,tags:x.t,cl:'',v:x.cf!=='low'}));render()}).catch(()=>{})}
 function userTags(){const t=new Set();S.liked.forEach(b=>{P.filter(p=>p.b.startsWith(b)).forEach(p=>p.tags.forEach(x=>t.add(x)));brandTags(b).forEach(x=>t.add(x))});return t}
 const TAGRU={dark:'тёмное',avant:'авангард',luxury:'люкс',punk:'панк',gothic:'готика',japan:'японское',korea:'корейское',china:'китайское',street:'стрит',skate:'скейт',y2k:'Y2K',rave:'рейв',minimal:'минимализм',tailoring:'костюмы',sport:'спорт',techwear:'техвир',outdoor:'аутдор',workwear:'ворквир',military:'милитари',denim:'денним',grunge:'гранж',washed:'варёное',rhinestone:'стразы',basics:'база',archive:'архив',vintage:'винтаж',craft:'ремесло',knit:'трикотаж',leather:'кожа',footwear:'обувь',preppy:'преппи',graphic:'графика',artisanal:'артизанал'};
@@ -252,6 +265,7 @@ function home(){const tags=userTags();const sale=P.filter(p=>p.o.some(o=>o[3]));
  return `<h2>Для тебя</h2><p class="sub">Ты любишь: ${S.liked.map(esc).join(', ')||'ничего не выбрано'} · <a href="#" data-go="profile">изменить</a></p>
  ${goBrands()}
  <h2>Скидки сейчас <small>в официальных магазинах</small></h2><div class="rail">${sale.map(p=>card(p,'shop')).join('')}</div>
+ ${RP.length?`<h2>В наличии у брендов <small>реальные цены</small></h2><div class="rail">${rpFor(tags).slice(0,14).map(x=>rcard(x)).join('')}</div>`:''}
  <h2>Инди-бренды в твоём вкусе</h2><div class="rail">${inds.map(brandCard).join('')}</div>
  <h2>Ближайшие дропы</h2>${DROPS.slice(0,3).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}`}
 function search(){const q=$('q').value;let body='';
@@ -261,10 +275,11 @@ function search(){const q=$('q').value;let body='';
   const items=IND.map(i=>({...i,sc:brandTags(i.b).filter(t=>tags.has(t)).length})).sort((a,b)=>b.sc-a.sc);
   const ref=src?best(src):null;
   body=(src&&q.trim()?`<div class="vs">${art(src.k,src.c,src.t)}<div><div class="cb" style="margin:0">Похоже на ${esc(src.b)} ${esc(src.n)}</div><div class="cn">оригинал от ${fmt(ref.l)} · ниже вещи в том же стиле</div></div></div>`:`<p class="sub" style="margin-top:12px">Не знаешь, что хочешь? Вот вещи под твой вкус от небольших брендов.</p>`)+
-  `<div class="grid">${items.map(i=>`<div>${(u=>u?`<a class="card" href="${u}" target="_blank" rel="noopener" style="text-decoration:none">`:'<div class="card">')(INDIE.find(x=>x.b===i.b).url)}${art(i.k,i.c,i.t).replace('</div>','<span class="tag k">инди</span></div>')}<div class="cb">${esc(i.b)}</div><div class="cn">${esc(i.n)}</div><div class="cp">${fmt(i.p)}${ref&&q.trim()?(n=>`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`)(Math.max(2,Math.round(ref.l/i.p))):''}</div>${INDIE.find(x=>x.b===i.b).url?'</a>':'</div>'}</div>`).join('')}</div>`+
+  (RP.length?`<div class="grid">${rpFor(tags,src&&q.trim()?src.k:null).slice(0,24).map(x=>rcard(x,ref&&q.trim()?ref.l:0)).join('')}</div><p class="note">Реальные товары и цены с официальных сайтов брендов. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны.</p>`:`<div class="grid">${items.map(i=>`<div>${(u=>u?`<a class="card" href="${u}" target="_blank" rel="noopener" style="text-decoration:none">`:'<div class="card">')(INDIE.find(x=>x.b===i.b).url)}${art(i.k,i.c,i.t).replace('</div>','<span class="tag k">инди</span></div>')}<div class="cb">${esc(i.b)}</div><div class="cn">${esc(i.n)}</div><div class="cp">${fmt(i.p)}${ref&&q.trim()?(n=>`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`)(Math.max(2,Math.round(ref.l/i.p))):''}</div>${INDIE.find(x=>x.b===i.b).url?'</a>':'</div>'}</div>`).join('')}</div>`)+
   `<h2>Бренды в этом стиле</h2><div class="rail">${ranked.filter(x=>x.v).slice(0,8).map(brandCard).join('')}</div>`+(q.trim()?'':'<h2>Все бренды</h2>'+goBrands())}
  else{const list=match(q).filter(p=>best(p,seg));
-  body=`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`+
+  const real=seg==='shop'?rpSearch(q):[];
+  body=(real.length?`<h2>На сайтах брендов <small>${real.length} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`+
   (list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`)}
  return f+body}
 function drops(){let last=-1;return `<h2>Дропы</h2><p class="sub">Время по твоему часовому поясу. Напомним за 15 минут до старта.</p>`+DROPS.map((d,i)=>{const h=d[0]!==last?`<div class="day">${dayLabel(d[0])}</div>`:'';last=d[0];return h+dropRow(d,i)}).join('')}
@@ -310,7 +325,7 @@ document.addEventListener('change',e=>{const id=e.target.id;if(id==='cty'){S.cou
 document.addEventListener('input',e=>{if(e.target.id==='bq'){bq=e.target.value;bshow=60;$('blist').innerHTML=bList()}});
 $('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
 $('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
-applyTheme();render();loadBrands();
+applyTheme();render();loadBrands();loadProducts();
 }
 </script>
 </body>

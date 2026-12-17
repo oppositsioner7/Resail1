@@ -1,0 +1,25 @@
+{
+  "_comment": "Brand stores to pull products from (public Shopify product feeds). Only official domains confirmed in research/brands.json.",
+  "shopify": [
+    {"brand": "Alurehope", "host": "alurehope.us"},
+    {"brand": "Reinvigorate", "host": "reinvigorate.shop"},
+    {"brand": "RBD Studios", "host": "rbdstudios.store"},
+    {"brand": "Loverock Apparel", "host": "loverockapparel.com"},
+    {"brand": "Bravest Studios", "host": "braveststudios.com"},
+    {"brand": "Divine Lyfe", "host": "divinelyfe.com"},
+    {"brand": "Ryder Studios", "host": "ryderstudios.us"},
+    {"brand": "Jaded London", "host": "jadedldn.com"},
+    {"brand": "Cole Buxton", "host": "colebuxton.com"},
+    {"brand": "Broken Planet Market", "host": "brokenplanet.com"},
+    {"brand": "Represent", "host": "representclo.com"},
+    {"brand": "Hellstar", "host": "hellstar.com"},
+    {"brand": "Warren Lotas", "host": "warrenlotas.com"},
+    {"brand": "Mnml", "host": "mnml.la"},
+    {"brand": "Mister Green", "host": "mistergreen.la"},
+    {"brand": "Aelfric Eden", "host": "aelfriceden.com"},
+    {"brand": "Syna World", "host": "syna.store"},
+    {"brand": "Eric Emanuel", "host": "ericemanuel.com"},
+    {"brand": "Madhappy", "host": "madhappy.com"},
+    {"brand": "Denim Tears", "host": "denimtears.com"}
+  ]
+}
