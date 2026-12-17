@@ -2,7 +2,16 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lurk">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Lurk прототип</title>
 <meta name="claude:search" content="Прототип мобильного приложения для поиска одежды: официальные магазины со скидками, ресейл и похожие вещи от инди и Instagram-брендов. Есть лента рекомендаций, календарь дропов, избранное с уведомлениями о цене и расчёт цены с доставкой и налогами. Похоже на Lyst или Shop. Чёрно-белый интерфейс с цветными ценниками, в настройках можно выбрать светлую или тёмную тему и акцентный цвет.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +32,7 @@ body{background:var(--out);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-s
 button,input,select{font:inherit;color:inherit}
 a{color:inherit}
 .app{max-width:520px;height:100%;margin:0 auto;background:var(--bg);display:flex;flex-direction:column;position:relative}
-header{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+header{padding:max(14px,env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid var(--line)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .logo{font:800 26px/1 Archivo,sans-serif;letter-spacing:-.03em}
 .logo i{font-style:normal;color:var(--red)}
@@ -424,6 +433,7 @@ document.addEventListener('input',e=>{if(e.target.id==='bq'){bq=e.target.value;b
 $('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
 $('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
 applyTheme();render();loadBrands();loadProducts();loadResale();
+if('serviceWorker' in navigator&&/(^|\.)github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
 </body>

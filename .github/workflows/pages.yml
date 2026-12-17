@@ -1,0 +1,38 @@
+name: Publish app to GitHub Pages
+
+# The app (prototype/) goes live at https://<owner>.github.io/<repo>/
+# after every change and after each scheduled data refresh.
+on:
+  push:
+    branches: [main]
+    paths: ["prototype/**", ".github/workflows/pages.yml"]
+  workflow_run:
+    workflows: ["Refresh product data"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: prototype
+      - id: deployment
+        uses: actions/deploy-pages@v4
