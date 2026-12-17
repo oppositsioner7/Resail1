@@ -1,0 +1,180 @@
+"""Pull resale listings from eBay (official Browse API) for brands in the Lurk database.
+
+Needs an eBay developer keyset (free, developer.ebay.com), passed as environment variables:
+  EBAY_CLIENT_ID       App ID (Client ID) of a Production keyset
+  EBAY_CLIENT_SECRET   Cert ID (Client Secret)
+Optional:
+  EBAY_CAMPAIGN_ID     eBay Partner Network campaign id -> affiliate links
+  EBAY_MARKETS         comma list, default "EBAY_US,EBAY_DE,EBAY_GB"
+  EBAY_SHIP_TO         country for shipping estimates, default "EE"
+  EBAY_MAX_BRANDS      how many brands to query, default 150
+  EBAY_PER_BRAND       listings per brand and market, default 40
+
+Writes:
+  data/resale/ebay.json      full normalised listings
+  prototype/resale.json      compact list used by the prototype
+  data/ebay-report.json      counts and errors
+
+Usage:  python3 ingest/ebay.py [brand name ...]
+"""
+import base64
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from shopify import kind_of  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://api.ebay.com"
+CSA = "11450"  # Clothing, Shoes & Accessories
+TIMEOUT = 25
+# titles that signal fakes or "inspired" items: never shown
+BAD = re.compile(r"\b(replica|reps?|1:1|ua|unauthori[sz]ed|inspired|dupe|fake|bootleg|not (authentic|original|genuine)|style of|look ?alike|custom made|homage)\b", re.I)
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]+", "", s.lower().replace("&", "and"))
+
+
+def token(cid, secret):
+    req = urllib.request.Request(
+        f"{API}/identity/v1/oauth2/token",
+        data=urllib.parse.urlencode({"grant_type": "client_credentials",
+                                     "scope": "https://api.ebay.com/oauth/api_scope"}).encode(),
+        headers={"Authorization": "Basic " + base64.b64encode(f"{cid}:{secret}".encode()).decode(),
+                 "Content-Type": "application/x-www-form-urlencoded"})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        return json.loads(r.read())["access_token"]
+
+
+def search(tok, market, q, limit, ship_to, campaign):
+    params = {"q": q, "category_ids": CSA, "limit": str(limit), "sort": "newlyListed",
+              "filter": "buyingOptions:{FIXED_PRICE}"}
+    # eBay expects the location value URL-encoded: contextualLocation=country%3DEE
+    ctx = "contextualLocation=" + urllib.parse.quote(f"country={ship_to}", safe="")
+    if campaign:
+        ctx = f"affiliateCampaignId={campaign}," + ctx
+    req = urllib.request.Request(
+        f"{API}/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(params),
+        headers={"Authorization": f"Bearer {tok}", "X-EBAY-C-MARKETPLACE-ID": market,
+                 "X-EBAY-C-ENDUSERCTX": ctx})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        return json.loads(r.read()).get("itemSummaries") or []
+
+
+def matches_brand(title, brand, aliases):
+    t = norm(title)
+    return any(len(norm(n)) >= 3 and norm(n) in t for n in [brand, *aliases])
+
+
+def money(m):
+    try:
+        return round(float(m["value"]), 2), m.get("currency", "")
+    except (TypeError, KeyError, ValueError):
+        return None, ""
+
+
+def normalise(it, brand, aliases, market, checked):
+    """One eBay item summary -> Lurk listing, or None if it should not be shown."""
+    title = (it.get("title") or "").strip()
+    if not title or BAD.search(title) or not matches_brand(title, brand, aliases):
+        return None
+    price, cur = money(it.get("price"))
+    url = it.get("itemAffiliateWebUrl") or it.get("itemWebUrl") or ""
+    if not price or not url.startswith("https://"):
+        return None
+    ship = None
+    for o in it.get("shippingOptions") or []:
+        v, _ = money(o.get("shippingCost"))
+        if v is not None:
+            ship = v if ship is None else min(ship, v)
+    seller = it.get("seller") or {}
+    return {
+        "id": f"ebay:{it.get('itemId')}",
+        "brand": brand,
+        "title": title,
+        "kind": kind_of({"title": title, "product_type": ""}),
+        "price": price,
+        "currency": cur,
+        "shipping": ship,
+        "condition": it.get("condition") or "",
+        "url": url,
+        "image": (it.get("image") or {}).get("imageUrl", ""),
+        "location": (it.get("itemLocation") or {}).get("country", ""),
+        "authenticityGuarantee": "AUTHENTICITY_GUARANTEE" in (it.get("qualifiedPrograms") or []),
+        "sellerFeedback": seller.get("feedbackPercentage") or "",
+        "sellerScore": seller.get("feedbackScore"),
+        "market": market,
+        "checkedAt": checked,
+    }
+
+
+def pick_brands(limit, only):
+    db = json.loads((ROOT / "research" / "brands.json").read_text())
+    if only:
+        want = {norm(x) for x in only}
+        return [b for b in db if norm(b["name"]) in want]
+    rank = {"high": 0, "medium": 1, "low": 2}
+    keep = [b for b in db if b.get("confidence") != "low" and b.get("archiveValue") in ("high", "medium")]
+    keep.sort(key=lambda b: (rank.get(b.get("archiveValue"), 3), rank.get(b.get("confidence"), 3), b["name"]))
+    return keep[:limit]
+
+
+def compact(x):
+    return {"id": x["id"], "b": x["brand"], "n": x["title"], "k": x["kind"], "p": x["price"], "c": x["currency"],
+            "sh": x["shipping"], "co": x["condition"], "u": x["url"], "i": x["image"], "lo": x["location"],
+            "ag": x["authenticityGuarantee"], "sf": x["sellerFeedback"], "m": x["market"], "t": x["checkedAt"]}
+
+
+def main(argv):
+    cid, secret = os.environ.get("EBAY_CLIENT_ID", ""), os.environ.get("EBAY_CLIENT_SECRET", "")
+    if not cid or not secret:
+        print("EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set: skipping eBay.")
+        return 0
+    markets = [m.strip() for m in os.environ.get("EBAY_MARKETS", "EBAY_US,EBAY_DE,EBAY_GB").split(",") if m.strip()]
+    ship_to = os.environ.get("EBAY_SHIP_TO", "EE")
+    per = int(os.environ.get("EBAY_PER_BRAND", "40"))
+    campaign = os.environ.get("EBAY_CAMPAIGN_ID", "")
+    brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "150")), argv)
+    tok = token(cid, secret)
+    out, seen, errors, calls = [], set(), [], 0
+    for b in brands:
+        for m in markets:
+            try:
+                calls += 1
+                items = search(tok, m, b["name"], per, ship_to, campaign)
+            except urllib.error.HTTPError as e:
+                errors.append(f"{b['name']} {m}: HTTP {e.code}")
+                if e.code == 429:
+                    time.sleep(30)
+                continue
+            except Exception as e:
+                errors.append(f"{b['name']} {m}: {type(e).__name__}")
+                continue
+            checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            for it in items:
+                x = normalise(it, b["name"], b.get("aliases") or [], m, checked)
+                if x and x["id"] not in seen:
+                    seen.add(x["id"])
+                    out.append(x)
+            time.sleep(0.2)
+    (ROOT / "data" / "resale").mkdir(parents=True, exist_ok=True)
+    (ROOT / "data" / "resale" / "ebay.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (ROOT / "prototype" / "resale.json").write_text(json.dumps([compact(x) for x in out], ensure_ascii=False, separators=(",", ":")))
+    (ROOT / "data" / "ebay-report.json").write_text(json.dumps({
+        "ranAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "brands": len(brands), "markets": markets,
+        "calls": calls, "listings": len(out), "errors": errors[:200]}, ensure_ascii=False, indent=1))
+    print(f"eBay: {len(brands)} brands x {len(markets)} markets, {calls} calls, {len(out)} listings, {len(errors)} errors")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

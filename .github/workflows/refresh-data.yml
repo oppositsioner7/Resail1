@@ -1,0 +1,45 @@
+name: Refresh product data
+
+# Pulls fresh products and prices every 6 hours and commits them,
+# so "checked N minutes ago" in Lurk stays true.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest discover ingest/tests
+      - name: Brand stores (Shopify)
+        run: python ingest/shopify.py
+      - name: Resale (eBay)
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
+        run: python ingest/ebay.py
+      - name: Commit changes
+        run: |
+          git config user.name "lurk-data-bot"
+          git config user.email "lurk-data-bot@users.noreply.github.com"
+          git add data prototype/products.json
+          [ -f prototype/resale.json ] && git add prototype/resale.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Refresh product data"
+          git pull --rebase origin main
+          git push
