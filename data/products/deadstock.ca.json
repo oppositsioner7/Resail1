@@ -31,7 +31,7 @@
    "discount-eligible"
   ],
   "publishedAt": "2026-11-30T10:09:07-07:00",
-  "checkedAt": "2026-12-17T17:59:54Z",
+  "checkedAt": "2026-12-17T22:05:24Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -67,7 +67,7 @@
    "Discount Amount:number:0.6"
   ],
   "publishedAt": "2026-11-09T12:02:03-07:00",
-  "checkedAt": "2026-12-17T17:59:54Z",
+  "checkedAt": "2026-12-17T22:05:24Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -103,7 +103,7 @@
    "ET-knitwear"
   ],
   "publishedAt": "2026-11-09T12:02:02-07:00",
-  "checkedAt": "2026-12-17T17:59:54Z",
+  "checkedAt": "2026-12-17T22:05:24Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -139,7 +139,7 @@
    "Discount Amount:number:0.6"
   ],
   "publishedAt": "2025-08-14T04:12:40-07:00",
-  "checkedAt": "2026-12-17T17:59:57Z",
+  "checkedAt": "2026-12-17T22:05:27Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -175,7 +175,7 @@
    "DISCOUNT-OK"
   ],
   "publishedAt": "2025-02-25T14:25:29-08:00",
-  "checkedAt": "2026-12-17T17:59:58Z",
+  "checkedAt": "2026-12-17T22:05:28Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -211,7 +211,7 @@
    "discount-eligible"
   ],
   "publishedAt": "2025-01-23T09:29:31-08:00",
-  "checkedAt": "2026-12-17T17:59:58Z",
+  "checkedAt": "2026-12-17T22:05:28Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -247,7 +247,7 @@
    "Discount Amount:number:0.6"
   ],
   "publishedAt": "2024-04-24T11:31:06-07:00",
-  "checkedAt": "2026-12-17T17:59:58Z",
+  "checkedAt": "2026-12-17T22:05:28Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -286,7 +286,7 @@
    "DISCOUNT-OK"
   ],
   "publishedAt": "2024-04-09T09:25:52-07:00",
-  "checkedAt": "2026-12-17T17:59:58Z",
+  "checkedAt": "2026-12-17T22:05:28Z",
   "store": "Deadstock",
   "region": "XX"
  }

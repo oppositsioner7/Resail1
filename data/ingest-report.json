@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-17T18:03:29Z",
+ "ranAt": "2026-12-17T22:08:38Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -60,7 +60,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1544,
+   "products": 1535,
    "error": "",
    "currency": "GBP"
   },
@@ -68,7 +68,7 @@
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
    "ok": true,
-   "products": 419,
+   "products": 417,
    "error": "",
    "currency": "GBP"
   },
@@ -83,7 +83,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1204,
+   "products": 1200,
    "error": "",
    "currency": "USD"
   },
@@ -91,7 +91,7 @@
    "brand": "Hellstar",
    "host": "hellstar.com",
    "ok": true,
-   "products": 24,
+   "products": 26,
    "error": "",
    "currency": "USD"
   },
@@ -107,7 +107,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 711,
+   "products": 709,
    "error": "",
    "currency": "USD"
   },
@@ -147,7 +147,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 548,
+   "products": 549,
    "error": "",
    "currency": "USD"
   },
@@ -155,7 +155,7 @@
    "brand": "Denim Tears",
    "host": "denimtears.com",
    "ok": true,
-   "products": 157,
+   "products": 156,
    "error": "",
    "currency": "USD"
   },
@@ -163,7 +163,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1364,
+   "products": 1374,
    "error": "",
    "currency": "USD"
   },
@@ -203,7 +203,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1239,
+   "products": 1235,
    "error": "",
    "currency": "GBP"
   },
@@ -211,7 +211,7 @@
    "brand": "H. Lorenzo",
    "host": "hlorenzo.com",
    "ok": true,
-   "products": 1635,
+   "products": 1638,
    "error": "",
    "currency": "USD"
   },
@@ -219,7 +219,7 @@
    "brand": "Union Los Angeles",
    "host": "store.unionlosangeles.com",
    "ok": true,
-   "products": 65,
+   "products": 63,
    "error": "",
    "currency": "USD"
   },
@@ -275,7 +275,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 945,
+   "products": 960,
    "error": "",
    "currency": "USD"
   },
@@ -299,7 +299,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 469,
+   "products": 468,
    "error": "",
    "currency": "EUR"
   },
