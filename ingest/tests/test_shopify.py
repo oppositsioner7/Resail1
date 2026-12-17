@@ -72,5 +72,10 @@ class Normalise(unittest.TestCase):
         self.assertEqual(self.n(product(tags="a, b"))["tags"], ["a", "b"])
 
 
+    def test_kind_words_not_substrings(self):
+        self.assertEqual(shopify.kind_of({"title": "Oublie bootcut jeans"}), "pants")
+        self.assertEqual(shopify.kind_of({"title": "Leather boots"}), "boot")
+        self.assertEqual(shopify.kind_of({"title": "Stop sign tee"}), "tee")
+
 if __name__ == "__main__":
     unittest.main()

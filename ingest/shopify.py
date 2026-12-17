@@ -71,7 +71,7 @@ def currency(host):
 def kind_of(p):
     text = f"{p.get('product_type', '')} {p.get('title', '')}".lower()
     for kind, words in KINDS:
-        if any(w in text for w in words):
+        if any(re.search(r"\b" + re.escape(w) + (r"(?!cut|leg)" if w == "boot" else ""), text) for w in words):
             return kind
     return "other"
 

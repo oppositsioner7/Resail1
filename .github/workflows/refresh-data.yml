@@ -33,11 +33,13 @@ jobs:
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
         run: python ingest/ebay.py
+      - name: Build one-file app
+        run: python tools/build_app.py
       - name: Commit changes
         run: |
           git config user.name "lurk-data-bot"
           git config user.email "lurk-data-bot@users.noreply.github.com"
-          git add data prototype/products.json
+          git add data prototype/products.json dist/Lurk.html
           [ -f prototype/resale.json ] && git add prototype/resale.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Refresh product data"
