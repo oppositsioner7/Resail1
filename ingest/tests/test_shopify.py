@@ -88,5 +88,10 @@ class Normalise(unittest.TestCase):
         self.assertIsNone(shopify.normalise({**base, "vendor": "Nike"}, None, "shop.example.com", "GBP", "t", store))
         self.assertIsNone(shopify.normalise({**base, "vendor": "CDG Parfum", "title": "Eau de Parfum"}, None, "s", "GBP", "t", store))
 
+    def test_skips_service_items(self):
+        base = {"id": 1, "handle": "h", "variants": [{"available": True, "price": "0.98"}]}
+        for title in ["Order Protection", "Worry-Free Purchase", "Make up the difference special"]:
+            self.assertIsNone(shopify.normalise({**base, "title": title}, "B", "x.com", "USD", "t"))
+
 if __name__ == "__main__":
     unittest.main()

@@ -13547,25 +13547,6 @@
   "checkedAt": "2026-12-17T11:25:40Z"
  },
  {
-  "id": "aelfriceden.com:9246239621282",
-  "brand": "Aelfric Eden",
-  "title": "Worry-Free Purchase",
-  "kind": "other",
-  "type": "SEEL-WFP",
-  "price": 0.98,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [],
-  "url": "https://aelfriceden.com/products/worry-free-purchase",
-  "image": "https://cdn.shopify.com/s/files/1/0021/5629/8301/files/Worry-Free-Purchase.png?v=1780974611",
-  "tags": [
-   "DUP",
-   "Worry-Free Purchase"
-  ],
-  "publishedAt": "2026-06-09T10:07:36+08:00",
-  "checkedAt": "2026-12-17T11:25:40Z"
- },
- {
   "id": "aelfriceden.com:9243810693282",
   "brand": "Aelfric Eden",
   "title": "Aelfric Eden Rhinestone Sweatpants",
@@ -18708,26 +18689,6 @@
   "checkedAt": "2026-12-17T11:25:42Z"
  },
  {
-  "id": "aelfriceden.com:8849757929634",
-  "brand": "Aelfric Eden",
-  "title": "Aelfric Eden Discord Member Honor Badges",
-  "kind": "other",
-  "type": "Accessories",
-  "price": 4.95,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "ONE"
-  ],
-  "url": "https://aelfriceden.com/products/aelfric-eden-badge-pin",
-  "image": "https://cdn.shopify.com/s/files/1/0021/5629/8301/files/5_eab10c14-7aba-48c6-a175-2d3abb374683.jpg?v=1764040227",
-  "tags": [
-   "dup"
-  ],
-  "publishedAt": "2025-11-22T18:34:58+08:00",
-  "checkedAt": "2026-12-17T11:25:42Z"
- },
- {
   "id": "aelfriceden.com:8845831766178",
   "brand": "Aelfric Eden",
   "title": "Aelfric Eden Boxy Double Zip Up Hoodie",
@@ -23287,36 +23248,6 @@
    "WOMEN"
   ],
   "publishedAt": "2022-06-30T09:39:19+08:00",
-  "checkedAt": "2026-12-17T11:25:42Z"
- },
- {
-  "id": "aelfriceden.com:5014323789962",
-  "brand": "Aelfric Eden",
-  "title": "Make up the difference special code",
-  "kind": "other",
-  "type": "Clothing",
-  "price": 1.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "1 USD",
-   "5 USD",
-   "8 USD",
-   "10 USD",
-   "15 USD",
-   "20 USD",
-   "25 USD",
-   "30 USD",
-   "40 USD",
-   "50 USD"
-  ],
-  "url": "https://aelfriceden.com/products/make-up-the-difference-special-code",
-  "image": "https://cdn.shopify.com/s/files/1/0021/5629/8301/products/5af0e759850a00b4421fee2621f58fca_1903x-_1.jpg?v=1587524802",
-  "tags": [
-   "Protection",
-   "Special code"
-  ],
-  "publishedAt": "2020-04-23T18:58:58+08:00",
   "checkedAt": "2026-12-17T11:25:42Z"
  }
 ]

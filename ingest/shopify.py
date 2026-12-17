@@ -43,7 +43,7 @@ KINDS = [  # (kind, keywords) checked in order against product type + title
     ("pants", ["jean", "denim", "pant", "trouser", "cargo", "short", "sweatpant", "jogger", "flare"]),
     ("tee", ["tee", "t-shirt", "shirt", "top", "tank", "longsleeve", "long sleeve", "polo", "jersey", "knit", "sweater", "thermal"]),
 ]
-SKIP = ["parfum", "perfume", "fragrance", "eau de ", "candle", "gift card", "giftcard", "e-gift", "shipping protection", "route package", "insurance", "sticker", "donation"]
+SKIP = ["order protection", "worry-free", "worry free", "make up the difference", "price difference", "shipping fee", "discord member", "deluxe papers", "parfum", "perfume", "fragrance", "eau de ", "candle", "gift card", "giftcard", "e-gift", "shipping protection", "route package", "insurance", "sticker", "donation"]
 
 
 def get(url):
