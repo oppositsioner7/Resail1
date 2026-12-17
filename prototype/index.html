@@ -184,6 +184,7 @@ h2 .hl{font:600 13px Inter,sans-serif;color:var(--red);margin-left:8px;text-deco
 .swb button{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);font-size:22px;cursor:pointer;display:grid;place-items:center}
 .swb button.y svg{width:26px;height:26px;fill:var(--red);stroke:var(--red)}
 @media(prefers-reduced-motion:reduce){.swc{transition:none}}
+.fb{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.fb>*{flex:none}
 </style>
 </head>
 <body>
@@ -208,6 +209,7 @@ h2 .hl{font:600 13px Inter,sans-serif;color:var(--red);margin-left:8px;text-deco
   <symbol id="g-sneaker" viewBox="0 0 100 100"><path d="M8 64q2-16 18-18l14-8q8 12 22 12l18 4q12 4 12 14v4H8z"/><path d="M8 70h84v8H8z" opacity=".55"/><path d="M42 44l6 8M50 42l6 9" fill="none"/></symbol>
   <symbol id="g-boot" viewBox="0 0 100 100"><path d="M30 10h28v46q22 2 30 12v12H28z"/><path d="M28 74h60v8H28z" opacity=".55"/><path d="M58 56q-6 10 0 18" fill="none"/></symbol>
 </svg>
+<script src="config.js"></script>
 <script>
 {
 const SITES={
@@ -253,10 +255,84 @@ let S={liked:['Rick Owens','Chrome Hearts','Alurehope'],fav:[],alerts:{},country
 const ACC={red:['Красный','#e8321e'],blue:['Синий','#2b59ff'],orange:['Оранжевый','#f26a00'],pink:['Розовый','#e5367f'],green:['Зелёный','#14935a']};
 function applyTheme(){const r=document.documentElement;if(S.mode==='system')r.removeAttribute('data-mode');else r.dataset.mode=S.mode;r.style.setProperty('--red',(ACC[S.accent]||ACC.red)[1])}
 try{Object.assign(S,JSON.parse(localStorage.getItem('lurk')||'{}'))}catch(e){}
+if(!S.sz||typeof S.sz!=='object')S.sz={top:[],bottom:[],shoe:[]};['top','bottom','shoe'].forEach(k=>{if(!Array.isArray(S.sz[k]))S.sz[k]=[]});if(S.szOn===undefined)S.szOn=true;
 if(!S.tw||typeof S.tw!=='object')S.tw={b:{},t:{},k:{}};['b','t','k'].forEach(k=>{if(!S.tw[k])S.tw[k]={}});if(!Array.isArray(S.nope))S.nope=[];if(!S.swiped)S.swiped=0;
 ['saved','hist','qs','vs'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
 if(Array.isArray(S.fav)&&S.fav.length){const have=new Set(S.saved.map(e=>e.k));S.fav.forEach(id=>{if(!have.has('p:'+id))S.saved.push({k:'p:'+id,at:Date.now(),s:null,cty:S.country})});S.fav=[]}
-const save=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
+if(!S.tomb||typeof S.tomb!=='object')S.tomb={};S.hclr=S.hclr||0;if(!S.mtk||typeof S.mtk!=='object')S.mtk={};delete S.mt;
+const SET_KEYS=['liked','country','auth','mode','accent','histOn','sz','szOn','tw','nope','swiped','vs','remind','alerts'];
+const sigs=()=>Object.fromEntries(SET_KEYS.map(k=>[k,JSON.stringify(S[k])]));let SIG=sigs();const setSig=()=>JSON.stringify(SIG);
+const keep=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
+const save=()=>{const g=sigs(),now=Date.now();for(const k of SET_KEYS)if(g[k]!==SIG[k])S.mtk[k]=now;SIG=g;keep();syncSoon()};
+/* ---- accounts & sync (Supabase REST; config comes from config.js) ---- */
+const CFG=(c=>c&&typeof c.key==='string'&&c.key&&/^(https:\/\/|http:\/\/(localhost|127\.0\.0\.1)[:/])/.test(c.url||'')?{url:c.url.replace(/\/+$/,''),key:c.key}:null)(window.LURK_CFG);
+let AU=null;try{AU=JSON.parse(localStorage.getItem('lurk-auth')||'null')}catch(e){}
+const SY={busy:false,at:0,err:'',step:'',email:'',again:false,del:false};
+async function api(path,opt={},tk){const h={apikey:CFG.key,'Content-Type':'application/json',...(opt.headers||{})};if(tk)h.Authorization='Bearer '+tk;
+ const r=await fetch(CFG.url+path,{...opt,headers:h});const tx=await r.text();let j=null;try{j=tx?JSON.parse(tx):null}catch(e){}
+ if(!r.ok){const e=new Error((j&&(j.msg||j.error_description||j.message||j.error))||('ошибка '+r.status));e.status=r.status;throw e}return j}
+function setAuth(j){if(!j||!j.access_token){AU=null;try{localStorage.removeItem('lurk-auth')}catch(e){}return}
+ const u=j.user||{};AU={t:j.access_token,r:j.refresh_token||(AU&&AU.r),exp:+j.expires_at||Math.floor(Date.now()/1e3)+(+j.expires_in||3600),id:u.id||(AU&&AU.id),email:u.email||(AU&&AU.email)||''};
+ try{localStorage.setItem('lurk-auth',JSON.stringify(AU))}catch(e){}}
+async function tok(){if(!AU)return null;if(AU.exp-60>Date.now()/1e3)return AU.t;
+ try{setAuth(await api('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:AU.r})}))}
+ catch(e){if(e.status>=400&&e.status<500){setAuth(null);SY.err='Сессия закончилась, войди ещё раз';render()}throw e}return AU&&AU.t}
+const redir=()=>/^https?:$/.test(location.protocol)?'?redirect_to='+encodeURIComponent(location.origin+location.pathname):'';
+async function sendCode(email){await api('/auth/v1/otp'+redir(),{method:'POST',body:JSON.stringify({email,create_user:true})})}
+async function verifyCode(email,code){setAuth(await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email,token:code})}))}
+async function fromLink(){const h=new URLSearchParams(location.hash.slice(1));if(!CFG||!h.get('access_token')&&!h.get('error_description'))return;
+ history.replaceState(null,'',location.pathname+location.search);
+ if(h.get('error_description')){SY.err=h.get('error_description');return}
+ try{const u=await api('/auth/v1/user',{},h.get('access_token'));setAuth({access_token:h.get('access_token'),refresh_token:h.get('refresh_token'),expires_at:h.get('expires_at'),expires_in:h.get('expires_in'),user:u});await sync(true);toast('Ты вошёл: '+AU.email)}catch(e){SY.err=e.message}}
+const DAY=864e5;
+function payload(){const o={saved:S.saved,hist:S.hist,tomb:S.tomb,hclr:S.hclr,mtk:S.mtk};SET_KEYS.forEach(k=>o[k]=S[k]);return o}
+function mergeIn(R){if(!R||typeof R!=='object')return false;const before=JSON.stringify([S.saved.map(e=>e.k),S.hist.map(e=>e.k),SIG]);
+ const tomb={...(R.tomb&&typeof R.tomb==='object'?R.tomb:{})};for(const [k,v] of Object.entries(S.tomb))tomb[k]=Math.max(v,+tomb[k]||0);
+ for(const k in tomb)if(Date.now()-tomb[k]>180*DAY)delete tomb[k];
+ const hclr=Math.max(S.hclr||0,+R.hclr||0);
+ const un=(a,b,p)=>{const m=new Map();for(const e of [...(Array.isArray(a)?a:[]),...(Array.isArray(b)?b:[])]){if(!e||typeof e.k!=='string')continue;const o=m.get(e.k);
+  if(!o||(+e.at||0)>(+o.at||0))m.set(e.k,o&&!e.s?{...e,s:o.s}:e)}
+  return [...m.values()].filter(e=>(+e.at||0)>(tomb[p+e.k]||0)).sort((x,y)=>y.at-x.at)};
+ S.saved=un(S.saved,R.saved,'s|');S.hist=un(S.hist,R.hist,'h|').filter(e=>e.at>hclr).slice(0,300);S.tomb=tomb;S.hclr=hclr;
+ const rm=R.mtk&&typeof R.mtk==='object'?R.mtk:{};let th=false;for(const k of SET_KEYS)if((+rm[k]||0)>(S.mtk[k]||0)&&R[k]!==undefined&&R[k]!==null){S[k]=R[k];S.mtk[k]=+rm[k];th=true}
+ if(th){SIG=sigs();applyTheme()}
+ return JSON.stringify([S.saved.map(e=>e.k),S.hist.map(e=>e.k),SIG])!==before}
+let syT=0;function syncSoon(){if(!CFG||!AU)return;clearTimeout(syT);syT=setTimeout(()=>sync(),2500)}
+let syRun=null;
+function sync(loud){if(!CFG||!AU)return Promise.resolve();if(syRun){SY.again=true;return syRun}
+ SY.busy=true;if(tab==='profile')paintAcct();
+ syRun=(async()=>{try{const tk=await tok();if(!tk)return;
+  const rows=await api('/rest/v1/profiles?select=data,updated_at&user_id=eq.'+encodeURIComponent(AU.id),{},tk);
+  const ch=Array.isArray(rows)&&rows[0]?mergeIn(rows[0].data):false;keep();
+  await api('/rest/v1/profiles',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({user_id:AU.id,data:payload(),updated_at:new Date().toISOString()})},tk);
+  SY.at=Date.now();SY.err='';
+  if(ch){FEED=null;const a=document.activeElement;if(!a||!/INPUT|SELECT|TEXTAREA/.test(a.tagName))render()}}
+ catch(e){SY.err=navigator.onLine===false?'нет интернета, синхронизируем позже':e.message;if(loud)toast('Не получилось синхронизировать')}
+ finally{SY.busy=false;syRun=null;if(tab==='profile')paintAcct();if(SY.again){SY.again=false;syncSoon()}}})();return syRun}
+function paintAcct(){const e=$('acct');if(e)e.outerHTML=acctUI()}
+function acctUI(){let b;
+ if(!CFG)b=`<p class="sub">Вход в аккаунт пока не подключён. Сохранённое, история и размеры хранятся только на этом устройстве.</p>`;
+ else if(AU)b=`<div class="row"><label>${esc(AU.email||'Аккаунт')}</label><span class="sub" style="margin:0">${SY.busy?'Синхронизация…':SY.err?'⚠ '+esc(SY.err):SY.at?'Синхронизировано '+hm(SY.at):''}</span></div>
+  <p class="sub" style="margin-top:8px">Сохранённое, история, размеры, любимые бренды и вкус ленты одинаковые на всех твоих устройствах.</p>
+  <div class="filters"><button class="chip" data-acct="sync">Синхронизировать</button><button class="chip" data-acct="out">Выйти</button><button class="chip" data-acct="del">${SY.del?'Нажми ещё раз: удалить навсегда':'Удалить аккаунт'}</button></div>`;
+ else if(SY.step==='code')b=`<p class="sub">Мы отправили код на <b>${esc(SY.email)}</b>. Письмо может прийти через минуту, проверь «Спам».</p>
+  <form id="cf"><input id="code" class="bsearch" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Код из письма" aria-label="Код из письма"><button class="more" type="submit"${SY.busy?' disabled':''}>Войти</button></form>
+  <div class="filters"><button class="chip" data-acct="back">Другой email</button><button class="chip" data-acct="again">Отправить код ещё раз</button></div>${SY.err?`<p class="sub" style="color:var(--red)">${esc(SY.err)}</p>`:''}`;
+ else b=`<p class="sub">Войди по почте, и сохранённое, история и размеры будут на всех твоих устройствах. Без пароля: пришлём код.</p>
+  <form id="lf"><input id="em" class="bsearch" type="email" autocomplete="email" placeholder="Твой email" aria-label="Email" value="${esc(SY.email)}" required><button class="more" type="submit"${SY.busy?' disabled':''}>Получить код</button></form>${SY.err?`<p class="sub" style="color:var(--red)">${esc(SY.err)}</p>`:''}`;
+ return `<div id="acct"><h2>Аккаунт</h2>${b}</div>`}
+const authMsg=e=>e.status===429?'Слишком много попыток, подожди пару минут':/expired|invalid/i.test(e.message)?'Код неверный или устарел':e.message;
+document.addEventListener('submit',async e=>{const id=e.target.id;if(id!=='lf'&&id!=='cf')return;e.preventDefault();if(SY.busy)return;SY.err='';
+ if(id==='lf'){const em=$('em').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){SY.err='Проверь email';paintAcct();return}
+  SY.email=em;SY.busy=true;paintAcct();try{await sendCode(em);SY.step='code'}catch(x){SY.err=authMsg(x)}SY.busy=false;paintAcct();const c=$('code');if(c)c.focus()}
+ else{const code=$('code').value.replace(/\D/g,'');if(code.length<6){SY.err='Введи код из письма';paintAcct();return}
+  SY.busy=true;paintAcct();try{await verifyCode(SY.email,code);SY.step='';SY.busy=false;await sync(true);toast('Ты вошёл, всё синхронизировано')}catch(x){SY.err=authMsg(x)}SY.busy=false;render()}});
+async function acctAct(a){if(a==='sync'){await sync(true);if(!SY.err)toast('Синхронизировано')}
+ else if(a==='back'){SY.step='';SY.err='';paintAcct()}
+ else if(a==='again'){SY.err='';try{await sendCode(SY.email);toast('Код отправлен ещё раз')}catch(x){SY.err=authMsg(x)}paintAcct()}
+ else if(a==='out'){const tk=AU&&AU.t;setAuth(null);SY.at=0;SY.err='';if(tk)api('/auth/v1/logout',{method:'POST'},tk).catch(()=>{});render();toast('Ты вышел. На этом устройстве всё осталось')}
+ else if(a==='del'){if(!SY.del){SY.del=true;paintAcct();return}SY.del=false;
+  try{await api('/rest/v1/rpc/delete_me',{method:'POST',body:'{}'},await tok());setAuth(null);SY.at=0;render();toast('Аккаунт и данные на сервере удалены')}catch(x){SY.err=x.message;paintAcct()}}}
 let tab='home',seg='shop',photo=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -314,7 +390,7 @@ const gone=(k,live)=>!live&&(k[0]==='p'||LD[k[0]]);
 function record(k,q){if(!S.histOn)return;const s=snap(k);if(!s)return;const prev=S.hist.find(e=>e.k===k);
  S.hist=[{k,at:Date.now(),s,cty:S.country,q:q||(prev&&prev.q)||'',o:(prev&&prev.o)||0},...S.hist.filter(e=>e.k!==k)].slice(0,300);save()}
 function toggleSave(k,force){const on=isSaved(k);if(force&&on)return;
- if(on)S.saved=S.saved.filter(e=>e.k!==k);
+ if(on){S.saved=S.saved.filter(e=>e.k!==k);S.tomb['s|'+k]=Date.now()}
  else{const s=snap(k)||((S.hist.find(e=>e.k===k)||{}).s);if(!s)return;S.saved=[{k,at:Date.now(),s,cty:S.country},...S.saved];if(!force)learn(rawOf(k),2.5)}
  save();document.querySelectorAll('[data-sv]').forEach(b=>{if(b.dataset.sv===k)b.classList.toggle('on',!on)});
  toast(on?'Убрано из сохранённого':'Сохранено в «Избранное»');if(tab==='favs')render()}
@@ -340,7 +416,7 @@ function seenLine(k,prev){const sv=S.saved.find(e=>e.k===k);const b=[];if(prev&&
 function xsheet(k,prev){const ty=k[0],id=k.slice(2);const x=ty==='r'?RPM.get(id):RSM.get(id);const e=prev||S.saved.find(h=>h.k===k);const live=snap(k);const s=live||(e&&e.s);if(!s)return;
  let body='';
  if(x&&ty==='r'){const r=rLanded(x);const L=landed(['','',r.eur,0,x.r||regionOf(x.b),15]);const off=r.was?Math.round((1-x.p/x.w)*100):0;
-  body=`<div class="offer best"><div><span class="os">${esc(s.src)}</span><span class="ot">${x.st?'Магазин':'Сайт бренда'}</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)} · в наличии</div>${x.s&&x.s.length?`<div class="om">Размеры: ${x.s.map(esc).join(', ')}</div>`:''}<div class="om">${L.tax?'≈ пошлина и НДС '+fmt(L.tax):'без таможни'} · доставка ≈ ${fmt(15)}</div></div>
+  body=`<div class="offer best"><div><span class="os">${esc(s.src)}</span><span class="ot">${x.st?'Магазин':'Сайт бренда'}</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)} · в наличии</div>${x.s&&x.s.length?`<div class="om">Размеры: ${(m=>x.s.map(v=>m&&m.includes(v)?`<b style="color:var(--ink)">${esc(v)}</b>`:esc(v)).join(', '))(mySizes(x))}${(m=>m&&!m.length?' · <span style="color:var(--red)">твоего размера нет</span>':'')(mySizes(x))}</div>`:''}<div class="om">${L.tax?'≈ пошлина и НДС '+fmt(L.tax):'без таможни'} · доставка ≈ ${fmt(15)}</div></div>
   <div class="op">${fmt(L.t)}<small>${off?`<s>${fmt(r.was)}</s> `:''}цена ${fmt(r.eur)}${off?' · −'+off+'%':''}</small></div><a class="buy" href="${esc(x.u)}" data-out="${esc(k)}" target="_blank" rel="noopener">Открыть на ${esc(s.src)} ↗</a></div>`}
  else if(x&&ty==='s'){const r=rsLanded(x);
   body=`<div class="offer best"><div><span class="os">eBay</span><span class="ot">Ресейл</span><div class="om"><span class="live"></span>Проверено ${ago(x.t)}${x.co?' · '+esc(COND[x.co]||x.co):''}${x.lo?' · из '+esc(x.lo):''}</div><div class="om">${x.ag?'<span class="ok">Проверка подлинности eBay</span> · ':''}${x.sf?'продавец: '+esc(x.sf)+'% положительных':''}</div><div class="om">${r.tax?'≈ пошлина и НДС '+fmt(r.tax)+' · ':''}${r.sh==null?'доставка уточняется (взяли ≈ 20 €)':r.sh?'доставка '+fmt(r.sh):'бесплатная доставка'}</div></div>
@@ -383,6 +459,29 @@ function brands(){if(!BR.length)return `<button class="back" data-go="${prev}">�
 const goBrands=()=>`<button class="golink" data-go="brands"><span>Каталог брендов<small>${BR.length?BR.length+' брендов: авангард, архив, стритвир, инди':'японский авангард, архив, стритвир, инди'}</small></span><span>→</span></button>`;
 function dayLabel(d){if(d===0)return 'Сегодня';if(d===1)return 'Завтра';const x=new Date();x.setDate(x.getDate()+d);return x.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}
 function dropRow(d,i){const on=S.remind.includes(i);return `<div class="drop"><div class="t">${d[1]}</div><div><b>${esc(d[2])}</b><span>${esc(d[3])}</span></div><button class="rem" data-r="${i}" aria-pressed="${on}">${on?'Напомню':'Напомнить'}</button></div>`}
+const SZ={top:['XS','S','M','L','XL','XXL','1','2','3','4','5','44','46','48','50','52'],bottom:['XS','S','M','L','XL','XXL','28','29','30','31','32','33','34','36','1','2','3','4','5'],shoe:['39','40','40.5','41','42','42.5','43','44','44.5','45','46']};
+const SZG={top:'Верх: футболки, худи, куртки',bottom:'Низ: штаны, джинсы, шорты',shoe:'Обувь (EU)'};
+const EU2US={'39':'6.5','40':'7','40.5':'7.5','41':'8','42':'8.5','42.5':'9','43':'9.5','44':'10','44.5':'10.5','45':'11','46':'12'};
+const ONE=new Set(['OS','ONESIZE','DEFAULTTITLE','F','TU','N/S','NS','OSF','O/S','UNI']);
+const SZW=[[/X-?LARGE/g,'XL'],[/XX-?LARGE/g,'XXL'],[/X-?SMALL/g,'XS'],[/LARGE/g,'L'],[/MEDIUM/g,'M'],[/SMALL/g,'S'],[/\b2XL\b/g,'XXL'],[/\b3XL\b/g,'XXXL']];
+function szTokens(v){let u=String(v).toUpperCase().replace(/,/g,'.').replace(/\bSIZE\b/g,'').replace(/\bJP\b/g,'');for(const [a,b] of SZW)u=u.replace(a,b);
+ const out=new Set();const whole=u.replace(/\s+/g,'');out.add(whole);for(const p of u.split('/')){const t=p.replace(/\s+/g,'');if(!t)continue;out.add(t);const m=t.match(/^W(\d\d)$/);if(m)out.add(m[1])}return out}
+const grpOf=k=>k==='pants'?'bottom':k==='sneaker'||k==='boot'?'shoe':k==='other'?null:'top';
+function want(g){const L=S.sz[g]||[];if(g!=='shoe')return new Set(L);const o=new Set();for(const e of L){o.add(e);o.add('EU'+e);const us=EU2US[e];if(us){o.add(us);o.add('US'+us);o.add('UK'+(parseFloat(us)-1))}}return o}
+function fits(x){if(!S.szOn)return true;const g=grpOf(x.k);if(!g||!(S.sz[g]||[]).length)return true;if(!x.s||!x.s.length)return true;
+ const w=want(g);for(const v of x.s){const t=szTokens(v);for(const z of t){if(ONE.has(z)||w.has(z))return true}}return false}
+function mySizes(x){const g=grpOf(x.k);if(!g||!(S.sz[g]||[]).length)return null;const w=want(g);return (x.s||[]).filter(v=>[...szTokens(v)].some(z=>w.has(z)))}
+const hasSizes=()=>['top','bottom','shoe'].some(g=>(S.sz[g]||[]).length);
+let SF={k:'',max:0,sale:false,eu:false};
+const KRU={tee:'Футболки и рубашки',hoodie:'Худи и свитшоты',jacket:'Куртки и пальто',pants:'Штаны и джинсы',sneaker:'Кроссовки',boot:'Ботинки',other:'Аксессуары и другое'};
+function passF(x){if(!fits(x))return false;if(SF.k&&x.k!==SF.k)return false;if(SF.sale&&!x.w)return false;if(SF.eu&&(x.r||regionOf(x.b))!==C[S.country][1])return false;if(SF.max&&rLanded(x).l>SF.max)return false;return true}
+function filterBar(){return `<div class="filters fb">${hasSizes()?`<button class="chip" data-szon aria-pressed="${S.szOn}">Мой размер</button>`:`<button class="chip" data-go="profile" data-szhint>Указать мои размеры</button>`}
+ <select class="chip" id="fk" aria-label="Тип вещи"><option value="">Все вещи</option>${Object.entries(KRU).map(([k,l])=>`<option value="${k}"${SF.k===k?' selected':''}>${l}</option>`).join('')}</select>
+ <select class="chip" id="fmax" aria-label="Цена"><option value="0">Любая цена</option>${[100,200,300,500,1000].map(v=>`<option value="${v}"${SF.max===v?' selected':''}>до ${fmt(v)}</option>`).join('')}</select>
+ <button class="chip" data-fsale aria-pressed="${SF.sale}">Со скидкой</button><button class="chip" data-feu aria-pressed="${SF.eu}">Без таможни</button></div>`}
+function sizesUI(){return `<h2 id="sizes">Мои размеры</h2><p class="sub">Покажем в ленте и поиске только то, что есть в наличии твоего размера. Японские бренды (Undercover, Kapital, Sacai) часто пишут размеры цифрами 1–5: обычно 2 ≈ M, 3 ≈ L, но у каждого бренда по-своему, отметь и цифру тоже.</p>
+ ${['top','bottom','shoe'].map(g=>`<div class="row" style="border:0;padding:8px 0 2px"><label>${SZG[g]}</label></div><div class="filters" style="margin-top:4px">${SZ[g].map(z=>`<button class="chip" data-sz="${g}:${z}" aria-pressed="${S.sz[g].includes(z)}">${z}</button>`).join('')}</div>`).join('')}
+ <div class="row"><label>Показывать только мой размер</label><button class="chip" data-szon aria-pressed="${S.szOn}">${S.szOn?'Включено':'Выключено'}</button></div>`}
 const clamp=v=>Math.max(-12,Math.min(12,v));
 function learn(x,w){if(!x)return;const T=S.tw;T.b[x.b]=clamp((T.b[x.b]||0)+w);brandTags(x.b).forEach(t=>T.t[t]=clamp((T.t[t]||0)+w*.35));if(x.k&&x.k!=='other')T.k[x.k]=clamp((T.k[x.k]||0)+w*.25);FEED=null;save()}
 const rawOf=k=>k[0]==='r'?RPM.get(k.slice(2)):k[0]==='s'?RSM.get(k.slice(2)):null;
@@ -392,7 +491,7 @@ function tasteScore(x,day){const T=S.tw;const tg=brandTags(x.b);let sc=(S.liked.
 function why(x){const T=S.tw;if(S.liked.includes(x.b))return 'ты любишь '+x.b;if((T.b[x.b]||0)>=2.5)return 'тебе нравится '+x.b;if((T.b[x.b]||0)>=1)return 'ты смотрел '+x.b;
  const tg=brandTags(x.b).filter(t=>(T.t[t]||0)>.5).sort((a,b)=>(T.t[b]||0)-(T.t[a]||0));if(tg.length)return 'в твоём стиле: '+(TAGRU[tg[0]]||tg[0]);if(x.w)return 'скидка';return 'новое для тебя'}
 function feed(){if(FEED)return FEED;const day=new Date().toDateString();const nope=new Set(S.nope);const seen=new Set(S.hist.map(e=>e.k));
- const L=RP.filter(x=>!nope.has(x.id)).map(x=>({x,sc:tasteScore(x,day)-(seen.has('r:'+x.id)?2:0)})).sort((a,b)=>b.sc-a.sc);
+ const L=RP.filter(x=>!nope.has(x.id)&&fits(x)).map(x=>({x,sc:tasteScore(x,day)-(seen.has('r:'+x.id)?2:0)})).sort((a,b)=>b.sc-a.sc);
  // diversify: at most 2 of a brand in any run of 12
  const out=[],wait=[];const recent=[];
  for(const o of L){if(out.length>=600)break;const n=recent.filter(b=>b===o.x.b).length;if(n>=2){wait.push(o.x);continue}out.push(o.x);recent.push(o.x.b);if(recent.length>12)recent.shift()}
@@ -409,10 +508,11 @@ function swipe(){const F=feed();const nope=new Set(S.nope);if(!SW||!F.includes(S
 function swAct(a){const x=SW;if(!x)return;S.swiped++;if(a==='yes'){learn(x,3);if(!isSaved('r:'+x.id))toggleSave('r:'+x.id,true)}else if(a==='no'){learn(x,-2.5);S.nope=[x.id,...S.nope].slice(0,800)}else{learn(x,-.3)}
  S.nope.includes(x.id)||a!=='skip'||(S.nope=[x.id,...S.nope].slice(0,800));save();const F=feed();SW=F.find(y=>y!==x&&!S.nope.includes(y.id)&&!isSaved('r:'+y.id)&&y.i)||null;render();$('m').scrollTop=0}
 function home(){const tags=userTags();const day=new Date().toDateString();
- const sale=RP.filter(x=>x.w&&!S.nope.includes(x.id)).map(x=>({x,sc:tasteScore(x,day)})).sort((a,b)=>b.sc-a.sc).slice(0,14).map(o=>o.x);
+ const sale=RP.filter(x=>x.w&&!S.nope.includes(x.id)&&fits(x)).map(x=>({x,sc:tasteScore(x,day)})).sort((a,b)=>b.sc-a.sc).slice(0,14).map(o=>o.x);
  const F=RP.length?feed():[];fshow=24;
  return `<h2>Для тебя</h2><p class="sub">Ты любишь: ${S.liked.map(esc).join(', ')||'ничего не выбрано'} · <a href="#" data-go="profile">изменить</a></p>
  ${RP.length?`<button class="golink" data-go="swipe"><span>${S.swiped<10?'Настрой вкус за минуту':'Продолжить свайпы'}<small>${S.swiped<10?'свайпай вещи — лента подстроится под тебя':S.swiped+' оценок · лента учится на них'}</small></span>→</button>`:''}
+ ${RP.length&&!hasSizes()?`<button class="golink" data-go="profile" data-szhint style="margin-top:8px"><span>Укажи свои размеры<small>покажем только то, что тебе подойдёт</small></span>→</button>`:''}
  ${S.hist.length?`<h2>Ты недавно смотрел<a class="hl" href="#" data-go="hist">вся история</a></h2><div class="rail">${S.hist.slice(0,10).map(scard).join('')}</div>`:''}
  ${sale.length?`<h2>Скидки для тебя <small>реальные цены</small></h2><div class="rail">${sale.map(x=>rcard(x)).join('')}</div>`:''}
  <h2>Лента Vinted <small>свежее по твоим брендам</small></h2>${vfeed()}<p class="note">Откроется Vinted с новыми объявлениями. Свои запросы добавляй во вкладке «Ресейл».</p>
@@ -448,11 +548,11 @@ function search(){const q=$('q').value;let body='';
   (RP.length?`<div class="grid">${rpFor(tags,src&&q.trim()?src.k:null).slice(0,24).map(x=>rcard(x,ref&&q.trim()?ref.l:0)).join('')}</div><p class="note">Реальные товары и цены с официальных сайтов брендов. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны.</p>`:`<div class="grid">${items.map(i=>`<div>${(u=>u?`<a class="card" href="${u}" target="_blank" rel="noopener" style="text-decoration:none">`:'<div class="card">')(INDIE.find(x=>x.b===i.b).url)}${art(i.k,i.c,i.t).replace('</div>','<span class="tag k">инди</span></div>')}<div class="cb">${esc(i.b)}</div><div class="cn">${esc(i.n)}</div><div class="cp">${fmt(i.p)}${ref&&q.trim()?(n=>`<span class="x">в ${n} ${n%10>=2&&n%10<=4&&(n%100<10||n%100>20)?'раза':'раз'} дешевле</span>`)(Math.max(2,Math.round(ref.l/i.p))):''}</div>${INDIE.find(x=>x.b===i.b).url?'</a>':'</div>'}</div>`).join('')}</div>`)+
   `<h2>Бренды в этом стиле</h2><div class="rail">${ranked.filter(x=>x.v).slice(0,8).map(brandCard).join('')}</div>`+(q.trim()?'':'<h2>Все бренды</h2>'+goBrands())}
  else{const list=match(q).filter(p=>best(p,seg));
-  const real=seg==='shop'?rpSearch(q):[];const rs=seg==='resale'?rsSearch(q):[];
-  body=(real.length?`<h2>В магазинах <small>${real.length} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+
+  const real0=seg==='shop'?rpSearch(q):[];const real=real0.filter(passF);if(real0.length&&!real.length)list.length=0;const rs=seg==='resale'?rsSearch(q):[];
+  body=(seg==='shop'&&RP.length&&q.trim()?filterBar():'')+(real0.length&&!real.length?`<div class="empty">По фильтрам ничего: ${real0.length} вещей скрыто. Попробуй убрать фильтр${S.szOn&&hasSizes()?' или «Мой размер»':''}.</div>`:'')+(real.length?`<h2>В магазинах <small>${real.length}${real.length<real0.length?' из '+real0.length:''} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+
   (seg==='resale'?`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`+(q.trim()?`<a class="vlink" href="${esc(vUrl(q.trim()))}" target="_blank" rel="noopener"><span>Vinted: «${esc(q.trim())}»<small>свежие объявления сначала · откроется Vinted</small></span>↗</a><a class="vlink glink" href="${esc(gUrl(q.trim()))}" target="_blank" rel="noopener"><span>Grailed: «${esc(q.trim())}»<small>архив и дизайнерский ресейл · откроется Grailed</small></span>↗</a>${(S.vs||[]).some(x=>x.toLowerCase()===q.trim().toLowerCase())?'':`<button class="sec" style="width:100%;background:none;cursor:pointer" data-vsave="${esc(q.trim())}">+ Добавить «${esc(q.trim())}» в ленту Vinted</button>`}`:`<h2>Лента Vinted <small>сначала новые</small></h2>${vfeed()}<p class="note">Твои бренды и сохранённые запросы. Нажми, и откроются свежие объявления на Vinted.</p>`):'')+
-  (rs.length?`<h2>На ресейле сейчас <small>${rs.length} · eBay, реальные цены</small></h2><div class="grid">${rs.slice(0,24).map(rscard).join('')}</div><p class="note">Объявления eBay. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны. Подлинность проверяет eBay только у вещей с зелёной отметкой.</p>`+(list.length?'<h2>Другие площадки <small>демо</small></h2>':''):'')+(seg==='resale'?'':`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`)+
-  ((real.length||rs.length)&&!list.length?'':list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:(q.trim()?noHit(q.trim(),seg):`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`))}
+  (rs.length?`<h2>На ресейле сейчас <small>${rs.length} · eBay, реальные цены</small></h2><div class="grid">${rs.slice(0,24).map(rscard).join('')}</div><p class="note">Объявления eBay. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны. Подлинность проверяет eBay только у вещей с зелёной отметкой.</p>`+(list.length?'<h2>Другие площадки <small>демо</small></h2>':''):'')+(seg==='resale'||!list.length?'':`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`)+
+  ((real0.length||rs.length)&&!list.length?'':list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:(q.trim()?noHit(q.trim(),seg):`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`))}
  const rq=!q.trim()&&S.qs.length&&!photo?`<div class="qs">Недавние запросы:${S.qs.map(x=>`<button class="chip" data-qs="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:'';
  return f+rq+body}
 function drops(){let last=-1;return `<h2>Дропы</h2><p class="sub">Время по твоему часовому поясу. Напомним за 15 минут до старта.</p>`+DROPS.map((d,i)=>{const h=d[0]!==last?`<div class="day">${dayLabel(d[0])}</div>`:'';last=d[0];return h+dropRow(d,i)}).join('')}
@@ -462,12 +562,13 @@ function favs(){const n1=S.saved.length,n2=S.hist.length;
  const L=S.saved.map(scard).filter(Boolean);
  return f+(L.length?`<div class="grid" style="margin-top:14px">${L.join('')}</div><p class="note">Сохранённое хранится на этом устройстве. Если цена упадёт, покажем это здесь.</p>`:`<div class="empty">Нажми на сердечко у любой вещи, и она появится здесь. Мы будем следить за её ценой.</div>`)}
 function profile(){const brands=[...new Set(P.map(p=>p.b.replace(' DRKSHDW','').replace(' ACG','')).concat(INDIE.slice(0,8).filter(x=>x.v).map(x=>x.b)))];
- return `<h2>Оформление</h2><div class="row" style="border:0;padding-bottom:4px"><label>Тема</label></div><div class="seg s2" role="group" aria-label="Тема">${[['system','Как в системе'],['light','Светлая'],['dark','Тёмная']].map(([k,l])=>`<button data-mode="${k}" aria-pressed="${S.mode===k}">${l}</button>`).join('')}</div>
+ return `${acctUI()}<h2>Оформление</h2><div class="row" style="border:0;padding-bottom:4px"><label>Тема</label></div><div class="seg s2" role="group" aria-label="Тема">${[['system','Как в системе'],['light','Светлая'],['dark','Тёмная']].map(([k,l])=>`<button data-mode="${k}" aria-pressed="${S.mode===k}">${l}</button>`).join('')}</div>
  <div class="row" style="border:0;padding-bottom:4px"><label>Акцентный цвет</label></div><div class="filters" style="margin-top:0">${Object.entries(ACC).map(([k,[l,c]])=>`<button class="chip" data-acc="${k}" aria-pressed="${S.accent===k}"><span class="swatch" style="background:${c}"></span>${l}</button>`).join('')}</div>
  <h2>Профиль</h2><div class="row"><label for="cty">Страна доставки</label><select id="cty" class="chip">${Object.entries(C).map(([k,v])=>`<option value="${k}"${k===S.country?' selected':''}>${v[0]} · ${v[2]}</option>`).join('')}</select></div>
+ ${sizesUI()}
  <p class="sub" style="margin-top:8px">Цены показываем «под ключ»: с доставкой, пошлиной и НДС твоей страны (примерный расчёт).</p>
  <h2>История</h2><div class="row"><label>Сохранять историю просмотров</label><button class="chip" data-hon aria-pressed="${S.histOn}">${S.histOn?'Включено':'Выключено'}</button></div>
- <p class="sub" style="margin-top:8px">История и сохранённые вещи хранятся только на этом устройстве. В истории сейчас: ${S.hist.length}.</p>${S.hist.length?'<button class="more" data-hclear>Очистить историю</button>':''}
+ <p class="sub" style="margin-top:8px">${AU?'История и сохранённые вещи синхронизируются с твоим аккаунтом':'История и сохранённые вещи хранятся только на этом устройстве'}. В истории сейчас: ${S.hist.length}.</p>${S.hist.length?'<button class="more" data-hclear>Очистить историю</button>':''}
  <h2>Любимые бренды</h2>${goBrands()}<div class="filters">${[...new Set([...S.liked,...brands])].map(b=>`<button class="chip" data-like="${esc(b)}" aria-pressed="${S.liked.includes(b)}">${esc(b)}</button>`).join('')}</div>
  <p class="note">Это прототип: цены, наличие, дропы и время проверки — демо-данные. Ссылки ведут на настоящие сайты магазинов (для eBay, StockX, GOAT, Vestiaire и Nike — сразу на поиск этой модели). Каталог брендов собран из открытых источников; сайт и Instagram показаны только там, где они подтверждены.</p>`}
 function sheet(id,prev){const p=P.find(x=>x.id===id);const os=p.o.map(o=>({o,...landed(o)})).sort((a,b)=>a.t-b.t);const fav=isSaved('p:'+id);
@@ -482,8 +583,8 @@ const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>']
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
  $('m').innerHTML={home,search,drops,favs,profile,brands,swipe}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-sw],[data-nope],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
- if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go==='hist'?(fseg='hist','favs'):t.dataset.go;render();$('m').scrollTop=0}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-acct],[data-sz],[data-szon],[data-fsale],[data-feu],[data-sw],[data-nope],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
+ if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go==='hist'?(fseg='hist','favs'):t.dataset.go;render();$('m').scrollTop=0;if('szhint' in t.dataset){const el=$('sizes');if(el)el.scrollIntoView()}}
  else if(t.dataset.bseg!==undefined){bseg=t.dataset.bseg;bshow=60;render()}
  else if('bver' in t.dataset){bver=!bver;bshow=60;render()}
  else if('more' in t.dataset){bshow+=60;$('blist').innerHTML=bList()}
@@ -491,13 +592,18 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data
  else if(t.dataset.seg){seg=t.dataset.seg;render()}
  else if(t.dataset.vsave){const q=t.dataset.vsave;S.vs=[q,...(S.vs||[]).filter(x=>x.toLowerCase()!==q.toLowerCase())].slice(0,20);save();render();toast('Добавлено в ленту Vinted')}
  else if(t.dataset.vdel){e.preventDefault();e.stopPropagation();S.vs=(S.vs||[]).filter(x=>x!==t.dataset.vdel);save();render()}
+ else if(t.dataset.acct){acctAct(t.dataset.acct)}
+ else if(t.dataset.sz){const [g,z]=t.dataset.sz.split(':');S.sz[g]=S.sz[g].includes(z)?S.sz[g].filter(v=>v!==z):[...S.sz[g],z];FEED=null;save();t.setAttribute('aria-pressed',S.sz[g].includes(z))}
+ else if('szon' in t.dataset){S.szOn=!S.szOn;FEED=null;save();render();toast(S.szOn?'Показываем только твой размер':'Показываем все размеры')}
+ else if('fsale' in t.dataset){SF.sale=!SF.sale;render()}
+ else if('feu' in t.dataset){SF.eu=!SF.eu;render()}
  else if(t.dataset.sw){swAct(t.dataset.sw)}
  else if(t.dataset.nope){const id=t.dataset.nope;const x=RPM.get(id);learn(x,-2.5);S.nope=[id,...S.nope.filter(v=>v!==id)].slice(0,800);save();closeSheet();toast('Понятно, такого будет меньше')}
  else if(t.dataset.x){openItem(t.dataset.x)}
  else if(t.dataset.sv){toggleSave(t.dataset.sv)}
  else if(t.dataset.out){const h=S.hist.find(e=>e.k===t.dataset.out);if(h){h.o=Date.now();save()}}
- else if(t.dataset.hdel){S.hist=S.hist.filter(e=>e.k!==t.dataset.hdel);save();render()}
- else if('hclear' in t.dataset){if(t.dataset.hclear!=='sure'){t.dataset.hclear='sure';t.textContent='Нажми ещё раз, чтобы удалить всю историю';return}S.hist=[];S.qs=[];hq='';save();render();toast('История очищена')}
+ else if(t.dataset.hdel){S.hist=S.hist.filter(e=>e.k!==t.dataset.hdel);S.tomb['h|'+t.dataset.hdel]=Date.now();save();render()}
+ else if('hclear' in t.dataset){if(t.dataset.hclear!=='sure'){t.dataset.hclear='sure';t.textContent='Нажми ещё раз, чтобы удалить всю историю';return}S.hist=[];S.qs=[];hq='';S.hclr=Date.now();save();render();toast('История очищена')}
  else if(t.dataset.fseg){fseg=t.dataset.fseg;render()}
  else if('hon' in t.dataset){S.histOn=!S.histOn;save();render();toast(S.histOn?'История включена':'История выключена')}
  else if(t.dataset.qs){$('q').value=t.dataset.qs;render()}
@@ -510,7 +616,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data
  else if(t.dataset.acc){S.accent=t.dataset.acc;save();applyTheme();render()}});
 $('sh').addEventListener('click',e=>{if(e.target.id==='sh')closeSheet()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
-document.addEventListener('change',e=>{const id=e.target.id;if(id==='cty'){S.country=e.target.value;save();render()}else if(id==='btag'||id==='btier'||id==='bstat'){({btag:v=>btag=v,btier:v=>btier=v,bstat:v=>bstat=v})[id](e.target.value);bshow=60;$('blist').innerHTML=bList()}});
+document.addEventListener('change',e=>{const id=e.target.id;if(id==='fk'){SF.k=e.target.value;render();return}if(id==='fmax'){SF.max=+e.target.value;render();return}if(id==='cty'){S.country=e.target.value;save();render()}else if(id==='btag'||id==='btier'||id==='bstat'){({btag:v=>btag=v,btier:v=>btier=v,bstat:v=>bstat=v})[id](e.target.value);bshow=60;$('blist').innerHTML=bList()}});
 document.addEventListener('input',e=>{if(e.target.id==='bq'){bq=e.target.value;bshow=60;$('blist').innerHTML=bList()}else if(e.target.id==='hq'){hq=e.target.value;$('hl').innerHTML=hList()}});
 $('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
 $('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
@@ -521,6 +627,7 @@ document.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-d
 document.addEventListener('pointerup',e=>{if(!drag)return;const dx=e.clientX-drag.x;const d=drag;drag=null;if(dx>90){swAct('yes');return}if(dx<-90){swAct('no');return}d.c.style.transform='';d.c.classList.remove('yes','no');if(!d.moved)openItem(d.c.dataset.x)});
 document.addEventListener('keydown',e=>{if(tab!=='swipe'||$('sh').classList.contains('open'))return;if(e.key==='ArrowRight')swAct('yes');else if(e.key==='ArrowLeft')swAct('no');else if(e.key==='ArrowDown')swAct('skip')});
 applyTheme();render();loadBrands();loadProducts();loadResale();
+fromLink().then(()=>{if(AU)sync()});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&AU&&Date.now()-SY.at>3e4)sync()});
 if('serviceWorker' in navigator&&/(^|\.)github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>

@@ -26,6 +26,10 @@ def main():
     marker = "<script>\n{"
     if html.count(marker) != 1:
         raise SystemExit("index.html: app script not found")
+    cfg_tag = '<script src="config.js"></script>'
+    cfg = (SRC / "config.js").read_text(encoding="utf-8") if (SRC / "config.js").exists() else ""
+    cfg = cfg.replace("</", "<\\/")
+    html = html.replace(cfg_tag, "<script>" + cfg + "</script>", 1)
     html = html.replace(marker, f"<script>window.LURK_DATA={blob};</script>\n{marker}", 1)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(html, encoding="utf-8")

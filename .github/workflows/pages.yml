@@ -28,6 +28,21 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
+      # Accounts: the app reads its Supabase address and public (anon)
+      # key from config.js. Set them under Settings -> Secrets and variables
+      # -> Actions -> Variables. Without them, sign-in stays switched off.
+      - name: Account server settings
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then
+            cfg=$(jq -cn --arg u "$SUPABASE_URL" --arg k "$SUPABASE_ANON_KEY" '{url:$u,key:$k}')
+            printf 'window.LURK_CFG=%s;\n' "$cfg" > prototype/config.js
+            echo "Accounts on: $SUPABASE_URL"
+          else
+            echo "Accounts off: SUPABASE_URL / SUPABASE_ANON_KEY variables are not set"
+          fi
       - uses: actions/upload-pages-artifact@v4
         with:
           path: prototype
