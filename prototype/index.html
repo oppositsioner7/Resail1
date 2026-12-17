@@ -172,6 +172,18 @@ h2 .hl{font:600 13px Inter,sans-serif;color:var(--red);margin-left:8px;text-deco
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .glink{background:#000;color:#fff}
 :root[data-mode=dark] .glink{border:1px solid #333}
+.why{font-size:12px;color:var(--red);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swc{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--bg);touch-action:pan-y;user-select:none;cursor:grab;transition:transform .15s}
+.swc .swt{height:max(200px,calc(100dvh - 450px));position:relative;display:grid;place-items:center;background:light-dark(var(--t),color-mix(in srgb,var(--t) 13%,#161616))}
+.swc .swt svg.g{width:70%;height:70%}.swc .ph{pointer-events:none;object-fit:contain}
+.swi{display:flex;flex-direction:column;padding:10px 14px;font-size:13px}.swi span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.swi b{font:800 18px Archivo,sans-serif}.swi span{color:var(--mut)}.swi .swp{color:var(--ink);font-weight:600;font-size:15px;margin-top:2px}
+.stamp{position:absolute;top:18px;padding:6px 12px;border:3px solid;border-radius:8px;font:800 20px Archivo,sans-serif;opacity:0;transition:opacity .1s;z-index:2;background:rgba(255,255,255,.85)}
+.stamp.yes{left:16px;color:#0a7d4f;transform:rotate(-12deg)}.stamp.no{right:16px;color:var(--red);transform:rotate(12deg)}
+.swc.yes .stamp.yes,.swc.no .stamp.no{opacity:1}
+.swb{display:flex;justify-content:center;gap:22px;margin-top:12px}
+.swb button{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.swb button.y svg{width:26px;height:26px;fill:var(--red);stroke:var(--red)}
+@media(prefers-reduced-motion:reduce){.swc{transition:none}}
 </style>
 </head>
 <body>
@@ -241,6 +253,7 @@ let S={liked:['Rick Owens','Chrome Hearts','Alurehope'],fav:[],alerts:{},country
 const ACC={red:['Красный','#e8321e'],blue:['Синий','#2b59ff'],orange:['Оранжевый','#f26a00'],pink:['Розовый','#e5367f'],green:['Зелёный','#14935a']};
 function applyTheme(){const r=document.documentElement;if(S.mode==='system')r.removeAttribute('data-mode');else r.dataset.mode=S.mode;r.style.setProperty('--red',(ACC[S.accent]||ACC.red)[1])}
 try{Object.assign(S,JSON.parse(localStorage.getItem('lurk')||'{}'))}catch(e){}
+if(!S.tw||typeof S.tw!=='object')S.tw={b:{},t:{},k:{}};['b','t','k'].forEach(k=>{if(!S.tw[k])S.tw[k]={}});if(!Array.isArray(S.nope))S.nope=[];if(!S.swiped)S.swiped=0;
 ['saved','hist','qs','vs'].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
 if(Array.isArray(S.fav)&&S.fav.length){const have=new Set(S.saved.map(e=>e.k));S.fav.forEach(id=>{if(!have.has('p:'+id))S.saved.push({k:'p:'+id,at:Date.now(),s:null,cty:S.country})});S.fav=[]}
 const save=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
@@ -251,7 +264,7 @@ const cur=()=>C[S.country][2];
 const fmt=v=>{const c=cur();return Math.round(v*RATE[c]).toLocaleString('ru-RU')+' '+SYM[c]};
 function landed(o){const [,, p,, r, sh]=o;const [, reg,, vat]=C[S.country];const base=p+sh;if(r===reg)return {t:base,tax:0};const duty=reg==='US'?base*.1:base*.12;const v=(base+duty)*vat;return {t:base+duty+v,tax:duty+v}}
 const url=(s,q)=>{const u=SITES[s][1];return u.endsWith('=')?u+encodeURIComponent(q):u};
-const art=(k,c,t,cls='tile',img)=>`<div class="${cls}" style="--t:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg>${img?`<img class="ph" src="${esc(pic(img,cls==='th'?160:cls==='hero'?900:480))}" loading="lazy" alt="" referrerpolicy="no-referrer">`:''}</div>`;
+const art=(k,c,t,cls='tile',img)=>`<div class="${cls}" style="--t:${t}"><svg class="g" viewBox="0 0 100 100" fill="${c}" stroke="${c==='#efefef'||c==='#e9e2d0'||c==='#d9cfc1'?'#888':'#000'}" stroke-width="1.2" stroke-linejoin="round"><use href="#g-${k}"/></svg>${img?`<img class="ph" src="${esc(pic(img,cls==='th'?160:cls==='hero'?900:480))}" loading="${cls==='swt'||cls==='hero'?'eager':'lazy'}" alt="" referrerpolicy="no-referrer">`:''}</div>`;
 const pic=(u,w)=>/^https:\/\/cdn\.shopify\.com\//.test(u)?u+(u.includes('?')?'&':'?')+'width='+w:u;
 document.addEventListener('error',e=>{const t=e.target;if(t&&t.classList&&t.classList.contains('ph'))t.remove()},true);
 const heartSvg='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
@@ -261,7 +274,7 @@ function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math
 function match(q){q=q.trim().toLowerCase();if(!q)return P;const w=Object.keys(SYN).find(x=>q.includes(x));const k=w?SYN[w]:null;return P.filter(p=>{const h=(p.b+' '+p.n+' '+p.k).toLowerCase();return h.includes(q)||k===p.k||q.split(/\s+/).every(x=>h.includes(x))})}
 let bver=false,BR=[],bq='',bseg='',btag='',btier='',bstat='',bshow=60,prev='home';
 const SEG={'japan-avant':'Японский авангард','japan-street':'Японский стритвир','asia-contemporary':'Корея, Китай и Азия','eu-avant':'Европейский авангард','eu-luxury':'Европейский люкс','eu-street':'Европейский стритвир','fr-underground':'Французский андеграунд','us-designer':'Американские дизайнеры','us-street':'Американский стритвир','indie-insta':'Instagram-бренды','techwear-outdoor':'Техвир и аутдор','sneakers-footwear':'Кроссовки и обувь','workwear-heritage':'Ворквир и денним'};
-const findBR=b=>{const k=b.toLowerCase();return BR.find(x=>x.n.toLowerCase()===k)};
+let BRM=null;const findBR=b=>{if(!BRM||BRM.size===0&&BR.length){BRM=new Map(BR.map(x=>[x.n.toLowerCase(),x]))}return BRM.get(String(b).toLowerCase())};
 const brandTags=b=>INDIE.find(x=>x.b===b)?.tags||findBR(b)?.t||[];
 let RP=[];
 const FX={EUR:1,USD:1.08,GBP:.86,CAD:1.47,AUD:1.65,NZD:1.8,JPY:165,KRW:1450,CNY:7.7,HKD:8.4,SEK:11.5,DKK:7.46,NOK:11.7,CHF:.94,PLN:4.3};
@@ -302,7 +315,7 @@ function record(k,q){if(!S.histOn)return;const s=snap(k);if(!s)return;const prev
  S.hist=[{k,at:Date.now(),s,cty:S.country,q:q||(prev&&prev.q)||'',o:(prev&&prev.o)||0},...S.hist.filter(e=>e.k!==k)].slice(0,300);save()}
 function toggleSave(k,force){const on=isSaved(k);if(force&&on)return;
  if(on)S.saved=S.saved.filter(e=>e.k!==k);
- else{const s=snap(k)||((S.hist.find(e=>e.k===k)||{}).s);if(!s)return;S.saved=[{k,at:Date.now(),s,cty:S.country},...S.saved]}
+ else{const s=snap(k)||((S.hist.find(e=>e.k===k)||{}).s);if(!s)return;S.saved=[{k,at:Date.now(),s,cty:S.country},...S.saved];if(!force)learn(rawOf(k),2.5)}
  save();document.querySelectorAll('[data-sv]').forEach(b=>{if(b.dataset.sv===k)b.classList.toggle('on',!on)});
  toast(on?'Убрано из сохранённого':'Сохранено в «Избранное»');if(tab==='favs')render()}
 function dayName(at){const d=new Date(at),n=new Date();const k=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);
@@ -319,10 +332,10 @@ function hList(){const q=hq.trim().toLowerCase();const L=S.hist.filter(e=>{const
  let last='';return L.map(e=>{const d=dayName(e.at);const h=d!==last?`<div class="day">${d}</div>`:'';last=d;return h+hrow(e)}).join('')}
 function openItem(k){const q=$('q').value.trim();const fq=tab==='search'&&q?q:'';
  if(fq&&S.histOn){S.qs=[fq,...S.qs.filter(x=>x.toLowerCase()!==fq.toLowerCase())].slice(0,8)}
- const prev=S.hist.find(e=>e.k===k);record(k,fq);
+ const prev=S.hist.find(e=>e.k===k);record(k,fq);learn(rawOf(k),1);
  if(k[0]==='p'&&P.find(x=>x.id===k.slice(2)))sheet(k.slice(2),prev);else xsheet(k,prev);
  $('sp').scrollTop=0}
-function closeSheet(){$('sh').classList.remove('open');if(tab==='home'||tab==='favs')render()}
+function closeSheet(){$('sh').classList.remove('open');if(tab==='favs'||tab==='swipe')render()}
 function seenLine(k,prev){const sv=S.saved.find(e=>e.k===k);const b=[];if(prev&&Date.now()-prev.at>6e4)b.push('Ты смотрел это '+when(prev.at)+(prev.q?` (искал «${esc(prev.q)}»)`:''));if(sv)b.push('Сохранено '+when(sv.at));return b.length?`<div class="when">${b.join(' · ')}</div>`:''}
 function xsheet(k,prev){const ty=k[0],id=k.slice(2);const x=ty==='r'?RPM.get(id):RSM.get(id);const e=prev||S.saved.find(h=>h.k===k);const live=snap(k);const s=live||(e&&e.s);if(!s)return;
  let body='';
@@ -337,12 +350,12 @@ function xsheet(k,prev){const ty=k[0],id=k.slice(2);const x=ty==='r'?RPM.get(id)
  $('sp').innerHTML=`<div class="grab"><button data-close>Закрыть</button><button class="heart ${isSaved(k)?'on':''}" data-sv="${esc(k)}" aria-label="Сохранить" style="position:static;background:var(--sur)">${heartSvg}</button></div>
  ${art(s.k,s.c,s.t,'hero',s.i)}<div class="pt">${esc(s.b)}<br>${esc(s.n)}</div><div class="sub" style="margin:4px 0 0">Цена под ключ для: ${C[S.country][0]} (примерно)</div>${seenLine(k,prev)}${body}
  ${sim.length?`<h2>Похожее</h2><div class="rail">${sim.map(y=>rcard(y)).join('')}</div>`:''}
- ${vbtn(s.b+' '+s.n)}<p class="note">Ссылка ведёт прямо на ${ty==='s'?'объявление eBay':x&&x.st?'сайт магазина '+esc(x.st):'сайт бренда'}. Подлинность гарантирует продавец или площадка.</p>`;
+ ${vbtn(s.b+' '+s.n)}${ty==='r'?`<button class="more" data-nope="${esc(id)}">Не моё — показывать меньше такого</button>`:''}<p class="note">Ссылка ведёт прямо на ${ty==='s'?'объявление eBay':x&&x.st?'сайт магазина '+esc(x.st):'сайт бренда'}. Подлинность гарантирует продавец или площадка.</p>`;
  $('sh').classList.add('open')}
 function loadResale(){getJ('resale').then(d=>{RS=Array.isArray(d)?d.filter(x=>x&&x.u&&/^https:\/\//.test(x.u)&&x.p>0):[];RSM=new Map(RS.map(x=>[x.id,x]));LD.s=true;render()}).catch(()=>{LD.s=true})}
 function unpack(x){if(x&&typeof x.u==='string'&&x.u[0]==='/')x.u='https://'+String(x.id).split(':')[0]+'/products'+x.u;if(x&&typeof x.i==='string'&&x.i[0]==='@')x.i='https://cdn.shopify.com/s/files/'+x.i.slice(1);return x}
 function loadProducts(){getJ('products').then(d=>{RP=Array.isArray(d)?d.map(unpack).filter(x=>x&&x.u&&/^https:\/\//.test(x.u)&&x.p>0):[];RPM=new Map(RP.map(x=>[x.id,x]));LD.r=true;render()}).catch(()=>{LD.r=true})}
-function loadBrands(){getJ('brands').then(d=>{BR=Array.isArray(d)?d:[];const have=new Set(INDIE.map(x=>x.b.toLowerCase()));BR.filter(x=>x.s==='indie-insta'&&!have.has(x.n.toLowerCase())).forEach(x=>INDIE.push({b:x.n,city:[x.ci,x.c].filter(Boolean).join(', '),url:x.w?'https://'+x.w:'',ig:x.ig,tags:x.t,cl:'',v:x.cf!=='low'}));render()}).catch(()=>{})}
+function loadBrands(){getJ('brands').then(d=>{BR=Array.isArray(d)?d:[];BRM=null;const have=new Set(INDIE.map(x=>x.b.toLowerCase()));BR.filter(x=>x.s==='indie-insta'&&!have.has(x.n.toLowerCase())).forEach(x=>INDIE.push({b:x.n,city:[x.ci,x.c].filter(Boolean).join(', '),url:x.w?'https://'+x.w:'',ig:x.ig,tags:x.t,cl:'',v:x.cf!=='low'}));render()}).catch(()=>{})}
 function userTags(){const t=new Set();S.liked.forEach(b=>{P.filter(p=>p.b.startsWith(b)).forEach(p=>p.tags.forEach(x=>t.add(x)));brandTags(b).forEach(x=>t.add(x))});return t}
 const TAGRU={dark:'тёмное',avant:'авангард',luxury:'люкс',punk:'панк',gothic:'готика',japan:'японское',korea:'корейское',china:'китайское',street:'стрит',skate:'скейт',y2k:'Y2K',rave:'рейв',minimal:'минимализм',tailoring:'костюмы',sport:'спорт',techwear:'техвир',outdoor:'аутдор',workwear:'ворквир',military:'милитари',denim:'денним',grunge:'гранж',washed:'варёное',rhinestone:'стразы',basics:'база',archive:'архив',vintage:'винтаж',craft:'ремесло',knit:'трикотаж',leather:'кожа',footwear:'обувь',preppy:'преппи',graphic:'графика',artisanal:'артизанал'};
 function indieRanked(tags){return INDIE.map(x=>({...x,sc:x.tags.filter(t=>tags.has(t)).length,hit:x.tags.filter(t=>tags.has(t))})).sort((a,b)=>b.sc-a.sc)}
@@ -370,15 +383,42 @@ function brands(){if(!BR.length)return `<button class="back" data-go="${prev}">�
 const goBrands=()=>`<button class="golink" data-go="brands"><span>Каталог брендов<small>${BR.length?BR.length+' брендов: авангард, архив, стритвир, инди':'японский авангард, архив, стритвир, инди'}</small></span><span>→</span></button>`;
 function dayLabel(d){if(d===0)return 'Сегодня';if(d===1)return 'Завтра';const x=new Date();x.setDate(x.getDate()+d);return x.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}
 function dropRow(d,i){const on=S.remind.includes(i);return `<div class="drop"><div class="t">${d[1]}</div><div><b>${esc(d[2])}</b><span>${esc(d[3])}</span></div><button class="rem" data-r="${i}" aria-pressed="${on}">${on?'Напомню':'Напомнить'}</button></div>`}
-function home(){const tags=userTags();const sale=P.filter(p=>p.o.some(o=>o[3]));const inds=indieRanked(tags).filter(x=>x.v).slice(0,6);
+const clamp=v=>Math.max(-12,Math.min(12,v));
+function learn(x,w){if(!x)return;const T=S.tw;T.b[x.b]=clamp((T.b[x.b]||0)+w);brandTags(x.b).forEach(t=>T.t[t]=clamp((T.t[t]||0)+w*.35));if(x.k&&x.k!=='other')T.k[x.k]=clamp((T.k[x.k]||0)+w*.25);FEED=null;save()}
+const rawOf=k=>k[0]==='r'?RPM.get(k.slice(2)):k[0]==='s'?RSM.get(k.slice(2)):null;
+let FEED=null,fshow=24;
+function tasteScore(x,day){const T=S.tw;const tg=brandTags(x.b);let sc=(S.liked.includes(x.b)?4:0)+(T.b[x.b]||0);for(const t of tg)sc+=(T.t[t]||0)*.5;sc+=(T.k[x.k]||0)*.6;
+ if(x.w)sc+=.7;if(x.i)sc+=.4;if(x.k==='other')sc-=1.2;sc+=((hsh(x.id+day)%1000)/1000)*2.2;return sc}
+function why(x){const T=S.tw;if(S.liked.includes(x.b))return 'ты любишь '+x.b;if((T.b[x.b]||0)>=2.5)return 'тебе нравится '+x.b;if((T.b[x.b]||0)>=1)return 'ты смотрел '+x.b;
+ const tg=brandTags(x.b).filter(t=>(T.t[t]||0)>.5).sort((a,b)=>(T.t[b]||0)-(T.t[a]||0));if(tg.length)return 'в твоём стиле: '+(TAGRU[tg[0]]||tg[0]);if(x.w)return 'скидка';return 'новое для тебя'}
+function feed(){if(FEED)return FEED;const day=new Date().toDateString();const nope=new Set(S.nope);const seen=new Set(S.hist.map(e=>e.k));
+ const L=RP.filter(x=>!nope.has(x.id)).map(x=>({x,sc:tasteScore(x,day)-(seen.has('r:'+x.id)?2:0)})).sort((a,b)=>b.sc-a.sc);
+ // diversify: at most 2 of a brand in any run of 12
+ const out=[],wait=[];const recent=[];
+ for(const o of L){if(out.length>=600)break;const n=recent.filter(b=>b===o.x.b).length;if(n>=2){wait.push(o.x);continue}out.push(o.x);recent.push(o.x.b);if(recent.length>12)recent.shift()}
+ FEED=out.concat(wait.slice(0,200));return FEED}
+function fcard(x){return rcard(x).replace('</button>',`<div class="why">${esc(why(x))}</div></button>`)}
+function feedMore(){const el=$('feed');if(!el)return;const F=feed();if(fshow>=F.length)return;const add=F.slice(fshow,fshow+24);fshow+=24;el.insertAdjacentHTML('beforeend',add.map(fcard).join(''))}
+let SW=null;
+function swipe(){const F=feed();const nope=new Set(S.nope);if(!SW||!F.includes(SW)||nope.has(SW.id))SW=F.find(x=>!isSaved('r:'+x.id)&&!S.hist.some(e=>e.k==='r:'+x.id)&&x.i)||F[0];
+ if(!SW)return `<button class="back" data-go="home">← Назад</button><div class="empty">Загружаем вещи…</div>`;const x=SW;const r=rLanded(x);const [c,t]=PAL[hsh(x.id)%PAL.length];const k=KK.includes(x.k)?x.k:'tee';
+ return `<h2 style="margin-top:14px"><button class="back" data-go="home" aria-label="Назад" style="padding:0 8px 0 0;font-size:22px">←</button>Настрой вкус <small>${S.swiped} оценок</small></h2><p class="sub">→ нравится · ← не моё · нажми, чтобы открыть</p>
+ <div class="swc" id="swc" data-x="r:${esc(x.id)}">${art(k,c,t,'swt',x.i)}<div class="swi"><b>${esc(x.b)}</b><span>${esc(x.n)}</span><span class="swp">${fmt(r.eur)} · ≈ ${fmt(r.l)} под ключ</span><span class="mut">${esc(x.st||hostOf(x.u))} · ${esc(why(x))}</span></div><div class="stamp yes">НРАВИТСЯ</div><div class="stamp no">НЕ МОЁ</div></div>
+ <div class="swb"><button data-sw="no" aria-label="Не моё">✕</button><button data-sw="skip" aria-label="Пропустить">↓</button><button data-sw="yes" aria-label="Нравится" class="y">${heartSvg}</button></div>
+ <p class="note">Чем больше оценок, тем точнее «Лента для тебя». То, что понравилось, сохраняется в «Избранное».</p>`}
+function swAct(a){const x=SW;if(!x)return;S.swiped++;if(a==='yes'){learn(x,3);if(!isSaved('r:'+x.id))toggleSave('r:'+x.id,true)}else if(a==='no'){learn(x,-2.5);S.nope=[x.id,...S.nope].slice(0,800)}else{learn(x,-.3)}
+ S.nope.includes(x.id)||a!=='skip'||(S.nope=[x.id,...S.nope].slice(0,800));save();const F=feed();SW=F.find(y=>y!==x&&!S.nope.includes(y.id)&&!isSaved('r:'+y.id)&&y.i)||null;render();$('m').scrollTop=0}
+function home(){const tags=userTags();const day=new Date().toDateString();
+ const sale=RP.filter(x=>x.w&&!S.nope.includes(x.id)).map(x=>({x,sc:tasteScore(x,day)})).sort((a,b)=>b.sc-a.sc).slice(0,14).map(o=>o.x);
+ const F=RP.length?feed():[];fshow=24;
  return `<h2>Для тебя</h2><p class="sub">Ты любишь: ${S.liked.map(esc).join(', ')||'ничего не выбрано'} · <a href="#" data-go="profile">изменить</a></p>
+ ${RP.length?`<button class="golink" data-go="swipe"><span>${S.swiped<10?'Настрой вкус за минуту':'Продолжить свайпы'}<small>${S.swiped<10?'свайпай вещи — лента подстроится под тебя':S.swiped+' оценок · лента учится на них'}</small></span>→</button>`:''}
  ${S.hist.length?`<h2>Ты недавно смотрел<a class="hl" href="#" data-go="hist">вся история</a></h2><div class="rail">${S.hist.slice(0,10).map(scard).join('')}</div>`:''}
- ${goBrands()}
- <h2>Скидки сейчас <small>в официальных магазинах</small></h2><div class="rail">${sale.map(p=>card(p,'shop')).join('')}</div>
- ${RP.length?`<h2>В наличии сейчас <small>магазины и бренды, реальные цены</small></h2><div class="rail">${rpFor(tags).slice(0,14).map(x=>rcard(x)).join('')}</div>`:''}
+ ${sale.length?`<h2>Скидки для тебя <small>реальные цены</small></h2><div class="rail">${sale.map(x=>rcard(x)).join('')}</div>`:''}
  <h2>Лента Vinted <small>свежее по твоим брендам</small></h2>${vfeed()}<p class="note">Откроется Vinted с новыми объявлениями. Свои запросы добавляй во вкладке «Ресейл».</p>
- <h2>Инди-бренды в твоём вкусе</h2><div class="rail">${inds.map(brandCard).join('')}</div>
- <h2>Ближайшие дропы</h2>${DROPS.slice(0,3).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}`}
+ <h2>Ближайшие дропы</h2>${DROPS.slice(0,2).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}
+ ${goBrands()}
+ ${F.length?`<h2>Лента для тебя <small>учится на том, что ты смотришь и сохраняешь</small></h2><div class="grid" id="feed">${F.slice(0,24).map(fcard).join('')}</div><p class="note" id="fend">Листай дальше — подгрузим ещё.</p>`:''}`}
 const VD={EE:'vinted.ee',FI:'vinted.fi',DE:'vinted.de',FR:'vinted.fr',GB:'vinted.co.uk',US:'vinted.com'};
 const vUrl=(q,max)=>`https://www.${VD[S.country]||'vinted.ee'}/catalog?search_text=${encodeURIComponent(q)}&order=newest_first${max?'&price_to='+Math.round(max):''}`;
 const vq=q=>{const seen=new Set();return q.replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim().split(' ').filter(w=>{const k=w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).slice(0,6).join(' ')};
@@ -441,8 +481,8 @@ function sheet(id,prev){const p=P.find(x=>x.id===id);const os=p.o.map(o=>({o,...
 const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'],['search','Поиск','<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/>'],['drops','Дропы','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'],['favs','Избранное','<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>'],['profile','Профиль','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6 8-6s7 1.5 8 6"/>']];
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
- $('m').innerHTML={home,search,drops,favs,profile,brands}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
+ $('m').innerHTML={home,search,drops,favs,profile,brands,swipe}[tab]();}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-sw],[data-nope],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
  if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go==='hist'?(fseg='hist','favs'):t.dataset.go;render();$('m').scrollTop=0}
  else if(t.dataset.bseg!==undefined){bseg=t.dataset.bseg;bshow=60;render()}
  else if('bver' in t.dataset){bver=!bver;bshow=60;render()}
@@ -451,6 +491,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data
  else if(t.dataset.seg){seg=t.dataset.seg;render()}
  else if(t.dataset.vsave){const q=t.dataset.vsave;S.vs=[q,...(S.vs||[]).filter(x=>x.toLowerCase()!==q.toLowerCase())].slice(0,20);save();render();toast('Добавлено в ленту Vinted')}
  else if(t.dataset.vdel){e.preventDefault();e.stopPropagation();S.vs=(S.vs||[]).filter(x=>x!==t.dataset.vdel);save();render()}
+ else if(t.dataset.sw){swAct(t.dataset.sw)}
+ else if(t.dataset.nope){const id=t.dataset.nope;const x=RPM.get(id);learn(x,-2.5);S.nope=[id,...S.nope.filter(v=>v!==id)].slice(0,800);save();closeSheet();toast('Понятно, такого будет меньше')}
  else if(t.dataset.x){openItem(t.dataset.x)}
  else if(t.dataset.sv){toggleSave(t.dataset.sv)}
  else if(t.dataset.out){const h=S.hist.find(e=>e.k===t.dataset.out);if(h){h.o=Date.now();save()}}
@@ -472,6 +514,12 @@ document.addEventListener('change',e=>{const id=e.target.id;if(id==='cty'){S.cou
 document.addEventListener('input',e=>{if(e.target.id==='bq'){bq=e.target.value;bshow=60;$('blist').innerHTML=bList()}else if(e.target.id==='hq'){hq=e.target.value;$('hl').innerHTML=hList()}});
 $('q').addEventListener('input',()=>{if(tab!=='search')tab='search';render()});
 $('pf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(photo)URL.revokeObjectURL(photo);photo=URL.createObjectURL(f);tab='search';seg='vibe';render()});
+$('m').addEventListener('scroll',()=>{const m=$('m');if(tab==='home'&&m.scrollTop+m.clientHeight>m.scrollHeight-600)feedMore()},{passive:true});
+let drag=null;
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('#swc');if(!c)return;drag={x:e.clientX,y:e.clientY,c,moved:false};c.setPointerCapture(e.pointerId)});
+document.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6)drag.moved=true;drag.c.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;drag.c.classList.toggle('yes',dx>60);drag.c.classList.toggle('no',dx<-60)});
+document.addEventListener('pointerup',e=>{if(!drag)return;const dx=e.clientX-drag.x;const d=drag;drag=null;if(dx>90){swAct('yes');return}if(dx<-90){swAct('no');return}d.c.style.transform='';d.c.classList.remove('yes','no');if(!d.moved)openItem(d.c.dataset.x)});
+document.addEventListener('keydown',e=>{if(tab!=='swipe'||$('sh').classList.contains('open'))return;if(e.key==='ArrowRight')swAct('yes');else if(e.key==='ArrowLeft')swAct('no');else if(e.key==='ArrowDown')swAct('skip')});
 applyTheme();render();loadBrands();loadProducts();loadResale();
 if('serviceWorker' in navigator&&/(^|\.)github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
