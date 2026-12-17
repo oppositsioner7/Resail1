@@ -8,7 +8,7 @@
   ],
   "parent": "",
   "country": "USA",
-  "city": "",
+  "city": "Los Angeles",
   "founded": "",
   "designer": "",
   "segment": "indie-insta",
@@ -25,8 +25,8 @@
   "website": "rbdstudios.store",
   "instagram": "rbdstudioss",
   "fakeStoreWarning": false,
-  "confidence": "medium",
-  "notes": "Likely the user's 'РБД студиос' (Cyrillic RBD): search shows rbdstudios.store and @rbdstudioss ('Relentless By Design', jeans). User recalled it as RDB / @rdbstudios.store, LA — city not confirmed."
+  "confidence": "high",
+  "notes": "Confirmed by the user: rbdstudios.store, Instagram @rbdstudioss ('Relentless By Design', jeans). City Los Angeles per the user."
  },
  {
   "name": "Riot Hill",
