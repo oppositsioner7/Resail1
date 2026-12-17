@@ -361,6 +361,14 @@ function home(){const tags=userTags();const sale=P.filter(p=>p.o.some(o=>o[3]));
  ${RP.length?`<h2>В наличии у брендов <small>реальные цены</small></h2><div class="rail">${rpFor(tags).slice(0,14).map(x=>rcard(x)).join('')}</div>`:''}
  <h2>Инди-бренды в твоём вкусе</h2><div class="rail">${inds.map(brandCard).join('')}</div>
  <h2>Ближайшие дропы</h2>${DROPS.slice(0,3).map((d,i)=>`<div class="day">${dayLabel(d[0])}</div>`+dropRow(d,i)).join('')}`}
+function brandFor(q){const l=q.toLowerCase();let best=null;for(const x of BR){for(const n of [x.n,...(x.a||[])]){const m=n.toLowerCase();if((l===m||l.startsWith(m+' '))&&(!best||m.length>best[1]))best=[x,m.length]}}return best&&best[0]}
+function noHit(q){const br=brandFor(q);const e=encodeURIComponent(q);const shops=new Set(RP.map(x=>x.b)).size;
+ const go=(u,t,d)=>`<a class="golink" style="text-decoration:none;margin-top:8px" href="${esc(u)}" target="_blank" rel="noopener"><span>${t}<small>${d}</small></span>↗</a>`;
+ return `<div class="empty" style="text-align:left"><b style="color:var(--ink)">В Lurk пока нет «${esc(q)}»</b><br>Это не значит, что вещи нет нигде. Сейчас в Lurk подключены только ${shops||17} инди-брендов с реальными ценами${RS.length?'':', а ресейл eBay ещё не включён'}. Остальные цены в прототипе — пример.</div>
+ <h2>Поищи прямо сейчас <small>откроется сайт площадки</small></h2>
+ ${go('https://www.ebay.com/sch/i.html?_nkw='+e,'eBay','все объявления по запросу «'+esc(q)+'»')}
+ ${go('https://www.vestiairecollective.com/search/?q='+e,'Vestiaire Collective','ресейл с проверкой подлинности')}
+ ${br?`<h2>Бренд</h2>`+bRow(br):''}`}
 function search(){const q=$('q').value;let body='';
  const f=`<div class="seg" role="group">${[['shop','Магазины'],['resale','Ресейл'],['vibe','Тот же вайб']].map(([k,l])=>`<button data-seg="${k}" aria-pressed="${seg===k}">${l}</button>`).join('')}</div>`+
  (photo?`<div class="photo"><img src="${photo}" alt=""><span>Поиск по фото. В прототипе показан пример выдачи, распознавание подключим на следующем этапе.</span></div>`:'');
@@ -375,7 +383,7 @@ function search(){const q=$('q').value;let body='';
   body=(real.length?`<h2>На сайтах брендов <small>${real.length} · реальные цены</small></h2><div class="grid">${real.slice(0,24).map(x=>rcard(x)).join('')}</div><h2>Магазины и ритейлеры <small>демо</small></h2>`:'')+
   (seg==='resale'?`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`:'')+
   (rs.length?`<h2>На ресейле сейчас <small>${rs.length} · eBay, реальные цены</small></h2><div class="grid">${rs.slice(0,24).map(rscard).join('')}</div><p class="note">Объявления eBay. «Под ключ» — примерно, с доставкой, пошлиной и НДС твоей страны. Подлинность проверяет eBay только у вещей с зелёной отметкой.</p>`+(list.length?'<h2>Другие площадки <small>демо</small></h2>':''):'')+(seg==='resale'?'':`<div class="filters"><button class="chip" data-auth aria-pressed="${S.auth}">Только с проверкой подлинности</button></div>`)+
-  ((real.length||rs.length)&&!list.length?'':list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`)}
+  ((real.length||rs.length)&&!list.length?'':list.length?`<div class="grid">${list.map(p=>card(p,seg)).join('')}</div>`:(q.trim()?noHit(q.trim()):`<div class="empty">${seg==='shop'?'В официальных магазинах этого нет. Посмотри ресейл, там часто есть то, что уже не продают.':'Ничего не нашли. Попробуй другое название или поиск по фото.'}</div>`))}
  const rq=!q.trim()&&S.qs.length&&!photo?`<div class="qs">Недавние запросы:${S.qs.map(x=>`<button class="chip" data-qs="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:'';
  return f+rq+body}
 function drops(){let last=-1;return `<h2>Дропы</h2><p class="sub">Время по твоему часовому поясу. Напомним за 15 минут до старта.</p>`+DROPS.map((d,i)=>{const h=d[0]!==last?`<div class="day">${dayLabel(d[0])}</div>`:'';last=d[0];return h+dropRow(d,i)}).join('')}
