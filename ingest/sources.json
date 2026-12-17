@@ -80,6 +80,26 @@
     {
       "brand": "Denim Tears",
       "host": "denimtears.com"
+    },
+    {
+      "brand": "A Bathing Ape",
+      "host": "us.bape.com"
+    },
+    {
+      "brand": "Craig Green",
+      "host": "www.craig-green.com"
+    },
+    {
+      "brand": "Martine Rose",
+      "host": "www.martine-rose.com"
+    },
+    {
+      "brand": "Chopova Lowena",
+      "host": "www.chopovalowena.com"
+    },
+    {
+      "brand": "Mowalola",
+      "host": "www.mowalola.com"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",
@@ -118,6 +138,46 @@
       "store": "Deadstock",
       "host": "deadstock.ca",
       "region": "XX"
+    },
+    {
+      "store": "Nomad",
+      "host": "nomadshop.net",
+      "region": "XX"
+    },
+    {
+      "store": "L'Eclaireur",
+      "host": "leclaireur.com",
+      "region": "EU"
+    },
+    {
+      "store": "Maxfield",
+      "host": "maxfieldla.com",
+      "region": "US"
+    },
+    {
+      "store": "Blue in Green",
+      "host": "blueingreensoho.com",
+      "region": "US"
+    },
+    {
+      "store": "Très Bien",
+      "host": "tres-bien.com",
+      "region": "EU"
+    },
+    {
+      "store": "Smets",
+      "host": "smets.lu",
+      "region": "EU"
+    },
+    {
+      "store": "Oneness",
+      "host": "onenessboutique.com",
+      "region": "US"
+    },
+    {
+      "store": "Concepts",
+      "host": "cncpts.com",
+      "region": "US"
     }
   ]
 }

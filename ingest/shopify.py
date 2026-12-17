@@ -171,7 +171,10 @@ def pull(source, catalog=None):
 
 def compact(x):
     out = {"id": x["id"], "b": x["brand"], "n": x["title"], "k": x["kind"], "p": x["price"], "w": x["compareAt"],
-           "c": x["currency"], "s": x["sizes"][:12], "u": x["url"], "i": x["image"], "t": x["checkedAt"]}
+           "c": x["currency"], "s": x["sizes"][:12], "t": x["checkedAt"],
+           # shortened to keep the app's data file small; the app expands both
+           "u": x["url"].replace(f"https://{x['id'].split(':')[0]}/products", "", 1),
+           "i": x["image"].replace("https://cdn.shopify.com/s/files/", "@", 1)}
     if x.get("store"):
         out.update(st=x["store"], r=x["region"])
     return out

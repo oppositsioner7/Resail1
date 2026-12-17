@@ -1,0 +1,986 @@
+[
+ {
+  "id": "www.craig-green.com:15598702329899",
+  "brand": "Craig Green",
+  "title": "ECCO CG Receptor V2",
+  "kind": "sneaker",
+  "type": "Sneakers",
+  "price": 279.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "url": "https://www.craig-green.com/products/ecco-cg-receptor-ss27-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ECCO-CG-RECEPTOR-BLACK-SIDE.jpg?v=1796402882",
+  "tags": [
+   "SHOES",
+   "SS27"
+  ],
+  "publishedAt": "2026-12-15T12:45:28+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:15598670708779",
+  "brand": "Craig Green",
+  "title": "ECCO CG Receptor V2",
+  "kind": "sneaker",
+  "type": "Sneakers",
+  "price": 279.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "url": "https://www.craig-green.com/products/ecco-cg-receptor-ss27-camel",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ECCO-CG-RECEPTOR-CAMEL-SIDE.jpg?v=1797335966",
+  "tags": [
+   "SHOES",
+   "SS27"
+  ],
+  "publishedAt": "2026-12-15T12:45:28+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:15597778894891",
+  "brand": "Craig Green",
+  "title": "ECCO CG Receptor V2",
+  "kind": "sneaker",
+  "type": "Sneakers",
+  "price": 279.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-receptor-ss27-pure-cashmere",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ECCO-CG-RECEPTOR-PURE-CASHMERE-SIDE_acdce679-8c73-46cc-8ce2-eef0a4801251.jpg?v=1797349862",
+  "tags": [
+   "SHOES",
+   "SS27"
+  ],
+  "publishedAt": "2026-12-15T12:45:28+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999804014635",
+  "brand": "Craig Green",
+  "title": "Flatlock Lace T-Shirt",
+  "kind": "pants",
+  "type": "Short-Sleeve T-Shirts",
+  "price": 170.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/flatlock-lace-t-shirt-ss27-white",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-flatlock-lace-t-shirt-white-ss27_8597a6cc-66bd-47eb-9a33-e376ed1eec0b.jpg?v=1796660406",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-12-07T17:32:55+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999804047403",
+  "brand": "Craig Green",
+  "title": "Flatlock Lace T-Shirt",
+  "kind": "pants",
+  "type": "Short-Sleeve T-Shirts",
+  "price": 170.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/flatlock-lace-t-shirt-ss27-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-flatlock-lace-t-shirt-navy-ss27.jpg?v=1796654297",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-12-07T17:32:41+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999805489195",
+  "brand": "Craig Green",
+  "title": "Flatlock Long Sleeve",
+  "kind": "tee",
+  "type": "Long-Sleeve T-Shirts",
+  "price": 180.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/flatlock-long-sleeve-ss27-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-flatlock-lace-long-sleeve-black-ss27_66ba870e-d71f-4878-9593-00d077d129d3.jpg?v=1796658419",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-12-07T17:25:23+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999831244843",
+  "brand": "Craig Green",
+  "title": "Uniform Trousers",
+  "kind": "pants",
+  "type": "Trousers",
+  "price": 540.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/uniform-trouser-ss27-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-uniform-trousers-black-front-on-model-ss27.jpg?v=1796036140",
+  "tags": [
+   "SS27",
+   "UNIFORM"
+  ],
+  "publishedAt": "2026-11-30T10:46:19+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999826001963",
+  "brand": "Craig Green",
+  "title": "Layered Trousers",
+  "kind": "pants",
+  "type": "Trousers",
+  "price": 430.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/layered-trouser-ss27-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-green-layered-trouser-navy-front-on-model-ss27.webp?v=1795798080",
+  "tags": [
+   "LAYERED",
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:19+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999819153451",
+  "brand": "Craig Green",
+  "title": "Trellis Vest",
+  "kind": "jacket",
+  "type": "Knitwear",
+  "price": 370.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/trellis-vest-ss27-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-trellis-vest-black-ss27_HR.jpg?v=1795516055",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:18+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999818268715",
+  "brand": "Craig Green",
+  "title": "Trellis Vest",
+  "kind": "jacket",
+  "type": "Knitwear",
+  "price": 370.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/trellis-vest-ss27-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-trellis-vest-navy-front-on-model-ss27.webp?v=1795798080",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:18+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999816794155",
+  "brand": "Craig Green",
+  "title": "Button Hole Polo",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/button-hole-polo-ss27-green-stripe",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-button-hole-polo-green-stone-stripe-ss27_HR.jpg?v=1795516909",
+  "tags": [
+   "SS27",
+   "SWEATERS"
+  ],
+  "publishedAt": "2026-11-30T10:46:17+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999816335403",
+  "brand": "Craig Green",
+  "title": "Button Hole Polo",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/button-hole-polo-ss27-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-button-hole-polo-blue-ss27_922e6775-8138-44f8-a032-009de09a2576.jpg?v=1796656585",
+  "tags": [
+   "SS27",
+   "SWEATERS"
+  ],
+  "publishedAt": "2026-11-30T10:46:17+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999814664235",
+  "brand": "Craig Green",
+  "title": "Pebbledash Polo",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 495.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/pebbledash-polo-ss27-brown-pink",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-pebbledash-polo-brown-pink-multi-ss27.jpg?v=1796656670",
+  "tags": [
+   "SS27",
+   "SWEATERS"
+  ],
+  "publishedAt": "2026-11-30T10:46:16+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999814238251",
+  "brand": "Craig Green",
+  "title": "Pebbledash Polo",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 495.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/pebbledash-polo-ss27-yellow-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-pebbledash-polo-blue-yellow-multi-ss27.jpg?v=1796656649",
+  "tags": [
+   "SS27",
+   "SWEATERS"
+  ],
+  "publishedAt": "2026-11-30T10:46:16+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999803523115",
+  "brand": "Craig Green",
+  "title": "Frame Worker Jacket",
+  "kind": "jacket",
+  "type": "Worker Jackets",
+  "price": 1250.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S/M",
+   "L/XL"
+  ],
+  "url": "https://www.craig-green.com/products/frame-worker-jacket-ss27-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-frame-worker-jacket-black-pinstripe-mix-ss27.jpg?v=1796661635",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:15+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999801655339",
+  "brand": "Craig Green",
+  "title": "Utility Shirt",
+  "kind": "tee",
+  "type": "Casual Shirts",
+  "price": 390.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/utility-shirt-ss27-white",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-utility-shirt-white-ss27.jpg?v=1796665078",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:15+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7999801589803",
+  "brand": "Craig Green",
+  "title": "Utility Shirt",
+  "kind": "tee",
+  "type": "Casual Shirts",
+  "price": 390.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/utility-shirt-ss27-olive",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/Craig-Green-utility-shirt-olive-ss27_HR.jpg?v=1795516206",
+  "tags": [
+   "SS27"
+  ],
+  "publishedAt": "2026-11-30T10:46:14+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7794308710443",
+  "brand": "Craig Green",
+  "title": "Blanket Sweater",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 570.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/blanket-sweater-aw26-navy-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-blanket-sweater-navy-grey-aw26.webp?v=1793207847",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-11-09T13:07:27+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814114443307",
+  "brand": "Craig Green",
+  "title": "Blanket Sweater",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 570.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/blanket-sweater-aw26-green-khaki",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-blanket-sweater-khaki-green-aw26.webp?v=1793207853",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-11-09T13:07:09+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795954974763",
+  "brand": "Craig Green",
+  "title": "Utility Trouser",
+  "kind": "pants",
+  "type": "Utility Trousers",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/utility-trouser-aw26-green",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-utility-trouser-green-aw26.webp?v=1793210639",
+  "tags": [
+   "AW26",
+   "TROUSERS"
+  ],
+  "publishedAt": "2026-11-09T13:06:42+00:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795770458155",
+  "brand": "Craig Green",
+  "title": "Down Fill Worker Jacket",
+  "kind": "jacket",
+  "type": "Worker Jackets",
+  "price": 850.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/down-fill-worker-jacket-aw26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-down-fill-worker-jacket-black-aw26.webp?v=1791298189",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T14:45:09+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795770163243",
+  "brand": "Craig Green",
+  "title": "Double Quilt Worker Jacket",
+  "kind": "jacket",
+  "type": "Worker Jackets",
+  "price": 775.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/double-quilt-worker-jacket-aw26-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-double-quilt-worker-jacket-grey-black-aw26.webp?v=1791387833",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T14:45:09+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:8072231059499",
+  "brand": "Craig Green",
+  "title": "Embroidered Linestitch Worker Jacket",
+  "kind": "jacket",
+  "type": "Worker Jackets",
+  "price": 555.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/embroidered-linestitch-worker-jacket-aw26-green",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-embroidered-linestitch-worker-jacket-green-aw26.jpg?v=1791298600",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:40+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7817867132971",
+  "brand": "Craig Green",
+  "title": "Felt Stripe Jumper",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 450.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://www.craig-green.com/products/felt-stripe-jumper-aw26-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-felt-stripe-jumper-navy-blue-aw26.webp?v=1791387301",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:39+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7817866543147",
+  "brand": "Craig Green",
+  "title": "Felt Stripe Jumper",
+  "kind": "tee",
+  "type": "Knitwear",
+  "price": 450.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/felt-stripe-jumper-aw26-grey-brown",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-felt-stripe-jumper-grey-brown-aw26.webp?v=1791387295",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:38+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7817056518187",
+  "brand": "Craig Green",
+  "title": "Reversible Shirt",
+  "kind": "tee",
+  "type": "Casual Shirts",
+  "price": 530.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://www.craig-green.com/products/reversible-shirt-aw26-pinstripe-ecru",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/TWEAKED-CGAW26CWOSHI80_PINSTRIP_ECRU_1_f71a5822-a73b-4109-aade-f89d6fbe1bec.webp?v=1783593303",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:37+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7817040887851",
+  "brand": "Craig Green",
+  "title": "Reversible Shirt",
+  "kind": "tee",
+  "type": "Casual Shirts",
+  "price": 530.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/reversible-shirt-aw26-ecru-doublestripe",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-reversible-shirt-ecru-aw26.webp?v=1791305703",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:36+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7817003466795",
+  "brand": "Craig Green",
+  "title": "Layered Shirt",
+  "kind": "tee",
+  "type": "Tunics & Capes",
+  "price": 470.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://www.craig-green.com/products/layered-shirt-aw26-white",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-layered-shirt-white-aw26.webp?v=1791298395",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:35+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814125846571",
+  "brand": "Craig Green",
+  "title": "ECCO CG Receptor V1",
+  "kind": "sneaker",
+  "type": "Sneakers",
+  "price": 279.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "40",
+   "41",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-receptor-aw26-mocha",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ecco-craig-green-receptor-shoes-mocha-aw26.jpg?v=1791383127",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:35+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814125453355",
+  "brand": "Craig Green",
+  "title": "ECCO CG Receptor V1",
+  "kind": "sneaker",
+  "type": "Sneakers",
+  "price": 279.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "46"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-receptor-aw26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ecco-craig-green-receptor-shoes-black-aw26.jpg?v=1791383132",
+  "tags": [
+   "AW26",
+   "SHOES"
+  ],
+  "publishedAt": "2026-08-25T12:24:34+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814124797995",
+  "brand": "Craig Green",
+  "title": "ECCO CG Walker",
+  "kind": "other",
+  "type": "Casual Shoes",
+  "price": 262.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-walker-aw26-saffron",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ecco-craig-green-walker-shoes-saffron-aw26.jpg?v=1791383754",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:33+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814124535851",
+  "brand": "Craig Green",
+  "title": "ECCO CG Walker",
+  "kind": "other",
+  "type": "Casual Shoes",
+  "price": 262.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-walker-aw26-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ecco-craig-green-walker-shoes-navy-aw26.jpg?v=1791383752",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:32+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814124404779",
+  "brand": "Craig Green",
+  "title": "ECCO CG Walker",
+  "kind": "other",
+  "type": "Casual Shoes",
+  "price": 262.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "url": "https://www.craig-green.com/products/cg-ecco-walker-aw26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/ecco-craig-green-walker-shoes-black-aw26.jpg?v=1791383748",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:32+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7814110806059",
+  "brand": "Craig Green",
+  "title": "Blanket Vest",
+  "kind": "jacket",
+  "type": "Knitwear",
+  "price": 425.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/blanket-vest-aw26-navy-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-blanket-vest-navy-grey-aw26.webp?v=1791385761",
+  "tags": [
+   "AW26",
+   "VEST"
+  ],
+  "publishedAt": "2026-08-25T12:24:30+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795952943147",
+  "brand": "Craig Green",
+  "title": "Utility Trouser",
+  "kind": "pants",
+  "type": "Utility Trousers",
+  "price": 450.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://www.craig-green.com/products/utility-trouser-aw26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-utility-trouser-black-aw26.webp?v=1791386333",
+  "tags": [
+   "AW26",
+   "TROUSERS"
+  ],
+  "publishedAt": "2026-08-25T12:24:28+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795952386091",
+  "brand": "Craig Green",
+  "title": "Worker Trouser",
+  "kind": "pants",
+  "type": "Worker Trousers",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/worker-trouser-aw26-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-worker-trouser-grey-aw26.webp?v=1791386651",
+  "tags": [
+   "AW26",
+   "TROUSERS"
+  ],
+  "publishedAt": "2026-08-25T12:24:27+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7795928268843",
+  "brand": "Craig Green",
+  "title": "Utility Jacket",
+  "kind": "jacket",
+  "type": "Utility Jackets",
+  "price": 570.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/utility-jacket-aw26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-utility-jacket-black-aw26.webp?v=1791385059",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:25+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7794308677675",
+  "brand": "Craig Green",
+  "title": "Blanket Vest",
+  "kind": "jacket",
+  "type": "Knitwear",
+  "price": 425.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://www.craig-green.com/products/blanket-vest-aw26-green-khaki",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-blanket-vest-green-khaki-aw26.webp?v=1791385753",
+  "tags": [
+   "AW26",
+   "VEST"
+  ],
+  "publishedAt": "2026-08-25T12:24:23+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7793233854507",
+  "brand": "Craig Green",
+  "title": "Trek Lace LS Jersey",
+  "kind": "tee",
+  "type": "Long-Sleeve T-Shirts",
+  "price": 270.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/trek-lace-ls-jersey-aw26-yellow",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-trek-lace-ls-jersey-yellow-stripe-aw26.jpg?v=1791384623",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:22+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7793233788971",
+  "brand": "Craig Green",
+  "title": "Trek Lace LS Jersey",
+  "kind": "tee",
+  "type": "Long-Sleeve T-Shirts",
+  "price": 270.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/trek-lace-ls-jersey-aw26-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-trek-lace-ls-jersey-blue-stripe-aw26.jpg?v=1791384617",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:22+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7793229922347",
+  "brand": "Craig Green",
+  "title": "Flatlock SS Jersey",
+  "kind": "pants",
+  "type": "Short-Sleeve T-Shirts",
+  "price": 290.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/flatlock-ss-jersey-aw26-white",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-flatlock-ss-jersey-white-calico-aw26.jpg?v=1791375689",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:21+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ },
+ {
+  "id": "www.craig-green.com:7793229856811",
+  "brand": "Craig Green",
+  "title": "Flatlock SS Jersey",
+  "kind": "pants",
+  "type": "Short-Sleeve T-Shirts",
+  "price": 290.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://www.craig-green.com/products/flatlock-ss-jersey-aw26-brown",
+  "image": "https://cdn.shopify.com/s/files/1/0882/2184/files/craig-green-flatlock-ss-jersey-brown-navy-aw26.jpg?v=1794849992",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-08-25T12:24:20+01:00",
+  "checkedAt": "2026-12-17T14:30:28Z"
+ }
+]

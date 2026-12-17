@@ -1,61 +1,109 @@
 {
- "ranAt": "2026-12-17T12:55:48Z",
+ "ranAt": "2026-12-17T14:34:19Z",
  "stores": [
   {
-   "brand": "Dover Street Market",
-   "host": "shop.doverstreetmarket.com",
+   "brand": "A Bathing Ape",
+   "host": "us.bape.com",
    "ok": true,
-   "products": 1243,
+   "products": 1367,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Craig Green",
+   "host": "www.craig-green.com",
+   "ok": true,
+   "products": 42,
    "error": "",
    "currency": "GBP"
   },
   {
-   "brand": "H. Lorenzo",
-   "host": "hlorenzo.com",
+   "brand": "Martine Rose",
+   "host": "www.martine-rose.com",
    "ok": true,
-   "products": 1635,
+   "products": 27,
    "error": "",
-   "currency": "USD"
+   "currency": "GBP"
   },
   {
-   "brand": "Union Los Angeles",
-   "host": "store.unionlosangeles.com",
+   "brand": "Chopova Lowena",
+   "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 66,
+   "products": 485,
    "error": "",
-   "currency": "USD"
+   "currency": "GBP"
   },
   {
-   "brand": "Kith",
-   "host": "kith.com",
+   "brand": "Mowalola",
+   "host": "www.mowalola.com",
    "ok": true,
-   "products": 561,
+   "products": 113,
    "error": "",
-   "currency": "USD"
+   "currency": "GBP"
   },
   {
-   "brand": "Notre",
-   "host": "notre-shop.com",
+   "brand": "Nomad",
+   "host": "nomadshop.net",
    "ok": true,
-   "products": 8,
-   "error": "",
-   "currency": "USD"
-  },
-  {
-   "brand": "Bodega",
-   "host": "bdgastore.com",
-   "ok": true,
-   "products": 37,
-   "error": "",
-   "currency": "USD"
-  },
-  {
-   "brand": "Deadstock",
-   "host": "deadstock.ca",
-   "ok": true,
-   "products": 8,
+   "products": 420,
    "error": "",
    "currency": "CAD"
+  },
+  {
+   "brand": "L'Eclaireur",
+   "host": "leclaireur.com",
+   "ok": true,
+   "products": 134,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Maxfield",
+   "host": "maxfieldla.com",
+   "ok": true,
+   "products": 945,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Blue in Green",
+   "host": "blueingreensoho.com",
+   "ok": true,
+   "products": 169,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Très Bien",
+   "host": "tres-bien.com",
+   "ok": true,
+   "products": 54,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Smets",
+   "host": "smets.lu",
+   "ok": true,
+   "products": 471,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Oneness",
+   "host": "onenessboutique.com",
+   "ok": true,
+   "products": 1390,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Concepts",
+   "host": "cncpts.com",
+   "ok": true,
+   "products": 146,
+   "error": "",
+   "currency": "USD"
   }
  ]
 }
