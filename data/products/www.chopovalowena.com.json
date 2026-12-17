@@ -1,5 +1,27 @@
 [
  {
+  "id": "www.chopovalowena.com:9156841472205",
+  "brand": "Chopova Lowena",
+  "title": "Missish Jeans",
+  "kind": "pants",
+  "type": "Bottoms",
+  "price": 605.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://www.chopovalowena.com/products/missish-jeans",
+  "image": "https://cdn.shopify.com/s/files/1/0562/9535/8669/files/4189-MISSISHJEANS.jpg?v=1797518618",
+  "tags": [
+   "AW26"
+  ],
+  "publishedAt": "2026-12-17T14:44:10+00:00",
+  "checkedAt": "2026-12-17T14:44:16Z"
+ },
+ {
   "id": "www.chopovalowena.com:9121038106829",
   "brand": "Chopova Lowena",
   "title": "Dog Birdie Knitted Jumper",
@@ -22,7 +44,7 @@
    "Else"
   ],
   "publishedAt": "2026-12-16T14:23:54+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038074061",
@@ -47,7 +69,7 @@
    "Else"
   ],
   "publishedAt": "2026-12-16T14:10:53+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115549696205",
@@ -74,7 +96,7 @@
    "Knitwear"
   ],
   "publishedAt": "2026-12-11T13:00:07+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038237901",
@@ -101,7 +123,7 @@
    "Knitwear"
   ],
   "publishedAt": "2026-12-11T12:53:24+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9147986247885",
@@ -121,7 +143,7 @@
    "AW26"
   ],
   "publishedAt": "2026-11-30T13:20:30+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9147986215117",
@@ -141,7 +163,7 @@
    "AW26"
   ],
   "publishedAt": "2026-11-30T13:20:21+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9147986182349",
@@ -161,7 +183,7 @@
    "AW26"
   ],
   "publishedAt": "2026-11-30T13:18:32+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9154573861069",
@@ -181,7 +203,7 @@
    "Accessories"
   ],
   "publishedAt": "2026-11-26T09:59:47+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9154573828301",
@@ -201,7 +223,7 @@
    "Accessories"
   ],
   "publishedAt": "2026-11-26T09:59:47+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9154573795533",
@@ -221,7 +243,7 @@
    "Accessories"
   ],
   "publishedAt": "2026-11-26T09:59:47+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9149819355341",
@@ -248,7 +270,7 @@
    "SS27"
   ],
   "publishedAt": "2026-11-19T08:00:10+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9123328852173",
@@ -271,7 +293,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-21T14:55:58+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121746976973",
@@ -294,7 +316,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T13:10:07+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114143097037",
@@ -317,7 +339,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:54:01+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114143391949",
@@ -340,7 +362,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:54:00+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114146275533",
@@ -363,7 +385,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:59+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114147160269",
@@ -386,7 +408,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:57+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114156564685",
@@ -410,7 +432,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:56+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114148733133",
@@ -433,7 +455,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:56+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114157252813",
@@ -457,7 +479,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:55+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114159841485",
@@ -482,7 +504,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:54+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114164920525",
@@ -507,7 +529,7 @@
    "sale-10"
   ],
   "publishedAt": "2026-07-08T12:53:52+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114166132941",
@@ -532,7 +554,7 @@
    "sale-10"
   ],
   "publishedAt": "2026-07-08T12:53:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114169344205",
@@ -556,7 +578,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:50+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114177667277",
@@ -581,7 +603,7 @@
    "sale-23"
   ],
   "publishedAt": "2026-07-08T12:53:49+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114174488781",
@@ -606,7 +628,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:49+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114277085389",
@@ -631,7 +653,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:47+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114278461645",
@@ -654,7 +676,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:46+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114283999437",
@@ -681,7 +703,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:45+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114284196045",
@@ -704,7 +726,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:44+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114284327117",
@@ -729,7 +751,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:43+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114286588109",
@@ -752,7 +774,7 @@
    "sale-22"
   ],
   "publishedAt": "2026-07-08T12:53:42+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114530906317",
@@ -776,7 +798,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:41+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114531594445",
@@ -799,7 +821,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:40+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532085965",
@@ -824,7 +846,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:39+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532282573",
@@ -850,7 +872,7 @@
    "sale-49"
   ],
   "publishedAt": "2026-07-08T12:53:38+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532315341",
@@ -875,7 +897,7 @@
    "sale-49"
   ],
   "publishedAt": "2026-07-08T12:53:37+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532348109",
@@ -902,7 +924,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:36+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532577485",
@@ -925,7 +947,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:35+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532741325",
@@ -950,7 +972,7 @@
    "Else"
   ],
   "publishedAt": "2026-07-08T12:53:34+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114532872397",
@@ -976,7 +998,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:33+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114535002317",
@@ -1000,7 +1022,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:32+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114533036237",
@@ -1026,7 +1048,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:32+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114535264461",
@@ -1051,7 +1073,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:30+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114545160397",
@@ -1075,7 +1097,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:29+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114556793037",
@@ -1098,7 +1120,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:26+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114557120717",
@@ -1122,7 +1144,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:25+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114557284557",
@@ -1146,7 +1168,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:24+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114558365901",
@@ -1172,7 +1194,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:23+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114558562509",
@@ -1198,7 +1220,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:22+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114558431437",
@@ -1226,7 +1248,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:22+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114558759117",
@@ -1249,7 +1271,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:21+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114559217869",
@@ -1276,7 +1298,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:20+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114559578317",
@@ -1302,7 +1324,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:19+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114559873229",
@@ -1325,7 +1347,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:18+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114560528589",
@@ -1348,7 +1370,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:17+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114562527437",
@@ -1371,7 +1393,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:16+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114953973965",
@@ -1396,7 +1418,7 @@
    "sale-29"
   ],
   "publishedAt": "2026-07-08T12:53:15+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114954203341",
@@ -1420,7 +1442,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:14+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114954399949",
@@ -1444,7 +1466,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:13+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114954858701",
@@ -1467,7 +1489,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:12+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114954531021",
@@ -1492,7 +1514,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:12+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114955219149",
@@ -1515,7 +1537,7 @@
    "sale-33"
   ],
   "publishedAt": "2026-07-08T12:53:11+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114956464333",
@@ -1539,7 +1561,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:53:10+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114956759245",
@@ -1562,7 +1584,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:08+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114957545677",
@@ -1586,7 +1608,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:07+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114958430413",
@@ -1613,7 +1635,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:53:06+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114957938893",
@@ -1638,7 +1660,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:06+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114960462029",
@@ -1661,7 +1683,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:53:05+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114960494797",
@@ -1684,7 +1706,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:04+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114960822477",
@@ -1708,7 +1730,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:03+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114961019085",
@@ -1733,7 +1755,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:02+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114961248461",
@@ -1759,7 +1781,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:53:01+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114961903821",
@@ -1783,7 +1805,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:53:00+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114962362573",
@@ -1807,7 +1829,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:52:59+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114963542221",
@@ -1832,7 +1854,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:52:58+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114966884557",
@@ -1856,7 +1878,7 @@
    "sale-21"
   ],
   "publishedAt": "2026-07-08T12:52:57+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114966393037",
@@ -1881,7 +1903,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:52:57+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114967408845",
@@ -1906,7 +1928,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:52:56+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114970030285",
@@ -1932,7 +1954,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:54+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114972455117",
@@ -1956,7 +1978,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:53+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114974748877",
@@ -1979,7 +2001,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:52+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115544518861",
@@ -2002,7 +2024,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:52:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114976157901",
@@ -2030,7 +2052,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:52:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115544846541",
@@ -2055,7 +2077,7 @@
    "sale-35"
   ],
   "publishedAt": "2026-07-08T12:52:50+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115544879309",
@@ -2080,7 +2102,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:49+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115544944845",
@@ -2105,7 +2127,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:48+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115545174221",
@@ -2129,7 +2151,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:47+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115545895117",
@@ -2155,7 +2177,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:46+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115546255565",
@@ -2180,7 +2202,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:45+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115546583245",
@@ -2206,7 +2228,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:44+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115549335757",
@@ -2232,7 +2254,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:43+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115546616013",
@@ -2259,7 +2281,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:43+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9115549466829",
@@ -2284,7 +2306,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:42+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9116896559309",
@@ -2311,7 +2333,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:40+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9116896690381",
@@ -2335,7 +2357,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:39+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120273432781",
@@ -2360,7 +2382,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:38+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120273662157",
@@ -2387,7 +2409,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:37+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120273793229",
@@ -2414,7 +2436,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:36+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120273727693",
@@ -2437,7 +2459,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:36+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120273957069",
@@ -2462,7 +2484,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:35+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120274219213",
@@ -2487,7 +2509,7 @@
    "sale-33"
   ],
   "publishedAt": "2026-07-08T12:52:34+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120274251981",
@@ -2513,7 +2535,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:33+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120274514125",
@@ -2536,7 +2558,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:32+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120409452749",
@@ -2561,7 +2583,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:30+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120409616589",
@@ -2587,7 +2609,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:29+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120409714893",
@@ -2611,7 +2633,7 @@
    "sale-27"
   ],
   "publishedAt": "2026-07-08T12:52:24+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120486785229",
@@ -2634,7 +2656,7 @@
    "sale-32"
   ],
   "publishedAt": "2026-07-08T12:52:23+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120409845965",
@@ -2659,7 +2681,7 @@
    "sale-27"
   ],
   "publishedAt": "2026-07-08T12:52:23+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120487407821",
@@ -2683,7 +2705,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:52:22+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120874463437",
@@ -2708,7 +2730,7 @@
    "sale-40"
   ],
   "publishedAt": "2026-07-08T12:52:21+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9120879608013",
@@ -2733,7 +2755,7 @@
    "sale-40"
   ],
   "publishedAt": "2026-07-08T12:52:20+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121035747533",
@@ -2760,7 +2782,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:19+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121035813069",
@@ -2785,7 +2807,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:18+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121035845837",
@@ -2808,7 +2830,7 @@
    "sale-36"
   ],
   "publishedAt": "2026-07-08T12:52:17+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036042445",
@@ -2834,7 +2856,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:15+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121035944141",
@@ -2859,7 +2881,7 @@
    "sale-43"
   ],
   "publishedAt": "2026-07-08T12:52:15+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036239053",
@@ -2884,7 +2906,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:13+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036304589",
@@ -2908,7 +2930,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:52:12+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036402893",
@@ -2932,7 +2954,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:52:11+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036665037",
@@ -2959,7 +2981,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:10+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121036468429",
@@ -2985,7 +3007,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:52:10+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037418701",
@@ -3010,7 +3032,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:08+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037287629",
@@ -3035,7 +3057,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:08+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037451469",
@@ -3060,7 +3082,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:07+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037615309",
@@ -3085,7 +3107,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:06+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037648077",
@@ -3109,7 +3131,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:05+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037680845",
@@ -3134,7 +3156,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:04+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121037942989",
@@ -3160,7 +3182,7 @@
    "Socks"
   ],
   "publishedAt": "2026-07-08T12:52:03+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038336205",
@@ -3186,7 +3208,7 @@
    "Knitwear"
   ],
   "publishedAt": "2026-07-08T12:51:59+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038401741",
@@ -3212,7 +3234,7 @@
    "Else"
   ],
   "publishedAt": "2026-07-08T12:51:58+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038467277",
@@ -3238,7 +3260,7 @@
    "Else"
   ],
   "publishedAt": "2026-07-08T12:51:57+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121629798605",
@@ -3265,7 +3287,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:40:04+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121629765837",
@@ -3292,7 +3314,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:40:03+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121629634765",
@@ -3319,7 +3341,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:40:02+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121629405389",
@@ -3346,7 +3368,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:40:01+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121628946637",
@@ -3373,7 +3395,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:40:00+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627930829",
@@ -3400,7 +3422,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:59+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627603149",
@@ -3427,7 +3449,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:59+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627504845",
@@ -3454,7 +3476,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:58+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627373773",
@@ -3481,7 +3503,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:57+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627275469",
@@ -3508,7 +3530,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:56+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121627046093",
@@ -3535,7 +3557,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:54+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624981709",
@@ -3562,7 +3584,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:53+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624948941",
@@ -3587,7 +3609,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:52+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624916173",
@@ -3614,7 +3636,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624883405",
@@ -3641,7 +3663,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:50+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624817869",
@@ -3668,7 +3690,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:50+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121624293581",
@@ -3695,7 +3717,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:48+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121065468109",
@@ -3722,7 +3744,7 @@
    "sale-32"
   ],
   "publishedAt": "2026-07-08T12:39:47+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121064550605",
@@ -3749,7 +3771,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:46+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121064190157",
@@ -3773,7 +3795,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:39:45+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121063960781",
@@ -3797,7 +3819,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-07-08T12:39:45+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121063633101",
@@ -3820,7 +3842,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-08T12:39:44+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121063207117",
@@ -3843,7 +3865,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-08T12:39:43+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121062813901",
@@ -3868,7 +3890,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:42+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121062256845",
@@ -3891,7 +3913,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-08T12:39:40+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121060880589",
@@ -3914,7 +3936,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-08T12:39:40+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121060585677",
@@ -3939,7 +3961,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:39+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121060520141",
@@ -3964,7 +3986,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:38+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121060389069",
@@ -3988,7 +4010,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:34+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121060290765",
@@ -4012,7 +4034,7 @@
    "sale-30"
   ],
   "publishedAt": "2026-07-08T12:39:32+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121058685133",
@@ -4035,7 +4057,7 @@
    "sale-15"
   ],
   "publishedAt": "2026-07-08T12:39:31+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121057505485",
@@ -4059,7 +4081,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:30+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121056489677",
@@ -4082,7 +4104,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:29+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121054064845",
@@ -4105,7 +4127,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:26+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038958797",
@@ -4128,7 +4150,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:22+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038827725",
@@ -4151,7 +4173,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:21+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038729421",
@@ -4174,7 +4196,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-07-08T12:39:20+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038696653",
@@ -4200,7 +4222,7 @@
    "Else"
   ],
   "publishedAt": "2026-07-08T12:39:20+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9121038598349",
@@ -4226,7 +4248,7 @@
    "Else"
   ],
   "publishedAt": "2026-07-08T12:39:18+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114248741069",
@@ -4250,7 +4272,7 @@
    "SS26"
   ],
   "publishedAt": "2026-05-21T13:03:28+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9114248052941",
@@ -4274,7 +4296,7 @@
    "SS26"
   ],
   "publishedAt": "2026-05-21T11:46:37+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9112762417357",
@@ -4297,7 +4319,7 @@
    "SS24"
   ],
   "publishedAt": "2026-05-05T16:11:39+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9112762908877",
@@ -4319,7 +4341,7 @@
    "sale-50"
   ],
   "publishedAt": "2026-05-05T16:09:24+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9112761860301",
@@ -4341,7 +4363,7 @@
    "sale-55"
   ],
   "publishedAt": "2026-05-05T15:53:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9111646044365",
@@ -4364,7 +4386,7 @@
    "SS26"
   ],
   "publishedAt": "2026-05-01T15:15:11+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9108325105869",
@@ -4387,7 +4409,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-30T17:04:51+01:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9106796806349",
@@ -4411,7 +4433,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-12T17:00:51+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9106333761741",
@@ -4435,7 +4457,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-06T17:01:29+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9091730440397",
@@ -4460,7 +4482,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-06T15:11:09+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9091660185805",
@@ -4487,7 +4509,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-06T14:34:21+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9091737616589",
@@ -4510,7 +4532,7 @@
    "SS26"
   ],
   "publishedAt": "2026-02-23T09:57:14+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9092405592269",
@@ -4534,7 +4556,7 @@
    "SS26"
   ],
   "publishedAt": "2026-02-12T11:42:20+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9104515203277",
@@ -4557,7 +4579,7 @@
    "SS24"
   ],
   "publishedAt": "2026-02-12T11:13:01+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9091872391373",
@@ -4580,7 +4602,7 @@
    "sale-32"
   ],
   "publishedAt": "2026-02-12T10:52:11+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9102020968653",
@@ -4603,7 +4625,7 @@
    "SS26"
   ],
   "publishedAt": "2026-02-03T11:29:09+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089758101709",
@@ -4627,7 +4649,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:07:04+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089758593229",
@@ -4653,7 +4675,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:07:03+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089759510733",
@@ -4677,7 +4699,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:07:01+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089759969485",
@@ -4703,7 +4725,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:07:00+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089760264397",
@@ -4728,7 +4750,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:59+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089760493773",
@@ -4753,7 +4775,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:58+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089760723149",
@@ -4777,7 +4799,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:57+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089761247437",
@@ -4800,7 +4822,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:56+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089763442893",
@@ -4825,7 +4847,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:55+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089761771725",
@@ -4849,7 +4871,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:55+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089767833805",
@@ -4874,7 +4896,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:53+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089767866573",
@@ -4897,7 +4919,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:52+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089767997645",
@@ -4920,7 +4942,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:51+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9089768620237",
@@ -4943,7 +4965,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:50+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090134278349",
@@ -4968,7 +4990,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:49+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090148171981",
@@ -4992,7 +5014,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:46+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090148335821",
@@ -5017,7 +5039,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:45+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090149613773",
@@ -5043,7 +5065,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:44+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090149974221",
@@ -5070,7 +5092,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:43+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090150203597",
@@ -5093,7 +5115,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:42+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:16Z"
  },
  {
   "id": "www.chopovalowena.com:9090150858957",
@@ -5116,7 +5138,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:41+00:00",
-  "checkedAt": "2026-12-17T14:30:34Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090151350477",
@@ -5140,7 +5162,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:39+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090152890573",
@@ -5165,7 +5187,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:38+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090154758349",
@@ -5190,7 +5212,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:36+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090153873613",
@@ -5214,7 +5236,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:36+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090214199501",
@@ -5239,7 +5261,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:35+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090214527181",
@@ -5263,7 +5285,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:34+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090214822093",
@@ -5287,7 +5309,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:33+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9090383216845",
@@ -5312,7 +5334,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:32+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091340501197",
@@ -5336,7 +5358,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:30+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091340665037",
@@ -5361,7 +5383,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:29+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091341025485",
@@ -5385,7 +5407,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:28+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091340927181",
@@ -5410,7 +5432,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:28+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091341189325",
@@ -5436,7 +5458,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:27+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091341254861",
@@ -5460,7 +5482,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:26+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091367239885",
@@ -5483,7 +5505,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:25+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091367305421",
@@ -5506,7 +5528,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:24+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091367928013",
@@ -5530,7 +5552,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:22+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091367993549",
@@ -5554,7 +5576,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:21+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091368124621",
@@ -5577,7 +5599,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:20+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091407577293",
@@ -5601,7 +5623,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:18+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091407773901",
@@ -5626,7 +5648,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:17+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091407839437",
@@ -5650,7 +5672,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:16+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091408036045",
@@ -5673,7 +5695,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:14+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091409477837",
@@ -5696,7 +5718,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:13+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091416981709",
@@ -5721,7 +5743,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:12+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091427074253",
@@ -5745,7 +5767,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:11+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091423142093",
@@ -5771,7 +5793,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:11+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091431694541",
@@ -5794,7 +5816,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:10+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091438411981",
@@ -5818,7 +5840,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:09+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091439165645",
@@ -5842,7 +5864,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:08+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091440115917",
@@ -5867,7 +5889,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:06+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091464954061",
@@ -5890,7 +5912,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:04+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091465412813",
@@ -5913,7 +5935,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:03+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091465511117",
@@ -5937,7 +5959,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:02+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091465609421",
@@ -5962,7 +5984,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:01+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091465806029",
@@ -5986,7 +6008,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:06:00+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659399373",
@@ -6009,7 +6031,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:56+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659464909",
@@ -6033,7 +6055,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:54+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659595981",
@@ -6060,7 +6082,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:52+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659661517",
@@ -6086,7 +6108,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:51+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659825357",
@@ -6113,7 +6135,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:50+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091659923661",
@@ -6138,7 +6160,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:49+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660251341",
@@ -6163,7 +6185,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:46+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660284109",
@@ -6187,7 +6209,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:45+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660447949",
@@ -6211,7 +6233,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:44+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660644557",
@@ -6237,7 +6259,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:43+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660480717",
@@ -6260,7 +6282,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:43+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091660906701",
@@ -6284,7 +6306,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:39+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091730112717",
@@ -6308,7 +6330,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:37+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091661168845",
@@ -6331,7 +6353,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:37+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091730276557",
@@ -6356,7 +6378,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:36+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091730571469",
@@ -6379,7 +6401,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:34+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091737518285",
@@ -6404,7 +6426,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:33+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091871277261",
@@ -6430,7 +6452,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:31+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091871768781",
@@ -6453,7 +6475,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:30+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091871670477",
@@ -6477,7 +6499,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:30+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091872161997",
@@ -6501,7 +6523,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:28+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091872194765",
@@ -6526,7 +6548,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:27+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091872227533",
@@ -6551,7 +6573,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:26+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091872260301",
@@ -6576,7 +6598,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:25+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091872620749",
@@ -6599,7 +6621,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:24+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091874947277",
@@ -6622,7 +6644,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:22+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091876946125",
@@ -6645,7 +6667,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:20+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091878158541",
@@ -6668,7 +6690,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:13+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091880091853",
@@ -6691,7 +6713,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:12+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091883565261",
@@ -6714,7 +6736,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:11+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091890217165",
@@ -6740,7 +6762,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:08+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091890053325",
@@ -6763,7 +6785,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:08+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091890446541",
@@ -6788,7 +6810,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:07+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9091890806989",
@@ -6813,7 +6835,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:06+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092404641997",
@@ -6836,7 +6858,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:05+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092404871373",
@@ -6859,7 +6881,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:03+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092405035213",
@@ -6882,7 +6904,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:01+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092405264589",
@@ -6907,7 +6929,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:05:00+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092405723341",
@@ -6932,7 +6954,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:57+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092405756109",
@@ -6957,7 +6979,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:56+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092405854413",
@@ -6982,7 +7004,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:55+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092406018253",
@@ -7007,7 +7029,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:54+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092561141965",
@@ -7031,7 +7053,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:52+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092561273037",
@@ -7054,7 +7076,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:51+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092561567949",
@@ -7078,7 +7100,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:50+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092561928397",
@@ -7101,7 +7123,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:49+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092562288845",
@@ -7126,7 +7148,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:48+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092562059469",
@@ -7149,7 +7171,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:48+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092562944205",
@@ -7172,7 +7194,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:47+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9092563075277",
@@ -7197,7 +7219,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:46+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9101676544205",
@@ -7221,7 +7243,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T14:04:44+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100806357197",
@@ -7246,7 +7268,7 @@
    "SS25"
   ],
   "publishedAt": "2026-01-26T15:20:02+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100801736909",
@@ -7271,7 +7293,7 @@
    "SS25"
   ],
   "publishedAt": "2026-01-26T15:19:59+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100801081549",
@@ -7296,7 +7318,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-01-26T15:19:54+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100801016013",
@@ -7322,7 +7344,7 @@
    "SS24"
   ],
   "publishedAt": "2026-01-26T15:19:53+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100798558413",
@@ -7347,7 +7369,7 @@
    "sale-25"
   ],
   "publishedAt": "2026-01-26T15:19:52+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100797870285",
@@ -7371,7 +7393,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-01-26T15:19:46+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9100797608141",
@@ -7396,7 +7418,7 @@
    "SS23"
   ],
   "publishedAt": "2026-01-26T15:19:44+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9099790811341",
@@ -7420,7 +7442,7 @@
    "sale-20"
   ],
   "publishedAt": "2026-01-26T15:19:42+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9094222872781",
@@ -7444,7 +7466,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-11-28T12:09:55+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9094222348493",
@@ -7467,7 +7489,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-11-28T12:05:54+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9081459998925",
@@ -7491,7 +7513,7 @@
    "sale-55"
   ],
   "publishedAt": "2025-11-20T15:00:19+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9081459310797",
@@ -7515,7 +7537,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-11-20T15:00:19+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9081458131149",
@@ -7537,7 +7559,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-11-20T15:00:16+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9081458065613",
@@ -7560,7 +7582,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-11-20T15:00:15+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9089693483213",
@@ -7584,7 +7606,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-11-12T13:18:58+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9089689878733",
@@ -7608,7 +7630,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-11-12T13:06:22+00:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9056203604173",
@@ -7633,7 +7655,7 @@
    "SS25"
   ],
   "publishedAt": "2025-09-23T16:52:08+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9056203145421",
@@ -7656,7 +7678,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-09-23T15:58:32+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9056202457293",
@@ -7679,7 +7701,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-23T15:48:14+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9055064457421",
@@ -7702,7 +7724,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-09-23T14:26:20+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9055060984013",
@@ -7725,7 +7747,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-09-18T17:04:25+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9055060459725",
@@ -7748,7 +7770,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-18T16:56:13+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052727443661",
@@ -7771,7 +7793,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-04T14:12:26+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052726591693",
@@ -7794,7 +7816,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-04T14:05:13+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052726231245",
@@ -7817,7 +7839,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-04T13:47:10+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052449046733",
@@ -7840,7 +7862,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-02T15:44:25+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052448915661",
@@ -7863,7 +7885,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-09-02T15:37:50+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052443574477",
@@ -7886,7 +7908,7 @@
    "sale-55"
   ],
   "publishedAt": "2025-09-02T13:46:14+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052441051341",
@@ -7909,7 +7931,7 @@
    "sale-55"
   ],
   "publishedAt": "2025-09-02T13:38:58+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052440232141",
@@ -7934,7 +7956,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-09-02T12:22:54+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052438692045",
@@ -7959,7 +7981,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-02T11:56:21+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052437348557",
@@ -7983,7 +8005,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-09-02T10:50:36+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052436103373",
@@ -8006,7 +8028,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-09-02T10:32:59+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052435939533",
@@ -8030,7 +8052,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-02T10:19:19+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052322398413",
@@ -8055,7 +8077,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-09-01T16:13:59+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052318335181",
@@ -8078,7 +8100,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-09-01T16:05:44+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9052315680973",
@@ -8101,7 +8123,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-09-01T16:01:03+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9050699464909",
@@ -8124,7 +8146,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-08-27T14:23:25+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9050260897997",
@@ -8147,7 +8169,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-08-26T17:01:52+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9050258178253",
@@ -8170,7 +8192,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-08-26T14:47:56+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033546727629",
@@ -8194,7 +8216,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:03:10+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033547120845",
@@ -8218,7 +8240,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:03:08+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033547415757",
@@ -8244,7 +8266,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:03:07+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033548628173",
@@ -8270,7 +8292,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:03:06+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033549152461",
@@ -8296,7 +8318,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:03:04+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033642082509",
@@ -8319,7 +8341,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:03:00+01:00",
-  "checkedAt": "2026-12-17T14:30:35Z"
+  "checkedAt": "2026-12-17T14:44:17Z"
  },
  {
   "id": "www.chopovalowena.com:9033644114125",
@@ -8342,7 +8364,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:58+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033646833869",
@@ -8365,7 +8387,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:53+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033648242893",
@@ -8390,7 +8412,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:02:50+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033650962637",
@@ -8414,7 +8436,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:46+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033651355853",
@@ -8438,7 +8460,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:45+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033652666573",
@@ -8461,7 +8483,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:44+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033661251789",
@@ -8484,7 +8506,7 @@
    "Else"
   ],
   "publishedAt": "2025-07-24T12:02:42+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033682682061",
@@ -8507,7 +8529,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:28+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033682878669",
@@ -8530,7 +8552,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:24+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033684385997",
@@ -8555,7 +8577,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:02:21+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033684549837",
@@ -8578,7 +8600,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-07-24T12:02:18+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685041357",
@@ -8601,7 +8623,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-07-24T12:02:16+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685074125",
@@ -8624,7 +8646,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-07-24T12:02:15+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685237965",
@@ -8648,7 +8670,7 @@
    "sale-25"
   ],
   "publishedAt": "2025-07-24T12:02:14+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685434573",
@@ -8672,7 +8694,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-07-24T12:02:13+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685762253",
@@ -8697,7 +8719,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-07-24T12:02:08+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033685827789",
@@ -8720,7 +8742,7 @@
    "sale-35"
   ],
   "publishedAt": "2025-07-24T12:02:07+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686089933",
@@ -8744,7 +8766,7 @@
    "sale-45"
   ],
   "publishedAt": "2025-07-24T12:02:03+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686319309",
@@ -8766,7 +8788,7 @@
    "Else"
   ],
   "publishedAt": "2025-07-24T12:02:01+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686384845",
@@ -8790,7 +8812,7 @@
    "sale-55"
   ],
   "publishedAt": "2025-07-24T12:02:00+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686483149",
@@ -8813,7 +8835,7 @@
    "sale-45"
   ],
   "publishedAt": "2025-07-24T12:01:58+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686646989",
@@ -8837,7 +8859,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-07-24T12:01:56+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686778061",
@@ -8861,7 +8883,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:55+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033686941901",
@@ -8885,7 +8907,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:54+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033687924941",
@@ -8910,7 +8932,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:49+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033688678605",
@@ -8934,7 +8956,7 @@
    "Else"
   ],
   "publishedAt": "2025-07-24T12:01:48+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033824305357",
@@ -8958,7 +8980,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:47+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033824862413",
@@ -8984,7 +9006,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:46+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033825026253",
@@ -9008,7 +9030,7 @@
    "Else"
   ],
   "publishedAt": "2025-07-24T12:01:44+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033825124557",
@@ -9033,7 +9055,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:43+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033825222861",
@@ -9059,7 +9081,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:42+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033825616077",
@@ -9084,7 +9106,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:40+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033825747149",
@@ -9109,7 +9131,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:39+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033826140365",
@@ -9134,7 +9156,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:38+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033826631885",
@@ -9159,7 +9181,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:37+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033826959565",
@@ -9183,7 +9205,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:01:36+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033828499661",
@@ -9206,7 +9228,7 @@
    "sale-55"
   ],
   "publishedAt": "2025-07-24T12:01:32+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033828565197",
@@ -9229,7 +9251,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:31+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033828663501",
@@ -9252,7 +9274,7 @@
    "sale-15"
   ],
   "publishedAt": "2025-07-24T12:01:30+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033828925645",
@@ -9275,7 +9297,7 @@
    "sale-15"
   ],
   "publishedAt": "2025-07-24T12:01:29+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033829023949",
@@ -9298,7 +9320,7 @@
    "sale-22"
   ],
   "publishedAt": "2025-07-24T12:01:28+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033829351629",
@@ -9323,7 +9345,7 @@
    "sale-20"
   ],
   "publishedAt": "2025-07-24T12:01:27+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033831907533",
@@ -9346,7 +9368,7 @@
    "sale-35"
   ],
   "publishedAt": "2025-07-24T12:01:23+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033832300749",
@@ -9370,7 +9392,7 @@
    "sale-45"
   ],
   "publishedAt": "2025-07-24T12:01:22+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033834463437",
@@ -9395,7 +9417,7 @@
    "sale-45"
   ],
   "publishedAt": "2025-07-24T12:01:18+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033835774157",
@@ -9418,7 +9440,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:01:15+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033836101837",
@@ -9443,7 +9465,7 @@
    "sale-35"
   ],
   "publishedAt": "2025-07-24T12:01:14+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033836462285",
@@ -9467,7 +9489,7 @@
    "Socks"
   ],
   "publishedAt": "2025-07-24T12:01:12+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033837641933",
@@ -9491,7 +9513,7 @@
    "Socks"
   ],
   "publishedAt": "2025-07-24T12:01:05+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033839542477",
@@ -9516,7 +9538,7 @@
    "sale-50"
   ],
   "publishedAt": "2025-07-24T12:00:57+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033840754893",
@@ -9540,7 +9562,7 @@
    "sale-30"
   ],
   "publishedAt": "2025-07-24T12:00:52+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033841672397",
@@ -9565,7 +9587,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:00:50+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033842229453",
@@ -9588,7 +9610,7 @@
    "sale-35"
   ],
   "publishedAt": "2025-07-24T12:00:46+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9033842294989",
@@ -9612,7 +9634,7 @@
    "sale-40"
   ],
   "publishedAt": "2025-07-24T12:00:45+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9006408532173",
@@ -9637,7 +9659,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-04-09T14:28:43+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:9006405419213",
@@ -9661,7 +9683,7 @@
    "sale-10"
   ],
   "publishedAt": "2025-04-09T13:51:20+01:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990060052685",
@@ -9686,7 +9708,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-19T15:43:27+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990106091725",
@@ -9711,7 +9733,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:40+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990096720077",
@@ -9737,7 +9759,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:39+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990096130253",
@@ -9762,7 +9784,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:39+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990092296397",
@@ -9787,7 +9809,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:38+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990090461389",
@@ -9813,7 +9835,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:38+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990042259661",
@@ -9837,7 +9859,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:36+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990040916173",
@@ -9861,7 +9883,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:36+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8989658874061",
@@ -9886,7 +9908,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:31+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8989648224461",
@@ -9911,7 +9933,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:29+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8989637705933",
@@ -9936,7 +9958,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:28+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8989612900557",
@@ -9960,7 +9982,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-14T11:57:28+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990105796813",
@@ -9983,7 +10005,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-10T16:42:58+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8990103044301",
@@ -10009,7 +10031,7 @@
    "SS25"
   ],
   "publishedAt": "2025-03-10T15:39:09+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8981642412237",
@@ -10034,7 +10056,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:57:05+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8981644247245",
@@ -10060,7 +10082,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:57:03+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8981643559117",
@@ -10085,7 +10107,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:57:03+00:00",
-  "checkedAt": "2026-12-17T14:30:37Z"
+  "checkedAt": "2026-12-17T14:44:19Z"
  },
  {
   "id": "www.chopovalowena.com:8981649916109",
@@ -10110,7 +10132,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:55+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981651554509",
@@ -10135,7 +10157,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:50+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981652832461",
@@ -10159,7 +10181,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:43+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981653881037",
@@ -10186,7 +10208,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:39+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981656240333",
@@ -10212,7 +10234,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:36+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981658271949",
@@ -10238,7 +10260,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:24+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981658763469",
@@ -10264,7 +10286,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:23+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981660598477",
@@ -10289,7 +10311,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:17+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981660434637",
@@ -10315,7 +10337,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:17+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981662204109",
@@ -10339,7 +10361,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:13+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981662007501",
@@ -10363,7 +10385,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:13+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981662499021",
@@ -10387,7 +10409,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:12+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8981662892237",
@@ -10411,7 +10433,7 @@
    "SS25"
   ],
   "publishedAt": "2025-01-29T14:56:11+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8972789448909",
@@ -10450,7 +10472,7 @@
    "sale-35"
   ],
   "publishedAt": "2024-12-11T14:06:56+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8931584540877",
@@ -10475,7 +10497,7 @@
    "sale-31"
   ],
   "publishedAt": "2024-08-30T15:18:10+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925080748237",
@@ -10499,7 +10521,7 @@
    "OSS"
   ],
   "publishedAt": "2024-08-22T14:15:37+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925083205837",
@@ -10524,7 +10546,7 @@
    "sale-10"
   ],
   "publishedAt": "2024-08-22T12:40:11+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925064265933",
@@ -10549,7 +10571,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-08-21T17:56:56+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925086548173",
@@ -10573,7 +10595,7 @@
    "sale-55"
   ],
   "publishedAt": "2024-08-20T09:54:59+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925085761741",
@@ -10598,7 +10620,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-08-19T14:07:43+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925067575501",
@@ -10623,7 +10645,7 @@
    "sale-40"
   ],
   "publishedAt": "2024-08-19T13:50:12+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8914775179469",
@@ -10647,7 +10669,7 @@
    "sale-20"
   ],
   "publishedAt": "2024-08-19T13:49:21+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925065740493",
@@ -10672,7 +10694,7 @@
    "sale-55"
   ],
   "publishedAt": "2024-08-19T13:39:16+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925065052365",
@@ -10696,7 +10718,7 @@
    "sale-55"
   ],
   "publishedAt": "2024-08-19T13:37:06+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8925061185741",
@@ -10721,7 +10743,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-08-19T13:37:05+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8908674498765",
@@ -10745,7 +10767,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-07-19T15:37:10+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8907909955789",
@@ -10771,7 +10793,7 @@
    "sale-45"
   ],
   "publishedAt": "2024-07-19T15:37:10+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8908489162957",
@@ -10796,7 +10818,7 @@
    "sale-55"
   ],
   "publishedAt": "2024-07-19T15:37:09+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8908660965581",
@@ -10820,7 +10842,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-07-19T15:37:08+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8908657131725",
@@ -10844,7 +10866,7 @@
    "sale-50"
   ],
   "publishedAt": "2024-07-19T15:37:08+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8908664471757",
@@ -10867,7 +10889,7 @@
    "sale-40"
   ],
   "publishedAt": "2024-07-19T15:37:05+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8860494921933",
@@ -10891,7 +10913,7 @@
    "SS24"
   ],
   "publishedAt": "2024-05-27T10:36:39+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829898064077",
@@ -10912,7 +10934,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:09+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829896884429",
@@ -10933,7 +10955,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:09+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829895737549",
@@ -10954,7 +10976,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:08+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829895508173",
@@ -10975,7 +10997,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:07+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829895278797",
@@ -10996,7 +11018,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:06+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829894951117",
@@ -11018,7 +11040,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:05+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829893476557",
@@ -11038,7 +11060,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:03+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829893017805",
@@ -11058,7 +11080,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:02+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829891870925",
@@ -11079,7 +11101,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:01+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829890789581",
@@ -11100,7 +11122,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:00+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829890265293",
@@ -11120,7 +11142,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:52:00+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829888692429",
@@ -11142,7 +11164,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:51:59+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829888037069",
@@ -11163,7 +11185,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:51:58+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8829881680077",
@@ -11183,7 +11205,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:51:57+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8822311977165",
@@ -11206,7 +11228,7 @@
    "Baby & Kids"
   ],
   "publishedAt": "2024-04-22T11:51:56+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8740925898957",
@@ -11231,7 +11253,7 @@
    "SS24"
   ],
   "publishedAt": "2024-02-13T16:31:26+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8741457690829",
@@ -11258,7 +11280,7 @@
    "SS24"
   ],
   "publishedAt": "2024-02-13T16:31:24+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8740925407437",
@@ -11282,7 +11304,7 @@
    "SS24"
   ],
   "publishedAt": "2024-02-13T16:31:23+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8740937859277",
@@ -11306,7 +11328,7 @@
    "SS24"
   ],
   "publishedAt": "2024-02-13T16:31:21+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8741608161485",
@@ -11332,7 +11354,7 @@
    "SS24"
   ],
   "publishedAt": "2024-02-13T15:58:03+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:8740936548557",
@@ -11355,7 +11377,7 @@
    "SS24"
   ],
   "publishedAt": "2024-01-10T17:37:01+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7271396376781",
@@ -11379,7 +11401,7 @@
    "sale-50"
   ],
   "publishedAt": "2023-08-28T12:08:59+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7219646595277",
@@ -11405,7 +11427,7 @@
    "sale-10"
   ],
   "publishedAt": "2023-08-17T15:08:12+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7220460060877",
@@ -11431,7 +11453,7 @@
    "sale-55"
   ],
   "publishedAt": "2023-08-17T15:07:57+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7220459962573",
@@ -11455,7 +11477,7 @@
    "sale-50"
   ],
   "publishedAt": "2023-08-17T15:07:57+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7219692011725",
@@ -11479,7 +11501,7 @@
    "sale-55"
   ],
   "publishedAt": "2023-08-17T15:07:46+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7219668123853",
@@ -11503,7 +11525,7 @@
    "sale-10"
   ],
   "publishedAt": "2023-08-17T15:07:43+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7219660357837",
@@ -11529,7 +11551,7 @@
    "sale-10"
   ],
   "publishedAt": "2023-08-17T15:07:43+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7219657801933",
@@ -11555,7 +11577,7 @@
    "sale-10"
   ],
   "publishedAt": "2023-08-17T15:07:42+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7171389128909",
@@ -11580,7 +11602,7 @@
    "SS23"
   ],
   "publishedAt": "2023-03-15T12:59:30+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7171401482445",
@@ -11604,7 +11626,7 @@
    "SS23"
   ],
   "publishedAt": "2023-02-28T14:21:35+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7170185429197",
@@ -11628,7 +11650,7 @@
    "SS23"
   ],
   "publishedAt": "2023-02-28T14:17:35+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7171398893773",
@@ -11654,7 +11676,7 @@
    "SS23"
   ],
   "publishedAt": "2023-02-28T12:17:43+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7171392241869",
@@ -11678,7 +11700,7 @@
    "SS23"
   ],
   "publishedAt": "2023-02-28T12:17:13+00:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7029795061965",
@@ -11703,7 +11725,7 @@
    "Socks"
   ],
   "publishedAt": "2022-09-29T15:28:31+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7032779899085",
@@ -11728,7 +11750,7 @@
    "sale-20"
   ],
   "publishedAt": "2022-09-29T14:50:44+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:7022880194765",
@@ -11752,7 +11774,7 @@
    "sale-40"
   ],
   "publishedAt": "2022-09-27T17:25:13+01:00",
-  "checkedAt": "2026-12-17T14:30:39Z"
+  "checkedAt": "2026-12-17T14:44:21Z"
  },
  {
   "id": "www.chopovalowena.com:6762627203277",
@@ -11774,7 +11796,7 @@
    "sale-50"
   ],
   "publishedAt": "2021-09-13T14:55:27+01:00",
-  "checkedAt": "2026-12-17T14:30:40Z"
+  "checkedAt": "2026-12-17T14:44:22Z"
  },
  {
   "id": "www.chopovalowena.com:6593580728525",
@@ -11795,6 +11817,6 @@
    "Else"
   ],
   "publishedAt": "2021-04-30T08:48:33+01:00",
-  "checkedAt": "2026-12-17T14:30:40Z"
+  "checkedAt": "2026-12-17T14:44:22Z"
  }
 ]

@@ -1,6 +1,164 @@
 {
- "ranAt": "2026-12-17T14:34:19Z",
+ "ranAt": "2026-12-17T14:51:03Z",
  "stores": [
+  {
+   "brand": "Alurehope",
+   "host": "alurehope.us",
+   "ok": true,
+   "products": 28,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Reinvigorate",
+   "host": "reinvigorate.shop",
+   "ok": true,
+   "products": 6,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "RBD Studios",
+   "host": "rbdstudios.store",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 401 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Loverock Apparel",
+   "host": "loverockapparel.com",
+   "ok": true,
+   "products": 42,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Bravest Studios",
+   "host": "braveststudios.com",
+   "ok": true,
+   "products": 243,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Divine Lyfe",
+   "host": "divinelyfe.com",
+   "ok": true,
+   "products": 4,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Ryder Studios",
+   "host": "ryderstudios.us",
+   "ok": true,
+   "products": 2,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Jaded London",
+   "host": "jadedldn.com",
+   "ok": true,
+   "products": 1542,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Cole Buxton",
+   "host": "colebuxton.com",
+   "ok": true,
+   "products": 417,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Broken Planet Market",
+   "host": "brokenplanet.com",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Represent",
+   "host": "representclo.com",
+   "ok": true,
+   "products": 1203,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Hellstar",
+   "host": "hellstar.com",
+   "ok": true,
+   "products": 24,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Warren Lotas",
+   "host": "warrenlotas.com",
+   "ok": true,
+   "products": 514,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Mnml",
+   "host": "mnml.la",
+   "ok": true,
+   "products": 713,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Mister Green",
+   "host": "mistergreen.la",
+   "ok": true,
+   "products": 339,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Aelfric Eden",
+   "host": "aelfriceden.com",
+   "ok": true,
+   "products": 644,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Syna World",
+   "host": "syna.store",
+   "ok": true,
+   "products": 34,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Eric Emanuel",
+   "host": "ericemanuel.com",
+   "ok": true,
+   "products": 813,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Madhappy",
+   "host": "madhappy.com",
+   "ok": true,
+   "products": 552,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Denim Tears",
+   "host": "denimtears.com",
+   "ok": true,
+   "products": 157,
+   "error": "",
+   "currency": "USD"
+  },
   {
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
@@ -29,7 +187,7 @@
    "brand": "Chopova Lowena",
    "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 485,
+   "products": 486,
    "error": "",
    "currency": "GBP"
   },
@@ -40,6 +198,62 @@
    "products": 113,
    "error": "",
    "currency": "GBP"
+  },
+  {
+   "brand": "Dover Street Market",
+   "host": "shop.doverstreetmarket.com",
+   "ok": true,
+   "products": 1243,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "H. Lorenzo",
+   "host": "hlorenzo.com",
+   "ok": true,
+   "products": 1635,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Union Los Angeles",
+   "host": "store.unionlosangeles.com",
+   "ok": true,
+   "products": 66,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Kith",
+   "host": "kith.com",
+   "ok": true,
+   "products": 560,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Notre",
+   "host": "notre-shop.com",
+   "ok": true,
+   "products": 8,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Bodega",
+   "host": "bdgastore.com",
+   "ok": true,
+   "products": 37,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Deadstock",
+   "host": "deadstock.ca",
+   "ok": true,
+   "products": 8,
+   "error": "",
+   "currency": "CAD"
   },
   {
    "brand": "Nomad",
