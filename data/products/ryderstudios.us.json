@@ -1,0 +1,40 @@
+[
+ {
+  "id": "ryderstudios.us:15411312001137",
+  "brand": "Ryder Studios",
+  "title": "Modular Waste",
+  "kind": "other",
+  "type": "Furniture",
+  "price": 14000.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://ryderstudios.us/products/dumpster-couch",
+  "image": "https://cdn.shopify.com/s/files/1/0013/5741/4513/files/jc1.jpg?v=1791975915",
+  "tags": [
+   "decor",
+   "furniture",
+   "inquire"
+  ],
+  "publishedAt": "2026-10-14T02:39:21-07:00",
+  "checkedAt": "2026-12-17T11:24:45Z"
+ },
+ {
+  "id": "ryderstudios.us:15406960640113",
+  "brand": "Ryder Studios",
+  "title": "Protection CarryAll + Utility Pouch",
+  "kind": "other",
+  "type": "Bags",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [],
+  "url": "https://ryderstudios.us/products/protection-series",
+  "image": "https://cdn.shopify.com/s/files/1/0013/5741/4513/files/DSC09583-2.jpg?v=1777513236",
+  "tags": [],
+  "publishedAt": "2026-10-11T23:07:22-07:00",
+  "checkedAt": "2026-12-17T11:24:45Z"
+ }
+]
