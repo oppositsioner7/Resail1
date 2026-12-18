@@ -55,6 +55,30 @@ def token(cid, secret):
         return json.loads(r.read())["access_token"]
 
 
+def key_problems(cid, secret):
+    """Hints about the keys without printing them."""
+    out = []
+    if "-SBX-" in cid or secret.startswith("SBX-"):
+        out.append("these look like Sandbox keys; Production keys are needed")
+    if cid.startswith(("PRD-", "SBX-")) and ("-PRD-" in secret or "-SBX-" in secret):
+        out.append("client id and secret look swapped")
+    if any(c.isspace() for c in cid + secret):
+        out.append("a key contains a space or line break")
+    if cid and "-PRD-" not in cid and "-SBX-" not in cid:
+        out.append("EBAY_CLIENT_ID does not look like an App ID (expected ...-PRD-...)")
+    if secret and not secret.startswith(("PRD-", "SBX-")):
+        out.append("EBAY_CLIENT_SECRET does not look like a Cert ID (expected PRD-...)")
+    return out
+
+
+def ebay_reason(e):
+    try:
+        j = json.loads(e.read() or b"{}")
+        return str(j.get("error_description") or j.get("error") or "no details")[:200]
+    except Exception:
+        return "no details"
+
+
 def search(tok, market, q, limit, ship_to, campaign):
     params = {"q": q, "category_ids": CSA, "limit": str(limit), "sort": "newlyListed",
               "filter": "buyingOptions:{FIXED_PRICE}"}
@@ -135,7 +159,8 @@ def compact(x):
 
 
 def main(argv):
-    cid, secret = os.environ.get("EBAY_CLIENT_ID", ""), os.environ.get("EBAY_CLIENT_SECRET", "")
+    cid = os.environ.get("EBAY_CLIENT_ID", "").strip()
+    secret = os.environ.get("EBAY_CLIENT_SECRET", "").strip()
     if not cid or not secret:
         print("EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set: skipping eBay.")
         return 0
@@ -144,7 +169,16 @@ def main(argv):
     per = int(os.environ.get("EBAY_PER_BRAND", "40"))
     campaign = os.environ.get("EBAY_CAMPAIGN_ID", "")
     brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "150")), argv)
-    tok = token(cid, secret)
+    for p in key_problems(cid, secret):
+        print(f"::warning::eBay keys: {p}")
+    try:
+        tok = token(cid, secret)
+    except urllib.error.HTTPError as e:
+        # Keep the old resale.json and let the rest of the refresh finish.
+        print(f"::error::eBay refused the keys (HTTP {e.code}): {ebay_reason(e)}. "
+              "Check that EBAY_CLIENT_ID is the Production App ID and EBAY_CLIENT_SECRET "
+              "the Production Cert ID, and that the keyset is enabled on developer.ebay.com.")
+        return 0
     out, seen, errors, calls = [], set(), [], 0
     for b in brands:
         for m in markets:

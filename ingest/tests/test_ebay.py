@@ -70,5 +70,27 @@ class Brands(unittest.TestCase):
         self.assertEqual(ebay.main([]), 0)
 
 
+
+class Keys(unittest.TestCase):
+    def test_good_keys(self):
+        self.assertEqual(ebay.key_problems("Me-Lurk-PRD-a1b2c3d4e-5f6a7b8c", "PRD-1a2b3c4d5e6f-7a8b-9c0d"), [])
+
+    def test_sandbox(self):
+        self.assertTrue(any("Sandbox" in p for p in ebay.key_problems("Me-Lurk-SBX-a1b2-5f6a", "SBX-1a2b-7a8b")))
+
+    def test_swapped(self):
+        self.assertTrue(any("swapped" in p for p in ebay.key_problems("PRD-1a2b3c-7a8b", "Me-Lurk-PRD-a1b2-5f6a")))
+
+    def test_bad_token_does_not_fail_refresh(self):
+        import io, os, urllib.error
+        from unittest import mock
+        err = urllib.error.HTTPError("u", 401, "Unauthorized", {}, io.BytesIO(b'{"error":"invalid_client","error_description":"client authentication failed"}'))
+        env = {"EBAY_CLIENT_ID": "Me-Lurk-PRD-a1-b2", "EBAY_CLIENT_SECRET": "PRD-1a-2b"}
+        with mock.patch.dict(os.environ, env), mock.patch.object(ebay, "token", side_effect=err), \
+                mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+            self.assertEqual(ebay.main([]), 0)
+        self.assertIn("client authentication failed", out.getvalue())
+
+
 if __name__ == "__main__":
     unittest.main()
