@@ -1,68 +1,74 @@
 {
- "ranAt": "2026-12-19T05:07:12Z",
+ "ranAt": "2026-12-19T12:04:51Z",
  "stores": [
   {
    "brand": "Alurehope",
    "host": "alurehope.us",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 28,
+   "error": "",
+   "currency": "EUR"
   },
   {
    "brand": "Reinvigorate",
    "host": "reinvigorate.shop",
    "ok": false,
    "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "error": "HTTP 401 (store may not be on Shopify or blocks feeds)"
   },
   {
    "brand": "RBD Studios",
    "host": "rbdstudios.store",
    "ok": false,
    "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "error": "HTTP 401 (store may not be on Shopify or blocks feeds)"
   },
   {
    "brand": "Loverock Apparel",
    "host": "loverockapparel.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 42,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Bravest Studios",
    "host": "braveststudios.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 243,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Divine Lyfe",
    "host": "divinelyfe.com",
    "ok": false,
    "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "error": "HTTP 401 (store may not be on Shopify or blocks feeds)"
   },
   {
    "brand": "Ryder Studios",
    "host": "ryderstudios.us",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 1,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Jaded London",
    "host": "jadedldn.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 1534,
+   "error": "",
+   "currency": "GBP"
   },
   {
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 412,
+   "error": "",
+   "currency": "GBP"
   },
   {
    "brand": "Broken Planet Market",
@@ -75,29 +81,31 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1194,
+   "products": 1209,
    "error": "",
    "currency": "USD"
   },
   {
    "brand": "Hellstar",
    "host": "hellstar.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 26,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Warren Lotas",
    "host": "warrenlotas.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 531,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 724,
+   "products": 721,
    "error": "",
    "currency": "USD"
   },
@@ -113,7 +121,7 @@
    "brand": "Aelfric Eden",
    "host": "aelfriceden.com",
    "ok": true,
-   "products": 648,
+   "products": 647,
    "error": "",
    "currency": "USD"
   },
@@ -137,7 +145,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 561,
+   "products": 562,
    "error": "",
    "currency": "USD"
   },
@@ -153,7 +161,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1324,
+   "products": 1322,
    "error": "",
    "currency": "USD"
   },
@@ -232,72 +240,82 @@
   {
    "brand": "Bodega",
    "host": "bdgastore.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 36,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Deadstock",
    "host": "deadstock.ca",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 8,
+   "error": "",
+   "currency": "CAD"
   },
   {
    "brand": "Nomad",
    "host": "nomadshop.net",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 420,
+   "error": "",
+   "currency": "CAD"
   },
   {
    "brand": "L'Eclaireur",
    "host": "leclaireur.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 135,
+   "error": "",
+   "currency": "EUR"
   },
   {
    "brand": "Maxfield",
    "host": "maxfieldla.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 972,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Blue in Green",
    "host": "blueingreensoho.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 178,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Très Bien",
    "host": "tres-bien.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 53,
+   "error": "",
+   "currency": "EUR"
   },
   {
    "brand": "Smets",
    "host": "smets.lu",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 456,
+   "error": "",
+   "currency": "EUR"
   },
   {
    "brand": "Oneness",
    "host": "onenessboutique.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 1386,
+   "error": "",
+   "currency": "USD"
   },
   {
    "brand": "Concepts",
    "host": "cncpts.com",
-   "ok": false,
-   "products": 0,
-   "error": "HTTP 429 (store may not be on Shopify or blocks feeds)"
+   "ok": true,
+   "products": 146,
+   "error": "",
+   "currency": "USD"
   }
  ]
 }
