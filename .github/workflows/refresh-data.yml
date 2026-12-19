@@ -17,7 +17,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,13 +33,24 @@ jobs:
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
         run: python ingest/ebay.py
+      # Photo search: embeddings of product photos, cached between runs so
+      # only new photos are processed.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: img-emb-${{ github.run_id }}
+          restore-keys: img-emb-
+      - name: Photo search index
+        run: |
+          pip install --quiet onnxruntime pillow numpy
+          python ingest/image_index.py
       - name: Build one-file app
         run: python tools/build_app.py
       - name: Commit changes
         run: |
           git config user.name "lurk-data-bot"
           git config user.email "lurk-data-bot@users.noreply.github.com"
-          git add data prototype/products.json dist/Lurk.html
+          git add data prototype/products.json prototype/vis.bin prototype/vis.json dist/Lurk.html
           [ -f prototype/resale.json ] && git add prototype/resale.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Refresh product data"

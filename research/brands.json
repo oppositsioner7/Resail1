@@ -2186,6 +2186,29 @@
   ]
  },
  {
+  "name": "Ancuta Sarca",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "footwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Upcycled footwear and clothing, London."
+ },
+ {
   "name": "And Wander",
   "aliases": [
    "and wander",
@@ -2796,6 +2819,31 @@
   "_src": [
    "europe-street.json"
   ]
+ },
+ {
+  "name": "Arnar Mar Jonsson",
+  "aliases": [
+   "Arnar Már Jónsson"
+  ],
+  "parent": "",
+  "country": "Iceland",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "sport"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Avant-garde sportswear."
  },
  {
   "name": "Arte Antwerp",
@@ -4409,6 +4457,30 @@
   ]
  },
  {
+  "name": "Blackmerle",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "vintage",
+   "denim"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese label inspired by vintage clothing; details not checked."
+ },
+ {
   "name": "Bless",
   "aliases": [
    "BLESS"
@@ -5032,6 +5104,32 @@
   ]
  },
  {
+  "name": "Broken Planet",
+  "aliases": [
+   "Broken Planet Market"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "washed"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "official-site",
+  "website": "brokenplanet.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London streetwear sold in drops from its own site."
+ },
+ {
   "name": "Broken Planet Market",
   "aliases": [
    "Broken Planet Market"
@@ -5261,6 +5359,31 @@
   "_src": [
    "technical-footwear-heritage.json"
   ]
+ },
+ {
+  "name": "Byborre",
+  "aliases": [
+   "BYBORRE"
+  ],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "techwear",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Amsterdam textile and technical knit label."
  },
  {
   "name": "C.P. Company",
@@ -6117,6 +6240,29 @@
    "europe-street.json",
    "europe-designer.json"
   ]
+ },
+ {
+  "name": "Charlie Constantinou",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "techwear",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London label mixing technical outerwear and avant-garde shapes."
  },
  {
   "name": "Chemical Black",
@@ -7241,6 +7387,29 @@
   "_src": [
    "japan-avant.json"
   ]
+ },
+ {
+  "name": "Commission",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [
+   "tailoring",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "New York label inspired by Asian working wardrobes."
  },
  {
   "name": "Common Projects",
@@ -9874,6 +10043,29 @@
   ]
  },
  {
+  "name": "Edward Cuming",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "minimal",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London menswear."
+ },
+ {
   "name": "Edwin",
   "aliases": [],
   "parent": "",
@@ -10158,33 +10350,6 @@
   "notes": "Australia: nostalgic, disco-leaning high-octane designs.",
   "_src": [
    "regions.json"
-  ]
- },
- {
-  "name": "Enfants Riches Deprimes",
-  "aliases": [],
-  "parent": "",
-  "country": "USA",
-  "city": "Los Angeles",
-  "founded": "",
-  "designer": "",
-  "segment": "indie-insta",
-  "tags": [
-   "dark",
-   "punk",
-   "gothic"
-  ],
-  "priceTier": "",
-  "status": "active",
-  "archiveValue": "low",
-  "whereSold": "drops-only",
-  "website": "",
-  "instagram": "",
-  "fakeStoreWarning": false,
-  "confidence": "high",
-  "notes": "Aspirational, luxury-tier reference brand. Founded 2012 by Henri Alexander Levy.",
-  "_src": [
-   "indie-brands.json"
   ]
  },
  {
@@ -11235,6 +11400,30 @@
   ]
  },
  {
+  "name": "Forme d'Expression",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "artisanal",
+   "dark",
+   "minimal"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Artisanal dark minimal clothing from Milan."
+ },
+ {
   "name": "Forty Percent Against Rights",
   "aliases": [
    "FPAR"
@@ -11552,6 +11741,30 @@
   "_src": [
    "usa.json"
   ]
+ },
+ {
+  "name": "Fuga",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "dark",
+   "punk"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese rock-style menswear; details not checked."
  },
  {
   "name": "Full Circle Energy",
@@ -14784,6 +14997,54 @@
   ]
  },
  {
+  "name": "In The Attic",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "grunge",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "low",
+  "notes": "Japanese label; details not checked."
+ },
+ {
+  "name": "Incarnation",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "artisanal",
+   "dark",
+   "leather"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Artisanal leather and dark layered clothing."
+ },
+ {
   "name": "Insilence",
   "aliases": [],
   "parent": "",
@@ -14919,6 +15180,30 @@
   "_src": [
    "technical-footwear-heritage.json"
   ]
+ },
+ {
+  "name": "Iroquois",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "dark",
+   "grunge"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo menswear label with a rock edge."
  },
  {
   "name": "Is-ness",
@@ -15706,6 +15991,32 @@
   ]
  },
  {
+  "name": "Jordanluca",
+  "aliases": [
+   "Jordan Luca"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "Jordan Bowen, Luca Marchetto",
+  "segment": "eu-avant",
+  "tags": [
+   "punk",
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London menswear with punk and religious references."
+ },
+ {
   "name": "Juicy Couture",
   "aliases": [],
   "parent": "",
@@ -16016,6 +16327,30 @@
   ]
  },
  {
+  "name": "Kanemasa Phil",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "knit",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Knitwear label from a Japanese knit-fabric maker."
+ },
+ {
   "name": "KANGHYUK",
   "aliases": [
    "Kanghyuk",
@@ -16111,6 +16446,30 @@
    "japan-avant.json",
    "indie-brands.json"
   ]
+ },
+ {
+  "name": "Kaptain Sunshine",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "japan",
+   "workwear",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Japanese menswear built on vintage workwear and military patterns."
  },
  {
   "name": "Karen Walker",
@@ -16221,6 +16580,29 @@
   "_src": [
    "regions.json"
   ]
+ },
+ {
+  "name": "Kartik Research",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "Mumbai",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "craft",
+   "artisanal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Indian menswear with hand-made details."
  },
  {
   "name": "Kauppi",
@@ -16836,6 +17218,31 @@
   ]
  },
  {
+  "name": "Knwls",
+  "aliases": [
+   "KNWLS"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "dark"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London womenswear by Charlotte Knowles and Alexandre Arsenault."
+ },
+ {
   "name": "Koché",
   "aliases": [
    "Koche"
@@ -17208,6 +17615,30 @@
   "_src": [
    "usa.json"
   ]
+ },
+ {
+  "name": "Kudos",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "graphic"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo label playing with deconstructed basics."
  },
  {
   "name": "KUON",
@@ -17979,6 +18410,30 @@
   "_src": [
    "europe-street.json"
   ]
+ },
+ {
+  "name": "Liberaiders",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-street",
+  "tags": [
+   "japan",
+   "street",
+   "outdoor"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo streetwear with outdoor and military touches."
  },
  {
   "name": "LIFUL",
@@ -19764,7 +20219,8 @@
   "name": "Mastermind Japan",
   "aliases": [
    "MMJ",
-   "mastermind JAPAN"
+   "mastermind JAPAN",
+   "Mastermind"
   ],
   "parent": "",
   "country": "Japan",
@@ -21272,6 +21728,29 @@
   ]
  },
  {
+  "name": "Muller of Yoshiokubo",
+  "aliases": [],
+  "parent": "Yoshiokubo",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Women's line of Yoshiokubo."
+ },
+ {
   "name": "Murlong Cres",
   "aliases": [],
   "parent": "",
@@ -21532,6 +22011,29 @@
   "_src": [
    "japan-avant-2.json"
   ]
+ },
+ {
+  "name": "Namesake",
+  "aliases": [],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "Taipei",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [
+   "street",
+   "sport"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Taipei streetwear rooted in basketball."
  },
  {
   "name": "Nana Judy",
@@ -22741,6 +23243,30 @@
   ]
  },
  {
+  "name": "Norbit",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "Hiroshi Nozawa",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "japan",
+   "techwear",
+   "outdoor"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Technical outdoor clothing by Hiroshi Nozawa."
+ },
+ {
   "name": "Norrøna",
   "aliases": [
    "Norrona"
@@ -22822,6 +23348,30 @@
   "_src": [
    "regions.json"
   ]
+ },
+ {
+  "name": "Nostra Santissima",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "artisanal",
+   "dark",
+   "gothic"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Hand-made dark artisanal clothing and leather."
  },
  {
   "name": "Not Perfect Linen",
@@ -25031,6 +25581,32 @@
   ]
  },
  {
+  "name": "Polar Skate Co.",
+  "aliases": [
+   "Polar Skate"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Malmö",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate brand from Malmö."
+ },
+ {
   "name": "Polo Sport",
   "aliases": [
    "Polo Sport Ralph Lauren"
@@ -26185,6 +26761,30 @@
   ]
  },
  {
+  "name": "Rakines",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "japan-avant",
+  "tags": [
+   "japan",
+   "avant",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Quiet Japanese menswear with avant-garde cuts."
+ },
+ {
   "name": "Ralph Lauren",
   "aliases": [
    "Polo",
@@ -26658,6 +27258,29 @@
   "_src": [
    "technical-footwear-heritage.json"
   ]
+ },
+ {
+  "name": "Reese Cooper",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [
+   "outdoor",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Los Angeles menswear with an outdoor focus."
  },
  {
   "name": "Reet Aus",
@@ -27544,6 +28167,31 @@
   ]
  },
  {
+  "name": "Rokh",
+  "aliases": [
+   "ROKH"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "Rok Hwang",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Label of Rok Hwang."
+ },
+ {
   "name": "Roksanda",
   "aliases": [
    "Roksanda Ilincic"
@@ -28138,6 +28786,30 @@
   "_src": [
    "japan-avant.json"
   ]
+ },
+ {
+  "name": "Sage Nation",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "outdoor",
+   "military",
+   "minimal"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Utility clothing, London."
  },
  {
   "name": "Saint Laurent",
@@ -29233,6 +29905,29 @@
   ]
  },
  {
+  "name": "Sinead Gorey",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "punk",
+   "y2k"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London womenswear with a punk feel."
+ },
+ {
   "name": "Sinful",
   "aliases": [
    "Sinful by Affliction"
@@ -29747,6 +30442,33 @@
   ]
  },
  {
+  "name": "South2 West8",
+  "aliases": [
+   "S2W8",
+   "South 2 West 8"
+  ],
+  "parent": "Nepenthes",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "",
+  "designer": "",
+  "segment": "techwear-outdoor",
+  "tags": [
+   "japan",
+   "outdoor",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Outdoor and fishing-inspired line from the Nepenthes group."
+ },
+ {
   "name": "Sp5der",
   "aliases": [
    "Sp5der Worldwide",
@@ -29977,6 +30699,30 @@
   "_src": [
    "technical-footwear-heritage.json"
   ]
+ },
+ {
+  "name": "Stefan Cooke",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "Stefan Cooke, Jake Burt",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring",
+   "knit"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London menswear by Stefan Cooke and Jake Burt."
  },
  {
   "name": "Stege",
@@ -32270,6 +33016,29 @@
   ]
  },
  {
+  "name": "Tobias Birk Nielsen",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [
+   "avant",
+   "tailoring"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Copenhagen menswear."
+ },
+ {
   "name": "Todd Snyder",
   "aliases": [],
   "parent": "",
@@ -32588,6 +33357,30 @@
   "_src": [
    "regions.json"
   ]
+ },
+ {
+  "name": "Toy Machine",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate",
+   "punk",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skateboard brand with punk graphics."
  },
  {
   "name": "Trapstar",
@@ -34297,6 +35090,29 @@
   ]
  },
  {
+  "name": "Vyner Articles",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "London menswear."
+ },
+ {
   "name": "W.&L.T.",
   "aliases": [
    "Wild & Lethal Trash",
@@ -34821,6 +35637,30 @@
   "_src": [
    "technical-footwear-heritage.json"
   ]
+ },
+ {
+  "name": "Westoveralls",
+  "aliases": [],
+  "parent": "",
+  "country": "Japan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "workwear-heritage",
+  "tags": [
+   "japan",
+   "denim",
+   "workwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "retailers",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Japanese denim and overalls."
  },
  {
   "name": "White Mountaineering",

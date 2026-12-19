@@ -9,6 +9,7 @@ data, and writes:
 """
 import json
 import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -34,7 +35,7 @@ OLD_CLUSTER_TAGS = {
 
 
 def norm(s):
-    s = s.lower().replace("&", "and")
+    s = unicodedata.normalize("NFD", s.lower().replace("&", "and"))
     s = re.sub(r"[̀-ͯ]", "", s)
     s = re.sub(r"[^a-z0-9]+", "", s)
     return s
