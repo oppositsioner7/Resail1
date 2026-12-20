@@ -43,12 +43,23 @@
   (eBay Partner Network). Пишет `data/resale/ebay.json` и `prototype/resale.json`.
 - `.github/workflows/refresh-data.yml` — обновляет товары брендов и ресейл каждые 6 часов и коммитит данные.
 - **Поиск по названию** (в `prototype/index.html`, функции `qparse`, `bPanel`): узнаёт бренд с опечатками и русскими буквами
-  («андеркавер», «рик овенс куртка», «cdg»), показывает карточку бренда и где купить: магазины Lurk, сайт бренда,
-  поиск этой вещи на Grailed, eBay, Vinted, Vestiaire и японском Mercari. Год или сезон («raf simons 2002») — подсказка
-  искать архив на ресейле. Незнакомый бренд — поиск в Instagram и Google.
+  («андеркавер», «рик овенс куртка», «cdg»). Сверху карточка «Что это»: бренд, тип вещи, сезон или год, если он указан,
+  и самое дешёвое предложение в Lurk под ключ. Ниже: где купить, похожее от инста-брендов и «Все площадки мира»
+  (`worldRS`). Это поиск этой вещи на 30 ресейл-площадках: мировые (eBay, Grailed, Vestiaire, Depop, The RealReal,
+  StockX, GOAT), площадки страны покупателя (Vinted, Kleinanzeigen, Leboncoin, Subito, Wallapop, Marktplaats, OLX,
+  Okidoki, Tori, Blocket, Poshmark, Mercari, KREAM, Bunjang, Carousell…), японские для японских брендов, корейские
+  для корейских. Незнакомый бренд: поиск в Instagram и Google.
 - **Поиск по фото:** нейросеть MobileCLIP работает прямо в телефоне (`prototype/vendor/`, лицензии там же), фото никуда
-  не отправляется. Индекс фото товаров (`prototype/vis.bin`, `vis.json`) строит `ingest/image_index.py`
-  (`pip install onnxruntime pillow numpy`), в GitHub Actions — после каждого обновления товаров.
+  не отправляется. Сначала человек обрезает фото рамкой. Потом детектор «Что это» называет тип вещи, цвет, детали
+  и 2–4 вероятных бренда: если уверен, сразу выбирает бренд, если нет, предлагает нажать на нужный. Дальше показывает
+  «где купить дешевле» (сначала дешёвые на Vinted и eBay), похожее по фото в магазинах и на eBay и похожее от
+  инста-брендов.
+  - индекс фото товаров и объявлений eBay (`prototype/vis.bin`, `vis.json`) строит `ingest/image_index.py`
+    (`pip install onnxruntime pillow numpy`), в GitHub Actions — после каждого обновления данных;
+  - словарь распознавания (`prototype/zs.bin`, `zs.json`: бренды, типы вещей, цвета, детали) строит
+    `ingest/text_index.py`. Запускать вручную после изменения `brands.json`.
+  - Точность на 11 реальных скриншотах: тип вещи 11 из 11. Бренд в списке вариантов в 7 из 10 случаев: Chanel, Miu Miu,
+    Mastermind, Chrome Hearts, Vans. Не узнаёт вещи без логотипа (Margiela, Celine): для них есть Google Lens.
 
 ## Как открыть приложение у себя
 

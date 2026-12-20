@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the photo-search index for Lurk.
 
-For every product photo in prototype/products.json this computes a MobileCLIP
+For every product photo in prototype/products.json, and every eBay listing
+photo in prototype/resale.json, this computes a MobileCLIP
 image embedding (the same model the app runs on the phone, from
 prototype/vendor/models), shrinks it to a compact vector and writes:
 
@@ -19,6 +20,7 @@ import base64
 import concurrent.futures as cf
 import hashlib
 import io
+import re
 import json
 import sys
 import time
@@ -49,6 +51,8 @@ def small_url(u):
     # Shopify's CDN resizes on request; 320px is plenty for a 256px model input.
     if "cdn.shopify.com" in u:
         return u + ("&" if "?" in u else "?") + "width=320"
+    if "i.ebayimg.com" in u:
+        return re.sub(r"/s-l\d+\.", "/s-l400.", u)
     return u
 
 
@@ -98,9 +102,14 @@ def save_cache(c):
 def main():
     products = json.loads((PROTO / "products.json").read_text(encoding="utf-8"))
     rows = [(p["id"], full_url(p["i"])) for p in products if p.get("i")]
+    rs = PROTO / "resale.json"
+    if rs.exists():   # eBay listings: the app finds them by photo too
+        resale = json.loads(rs.read_text(encoding="utf-8"))
+        rows += [(r["id"], r["i"]) for r in resale
+                 if isinstance(r.get("i"), str) and r["i"].startswith("https://i.ebayimg.com/")]
     cache = load_cache()
     todo = sorted({u for _, u in rows if key(u) not in cache})
-    print(f"{len(rows)} products with photos, {len(todo)} new photos to embed")
+    print(f"{len(rows)} products and listings with photos, {len(todo)} new photos to embed")
 
     sess = ort.InferenceSession(str(MODEL), providers=["CPUExecutionProvider"])
     inp = sess.get_inputs()[0].name
@@ -132,6 +141,8 @@ def main():
                     save_cache(cache)
         if batch:
             done += run(sess, inp, out_i, batch, cache)
+    live = {key(u) for _, u in rows}   # drop sold listings so the cache stays small
+    cache = {k: v for k, v in cache.items() if k in live}
     save_cache(cache)
     print(f"embedded {done}, failed {failed}, {time.time() - t0:.0f}s")
 
