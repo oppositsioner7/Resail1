@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-20T12:17:01Z",
+ "ranAt": "2026-12-20T17:30:02Z",
  "brands": 150,
  "markets": [
   "EBAY_US",
@@ -7,6 +7,6 @@
   "EBAY_GB"
  ],
  "calls": 450,
- "listings": 5609,
+ "listings": 5658,
  "errors": []
 }
