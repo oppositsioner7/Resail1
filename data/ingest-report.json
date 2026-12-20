@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-19T23:09:58Z",
+ "ranAt": "2026-12-20T05:01:23Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -58,7 +58,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1524,
+   "products": 1518,
    "error": "",
    "currency": "GBP"
   },
@@ -66,7 +66,7 @@
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
    "ok": true,
-   "products": 408,
+   "products": 407,
    "error": "",
    "currency": "GBP"
   },
@@ -105,7 +105,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 717,
+   "products": 715,
    "error": "",
    "currency": "USD"
   },
@@ -113,7 +113,7 @@
    "brand": "Mister Green",
    "host": "mistergreen.la",
    "ok": true,
-   "products": 339,
+   "products": 337,
    "error": "",
    "currency": "USD"
   },
@@ -145,7 +145,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 563,
+   "products": 561,
    "error": "",
    "currency": "USD"
   },
@@ -161,7 +161,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1316,
+   "products": 1313,
    "error": "",
    "currency": "USD"
   },
@@ -185,7 +185,7 @@
    "brand": "Chopova Lowena",
    "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 498,
+   "products": 497,
    "error": "",
    "currency": "GBP"
   },
@@ -193,7 +193,7 @@
    "brand": "Mowalola",
    "host": "www.mowalola.com",
    "ok": true,
-   "products": 113,
+   "products": 112,
    "error": "",
    "currency": "GBP"
   },
@@ -201,7 +201,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1234,
+   "products": 1233,
    "error": "",
    "currency": "GBP"
   },
@@ -209,7 +209,7 @@
    "brand": "H. Lorenzo",
    "host": "hlorenzo.com",
    "ok": true,
-   "products": 1739,
+   "products": 1736,
    "error": "",
    "currency": "USD"
   },
@@ -225,7 +225,7 @@
    "brand": "Kith",
    "host": "kith.com",
    "ok": true,
-   "products": 565,
+   "products": 563,
    "error": "",
    "currency": "USD"
   },
@@ -257,7 +257,7 @@
    "brand": "Nomad",
    "host": "nomadshop.net",
    "ok": true,
-   "products": 419,
+   "products": 418,
    "error": "",
    "currency": "CAD"
   },
@@ -273,7 +273,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 971,
+   "products": 968,
    "error": "",
    "currency": "USD"
   },
@@ -297,7 +297,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 454,
+   "products": 452,
    "error": "",
    "currency": "EUR"
   },
