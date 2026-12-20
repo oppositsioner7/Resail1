@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-20T05:01:23Z",
+ "ranAt": "2026-12-20T12:12:09Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -26,16 +26,15 @@
   {
    "brand": "Loverock Apparel",
    "host": "loverockapparel.com",
-   "ok": true,
-   "products": 42,
-   "error": "",
-   "currency": "USD"
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 401 (store may not be on Shopify or blocks feeds)"
   },
   {
    "brand": "Bravest Studios",
    "host": "braveststudios.com",
    "ok": true,
-   "products": 243,
+   "products": 242,
    "error": "",
    "currency": "USD"
   },
@@ -58,7 +57,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1518,
+   "products": 1517,
    "error": "",
    "currency": "GBP"
   },
@@ -121,7 +120,7 @@
    "brand": "Aelfric Eden",
    "host": "aelfriceden.com",
    "ok": true,
-   "products": 646,
+   "products": 644,
    "error": "",
    "currency": "USD"
   },
@@ -161,7 +160,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1313,
+   "products": 1310,
    "error": "",
    "currency": "USD"
   },
@@ -201,7 +200,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1233,
+   "products": 1232,
    "error": "",
    "currency": "GBP"
   },
@@ -273,7 +272,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 968,
+   "products": 967,
    "error": "",
    "currency": "USD"
   },
@@ -297,7 +296,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 452,
+   "products": 450,
    "error": "",
    "currency": "EUR"
   },
@@ -305,7 +304,7 @@
    "brand": "Oneness",
    "host": "onenessboutique.com",
    "ok": true,
-   "products": 1387,
+   "products": 1386,
    "error": "",
    "currency": "USD"
   },
