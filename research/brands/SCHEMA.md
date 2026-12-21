@@ -25,7 +25,7 @@ Each file `research/brands/<segment>.json` is a JSON array of objects:
 
 SEGMENTS: japan-avant, japan-street, asia-contemporary, eu-avant, eu-luxury, eu-street,
 fr-underground, us-designer, us-street, indie-insta, techwear-outdoor, sneakers-footwear,
-workwear-heritage
+workwear-heritage, contemporary (mass-market and contemporary: Zara, Sandro, Lacoste)
 
 TAGS: dark, avant, luxury, punk, gothic, japan, korea, china, street, skate, y2k, rave,
 minimal, tailoring, sport, techwear, outdoor, workwear, military, denim, grunge, washed,

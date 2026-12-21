@@ -19,7 +19,7 @@ OLD = ROOT / "research" / "indie-brands.json"
 
 SEGMENTS = ["japan-avant", "japan-street", "asia-contemporary", "eu-avant", "eu-luxury", "eu-street",
             "fr-underground", "us-designer", "us-street", "indie-insta", "techwear-outdoor",
-            "sneakers-footwear", "workwear-heritage"]
+            "sneakers-footwear", "workwear-heritage", "contemporary"]
 TAGS = set("dark avant luxury punk gothic japan korea china street skate y2k rave minimal tailoring sport "
            "techwear outdoor workwear military denim grunge washed rhinestone basics archive vintage craft "
            "knit leather footwear preppy graphic artisanal".split())

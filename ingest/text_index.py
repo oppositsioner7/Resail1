@@ -33,24 +33,40 @@ PROTO = ROOT / "prototype"
 CLIP = ROOT / ".cache" / "clip"
 HF = "https://huggingface.co/Xenova/mobileclip_s0/resolve/main/"
 IMG_CACHE = ROOT / ".cache" / "img_emb_fp16.npz"   # written by image_index.py
+SKIP_ALIAS = {"polo", "replica", "comme", "nowhere", "division", "rl", "dg", "ps"}
 
 # (English used in the prompt and in resale searches, Russian label, app kind)
-KINDS = [
-    ("zip-up hoodie", "зип-худи", "hoodie"), ("hoodie", "худи", "hoodie"),
-    ("crewneck sweatshirt", "свитшот", "hoodie"), ("knit sweater", "свитер", "hoodie"),
-    ("t-shirt", "футболка", "tee"), ("polo shirt", "поло", "tee"),
-    ("button-up shirt", "рубашка", "tee"), ("long sleeve shirt", "лонгслив", "tee"),
-    ("varsity jacket", "куртка-варсити", "jacket"), ("leather jacket", "кожаная куртка", "jacket"),
-    ("denim jacket", "джинсовая куртка", "jacket"), ("puffer jacket", "пуховик", "jacket"),
-    ("coat", "пальто", "jacket"), ("jacket", "куртка", "jacket"), ("blazer", "пиджак", "jacket"),
-    ("jeans", "джинсы", "pants"), ("trousers", "брюки", "pants"),
-    ("sweatpants", "спортивные штаны", "pants"), ("cargo pants", "карго", "pants"),
-    ("shorts", "шорты", "pants"), ("skirt", "юбка", "other"), ("dress", "платье", "other"),
-    ("sneakers", "кроссовки", "sneaker"), ("high-top sneakers", "высокие кеды", "sneaker"),
-    ("boots", "ботинки", "boot"), ("belt", "ремень", "other"), ("bag", "сумка", "other"),
-    ("cap", "кепка", "other"), ("beanie", "шапка", "other"), ("sunglasses", "очки", "other"),
-    ("ring", "кольцо", "other"), ("necklace", "цепочка", "other"), ("wallet", "кошелёк", "other"),
+KINDS = [   # English, Russian, app kind, brand-group (see GROUPS)
+    ("zip-up hoodie", "зип-худи", "hoodie", 0), ("hoodie", "худи", "hoodie", 0),
+    ("crewneck sweatshirt", "свитшот", "hoodie", 0), ("knit sweater", "свитер", "hoodie", 0),
+    ("t-shirt", "футболка", "tee", 1), ("polo shirt", "поло", "tee", 1),
+    ("button-up shirt", "рубашка", "tee", 1), ("long sleeve shirt", "лонгслив", "tee", 1),
+    ("varsity jacket", "куртка-варсити", "jacket", 2), ("leather jacket", "кожаная куртка", "jacket", 2),
+    ("denim jacket", "джинсовая куртка", "jacket", 2), ("puffer jacket", "пуховик", "jacket", 2),
+    ("coat", "пальто", "jacket", 2), ("jacket", "куртка", "jacket", 2), ("blazer", "пиджак", "jacket", 2),
+    ("jeans", "джинсы", "pants", 3), ("trousers", "брюки", "pants", 3),
+    ("sweatpants", "спортивные штаны", "pants", 3), ("cargo pants", "карго", "pants", 3),
+    ("shorts", "шорты", "pants", 3), ("skirt", "юбка", "other", 4), ("dress", "платье", "other", 4),
+    ("sneakers", "кроссовки", "sneaker", 5), ("high-top sneakers", "высокие кеды", "sneaker", 5),
+    ("boots", "сапоги или ботинки", "boot", 6), ("heels", "туфли", "boot", 6), ("belt", "ремень", "other", 8),
+    ("handbag", "сумка", "other", 7), ("clutch bag", "клатч", "other", 7), ("backpack", "рюкзак", "other", 7),
+    ("cap", "кепка", "other", 8), ("beanie", "шапка", "other", 8), ("sunglasses", "очки", "other", 8),
+    ("ring", "кольцо", "other", 8), ("necklace", "цепочка", "other", 8), ("wallet", "кошелёк", "other", 7),
 ]
+# brand + garment prompts ("a Valentino handbag") for the brands most often resold
+GROUPS = [["sweatshirt", "hoodie"], ["t-shirt", "shirt"], ["jacket", "coat"], ["jeans", "pants"],
+          ["skirt", "dress"], ["sneakers"], ["boots", "shoes"], ["handbag", "bag"], ["belt", "accessory"]]
+APP_KINDS = ["hoodie", "tee", "pants", "jacket", "sneaker", "boot", "other"]
+FAMOUS = set("""Champion|Guess|Coach|Tommy Hilfiger|Levi's|Nike|Adidas|Puma|Vans|Converse|UGG|Dr. Martens|Timberland|
+Diesel|True Religion|Ed Hardy|Juicy Couture|Von Dutch|Carhartt|Ralph Lauren|Burberry|Versace|Moschino|Roberto Cavalli|
+Dolce & Gabbana|Stone Island|Moncler|The North Face|Patagonia|Arc'teryx|Stüssy|Supreme|Palace|Off-White|Fear of God|
+Amiri|Gallery Dept.|Chrome Hearts|A Bathing Ape|Kenzo|Dsquared2|Philipp Plein|Calvin Klein|Evisu|Christian Audigier|
+Affliction|Vivienne Westwood|Jean Paul Gaultier|Mugler|Hysteric Glamour|Number (N)ine|Undercover|Rick Owens|
+Comme des Garçons|Yohji Yamamoto|Issey Miyake|Maison Margiela|Raf Simons|Helmut Lang|Kapital|Visvim|Mastermind Japan|
+New Balance|Asics|Salomon|Balenciaga|Gucci|Prada|Miu Miu|Chanel|Louis Vuitton|Dior|Celine|Saint Laurent|Hermès|Fendi|
+Bottega Veneta|Loewe|Givenchy|Valentino|Alexander McQueen|Balmain|Marc Jacobs|Coach|Ksubi|Rhude|Represent|Corteiz|Trapstar|
+Denim Tears|Hellstar|Broken Planet|Sp5der|Essentials|Fear of God Essentials|Acne Studios|Jacquemus|Barbour|C.P. Company|Canada Goose""".replace("\n", "").split("|"))
+
 COLOURS = [
     ("black", "чёрный"), ("white", "белый"), ("grey", "серый"), ("navy", "тёмно-синий"),
     ("blue", "синий"), ("brown", "коричневый"), ("beige", "бежевый"), ("green", "зелёный"),
@@ -104,39 +120,87 @@ def encoder():
     return ensemble
 
 
+def alias_ok(name, a):
+    """Aliases that name the brand on a label: acronyms (D&G, CDG) and longer forms
+    (Just Cavalli, Polo Ralph Lauren). Single dictionary words would match anything."""
+    if a.lower() in SKIP_ALIAS or a.lower() == name.lower():
+        return False
+    return ("&" in a or (a.isupper() and 2 <= len(a) <= 5)) or len(a.split()) >= 2
+
+
+def calibration_photos(products):
+    """Photo vectors of ordinary products, grouped by app kind."""
+    import hashlib
+    z = np.load(IMG_CACHE)
+    emb = dict(zip(z["keys"].tolist(), z["emb"]))
+    cdn = "https://cdn.shopify.com/s/files/"
+    by = {k: [] for k in APP_KINDS}
+    for p in products:
+        i = p.get("i")
+        if not i:
+            continue
+        u = cdn + i[1:] if i.startswith("@") else i
+        e = emb.get(hashlib.sha1(u.encode()).hexdigest()[:16])
+        if e is not None and p.get("k") in by and np.all(np.isfinite(e)):
+            by[p["k"]].append(e.astype(np.float32))
+    rng = np.random.default_rng(0)
+    out = {}
+    for k, L in by.items():
+        E = np.stack(L)
+        E = E[rng.choice(len(E), min(800, len(E)), replace=False)]
+        out[k] = E / np.linalg.norm(E, axis=1, keepdims=True)
+    return out
+
+
 def main():
     fetch_model()
     ens = encoder()
-    brands = [b["n"] for b in json.loads((PROTO / "brands.json").read_text(encoding="utf-8"))]
-    TB = ens(BRAND_T, brands)
+    B = json.loads((PROTO / "brands.json").read_text(encoding="utf-8"))
+    brands = [b["n"] for b in B]
+    rows, rb, rg, T = [], [], [], []
+    # 1) every brand, by name
+    T.append(ens(BRAND_T, brands)); rb += list(range(len(B))); rg += [-1] * len(B)
+    # 2) label aliases
+    al = [(i, a) for i, b in enumerate(B) for a in b.get("a", []) if alias_ok(b["n"], a)]
+    T.append(ens(BRAND_T, [a for _, a in al])); rb += [i for i, _ in al]; rg += [-1] * len(al)
+    # 3) brand + garment for the most resold brands
+    fam = [i for i, b in enumerate(B) if b["av"] == "high" or b["$"] == "$$$$" or b["s"] == "contemporary" or b["n"] in FAMOUS]
+    for g, nouns in enumerate(GROUPS):
+        e = np.stack([ens_pair(ens, nn, [B[i]["n"] for i in fam]) for nn in nouns]).mean(0)
+        T.append(e / np.linalg.norm(e, axis=1, keepdims=True)); rb += fam; rg += [g] * len(fam)
+    TB = np.concatenate(T)
     TK = ens(KIND_T, [k[0] for k in KINDS])
     TC = ens(COLOUR_T, [c[0] for c in COLOURS])
     TD = ens(DETAIL_T, [d[0] for d in DETAILS])
 
-    # Some brand names score high on almost any photo. Their average score over
-    # ordinary product photos is subtracted in the app (calibration).
+    # Calibration: the average score of each row on ordinary product photos
+    # (every kind weighted equally) is subtracted in the app, so names that
+    # look like everything ("... Jeans", "Polo ...") do not win on every photo.
     if not IMG_CACHE.exists():
         print("run ingest/image_index.py first (needs its photo cache)", file=sys.stderr)
         return 1
-    E = np.load(IMG_CACHE)["emb"].astype(np.float32)
-    E = E[np.all(np.isfinite(E), axis=1)]
-    rng = np.random.default_rng(0)
-    E = E[rng.choice(len(E), min(3000, len(E)), replace=False)]
-    E /= np.linalg.norm(E, axis=1, keepdims=True)
-    cal = (E @ TB.T).mean(0).astype(np.float32)
+    photos = calibration_photos(json.loads((PROTO / "products.json").read_text(encoding="utf-8")))
+    cal = np.stack([(photos[k] @ TB.T).mean(0) for k in APP_KINDS]).mean(0).astype(np.float32)   # one per row, kinds weighted equally
 
     M = np.concatenate([TB, TK, TC, TD])
     sc = np.abs(M).max(axis=1) / 127
     q = np.clip(np.round(M / sc[:, None]), -127, 127).astype(np.int8)
     (PROTO / "zs.bin").write_bytes(q.tobytes())
     b64 = lambda a: base64.b64encode(np.ascontiguousarray(a, dtype="<f4").tobytes()).decode()
-    meta = {"model": "Xenova/mobileclip_s0", "dim": 512,
+    meta = {"model": "Xenova/mobileclip_s0", "v": 2, "dim": 512,
             "built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "brands": brands, "kinds": KINDS, "colours": COLOURS, "details": DETAILS,
+            "brands": brands, "rb": rb, "rg": rg, "groups": [g[0] for g in GROUPS],
+            "kinds": KINDS, "colours": COLOURS, "details": DETAILS,
             "scale": b64(sc), "cal": b64(cal)}
     (PROTO / "zs.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{len(brands)} brands, {len(KINDS)} kinds -> zs.bin {q.nbytes / 1e6:.2f} MB")
+    print(f"{len(brands)} brands, {len(al)} aliases, {len(fam)} brands x {len(GROUPS)} garment groups, "
+          f"{len(rb)} brand rows -> zs.bin {q.nbytes / 1e6:.2f} MB")
     return 0
+
+
+def ens_pair(ens, noun, names):
+    """Average of a few "<brand> + <garment>" phrasings."""
+    return ens(["a " + noun + " by {}.", "a photo of a {} " + noun + ".", "a " + noun + " with the {} logo."], names)
 
 
 if __name__ == "__main__":

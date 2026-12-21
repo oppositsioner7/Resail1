@@ -37063,5 +37063,1385 @@
   "_src": [
    "europe-street.json"
   ]
+ },
+ {
+  "name": "Zadig & Voltaire",
+  "aliases": [
+   "Zadig et Voltaire",
+   "Z&V"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1997",
+  "designer": "Thierry Gillier",
+  "segment": "contemporary",
+  "tags": [
+   "street",
+   "rhinestone",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rock-chic Paris label; Rock clutch and cashmere are resale staples.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Michael Kors",
+  "aliases": [
+   "MK",
+   "MICHAEL Michael Kors"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1981",
+  "designer": "Michael Kors",
+  "segment": "contemporary",
+  "tags": [
+   "leather",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Bags and watches; huge volume on resale.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Miss Sixty",
+  "aliases": [
+   "Miss 60"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Chieti",
+  "founded": "1991",
+  "designer": "Wichy Hassan, Renato Rossi",
+  "segment": "contemporary",
+  "tags": [
+   "denim",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K low-rise denim icon.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Energie",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Chieti",
+  "founded": "",
+  "designer": "Wichy Hassan, Renato Rossi",
+  "segment": "contemporary",
+  "tags": [
+   "denim",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Menswear sister brand of Miss Sixty; Y2K denim.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Lacoste",
+  "aliases": [
+   "Lacoste Live"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1933",
+  "designer": "René Lacoste",
+  "segment": "contemporary",
+  "tags": [
+   "preppy",
+   "sport",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Crocodile polo; vintage pieces traded.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Emporio Armani",
+  "aliases": [
+   "Armani",
+   "Giorgio Armani",
+   "Armani Exchange",
+   "Armani Jeans"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "1981",
+  "designer": "Giorgio Armani",
+  "segment": "eu-luxury",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Armani group lines; 90s/Y2K pieces on resale.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Longchamp",
+  "aliases": [
+   "Le Pliage"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1948",
+  "designer": "Jean Cassegrain",
+  "segment": "contemporary",
+  "tags": [
+   "leather",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Le Pliage bags.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Blumarine",
+  "aliases": [
+   "Blugirl"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Carpi",
+  "founded": "1977",
+  "designer": "Anna Molinari",
+  "segment": "eu-luxury",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K butterflies and rhinestones; archive in demand.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Fila",
+  "aliases": [
+   "FILA"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Biella",
+  "founded": "1911",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport",
+   "vintage",
+   "footwear"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Sportswear; 90s pieces and sneakers.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Kappa",
+  "aliases": [
+   "Kappa Kontroll"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Turin",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Logo tracksuits; 90s-00s sportswear.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Ellesse",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Perugia",
+  "founded": "1959",
+  "designer": "Leonardo Servadio",
+  "segment": "contemporary",
+  "tags": [
+   "sport",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Italian sportswear, vintage tracksuits.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Sergio Tacchini",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "1966",
+  "designer": "Sergio Tacchini",
+  "segment": "contemporary",
+  "tags": [
+   "sport",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vintage tennis tracksuits.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Avirex",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1975",
+  "designer": "Jeff Clyman",
+  "segment": "us-street",
+  "tags": [
+   "leather",
+   "military",
+   "vintage",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Leather flight and varsity jackets, Y2K hip-hop staple.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Chloé",
+  "aliases": [
+   "Chloe"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1952",
+  "designer": "Gaby Aghion",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Paddington and Paraty bags; Phoebe Philo era sought after.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Isabel Marant",
+  "aliases": [
+   "Isabel Marant Etoile"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1994",
+  "designer": "Isabel Marant",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Wedge sneakers and boho pieces.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Sandro",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1984",
+  "designer": "Evelyne Chetrite",
+  "segment": "contemporary",
+  "tags": [
+   "minimal",
+   "basics",
+   "tailoring"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Parisian contemporary.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Maje",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1998",
+  "designer": "Judith Milgrom",
+  "segment": "contemporary",
+  "tags": [
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Parisian contemporary.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "The Kooples",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2008",
+  "designer": "Alexandre, Raphaël and Laurent Elicha",
+  "segment": "contemporary",
+  "tags": [
+   "dark",
+   "tailoring",
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Parisian rock tailoring.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Furla",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Bologna",
+  "founded": "1927",
+  "designer": "Aldo Furlanetto",
+  "segment": "contemporary",
+  "tags": [
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Leather bags.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Mulberry",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "Chilcompton",
+  "founded": "1971",
+  "designer": "Roger Saul",
+  "segment": "eu-luxury",
+  "tags": [
+   "leather",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Bayswater and Alexa bags; vintage leather.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "MCM",
+  "aliases": [
+   "Mode Creation Munich"
+  ],
+  "parent": "",
+  "country": "Germany",
+  "city": "Munich",
+  "founded": "1976",
+  "designer": "Michael Cromer",
+  "segment": "eu-luxury",
+  "tags": [
+   "leather",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Monogram backpacks and bags.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Goyard",
+  "aliases": [
+   "Maison Goyard"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1853",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "leather"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Goyardine totes; sold only in own stores.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Cartier",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1847",
+  "designer": "Louis-François Cartier",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Jewellery and watches (Love, Juste un Clou).",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Bulgari",
+  "aliases": [
+   "Bvlgari"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Rome",
+  "founded": "1884",
+  "designer": "Sotirios Voulgaris",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "high",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Jewellery (Serpenti, B.zero1).",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Tiffany & Co.",
+  "aliases": [
+   "Tiffany"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1837",
+  "designer": "Charles Lewis Tiffany",
+  "segment": "us-designer",
+  "tags": [
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Silver jewellery; Return to Tiffany.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Golden Goose",
+  "aliases": [
+   "GGDB",
+   "Golden Goose Deluxe Brand"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Venice",
+  "founded": "2000",
+  "designer": "Francesca Rinaldo, Alessandro Gallo",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear",
+   "washed",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Pre-distressed Superstar sneakers.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Jimmy Choo",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "1996",
+  "designer": "Jimmy Choo, Tamara Mellon",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "footwear"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Heels and bags.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Christian Louboutin",
+  "aliases": [
+   "Louboutin"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1991",
+  "designer": "Christian Louboutin",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "footwear"
+  ],
+  "priceTier": "$$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Red-sole shoes; studded sneakers.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Salvatore Ferragamo",
+  "aliases": [
+   "Ferragamo"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Florence",
+  "founded": "1927",
+  "designer": "Salvatore Ferragamo",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "leather",
+   "footwear"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Gancini belts and shoes.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Max Mara",
+  "aliases": [
+   "Weekend Max Mara"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Reggio Emilia",
+  "founded": "1951",
+  "designer": "Achille Maramotti",
+  "segment": "eu-luxury",
+  "tags": [
+   "tailoring",
+   "minimal",
+   "luxury"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Camel coats (101801).",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Missoni",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "1953",
+  "designer": "Ottavio and Rosita Missoni",
+  "segment": "eu-luxury",
+  "tags": [
+   "knit",
+   "luxury",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Zigzag knitwear.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Etro",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "Milan",
+  "founded": "1968",
+  "designer": "Gerolamo Etro",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Paisley prints.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Emilio Pucci",
+  "aliases": [
+   "Pucci"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Florence",
+  "founded": "1947",
+  "designer": "Emilio Pucci",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Psychedelic prints; vintage silk.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Paul Smith",
+  "aliases": [
+   "PS Paul Smith"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Nottingham",
+  "founded": "1970",
+  "designer": "Paul Smith",
+  "segment": "eu-street",
+  "tags": [
+   "tailoring",
+   "preppy"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "British tailoring with colour stripes.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Kate Spade",
+  "aliases": [
+   "Kate Spade New York"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1993",
+  "designer": "Kate Spade",
+  "segment": "contemporary",
+  "tags": [
+   "leather"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Bags and accessories.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Tory Burch",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "2004",
+  "designer": "Tory Burch",
+  "segment": "contemporary",
+  "tags": [
+   "leather",
+   "footwear"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Ballet flats and bags.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Ganni",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "2000",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "y2k",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Scandi contemporary.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Fred Perry",
+  "aliases": [],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "1952",
+  "designer": "Fred Perry",
+  "segment": "eu-street",
+  "tags": [
+   "preppy",
+   "sport",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Laurel polo; subculture staple.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Zara",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "Arteixo",
+  "founded": "1975",
+  "designer": "Amancio Ortega",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mass-market (Inditex).",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Mango",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "Barcelona",
+  "founded": "1984",
+  "designer": "Isak Andic",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mass-market.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "H&M",
+  "aliases": [
+   "Hennes & Mauritz"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "founded": "1947",
+  "designer": "Erling Persson",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mass-market; designer collabs resell.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "COS",
+  "aliases": [
+   "Collection of Style"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "London",
+  "founded": "2007",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "minimal",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "H&M group minimal line.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Abercrombie & Fitch",
+  "aliases": [
+   "Abercrombie",
+   "A&F"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1892",
+  "designer": "David Abercrombie",
+  "segment": "contemporary",
+  "tags": [
+   "preppy",
+   "basics",
+   "y2k",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K logo tees and hoodies.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Hollister",
+  "aliases": [
+   "Hollister Co."
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "2000",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "A&F group surf-style basics.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Lululemon",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "Vancouver",
+  "founded": "1998",
+  "designer": "Chip Wilson",
+  "segment": "contemporary",
+  "tags": [
+   "sport",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Athleisure.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Skims",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "Los Angeles",
+  "founded": "2019",
+  "designer": "Kim Kardashian",
+  "segment": "contemporary",
+  "tags": [
+   "basics",
+   "minimal"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Shapewear and loungewear.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Baby Phat",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "1999",
+  "designer": "Kimora Lee Simmons",
+  "segment": "us-street",
+  "tags": [
+   "y2k",
+   "rhinestone",
+   "vintage"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K hip-hop womenswear.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Bebe",
+  "aliases": [
+   "bebe"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "1976",
+  "designer": "Manny Mashouf",
+  "segment": "contemporary",
+  "tags": [
+   "y2k",
+   "rhinestone"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Y2K rhinestone logo pieces.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Christian Lacroix",
+  "aliases": [
+   "Lacroix"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "1987",
+  "designer": "Christian Lacroix",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage",
+   "archive"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "medium",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Baroque 80s-00s couture and print archive.",
+  "_src": [
+   "mainstream-resale"
+  ]
+ },
+ {
+  "name": "Escada",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "Munich",
+  "founded": "1978",
+  "designer": "Margaretha and Wolfgang Ley",
+  "segment": "eu-luxury",
+  "tags": [
+   "luxury",
+   "vintage"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "80s-90s luxury; vintage knitwear.",
+  "_src": [
+   "mainstream-resale"
+  ]
  }
 ]

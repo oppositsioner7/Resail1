@@ -383,28 +383,36 @@ async function photoSearch(){const me=photo;PH={st:'load',res:null,err:'',ms:0,d
   const n=V.ids.length,sc=new Float32Array(n);for(let r=0;r<n;r++){let t=0;const o=r*D;for(let j=0;j<D;j++)t+=z[j]*V.q[o+j];sc[r]=t/127/nz}
   const ord=Array.from(sc.keys()).sort((a,b)=>sc[b]-sc[a]);const res=[];
   for(const r of ord){const id=V.ids[r],x=RPM.get(id)||RSM.get(id);if(x)res.push({x,s:sc[r],rs:!RPM.has(id)});if(res.length>=80)break}
-  if(me!==photo)return;PH.res=res;PH.d=detect(Z,E,nv,res);PH.pick=PH.d.exact||PH.d.sure||(PH.d.cand[0]&&PH.d.cand[0].s>=.155)?0:-1;PH.ms=Math.round(performance.now()-t0);PH.st='done'}
+  if(me!==photo)return;PH.res=res;PH.d=detect(Z,E,nv,res);PH.pick=PH.d.exact||PH.d.sure?0:-1;PH.ms=Math.round(performance.now()-t0);PH.st='done'}
  catch(err){if(me!==photo)return;PH.st='err';PH.err=/import|module|fetch|Failed/i.test(String(err&&err.message))&&!/^https?:$/.test(location.protocol)?'Поиск по фото работает в приложении по ссылке, а не в этом файле.':'Не получилось распознать фото: '+(err&&err.message||err)}
  if(tab==='search')render()}
 /* "what is it": the photo against every brand name, garment type, colour and detail (zs.*) */
-function detect(Z,E,nv,res){const D=512,nb=Z.brands.length,nk=Z.kinds.length,nc=Z.colours.length;
+function detect(Z,E,nv,res){const D=512,R=Z.rb.length,nb=Z.brands.length,nk=Z.kinds.length,nc=Z.colours.length;
  const dot=(r,v)=>{let t=0;const o=r*D,p=v*D;for(let j=0;j<D;j++)t+=Z.q[o+j]*E[p+j];return t*Z.scale[r]};
- const bs=new Float32Array(nb);for(let r=0;r<nb;r++){let m=-9;for(let v=0;v<nv;v++){const t=dot(r,v);if(t>m)m=t}bs[r]=m-Z.cal[r]}
  const soft=(off,L)=>{const s=L.map((_,i)=>(dot(off+i,0)+dot(off+i,1))*50),mx=Math.max(...s),x=s.map(v=>Math.exp(v-mx)),t=x.reduce((a,b)=>a+b,0);let i=0;x.forEach((v,j)=>{if(v>x[i])i=j});return {v:L[i],p:x[i]/t}};
+ const k=soft(R,Z.kinds),g=k.v[3];
+ /* rows: brand names, label aliases (D&G) and "brand + garment" for the most resold brands; a row counts
+    with the average of its two best views, minus its average on ordinary product photos */
+ const bs=new Float32Array(nb).fill(-9);for(let r=0;r<R;r++){if(Z.rg[r]>=0&&Z.rg[r]!==g)continue;let m1=-9,m2=-9;for(let v=0;v<nv;v++){const t=dot(r,v);if(t>m1){m2=m1;m1=t}else if(t>m2)m2=t}
+  const s=(m1+m2)/2-Z.cal[r],b=Z.rb[r];if(s>bs[b])bs[b]=s}
  const fw=n=>nrm(n).split(' ')[0],same=(a,b)=>{const x=cmp(a),y=cmp(b);return x.startsWith(y)||y.startsWith(x)||(fw(a).length>=5&&fw(a)===fw(b))};
  const cand=[];for(const i of [...bs.keys()].sort((a,b)=>bs[b]-bs[a]).slice(0,16)){const b=Z.brands[i];if(cand.some(c=>same(c.b,b)))continue;cand.push({b,s:bs[i]});if(cand.length>=4)break}
- let sure=cand.length>1&&cand[0].s-cand[1].s>=.04&&cand[0].s>=.1;
- const g=photoGuess(res);let exact=null;
- if(g.exact){exact=g.exact;const i=cand.findIndex(c=>same(c.b,exact.b));if(i>=0)cand.splice(i,1);cand.unshift({b:exact.b,s:1});sure=true}
- else if(g.b&&g.share>=.6&&g.top>=.78){const i=cand.findIndex(c=>same(c.b,g.b));if(i!==0){if(i>0)cand.splice(i,1);cand.unshift({b:g.b,s:0});cand.length=Math.min(cand.length,4);sure=false}}
- return {cand,sure,exact,k:soft(nb,Z.kinds),c:soft(nb+nk,Z.colours),dt:soft(nb+nk+nc,Z.details)}}
+ let sure=cand.length>1&&cand[0].s-cand[1].s>=.035;
+ const gu=photoGuess(res);let exact=null;
+ if(gu.exact){exact=gu.exact;const i=cand.findIndex(c=>same(c.b,exact.b));if(i>=0)cand.splice(i,1);cand.unshift({b:exact.b,s:1});sure=true}
+ else{/* look-alikes in stores and on eBay vote for a brand; if the text side also named it, trust it */
+  const W={};let tw=0;const top=res.slice(0,24),t0=top[0]?top[0].s:0;for(const {x,s} of top){const w=Math.exp((s-t0)/.03);tw+=w;W[x.b]=(W[x.b]||0)+w}
+  const [vb,vw]=Object.entries(W).sort((a,c)=>c[1]-a[1])[0]||['',0];const i=vb?cand.findIndex(c=>same(c.b,vb)):-1;
+  if(tw&&vw/tw>=.5&&(i===0||i===1&&cand[1].s>=cand[0].s-.01)&&t0>=.7){const c=cand.splice(i,1)[0];cand.unshift(c);sure=true}}
+ if(!exact&&!sure&&gu.b&&gu.share>=.6&&gu.top>=.78){const i=cand.findIndex(c=>same(c.b,gu.b));if(i!==0){if(i>0)cand.splice(i,1);cand.splice(1,0,{b:gu.b,s:0});cand.length=Math.min(cand.length,4)}}
+ return {cand,sure,exact,k,c:soft(R+nk,Z.colours),dt:soft(R+nk+nc,Z.details)}}
 function photoGuess(res){const top=res.filter(r=>!r.rs).slice(0,20),t0=top[0]?top[0].s:0;const W={};let tw=0;for(const {x,s} of top){const w=Math.exp((s-t0)/.03);tw+=w;W[x.b]=(W[x.b]||0)+w}
  const [b,bw]=Object.entries(W).sort((a,c)=>c[1]-a[1])[0]||['',0];
  const exact=t0>=.85&&(!top[1]||t0-top[1].s>=.05);return exact?{b:top[0].x.b,share:1,top:t0,exact:top[0].x}:{b,share:tw?bw/tw:0,top:t0}}
 const phB=()=>PH.d&&PH.pick>=0&&PH.d.cand[PH.pick]?PH.d.cand[PH.pick].b:'';
 /* the search words for resale sites: brand + clear detail + garment type */
 function phQ(){const d=PH.d,b=phB(),dt=d.dt.p>=.6&&d.dt.v[2]?d.dt.v[2]+' ':'';return (b+' '+dt+d.k.v[0]).trim()}
-const isInsta=b=>{const x=findBR(b);return !!x&&(x.s==='indie-insta'||((x.$==='$'||x.$==='$$')&&x.av!=='high'))};
+const isInsta=b=>{const x=findBR(b);return !!x&&(x.s==='indie-insta'||((x.$==='$'||x.$==='$$')&&x.av!=='high'&&x.s!=='contemporary'))};
 function phFind(L,landedOf){const d=PH.d,b=phB();if(!b)return [];const Q=qparse(b);if(!Q.br)return [];const kk=d.k.v[2],w=nrm(d.k.v[0].split(' ').pop());
  return L.filter(x=>brandHit(x,Q)&&(kk==='other'?nrm(x.n).includes(w):x.k===kk||nrm(x.n).includes(w))).map(x=>({x,l:landedOf(x).l})).sort((a,b)=>a.l-b.l)}
 const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
@@ -471,7 +479,7 @@ function card(p,ty){const b=best(p,ty);if(!b)return '';const o=b.o,off=o[3]?Math
  return `<div class="cw"><button class="card" data-x="p:${p.id}">${art(p.k,p.c,p.t).replace('</div>',(off?`<span class="tag">−${off}%</span>`:'')+'</div>')}<div class="cb">${esc(p.b)}</div><div class="cn">${esc(p.n)}</div><div class="cp">${off?'<em>':''}от ${fmt(b.l)}${off?'</em>':''}</div><div class="cn">${p.o.filter(x=>!ty||x[1]===ty).length} предл. · ${SITES[o[0]][0]}</div></button>${hb('p:'+p.id)}</div>`}
 function match(q){q=q.trim().toLowerCase();if(!q)return P;const w=Object.keys(SYN).find(x=>q.includes(x));const k=w?SYN[w]:null;return P.filter(p=>{const h=(p.b+' '+p.n+' '+p.k).toLowerCase();return h.includes(q)||k===p.k||q.split(/\s+/).every(x=>h.includes(x))})}
 let bver=false,BR=[],bq='',bseg='',btag='',btier='',bstat='',bshow=60,prev='home';
-const SEG={'japan-avant':'Японский авангард','japan-street':'Японский стритвир','asia-contemporary':'Корея, Китай и Азия','eu-avant':'Европейский авангард','eu-luxury':'Европейский люкс','eu-street':'Европейский стритвир','fr-underground':'Французский андеграунд','us-designer':'Американские дизайнеры','us-street':'Американский стритвир','indie-insta':'Instagram-бренды','techwear-outdoor':'Техвир и аутдор','sneakers-footwear':'Кроссовки и обувь','workwear-heritage':'Ворквир и денним'};
+const SEG={'japan-avant':'Японский авангард','japan-street':'Японский стритвир','asia-contemporary':'Корея, Китай и Азия','eu-avant':'Европейский авангард','eu-luxury':'Европейский люкс','eu-street':'Европейский стритвир','fr-underground':'Французский андеграунд','us-designer':'Американские дизайнеры','us-street':'Американский стритвир','indie-insta':'Instagram-бренды','techwear-outdoor':'Техвир и аутдор','sneakers-footwear':'Кроссовки и обувь','workwear-heritage':'Ворквир и денним',contemporary:'Масс-маркет и контемпорари'};
 let BRM=null;const findBR=b=>{if(!BRM||BRM.size===0&&BR.length){BRM=new Map(BR.map(x=>[x.n.toLowerCase(),x]))}return BRM.get(String(b).toLowerCase())};
 const brandTags=b=>INDIE.find(x=>x.b===b)?.tags||findBR(b)?.t||[];
 let RP=[];

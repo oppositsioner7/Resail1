@@ -7,7 +7,8 @@ Optional:
   EBAY_CAMPAIGN_ID     eBay Partner Network campaign id -> affiliate links
   EBAY_MARKETS         comma list, default "EBAY_US,EBAY_DE,EBAY_GB"
   EBAY_SHIP_TO         country for shipping estimates, default "EE"
-  EBAY_MAX_BRANDS      how many brands to query, default 150
+  EBAY_MAX_BRANDS      how many brands to query, default 300 (x3 markets, 4 runs a day:
+                       3600 of the 5000 daily Browse API calls)
   EBAY_PER_BRAND       listings per brand and market, default 40
 
 Writes:
@@ -148,7 +149,9 @@ def pick_brands(limit, only):
         return [b for b in db if norm(b["name"]) in want]
     rank = {"high": 0, "medium": 1, "low": 2}
     keep = [b for b in db if b.get("confidence") != "low" and b.get("archiveValue") in ("high", "medium")]
-    keep.sort(key=lambda b: (rank.get(b.get("archiveValue"), 3), rank.get(b.get("confidence"), 3), b["name"]))
+    # big resale names first among the medium ones (luxury, mainstream), then the rest
+    big = lambda b: 0 if b.get("priceTier") == "$$$$" or b.get("segment") in ("eu-luxury", "contemporary") else 1
+    keep.sort(key=lambda b: (rank.get(b.get("archiveValue"), 3), big(b), rank.get(b.get("confidence"), 3), b["name"]))
     return keep[:limit]
 
 
@@ -168,7 +171,7 @@ def main(argv):
     ship_to = os.environ.get("EBAY_SHIP_TO", "EE")
     per = int(os.environ.get("EBAY_PER_BRAND", "40"))
     campaign = os.environ.get("EBAY_CAMPAIGN_ID", "")
-    brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "150")), argv)
+    brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "300")), argv)
     for p in key_problems(cid, secret):
         print(f"::warning::eBay keys: {p}")
     try:
