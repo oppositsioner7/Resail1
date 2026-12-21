@@ -22,7 +22,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:43+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287316013212",
@@ -48,7 +48,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:42+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315980444",
@@ -75,7 +75,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:41+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315947676",
@@ -102,7 +102,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:40+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315882140",
@@ -130,7 +130,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:38+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315816604",
@@ -158,7 +158,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:37+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315783836",
@@ -185,7 +185,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:36+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9287315751068",
@@ -212,7 +212,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:35+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199343141020",
@@ -234,7 +234,7 @@
    "14TH AUG"
   ],
   "publishedAt": "2026-12-11T12:25:34+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199342911644",
@@ -255,7 +255,7 @@
    "14TH AUG"
   ],
   "publishedAt": "2026-12-11T12:25:33+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199342387356",
@@ -279,7 +279,7 @@
    "14TH AUG"
   ],
   "publishedAt": "2026-12-11T12:25:32+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199341863068",
@@ -291,6 +291,7 @@
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
+   "XS",
    "S",
    "M",
    "L"
@@ -304,7 +305,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:30+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199341764764",
@@ -330,7 +331,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:29+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199341535388",
@@ -358,7 +359,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:27+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199341404316",
@@ -386,7 +387,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:26+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9199341306012",
@@ -414,7 +415,7 @@
    "Sep25"
   ],
   "publishedAt": "2026-12-11T12:25:25+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450361159836",
@@ -441,7 +442,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:44+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450361127068",
@@ -457,8 +458,7 @@
    "S",
    "M",
    "L",
-   "XL",
-   "XXL"
+   "XL"
   ],
   "url": "https://syna.store/products/sleeve-print-logo-hooded-top-lt-grey",
   "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BEADSLOGOHOODLIGHTGREYFRONT.png?v=1796396547",
@@ -469,7 +469,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:44+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450361061532",
@@ -497,7 +497,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:43+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450360995996",
@@ -525,7 +525,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:43+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450360963228",
@@ -537,6 +537,8 @@
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
+   "XS",
+   "M",
    "L",
    "XL"
   ],
@@ -549,7 +551,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:43+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450360832156",
@@ -563,6 +565,7 @@
   "sizes": [
    "XS",
    "S",
+   "M",
    "XL",
    "XXL"
   ],
@@ -575,7 +578,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:42+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450360766620",
@@ -589,9 +592,9 @@
   "sizes": [
    "XS",
    "S",
+   "M",
    "L",
-   "XL",
-   "XXL"
+   "XL"
   ],
   "url": "https://syna.store/products/ls-waffle-tee-sleeve-print-logo-white",
   "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BEADSLOGOWAFFLETEEFRONT-WHITE.png?v=1796396054",
@@ -602,7 +605,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:41+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9450360733852",
@@ -616,8 +619,8 @@
   "sizes": [
    "XS",
    "S",
-   "L",
-   "XXL"
+   "M",
+   "L"
   ],
   "url": "https://syna.store/products/ls-waffle-tee-sleeve-print-logo-black",
   "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BEADSLOGOWAFFLETEEFRONT-BLACK.png?v=1796396188",
@@ -628,30 +631,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:41+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
- },
- {
-  "id": "syna.store:9428832452764",
-  "brand": "Syna World",
-  "title": "PILLS ASHTRAY",
-  "kind": "other",
-  "type": "",
-  "price": 20.0,
-  "compareAt": null,
-  "currency": "GBP",
-  "sizes": [
-   "ONE SIZE"
-  ],
-  "url": "https://syna.store/products/pills-ashtray",
-  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/PILLASHTRAY.png?v=1796396864",
-  "tags": [
-   "4TH DEC",
-   "ALL PRODUCTS",
-   "MENS",
-   "NOTARCHIVE"
-  ],
-  "publishedAt": "2026-12-04T15:19:40+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9428832419996",
@@ -679,7 +659,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:40+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9428832321692",
@@ -707,7 +687,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:40+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9428588953756",
@@ -735,7 +715,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:39+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:9428588920988",
@@ -763,7 +743,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:39+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:8655819407516",
@@ -791,7 +771,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:38+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:8655819341980",
@@ -819,7 +799,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:38+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:8655819276444",
@@ -847,7 +827,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:38+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:8655819210908",
@@ -875,7 +855,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:37+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
  },
  {
   "id": "syna.store:8603430912156",
@@ -898,6 +878,29 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-04T15:19:37+00:00",
-  "checkedAt": "2026-12-21T05:29:19Z"
+  "checkedAt": "2026-12-21T15:01:58Z"
+ },
+ {
+  "id": "syna.store:7666672173212",
+  "brand": "Syna World",
+  "title": "OG SYNA SKULL - BLACK",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 20.0,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://syna.store/products/syna-beanie",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/Hat02-1_ae3e42c8-1b07-480f-9f97-eb9fcbe0f2cc.png?v=1738668324",
+  "tags": [
+   "ALL PRODUCTS",
+   "EBAY",
+   "MENS",
+   "NOTARCHIVE"
+  ],
+  "publishedAt": "2026-12-04T15:19:36+00:00",
+  "checkedAt": "2026-12-21T15:01:58Z"
  }
 ]

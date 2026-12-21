@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-21T05:37:11Z",
+ "ranAt": "2026-12-21T15:09:40Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -57,7 +57,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1511,
+   "products": 1528,
    "error": "",
    "currency": "GBP"
   },
@@ -65,7 +65,7 @@
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
    "ok": true,
-   "products": 407,
+   "products": 404,
    "error": "",
    "currency": "GBP"
   },
@@ -80,7 +80,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1205,
+   "products": 1304,
    "error": "",
    "currency": "USD"
   },
@@ -120,7 +120,7 @@
    "brand": "Aelfric Eden",
    "host": "aelfriceden.com",
    "ok": true,
-   "products": 645,
+   "products": 650,
    "error": "",
    "currency": "USD"
   },
@@ -144,7 +144,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 558,
+   "products": 556,
    "error": "",
    "currency": "USD"
   },
@@ -152,7 +152,7 @@
    "brand": "Denim Tears",
    "host": "denimtears.com",
    "ok": true,
-   "products": 154,
+   "products": 153,
    "error": "",
    "currency": "USD"
   },
@@ -160,7 +160,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1303,
+   "products": 1302,
    "error": "",
    "currency": "USD"
   },
@@ -184,7 +184,7 @@
    "brand": "Chopova Lowena",
    "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 495,
+   "products": 490,
    "error": "",
    "currency": "GBP"
   },
@@ -200,7 +200,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1229,
+   "products": 1211,
    "error": "",
    "currency": "GBP"
   },
@@ -296,7 +296,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 445,
+   "products": 438,
    "error": "",
    "currency": "EUR"
   },
@@ -312,7 +312,7 @@
    "brand": "Concepts",
    "host": "cncpts.com",
    "ok": true,
-   "products": 146,
+   "products": 145,
    "error": "",
    "currency": "USD"
   }
