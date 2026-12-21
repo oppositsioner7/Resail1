@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-21T01:45:54Z",
+ "ranAt": "2026-12-21T05:37:11Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -57,7 +57,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1510,
+   "products": 1511,
    "error": "",
    "currency": "GBP"
   },
@@ -104,7 +104,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 710,
+   "products": 709,
    "error": "",
    "currency": "USD"
   },
@@ -136,7 +136,7 @@
    "brand": "Eric Emanuel",
    "host": "ericemanuel.com",
    "ok": true,
-   "products": 819,
+   "products": 820,
    "error": "",
    "currency": "USD"
   },
@@ -144,7 +144,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 559,
+   "products": 558,
    "error": "",
    "currency": "USD"
   },
@@ -160,7 +160,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 1304,
+   "products": 1303,
    "error": "",
    "currency": "USD"
   },
@@ -200,7 +200,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 1231,
+   "products": 1229,
    "error": "",
    "currency": "GBP"
   },
@@ -272,7 +272,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 966,
+   "products": 965,
    "error": "",
    "currency": "USD"
   },
@@ -296,7 +296,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 446,
+   "products": 445,
    "error": "",
    "currency": "EUR"
   },
