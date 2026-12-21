@@ -1,0 +1,61 @@
+name: Deploy AI identification
+
+# Deploys supabase/functions/identify ("Распознать точнее" in the app) to the
+# Supabase project from the SUPABASE_URL variable. Needs two repository
+# secrets (Settings -> Secrets and variables -> Actions -> Secrets):
+#   SUPABASE_ACCESS_TOKEN  supabase.com -> Account -> Access Tokens
+#   ANTHROPIC_API_KEY      platform.claude.com -> API Keys
+# Optional variable LURK_AI_MODEL (default claude-opus-5-5).
+# Without them the job just says what is missing and stops.
+
+on:
+  push:
+    branches: [main]
+    paths: ["supabase/functions/**", ".github/workflows/supabase-functions.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-functions
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      LURK_AI_MODEL: ${{ vars.LURK_AI_MODEL }}
+      SUPABASE_YES: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check settings
+        id: cfg
+        run: |
+          ref=$(printf '%s' "$SUPABASE_URL" | sed -nE 's#^https://([a-z0-9]{20})\.supabase\.co/?$#\1#p')
+          miss=""
+          [ -n "$ref" ] || miss="$miss SUPABASE_URL(variable)"
+          [ -n "$SUPABASE_ACCESS_TOKEN" ] || miss="$miss SUPABASE_ACCESS_TOKEN(secret)"
+          [ -n "$ANTHROPIC_API_KEY" ] || miss="$miss ANTHROPIC_API_KEY(secret)"
+          if [ -n "$miss" ]; then
+            echo "::warning::AI identification not deployed. Missing:$miss"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the Claude key in Supabase
+        if: steps.cfg.outputs.ok == 'true'
+        run: |
+          umask 077
+          f=$(mktemp)
+          printf 'ANTHROPIC_API_KEY=%s\n' "$ANTHROPIC_API_KEY" > "$f"
+          [ -z "$LURK_AI_MODEL" ] || printf 'LURK_AI_MODEL=%s\n' "$LURK_AI_MODEL" >> "$f"
+          npx --yes supabase@3.7.0 secrets set --remote="${{ steps.cfg.outputs.ref }}" --env-file "$f" --yes
+          rm -f "$f"
+      - name: Deploy the function
+        if: steps.cfg.outputs.ok == 'true'
+        run: npx --yes supabase@3.7.0 functions deploy identify --remote="${{ steps.cfg.outputs.ref }}" --use-api --no-verify-jwt --yes

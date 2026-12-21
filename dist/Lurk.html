@@ -200,6 +200,7 @@ h2 .hl{font:600 13px Inter,sans-serif;color:var(--red);margin-left:8px;text-deco
 .phb{display:grid;gap:6px;justify-items:end}
 .wr{margin-top:10px;border:1.5px solid var(--line,#8884);border-radius:12px;padding:10px 12px}.wr summary{font-weight:700;cursor:pointer}.wr summary small{display:block;font-weight:400;color:var(--mut);font-size:12px}.wrt{margin:10px 0 2px;font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
 .phh{display:flex;gap:12px;align-items:center;margin-top:12px;padding:10px;background:var(--sur);border-radius:12px}.phh img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex:none}.phh div{flex:1;display:grid;gap:2px}.phh span{font-size:12px;color:var(--mut)}
+.aib{display:flex;gap:10px;align-items:center;margin-top:8px;padding:10px 12px;border:1.5px dashed var(--ink);border-radius:12px;font-size:13px}.aib.on{border-style:solid}.aib small{display:block;color:var(--mut);font-size:12px;margin-top:2px}.spin.sm{width:18px;height:18px;margin:0;border-width:2px;flex:none}
 .spin{width:28px;height:28px;margin:28px auto;border:3px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp 0.8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 </style>
 </head>
@@ -415,13 +416,46 @@ function photoGuess(res){const top=res.filter(r=>!r.rs).slice(0,20),t0=top[0]?to
  const exact=t0>=.85&&(!top[1]||t0-top[1].s>=.05);return exact?{b:top[0].x.b,share:1,top:t0,exact:top[0].x}:{b,share:tw?bw/tw:0,top:t0}}
 const phB=()=>PH.d&&PH.pick>=0&&PH.d.cand[PH.pick]?PH.d.cand[PH.pick].b:'';
 /* the search words for resale sites: brand + clear detail + garment type */
-function phQ(){const d=PH.d,b=phB(),dt=d.dt.p>=.6&&d.dt.v[2]?d.dt.v[2]+' ':'';return (b+' '+dt+d.k.v[0]).trim()}
+function phQ(){const d=PH.d,c=d.cand[PH.pick];if(c&&c.ai&&PH.ai&&PH.ai.r.query)return PH.ai.r.query;const b=phB(),dt=d.dt.p>=.6&&d.dt.v[2]?d.dt.v[2]+' ':'';return (b+' '+dt+d.k.v[0]).trim()}
 const isInsta=b=>{const x=findBR(b);return !!x&&(x.s==='indie-insta'||((x.$==='$'||x.$==='$$')&&x.av!=='high'&&x.s!=='contemporary'))};
 function phFind(L,landedOf){const d=PH.d,b=phB();if(!b)return [];const Q=qparse(b);if(!Q.br)return [];const kk=d.k.v[2],w=nrm(d.k.v[0].split(' ').pop());
  return L.filter(x=>brandHit(x,Q)&&(kk==='other'?nrm(x.n).includes(w):x.k===kk||nrm(x.n).includes(w))).map(x=>({x,l:landedOf(x).l})).sort((a,b)=>a.l-b.l)}
 const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+/* ---- "Распознать точнее": the photo goes to the identify function (Supabase -> Claude) only on this button ---- */
+const AIERR={signin:'Войди в аккаунт ещё раз',user_limit:'На сегодня твои проверки закончились, завтра снова',day_limit:'На сегодня проверки ИИ закончились у всех, завтра снова',
+ not_configured:'Распознавание ИИ ещё не включено',busy:'Сервер занят, попробуй через минуту',ai_error:'Не получилось, попробуй ещё раз'};
+const brByCmp=n=>{const k=cmp(n);return k?BR.find(x=>cmp(x.n)===k):null};
+async function aiIdentify(){if(!CFG||!PH.d||PH.ai&&PH.ai.st==='run')return;const me=photo;let tk=null;try{tk=await tok()}catch(e){}
+ if(!tk){tab='profile';render();const a=$('acct');if(a)a.scrollIntoView();toast('Сначала войди в аккаунт');return}
+ PH.ai={st:'run'};render();
+ try{const im=await loadImg(me),s=Math.min(1,1024/Math.max(im.naturalWidth,im.naturalHeight)),c=cvs(Math.round(im.naturalWidth*s),Math.round(im.naturalHeight*s));
+  c.getContext('2d').drawImage(im,0,0,c.width,c.height);const bl=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.85));
+  const b64=await new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(String(f.result).split(',')[1]);f.onerror=()=>no(new Error('фото не открылось'));f.readAsDataURL(bl)});
+  const ac=new AbortController(),to=setTimeout(()=>ac.abort(),90000);let r;
+  try{r=await fetch(CFG.url+'/functions/v1/identify',{method:'POST',signal:ac.signal,headers:{apikey:CFG.key,Authorization:'Bearer '+tk,'Content-Type':'application/json'},body:JSON.stringify({image:b64})})}finally{clearTimeout(to)}
+  let j=null;try{j=await r.json()}catch(e){}
+  if(me!==photo)return;
+  if(!r.ok||!j||j.error)throw new Error(AIERR[j&&j.error]||(r.status===404?AIERR.not_configured:AIERR.ai_error));
+  if(!j.result)throw new Error(j.reason==='refusal'?'ИИ не стал отвечать на это фото':AIERR.ai_error);
+  PH.ai={st:'done',r:j.result,left:j.left};aiPick(j.result.brand)}
+ catch(e){if(me!==photo)return;PH.ai={st:'err',msg:e.name==='AbortError'?'Слишком долго, попробуй ещё раз':navigator.onLine===false?'Нет интернета':e instanceof TypeError?'Нет связи с сервером, попробуй ещё раз':e.message}}
+ if(tab==='search')render()}
+/* put a brand named by the AI into the choices and select it */
+function aiPick(name){const r=PH.ai&&PH.ai.r,d=PH.d;if(!r||!name||r.confidence==='none')return;const x=brByCmp(name),b=x?x.n:name;
+ let i=d.cand.findIndex(c=>cmp(c.b)===cmp(b));if(i<0){d.cand.unshift({b,s:1});i=0}
+ d.cand.forEach(c=>{c.ai=false});d.cand[i].ai=name===r.brand;PH.pick=i;PH.user=name!==r.brand}
+function aiBox(){if(!CFG)return '';const A=PH.ai;
+ if(A&&A.st==='run')return `<div class="aib"><div class="spin sm" aria-hidden="true"></div><span>ИИ смотрит на фото… обычно 5–20 секунд</span></div>`;
+ if(A&&A.st==='done'){const r=A.r,cf={high:'уверен',medium:'скорее всего',low:'не уверен',none:'на фото не видно вещи'}[r.confidence]||'';
+  const nm=r.brand?[r.brand+(r.collab_with.length?' × '+r.collab_with.join(' × '):''),r.item].filter(Boolean).join(' · '):'Бренд не понятен';
+  const alt=r.alternatives.filter(a=>cmp(a)!==cmp(r.brand)).slice(0,4);
+  return `<div class="aib on"><div><b>✦ ИИ: ${esc(nm)}</b><small>${esc([cf,[r.collection,r.year].filter(Boolean).join(', ')].filter(Boolean).join(' · '))}</small>
+   ${r.clues.length?`<small>Видно: ${esc(r.clues.slice(0,4).join('; '))}</small>`:''}
+   ${alt.length?`<div class="filters" style="margin-top:4px">${r.brand?'<span class="mut">Или:</span>':''}${alt.map(a=>`<button class="chip" data-aialt="${esc(a)}">${esc(a)}</button>`).join('')}</div>`:''}
+   <small>ИИ тоже ошибается, проверь по бирке${A.left>=0?' · осталось сегодня: '+A.left:''}</small></div></div>`}
+ return (A&&A.st==='err'?`<p class="sub" style="color:var(--red);margin:8px 0 0">${esc(A.msg)}</p>`:'')+`<button class="golink" data-ai><span>✦ Распознать точнее с ИИ<small>${AU?'фото уйдёт в Claude (Anthropic) и не сохранится · до 20 раз в день':'нужно войти в аккаунт · бесплатно, до 20 раз в день'}</small></span>→</button>`}
 function photoView(){const d=PH.d;
- const st=PH.st==='load'?(VM?'готовлю поиск':'загружаю распознавание: около 45 МБ один раз, дальше быстро'):PH.st==='run'?'узнаю вещь и сравниваю с '+(VIS?VIS.ids.length.toLocaleString('ru'):'')+' фото':PH.st==='done'?'за '+(PH.ms/1000).toFixed(1)+' с · фото не уходит с телефона':'';
+ const st=PH.st==='load'?(VM?'готовлю поиск':'загружаю распознавание: около 45 МБ один раз, дальше быстро'):PH.st==='run'?'узнаю вещь и сравниваю с '+(VIS?VIS.ids.length.toLocaleString('ru'):'')+' фото':PH.st==='done'?'за '+(PH.ms/1000).toFixed(1)+' с · '+(PH.ai&&PH.ai.st!=='err'?'фото отправлено ИИ по твоей кнопке':'фото не уходит с телефона'):'';
  const head=`<div class="phh"><img src="${photo}" alt="Твоё фото"><div><b>${PH.st==='done'?'Поиск по фото':PH.st==='err'?'Поиск по фото':'Смотрю на фото…'}</b><span>${st}</span></div><div class="phb">${CROP?'<button class="lnk" data-crop>Обрезать</button>':''}<button class="lnk" data-phx>Закрыть</button></div></div>`;
  if(PH.st==='load'||PH.st==='run')return head+'<div class="spin" aria-hidden="true"></div>';
  const lens=`<a class="golink" style="text-decoration:none;margin-top:10px" href="https://lens.google.com/" target="_blank" rel="noopener"><span>Найти точно такую же вещь в интернете<small>Google Lens: нажми на камеру и выбери это же фото</small></span>↗</a>`;
@@ -429,14 +463,14 @@ function photoView(){const d=PH.d;
  if(PH.st!=='done'||!d)return head;
  const b=phB(),kr=d.k.v[1],q=phQ(),br=b?findBR(b):null,jp=br&&/japan/i.test(br.c||'');
  const desc=[d.c.p>=.45?d.c.v[1]:'',d.dt.p>=.5&&d.dt.v[0]!=='plain minimal'?d.dt.v[1]:''].filter(Boolean).join(' · ');
- const firm=d.exact||(d.sure&&PH.pick===0);
+ const firm=d.exact||(d.sure&&PH.pick===0);const aiOn=!d.exact&&PH.ai&&PH.ai.st==='done'&&!!(d.cand[PH.pick]||{}).ai;
  const meta=br?[[br.ci,br.c].filter(Boolean).join(', '),br.y?'бренд с '+br.y:''].filter(Boolean).join(' · '):'';
  const g=u=>'https://www.google.com/search?q='+encodeURIComponent(u);
- const det=`<div class="bp"><div class="bpk">Что это</div><div class="bph"><b>${esc(d.exact?d.exact.n:(b?b+' · '+kr:cap(kr)))}</b></div>
+ const det=`<div class="bp"><div class="bpk">Что это</div><div class="bph"><b>${esc(d.exact?d.exact.n:(b?b+(aiOn&&PH.ai.r.item?' '+PH.ai.r.item:'')+' · '+kr:cap(kr)))}</b></div>
  ${desc?`<div class="mut">${esc(cap(desc))}</div>`:''}${meta?`<div class="mut">${esc(meta)}</div>`:''}
- <div class="mut">${d.exact?'Точное совпадение с вещью из магазина.':firm?'Бренд узнан по фото (логотип, принт, форма). Проверь по бирке.':b&&PH.user?'Бренд выбран тобой. Другие варианты:':b?'Скорее всего этот бренд, но проверь по бирке. Другие варианты:':'Бренд по фото точно не узнать. Похоже на эти, нажми, если узнаёшь (или ищем без бренда):'}</div>
+ <div class="mut">${d.exact?'Точное совпадение с вещью из магазина.':aiOn?'Бренд назвал ИИ. Другие варианты:':firm?'Бренд узнан по фото (логотип, принт, форма). Проверь по бирке.':b&&PH.user?'Бренд выбран тобой. Другие варианты:':b?'Скорее всего этот бренд, но проверь по бирке. Другие варианты:':'Бренд по фото точно не узнать. Похоже на эти, нажми, если узнаёшь (или ищем без бренда):'}</div>
  <div class="filters" style="margin-top:4px">${d.cand.map((c,i)=>`<button class="chip" data-pick="${i}" aria-pressed="${PH.pick===i}">${esc(c.b)}</button>`).join('')}<button class="chip" data-pick="-1" aria-pressed="${PH.pick===-1}">Не знаю бренд</button></div>
- <div class="mut" style="margin-top:6px"><b style="color:var(--ink)">Коллекция и год:</b> ${d.exact?'новая вещь, продаётся сейчас':`по фото точно не определить, продавцы пишут сезон в объявлениях ниже. <a href="${esc(g(q+' collection season year'))}" target="_blank" rel="noopener">Узнать в Google ↗</a>`}</div></div>`;
+ <div class="mut" style="margin-top:6px"><b style="color:var(--ink)">Коллекция и год:</b> ${d.exact?'новая вещь, продаётся сейчас':aiOn&&(PH.ai.r.collection||PH.ai.r.year)?`${esc([PH.ai.r.collection,PH.ai.r.year].filter(Boolean).join(', '))} (по мнению ИИ). <a href="${esc(g(q+' '+[PH.ai.r.collection,PH.ai.r.year].join(' ')))}" target="_blank" rel="noopener">Проверить в Google ↗</a>`:`по фото точно не определить, продавцы пишут сезон в объявлениях ниже. <a href="${esc(g(q+' collection season year'))}" target="_blank" rel="noopener">Узнать в Google ↗</a>`}</div>${d.exact?'':aiBox()}</div>`;
  const rs=phFind(RS,rsLanded),rp=phFind(RP,rLanded);
  const vis=PH.res.filter(r=>r.rs&&b&&findBR(r.x.b)===br&&r.s>=.6&&!rs.some(o=>o.x===r.x)).map(r=>({x:r.x,l:rsLanded(r.x).l}));
  const cheap=[...rs.map(o=>({...o,rs:1})),...vis.map(o=>({...o,rs:1})),...rp].sort((a,c)=>a.l-c.l).slice(0,6);
@@ -841,7 +875,7 @@ const NAV=[['home','Для тебя','<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>']
 let tt;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 function render(){$('nav').innerHTML=NAV.map(([k,l,i])=>`<button data-tab="${k}" aria-current="${tab===k}"><svg viewBox="0 0 24 24">${i}</svg>${l}</button>`).join('');
  $('m').innerHTML={home,search,drops,favs,profile,brands,swipe}[tab]();}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-acct],[data-lit],[data-phx],[data-crop],[data-pick],[data-sz],[data-szon],[data-fsale],[data-feu],[data-sw],[data-nope],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-seg],[data-acct],[data-lit],[data-phx],[data-crop],[data-pick],[data-ai],[data-aialt],[data-sz],[data-szon],[data-fsale],[data-feu],[data-sw],[data-nope],[data-x],[data-vsave],[data-vdel],[data-sv],[data-out],[data-hdel],[data-hclear],[data-fseg],[data-hon],[data-qs],[data-close],[data-fav],[data-alert],[data-r],[data-like],[data-auth],[data-go],[data-mode],[data-acc],[data-bseg],[data-more],[data-bver]');if(!t)return;
  if(t.dataset.go){e.preventDefault();if(t.dataset.go==='brands'&&tab!=='brands')prev=tab;tab=t.dataset.go==='hist'?(fseg='hist','favs'):t.dataset.go;render();$('m').scrollTop=0;if('szhint' in t.dataset){const el=$('sizes');if(el)el.scrollIntoView()}}
  else if(t.dataset.bseg!==undefined){bseg=t.dataset.bseg;bshow=60;render()}
  else if('bver' in t.dataset){bver=!bver;bshow=60;render()}
@@ -852,6 +886,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data
  else if(t.dataset.vdel){e.preventDefault();e.stopPropagation();S.vs=(S.vs||[]).filter(x=>x!==t.dataset.vdel);save();render()}
  else if(t.dataset.acct){acctAct(t.dataset.acct)}
  else if('phx' in t.dataset){clearPhoto();render()}
+ else if('ai' in t.dataset){aiIdentify()}
+ else if(t.dataset.aialt){aiPick(t.dataset.aialt);render()}
  else if('crop' in t.dataset){if(CROP)openCrop(CROP.src,true)}
  else if(t.dataset.pick!==undefined){PH.pick=+t.dataset.pick;PH.user=true;render()}
  else if('lit' in t.dataset){LIT=$('q').value.trim();render()}

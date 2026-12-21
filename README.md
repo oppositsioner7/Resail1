@@ -65,6 +65,9 @@
     Mastermind, Miu Miu), первым в списке ещё в 4 (Chanel ×2, Chrome Hearts, Zadig & Voltaire), вторым в 1 (Roberto Cavalli).
     Неверных автоматических ответов 0. Не узнаёт вещи с маленьким логотипом или без него (Margiela, Celine, UGG,
     Valentino, D&G, Champion): для них есть Google Lens и поиск по выбранному вручную бренду.
+  - «✦ Распознать точнее с ИИ»: по кнопке фото уходит в функцию Supabase `supabase/functions/identify`, она
+    спрашивает Claude и возвращает бренд, модель, коллекцию/год и запрос для ресейла. Только для вошедших,
+    с лимитами в день (`supabase/ai.sql`). Включение — `supabase/README.md`, раздел 4.
 
 ## Как открыть приложение у себя
 
