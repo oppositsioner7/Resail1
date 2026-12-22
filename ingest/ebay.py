@@ -7,8 +7,9 @@ Optional:
   EBAY_CAMPAIGN_ID     eBay Partner Network campaign id -> affiliate links
   EBAY_MARKETS         comma list, default "EBAY_US,EBAY_DE,EBAY_GB"
   EBAY_SHIP_TO         country for shipping estimates, default "EE"
-  EBAY_MAX_BRANDS      how many brands to query, default 300 (x3 markets, 4 runs a day:
-                       3600 of the 5000 daily Browse API calls)
+  EBAY_MAX_BRANDS      how many brands to query, default 260 (x3 markets, plus the popular
+                       models below x2 markets, 4 runs a day: about 3600 of the 5000 daily
+                       Browse API calls)
   EBAY_PER_BRAND       listings per brand and market, default 40
 
 Writes:
@@ -142,6 +143,42 @@ def normalise(it, brand, aliases, market, checked):
     }
 
 
+# What people search most: models, not only brand names (each also on EBAY_DE and EBAY_GB).
+POPULAR = [
+    ("Nike", "Nike Air Force 1"), ("Nike", "Nike Dunk Low"), ("Nike", "Air Jordan 1"), ("Nike", "Air Jordan 4"),
+    ("Nike", "Nike Air Max 95"), ("Nike", "Nike Air Max 90"), ("Nike", "Nike Air Max Plus TN"), ("Nike", "Nike Vomero 5"),
+    ("Nike", "Nike tracksuit vintage"), ("Nike", "Nike ACG"), ("Adidas", "Adidas Samba"), ("Adidas", "Adidas Gazelle"),
+    ("Adidas", "Adidas Campus 00s"), ("Adidas", "Adidas Spezial"), ("Adidas", "Adidas track jacket vintage"),
+    ("New Balance", "New Balance 550"), ("New Balance", "New Balance 9060"), ("New Balance", "New Balance 2002R"),
+    ("Asics", "Asics Gel Kayano 14"), ("Salomon", "Salomon XT-6"), ("Off-White", "Off-White hoodie"),
+    ("Off-White", "Off-White sneakers"), ("Stüssy", "Stussy hoodie"), ("Stüssy", "Stussy t-shirt"),
+    ("Carhartt WIP", "Carhartt Detroit jacket"), ("Carhartt WIP", "Carhartt double knee"), ("Supreme", "Supreme box logo"),
+    ("Palace", "Palace hoodie"), ("Corteiz", "Corteiz cargos"), ("Trapstar", "Trapstar jacket"),
+    ("Ralph Lauren", "Ralph Lauren knit"), ("Ralph Lauren", "Polo Ralph Lauren bear"), ("Stone Island", "Stone Island jacket"),
+    ("C.P. Company", "CP Company goggle jacket"), ("Arc'teryx", "Arcteryx jacket"), ("The North Face", "North Face Nuptse"),
+    ("Moncler", "Moncler jacket"), ("Chrome Hearts", "Chrome Hearts hoodie"), ("Vivienne Westwood", "Vivienne Westwood necklace"),
+    ("Diesel", "Diesel jeans vintage"), ("Ed Hardy", "Ed Hardy"), ("True Religion", "True Religion jeans"),
+    ("Evisu", "Evisu jeans"), ("Levi's", "Levis 501"), ("Dr. Martens", "Dr Martens 1460"), ("UGG", "UGG Tasman"),
+    ("UGG", "UGG mini boots"), ("Timberland", "Timberland 6 inch boots"), ("Converse", "Converse Chuck 70"),
+    ("Vans", "Vans Knu Skool"), ("Balenciaga", "Balenciaga Triple S"), ("Prada", "Prada nylon bag"),
+    ("Miu Miu", "Miu Miu"), ("A Bathing Ape", "Bape shark hoodie"), ("Represent", "Represent hoodie"),
+    ("Fear of God", "Fear of God Essentials hoodie"), ("Burberry", "Burberry nova check"), ("Lacoste", "Lacoste vintage"),
+    ("Maison Margiela", "Margiela Tabi"), ("Rick Owens", "Rick Owens Geobasket"), ("Yeezy", "Yeezy 350"),
+    ("Juicy Couture", "Juicy Couture tracksuit"), ("Von Dutch", "Von Dutch cap"),
+]
+POPULAR_MARKETS = ["EBAY_DE", "EBAY_GB"]
+
+
+def pick_popular(db_by_name):
+    """POPULAR entries whose brand is in the database, with its aliases."""
+    out = []
+    for brand, q in POPULAR:
+        b = db_by_name.get(norm(brand))
+        if b:
+            out.append((b, q))
+    return out
+
+
 def pick_brands(limit, only):
     db = json.loads((ROOT / "research" / "brands.json").read_text())
     if only:
@@ -171,7 +208,9 @@ def main(argv):
     ship_to = os.environ.get("EBAY_SHIP_TO", "EE")
     per = int(os.environ.get("EBAY_PER_BRAND", "40"))
     campaign = os.environ.get("EBAY_CAMPAIGN_ID", "")
-    brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "300")), argv)
+    brands = pick_brands(int(os.environ.get("EBAY_MAX_BRANDS", "260")), argv)
+    db = json.loads((ROOT / "research" / "brands.json").read_text())
+    popular = [] if argv else pick_popular({norm(b["name"]): b for b in db})
     for p in key_problems(cid, secret):
         print(f"::warning::eBay keys: {p}")
     try:
@@ -183,18 +222,19 @@ def main(argv):
               "the Production Cert ID, and that the keyset is enabled on developer.ebay.com.")
         return 0
     out, seen, errors, calls = [], set(), [], 0
-    for b in brands:
-        for m in markets:
+    jobs = [(b, b["name"], m) for b in brands for m in markets] + [(b, q, m) for b, q in popular for m in POPULAR_MARKETS]
+    for b, q, m in jobs:
+        if True:
             try:
                 calls += 1
-                items = search(tok, m, b["name"], per, ship_to, campaign)
+                items = search(tok, m, q, per, ship_to, campaign)
             except urllib.error.HTTPError as e:
-                errors.append(f"{b['name']} {m}: HTTP {e.code}")
+                errors.append(f"{q} {m}: HTTP {e.code}")
                 if e.code == 429:
                     time.sleep(30)
                 continue
             except Exception as e:
-                errors.append(f"{b['name']} {m}: {type(e).__name__}")
+                errors.append(f"{q} {m}: {type(e).__name__}")
                 continue
             checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             for it in items:
@@ -207,7 +247,7 @@ def main(argv):
     (ROOT / "data" / "resale" / "ebay.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     (ROOT / "prototype" / "resale.json").write_text(json.dumps([compact(x) for x in out], ensure_ascii=False, separators=(",", ":")))
     (ROOT / "data" / "ebay-report.json").write_text(json.dumps({
-        "ranAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "brands": len(brands), "markets": markets,
+        "ranAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "brands": len(brands), "popular": len(popular), "markets": markets,
         "calls": calls, "listings": len(out), "errors": errors[:200]}, ensure_ascii=False, indent=1))
     print(f"eBay: {len(brands)} brands x {len(markets)} markets, {calls} calls, {len(out)} listings, {len(errors)} errors")
     return 0

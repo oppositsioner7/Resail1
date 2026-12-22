@@ -1,12 +1,13 @@
-name: Deploy AI identification
+name: Deploy server functions
 
-# Deploys supabase/functions/identify ("Распознать точнее" in the app) to the
-# Supabase project from the SUPABASE_URL variable. Needs two repository
-# secrets (Settings -> Secrets and variables -> Actions -> Secrets):
-#   SUPABASE_ACCESS_TOKEN  supabase.com -> Account -> Access Tokens
-#   ANTHROPIC_API_KEY      platform.claude.com -> API Keys
-# Optional variable LURK_AI_MODEL (default claude-opus-5-5).
-# Without them the job just says what is missing and stops.
+# Deploys the Supabase Edge Functions to the project from the SUPABASE_URL
+# variable:
+#   market    live eBay search by text and by photo (uses EBAY_CLIENT_ID and
+#             EBAY_CLIENT_SECRET, the same secrets the data refresh uses)
+#   identify  "Узнать точнее с ИИ" (uses ANTHROPIC_API_KEY)
+# Needs the repository secret SUPABASE_ACCESS_TOKEN (supabase.com -> Account ->
+# Access Tokens). The other keys are optional: a function without its key just
+# answers "not configured". Optional variable LURK_AI_MODEL (default claude-opus-5-5).
 
 on:
   push:
@@ -28,6 +29,9 @@ jobs:
       SUPABASE_URL: ${{ vars.SUPABASE_URL }}
       SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+      EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
       LURK_AI_MODEL: ${{ vars.LURK_AI_MODEL }}
       SUPABASE_YES: "1"
     steps:
@@ -39,23 +43,31 @@ jobs:
           miss=""
           [ -n "$ref" ] || miss="$miss SUPABASE_URL(variable)"
           [ -n "$SUPABASE_ACCESS_TOKEN" ] || miss="$miss SUPABASE_ACCESS_TOKEN(secret)"
-          [ -n "$ANTHROPIC_API_KEY" ] || miss="$miss ANTHROPIC_API_KEY(secret)"
           if [ -n "$miss" ]; then
-            echo "::warning::AI identification not deployed. Missing:$miss"
+            echo "::warning::Server functions not deployed. Missing:$miss"
             echo "ok=false" >> "$GITHUB_OUTPUT"
           else
+            [ -n "$EBAY_CLIENT_ID" ] || echo "::notice::EBAY_CLIENT_ID not set: live eBay search will answer 'not configured'"
+            [ -n "$ANTHROPIC_API_KEY" ] || echo "::notice::ANTHROPIC_API_KEY not set: AI identification will answer 'not configured'"
             echo "ok=true" >> "$GITHUB_OUTPUT"
             echo "ref=$ref" >> "$GITHUB_OUTPUT"
           fi
-      - name: Save the Claude key in Supabase
+      - name: Save the keys in Supabase
         if: steps.cfg.outputs.ok == 'true'
         run: |
           umask 077
           f=$(mktemp)
-          printf 'ANTHROPIC_API_KEY=%s\n' "$ANTHROPIC_API_KEY" > "$f"
-          [ -z "$LURK_AI_MODEL" ] || printf 'LURK_AI_MODEL=%s\n' "$LURK_AI_MODEL" >> "$f"
-          npx --yes supabase@3.7.0 secrets set --remote="${{ steps.cfg.outputs.ref }}" --env-file "$f" --yes
+          for k in EBAY_CLIENT_ID EBAY_CLIENT_SECRET EBAY_CAMPAIGN_ID ANTHROPIC_API_KEY LURK_AI_MODEL; do
+            v="${!k}"
+            [ -z "$v" ] || printf '%s=%s\n' "$k" "$v" >> "$f"
+          done
+          if [ -s "$f" ]; then
+            npx --yes supabase@3.7.0 secrets set --remote="${{ steps.cfg.outputs.ref }}" --env-file "$f" --yes
+          fi
           rm -f "$f"
-      - name: Deploy the function
+      - name: Deploy the functions
         if: steps.cfg.outputs.ok == 'true'
-        run: npx --yes supabase@3.7.0 functions deploy identify --remote="${{ steps.cfg.outputs.ref }}" --use-api --no-verify-jwt --yes
+        run: |
+          for fn in market identify; do
+            npx --yes supabase@3.7.0 functions deploy "$fn" --remote="${{ steps.cfg.outputs.ref }}" --use-api --no-verify-jwt --yes
+          done

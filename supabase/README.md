@@ -78,11 +78,23 @@ Project URL и публичный ключ (`anon` или `publishable`). Сек
    | `ANTHROPIC_API_KEY` | ключ из шага 2 |
    | `SUPABASE_ACCESS_TOKEN` | токен из шага 3 |
 
-5. **Actions → Deploy AI identification → Run workflow**. Через минуту
+5. **Actions → Deploy server functions → Run workflow**. Через минуту
    кнопка начнёт работать. Ключи никому не присылай, в чат тоже.
 
 Дешевле: переменная (Variables) `LURK_AI_MODEL` = `claude-haiku-5-5`.
 Примерно в 20 раз дешевле, но узнаёт хуже. После изменения снова Run workflow.
+
+## 5. Живой поиск на eBay (прямые ссылки на объявления)
+
+Функция `functions/market` ищет на eBay через официальный Browse API прямо
+во время поиска: любые бренды и модели, а не только то, что уже скачано.
+Ссылки ведут прямо на объявление. По фото ищет только после кнопки «Искать
+это фото на eBay». Вход в аккаунт не нужен, ключи eBay остаются на сервере.
+
+Использует те же секреты `EBAY_CLIENT_ID` и `EBAY_CLIENT_SECRET`, что уже
+есть для обновления данных. Нужны ещё `SUPABASE_URL` (шаг 2) и
+`SUPABASE_ACCESS_TOKEN` (шаг 3 раздела 4). Потом **Actions → Deploy server
+functions → Run workflow**. Ключ Claude для этого не нужен.
 
 ## Что хранится
 
