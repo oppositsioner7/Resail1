@@ -22,7 +22,7 @@
    "womens"
   ],
   "publishedAt": "2026-12-16T23:08:12-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -54,7 +54,7 @@
    "womens-footwear"
   ],
   "publishedAt": "2026-11-28T16:10:11-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -82,7 +82,7 @@
    "welcome"
   ],
   "publishedAt": "2026-11-23T15:26:34-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -112,7 +112,7 @@
    "welcome"
   ],
   "publishedAt": "2026-11-17T10:08:35-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -140,7 +140,7 @@
    "welcome"
   ],
   "publishedAt": "2026-11-17T10:08:33-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -169,7 +169,7 @@
    "welcome"
   ],
   "publishedAt": "2026-11-17T10:08:33-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  },
@@ -198,33 +198,7 @@
    "welcome"
   ],
   "publishedAt": "2026-11-17T10:08:33-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
-  "store": "Notre",
-  "region": "US"
- },
- {
-  "id": "notre-shop.com:15674401849455",
-  "brand": "Guidi",
-  "title": "GR05FRV_RU Coated Zipped Big Daddy Boot in Black",
-  "kind": "boot",
-  "type": "Boots",
-  "price": 1698.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "45"
-  ],
-  "url": "https://notre-shop.com/products/gr05frv_ru-coated-zipped-big-daddy-boot-in-black",
-  "image": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Guidi-GR05FRV_RUCoatedZippedBigDaddyBootinBlack-GR05FRV-RU-BLKT-215981.jpg?v=1793928861",
-  "tags": [
-   "boots",
-   "guidi",
-   "mens",
-   "new-arrivals",
-   "welcome"
-  ],
-  "publishedAt": "2026-11-17T10:08:33-06:00",
-  "checkedAt": "2026-12-21T15:06:01Z",
+  "checkedAt": "2026-12-22T00:34:39Z",
   "store": "Notre",
   "region": "US"
  }
