@@ -39,7 +39,7 @@ jobs:
       - name: Check settings
         id: cfg
         run: |
-          ref=$(printf '%s' "$SUPABASE_URL" | sed -nE 's#^https://([a-z0-9]{20})\.supabase\.co/?$#\1#p')
+          ref=$(printf '%s' "$SUPABASE_URL" | sed -nE 's#^ *https://([a-z0-9]{20})\.supabase\.co(/[^ ]*)? *$#\1#p')
           miss=""
           [ -n "$ref" ] || miss="$miss SUPABASE_URL(variable)"
           [ -n "$SUPABASE_ACCESS_TOKEN" ] || miss="$miss SUPABASE_ACCESS_TOKEN(secret)"

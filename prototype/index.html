@@ -337,7 +337,7 @@ const sigs=()=>Object.fromEntries(SET_KEYS.map(k=>[k,JSON.stringify(S[k])]));let
 const keep=()=>{try{localStorage.setItem('lurk',JSON.stringify(S))}catch(e){}};
 const save=()=>{const g=sigs(),now=Date.now();for(const k of SET_KEYS)if(g[k]!==SIG[k])S.mtk[k]=now;SIG=g;keep();syncSoon()};
 /* ---- accounts & sync (Supabase REST; config comes from config.js) ---- */
-const CFG=(c=>c&&typeof c.key==='string'&&c.key&&/^(https:\/\/|http:\/\/(localhost|127\.0\.0\.1)[:/])/.test(c.url||'')?{url:c.url.replace(/\/+$/,''),key:c.key}:null)(window.LURK_CFG);
+const CFG=(c=>c&&typeof c.key==='string'&&c.key&&/^(https:\/\/|http:\/\/(localhost|127\.0\.0\.1)[:/])/.test(c.url||'')?{url:/^https:\/\/[a-z0-9]+\.supabase\.co(\/|$)/.test(c.url)?c.url.match(/^https:\/\/[^/]+/)[0]:c.url.replace(/\/+$/,''),key:c.key.trim()}:null)(window.LURK_CFG);
 let AU=null;try{AU=JSON.parse(localStorage.getItem('lurk-auth')||'null')}catch(e){}
 const SY={busy:false,at:0,err:'',step:'',email:'',again:false,del:false};
 async function api(path,opt={},tk){const h={apikey:CFG.key,'Content-Type':'application/json',...(opt.headers||{})};if(tk)h.Authorization='Bearer '+tk;
