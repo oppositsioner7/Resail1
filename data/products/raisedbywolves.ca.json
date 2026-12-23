@@ -1,0 +1,875 @@
+[
+ {
+  "id": "raisedbywolves.ca:8394170368170",
+  "brand": "Raised by Wolves",
+  "title": "Rodeo Relaxed Hoodie",
+  "kind": "hoodie",
+  "type": "Sweats",
+  "price": 90.0,
+  "compareAt": 225.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/rodeo-relaxed-hoodie-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-06066copy.jpg?v=1773110899",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-12-18T12:06:26-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217290735786",
+  "brand": "Raised by Wolves",
+  "title": "Classic Snap Hoodie",
+  "kind": "hoodie",
+  "type": "Sweats",
+  "price": 59.0,
+  "compareAt": 235.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/classic-snap-hoodie-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/266A2415_0efa51ea-a061-4309-b3e4-0ba729a394e6.jpg?v=1757003252",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-12-18T12:05:44-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217290473642",
+  "brand": "Raised by Wolves",
+  "title": "47 Souvenir Hitch LC",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 22.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "Gold"
+  ],
+  "url": "https://raisedbywolves.ca/products/47-souvenir-hitch-lc-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/266A2494_54261d82-ef75-40ea-842a-041233f25445.jpg?v=1775572339",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26HEADWEAR",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-11-13T13:52:42-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217291063466",
+  "brand": "Raised by Wolves",
+  "title": "RBW x Flower Mountain Camp Net",
+  "kind": "other",
+  "type": "Footwear",
+  "price": 79.0,
+  "compareAt": 315.0,
+  "currency": "CAD",
+  "sizes": [
+   "45"
+  ],
+  "url": "https://raisedbywolves.ca/products/rbw-x-flower-mountain-camp-net-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/FAL0012019456010A01_23_37e2322d-88c5-4f18-842f-6f6556ec7fc2.jpg?v=1757283409",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26FOOT",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-11-04T09:04:29-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217290965162",
+  "brand": "Raised by Wolves",
+  "title": "Multicam Hiking Pants V2",
+  "kind": "pants",
+  "type": "Bottoms",
+  "price": 57.0,
+  "compareAt": 229.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/multicam-hiking-pants-v2-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/266A2512.jpg?v=1773157323",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26BOTTOMS",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-11-04T09:04:28-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170761386",
+  "brand": "Raised by Wolves",
+  "title": "Trail & Track Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/trail-track-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-05943copy.jpg?v=1773110584",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:44-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170695850",
+  "brand": "Raised by Wolves",
+  "title": "Dog Star Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "L",
+   "XXL",
+   "M",
+   "XL"
+  ],
+  "url": "https://raisedbywolves.ca/products/dog-star-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-06026copy.jpg?v=1773110601",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:42-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170630314",
+  "brand": "Raised by Wolves",
+  "title": "FTS Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/fts-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-05963copy.jpg?v=1773110645",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:41-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170564778",
+  "brand": "Raised by Wolves",
+  "title": "Athlétisme Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://raisedbywolves.ca/products/athletisme-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-06046copy.jpg?v=1773110703",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:39-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170532010",
+  "brand": "Raised by Wolves",
+  "title": "Raw Energy Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "XXL",
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/raw-energy-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-06008copy.jpg?v=1776361649",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:38-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170466474",
+  "brand": "Raised by Wolves",
+  "title": "Bootleg Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/bootleg-tee-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-05989copy.jpg?v=1773110808",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SALE",
+   "FW26TEES"
+  ],
+  "publishedAt": "2026-11-04T09:01:36-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217290703018",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Rugby Hoodie (Blind Selection)",
+  "kind": "hoodie",
+  "type": "Tops",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-rugby-hoodie-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/266A2391.jpg?v=1757003350",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-09-23T09:28:40-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188131498",
+  "brand": "Raised by Wolves",
+  "title": "Shadow Plaid Shirt",
+  "kind": "tee",
+  "type": "Tops",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/shadow-plaid-shirt-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1329_fc823afc-d067-4106-a4b0-106107f563a7.jpg?v=1790164003",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-09-23T09:14:03-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188098730",
+  "brand": "Raised by Wolves",
+  "title": "Peace Camo Sweater",
+  "kind": "tee",
+  "type": "Tops",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/peace-camo-sweater-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1321_f874cb11-ec29-415b-b1c5-165a57889a05.jpg?v=1790164258",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-09-23T09:14:02-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188033194",
+  "brand": "Raised by Wolves",
+  "title": "Patchwork Camp Poncho",
+  "kind": "tee",
+  "type": "Tops",
+  "price": 120.0,
+  "compareAt": 200.0,
+  "currency": "CAD",
+  "sizes": [
+   "Camouflage"
+  ],
+  "url": "https://raisedbywolves.ca/products/quilted-camp-poncho-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1338_721df6ec-794e-4c61-8440-b44b9ed271f1.jpg?v=1790164327",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26TOPS"
+  ],
+  "publishedAt": "2026-09-23T09:14:02-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636187967658",
+  "brand": "Raised by Wolves",
+  "title": "Aurora Watch Cap",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 36.0,
+  "compareAt": 60.0,
+  "currency": "CAD",
+  "sizes": [
+   "Kelp",
+   "Midnight"
+  ],
+  "url": "https://raisedbywolves.ca/products/aurora-watch-cap-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-4046.jpg?v=1790184321",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26HEADWEAR"
+  ],
+  "publishedAt": "2026-09-23T09:14:02-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636187902122",
+  "brand": "Raised by Wolves",
+  "title": "Souvenir Watch Cap",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 36.0,
+  "compareAt": 60.0,
+  "currency": "CAD",
+  "sizes": [
+   "Speckle"
+  ],
+  "url": "https://raisedbywolves.ca/products/souvenir-watch-cap-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-4035_b38dee78-cb66-4a81-810f-d17c56faa2e6.jpg?v=1790184452",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26HEADWEAR"
+  ],
+  "publishedAt": "2026-09-23T09:14:01-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636187803818",
+  "brand": "Raised by Wolves",
+  "title": "Vert Watch Cap",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 36.0,
+  "compareAt": 60.0,
+  "currency": "CAD",
+  "sizes": [
+   "Hibiscus",
+   "Mustang"
+  ],
+  "url": "https://raisedbywolves.ca/products/vert-watch-cap-fw26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-4054_e9d91bb6-64cd-4a9d-b1d0-03516597cbe1.jpg?v=1790184650",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26HEADWEAR"
+  ],
+  "publishedAt": "2026-09-23T09:14:01-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636435333290",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Small)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-01",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1224.jpg?v=1790162459",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:46-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188983466",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (X-Large)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-17",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1286.jpg?v=1790162814",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:44-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188754090",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Large)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-11",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1262.jpg?v=1790162687",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:42-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188623018",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Medium)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-09",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1254.jpg?v=1790162649",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:41-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188590250",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Medium)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-08",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1250.jpg?v=1790162629",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:41-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188524714",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Medium)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-07",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1246.jpg?v=1790162609",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:40-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188459178",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Medium)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-06",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1242.jpg?v=1790162585",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:40-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188360874",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Medium)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-04",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1234.jpg?v=1790162550",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:39-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8636188229802",
+  "brand": "Raised by Wolves",
+  "title": "Wild Ones Hoodie (Small)",
+  "kind": "hoodie",
+  "type": "Wild Ones",
+  "price": 180.0,
+  "compareAt": 300.0,
+  "currency": "CAD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://raisedbywolves.ca/products/wild-ones-hoodie-fw26-02",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/lifeofbadnews-1230_3f4d36ec-96dd-481e-b118-2b42e0a05ae6.jpg?v=1790167847",
+  "tags": [
+   "BFCM26",
+   "FW26",
+   "FW26WILDONES"
+  ],
+  "publishedAt": "2026-09-23T08:58:39-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170892458",
+  "brand": "Raised by Wolves",
+  "title": "RBW x Holaday Tiger Shark Hammock",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 58.0,
+  "compareAt": 115.0,
+  "currency": "CAD",
+  "sizes": [
+   "Hammock"
+  ],
+  "url": "https://raisedbywolves.ca/products/tiger-shark-hammock-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/holaday-1_dd217663-2d1d-4190-a4c3-48490b4a0268.jpg?v=1776861059",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26ACCESSORIES",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-07-10T12:35:57-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170826922",
+  "brand": "Raised by Wolves",
+  "title": "RBW x Bather Tiger Shark Trunks",
+  "kind": "other",
+  "type": "Bottoms",
+  "price": 65.0,
+  "compareAt": 129.0,
+  "currency": "CAD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://raisedbywolves.ca/products/tiger-shark-swim-trunk-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/trunks-front.jpg?v=1777394757",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26BOTTOMS",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-04-28T09:59:34-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8394170237098",
+  "brand": "Raised by Wolves",
+  "title": "Mesh Overlay Hat",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 36.0,
+  "compareAt": 89.0,
+  "currency": "CAD",
+  "sizes": [
+   "Woodland",
+   "Black"
+  ],
+  "url": "https://raisedbywolves.ca/products/mesh-overlay-hat-ss26",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/tan_mesh_front.jpg?v=1777048954",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26HEADWEAR",
+   "FW26SALE"
+  ],
+  "publishedAt": "2026-04-28T09:59:33-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:4041076080728",
+  "brand": "Raised by Wolves",
+  "title": "License Plate Frame",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 30.0,
+  "compareAt": null,
+  "currency": "CAD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://raisedbywolves.ca/products/license-plate-frame",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/products/license-1.jpg?v=1751139292",
+  "tags": [
+   "18",
+   "ALL26",
+   "BFCM23",
+   "BFCM24",
+   "BFCM25",
+   "BFCM26",
+   "BFCMTOTAL",
+   "BOXINGDAY25",
+   "F&F",
+   "FW22",
+   "FW23",
+   "FW24",
+   "FW26ACCESSORIES",
+   "HOLIDAY20",
+   "LIVE"
+  ],
+  "publishedAt": "2026-01-06T11:58:57-05:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217291161770",
+  "brand": "Raised by Wolves",
+  "title": "Concrete Incense Cube",
+  "kind": "other",
+  "type": "Scents",
+  "price": 40.0,
+  "compareAt": 100.0,
+  "currency": "CAD",
+  "sizes": [
+   "3 x 3\""
+  ],
+  "url": "https://raisedbywolves.ca/products/concrete-incense-cube-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/cube-2.jpg?v=1757104238",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ACCESSORIES",
+   "FW26ALL",
+   "FW26SCENTS"
+  ],
+  "publishedAt": "2025-09-01T10:16:25-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8217291129002",
+  "brand": "Raised by Wolves",
+  "title": "Fuck Off Lighter Case",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 12.0,
+  "compareAt": 30.0,
+  "currency": "CAD",
+  "sizes": [
+   "J26"
+  ],
+  "url": "https://raisedbywolves.ca/products/logotype-lighter-case-fw25",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/files/266A1543copy.jpg?v=1757103165",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ACCESSORIES",
+   "FW26ALL",
+   "FW26SCENTS"
+  ],
+  "publishedAt": "2025-09-01T10:16:25-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:8023116775594",
+  "brand": "Raised by Wolves",
+  "title": "Incense",
+  "kind": "other",
+  "type": "Scents",
+  "price": 20.0,
+  "compareAt": null,
+  "currency": "CAD",
+  "sizes": [
+   "Amber",
+   "Black Lotus",
+   "Cabin fever",
+   "Campfire",
+   "Chamomile",
+   "Desert Sage",
+   "Eucalyptus",
+   "Jasmine",
+   "Lavender",
+   "Lilac",
+   "Nag Champa",
+   "Ocean Breeze",
+   "Orange Crush",
+   "Palo Santo",
+   "Patchouli",
+   "Pinion Pine",
+   "Rain",
+   "Sandalwood",
+   "Vanilla Leather",
+   "Wolf's Blood"
+  ],
+  "url": "https://raisedbywolves.ca/products/incense",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/products/incense_7b65d771-6c8b-4ca4-8e36-db7913dcc60f.jpg?v=1756949771",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26",
+   "FW26ALL",
+   "FW26SCENTS"
+  ],
+  "publishedAt": "2025-09-01T10:16:15-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ },
+ {
+  "id": "raisedbywolves.ca:1966015578200",
+  "brand": "Raised by Wolves",
+  "title": "Acrylic Holder",
+  "kind": "other",
+  "type": "Scents",
+  "price": 15.0,
+  "compareAt": null,
+  "currency": "CAD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://raisedbywolves.ca/products/acrylic-holder",
+  "image": "https://cdn.shopify.com/s/files/1/0188/2850/products/incense-holder.jpg?v=1754338478",
+  "tags": [
+   "ALL26",
+   "BFCM26",
+   "FW26SCENTS",
+   "SS26ACCESSORIES",
+   "SS26ALL",
+   "SS26SCENTS"
+  ],
+  "publishedAt": "2024-09-03T09:56:21-04:00",
+  "checkedAt": "2026-12-23T02:05:07Z"
+ }
+]

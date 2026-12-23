@@ -1,0 +1,492 @@
+[
+ {
+  "id": "pasdemer.com:11216195682646",
+  "brand": "Pas de Mer",
+  "title": "Doily Jumper",
+  "kind": "other",
+  "type": "",
+  "price": 175.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://pasdemer.com/products/doily-jumper",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/DOILY_JUMPER_FRONT.jpg?v=1788255099",
+  "tags": [
+   "AW26",
+   "hoodies",
+   "Hoodies & Sweaters"
+  ],
+  "publishedAt": "2026-12-10T12:43:58+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11504998154582",
+  "brand": "Pas de Mer",
+  "title": "PDM X BODEGA Not Long Time T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://pasdemer.com/products/pdm-x-bodega-not-long-time-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/BODEGA_NOTLONGTIME_TEE_BACK.jpg?v=1795604804",
+  "tags": [
+   "tees"
+  ],
+  "publishedAt": "2026-11-25T12:07:50+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11504957260118",
+  "brand": "Pas de Mer",
+  "title": "PDM X BODEGA Stoned T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://pasdemer.com/products/pdm-x-bodega-stoned-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/BODEGA_STONED_TEE_BACK.jpg?v=1795603423",
+  "tags": [
+   "tees"
+  ],
+  "publishedAt": "2026-11-25T11:51:34+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11218956419414",
+  "brand": "Pas de Mer",
+  "title": "Punk Tie",
+  "kind": "other",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "One size"
+  ],
+  "url": "https://pasdemer.com/products/punk-tie",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/PUNK_TIE_FRONT.jpg?v=1788345993",
+  "tags": [
+   "accessories",
+   "AW26"
+  ],
+  "publishedAt": "2026-10-09T12:10:55+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11218923553110",
+  "brand": "Pas de Mer",
+  "title": "Caterpillar Tote Bag",
+  "kind": "other",
+  "type": "",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "One size"
+  ],
+  "url": "https://pasdemer.com/products/caterpillar-tote-bag-1",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/CATERPILLAR_BAG_FRONT.jpg?v=1788345834",
+  "tags": [
+   "accessories",
+   "AW26"
+  ],
+  "publishedAt": "2026-10-09T12:10:54+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11218743361878",
+  "brand": "Pas de Mer",
+  "title": "Safe Sax T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 65.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://pasdemer.com/products/safe-sax-t-shirt-2",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/SAFESAX_BACK.jpg?v=1788340770",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:46+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11218731532630",
+  "brand": "Pas de Mer",
+  "title": "Rodeo Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 150.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://pasdemer.com/products/rodeo-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/RODEO_SHIRT_FRONT.jpg?v=1788340352",
+  "tags": [
+   "AW26",
+   "shirts"
+  ],
+  "publishedAt": "2026-10-09T12:10:44+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11218724323670",
+  "brand": "Pas de Mer",
+  "title": "Rodeo Trousers",
+  "kind": "pants",
+  "type": "",
+  "price": 165.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "30"
+  ],
+  "url": "https://pasdemer.com/products/rodeo-trousers",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/RODEO_TROUSERS_FRONT.jpg?v=1788340105",
+  "tags": [
+   "AW26",
+   "pants",
+   "shorts&pants"
+  ],
+  "publishedAt": "2026-10-09T12:10:43+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11217631740246",
+  "brand": "Pas de Mer",
+  "title": "Punk Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 140.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://pasdemer.com/products/punk-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/PUNK_SHIRT_FRONT.jpg?v=1788279036",
+  "tags": [
+   "AW26",
+   "shirts"
+  ],
+  "publishedAt": "2026-10-09T12:10:41+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11217559978326",
+  "brand": "Pas de Mer",
+  "title": "Pasticceria T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://pasdemer.com/products/pasticceria-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/PASTICCERIA_BACK.jpg?v=1788275693",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:36+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11217532682582",
+  "brand": "Pas de Mer",
+  "title": "Not Long Time T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://pasdemer.com/products/not-long-time-t-shirt-2",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/NOTLONGTIME_FRONT.jpg?v=1788274477",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:34+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11217317200214",
+  "brand": "Pas de Mer",
+  "title": "Midnight Desert T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://pasdemer.com/products/midnight-desert-t-shirt-1",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/MIDNIGHTDESERT_BACK.jpg?v=1788271672",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:27+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11216519463254",
+  "brand": "Pas de Mer",
+  "title": "Midnight Desert Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 170.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://pasdemer.com/products/midnight-desert-shirt-1",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/MIDNIGHTDESERT_SHIRT_BACK.jpg?v=1788259887",
+  "tags": [
+   "AW26",
+   "shirts"
+  ],
+  "publishedAt": "2026-10-09T12:10:26+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11216136339798",
+  "brand": "Pas de Mer",
+  "title": "Caterpillar Double Layer Longsleeve",
+  "kind": "tee",
+  "type": "",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://pasdemer.com/products/caterpillar-double-layer-longsleeve",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/CATERPILLAR_LONGSLEEVE_BACK.jpg?v=1788254353",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:19+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11216067559766",
+  "brand": "Pas de Mer",
+  "title": "Business T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L",
+   "M"
+  ],
+  "url": "https://pasdemer.com/products/business-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/BUSINESS_BACK.jpg?v=1788253317",
+  "tags": [
+   "AW26",
+   "tees"
+  ],
+  "publishedAt": "2026-10-09T12:10:17+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11207093420374",
+  "brand": "Pas de Mer",
+  "title": "Ballet Hoody",
+  "kind": "other",
+  "type": "",
+  "price": 150.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://pasdemer.com/products/ballet-hoody-2",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/BALLET_HOODY_FRONT_d11831af-d2e3-4afd-902f-1aa020e85637.jpg?v=1787823266",
+  "tags": [
+   "AW26",
+   "hoodies",
+   "Hoodies & Sweaters"
+  ],
+  "publishedAt": "2026-10-09T12:10:13+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11156531413334",
+  "brand": "Pas de Mer",
+  "title": "PDM X RETROSUPERFUTURE",
+  "kind": "other",
+  "type": "",
+  "price": 230.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://pasdemer.com/products/pdm-x-retrosuperfuture",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/ChatGPTImage31lug2026_11_15_22.png?v=1785489664",
+  "tags": [],
+  "publishedAt": "2026-07-31T11:30:02+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:11156532855126",
+  "brand": "Pas de Mer",
+  "title": "PDM X RETROSUPERFUTURE",
+  "kind": "other",
+  "type": "",
+  "price": 230.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://pasdemer.com/products/pdm-x-retrosuperfuture-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/ChatGPTImage31lug2026_11_13_23.png?v=1785489847",
+  "tags": [],
+  "publishedAt": "2026-07-31T11:29:39+02:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:10171047084374",
+  "brand": "Pas de Mer",
+  "title": "Sbugnine Shorts",
+  "kind": "pants",
+  "type": "",
+  "price": 165.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "34"
+  ],
+  "url": "https://pasdemer.com/products/sbugnine-shorts",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/SBUGNINE_SHORTS_FRONT1_be86b8c7-c637-476f-99be-3a4a5ab633ce.jpg?v=1771605258",
+  "tags": [
+   "pants",
+   "shorts&pants",
+   "SS26"
+  ],
+  "publishedAt": "2026-02-20T12:53:54+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:10170989871446",
+  "brand": "Pas de Mer",
+  "title": "Trattoria T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 55.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://pasdemer.com/products/trattoria-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/TRATTORIA_TEE_BACK_405e0fe0-1648-4c5e-a423-ffd22fe0616b.jpg?v=1771605510",
+  "tags": [
+   "SS26",
+   "tees"
+  ],
+  "publishedAt": "2026-02-20T12:53:44+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:10170960216406",
+  "brand": "Pas de Mer",
+  "title": "Good Time T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 55.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://pasdemer.com/products/good-time-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/GOODTIME_TEE_BACK_eb5fbf3c-3f2f-4c17-bb2f-97ec0eada001.jpg?v=1771605899",
+  "tags": [
+   "SS26",
+   "tees"
+  ],
+  "publishedAt": "2026-02-20T12:53:37+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:9486561083734",
+  "brand": "Pas de Mer",
+  "title": "Take it easy Sunglasses",
+  "kind": "other",
+  "type": "",
+  "price": 150.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "One size"
+  ],
+  "url": "https://pasdemer.com/products/take-it-easy-sunglasses-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/02_TAKEITEASYSUNGLASSES_miele.jpg?v=1740497138",
+  "tags": [
+   "accessories",
+   "SS25"
+  ],
+  "publishedAt": "2025-03-04T12:39:50+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ },
+ {
+  "id": "pasdemer.com:8631772152150",
+  "brand": "Pas de Mer",
+  "title": "PAS DE MER X GATORBEUG BONG",
+  "kind": "other",
+  "type": "",
+  "price": 35.0,
+  "compareAt": 60.0,
+  "currency": "EUR",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://pasdemer.com/products/pasdemer-x-gatorbeug-bong",
+  "image": "https://cdn.shopify.com/s/files/1/0574/7169/7048/files/GATO_FRONT_LOW.jpg?v=1701854605",
+  "tags": [
+   "accessories",
+   "AW23",
+   "gift ideas"
+  ],
+  "publishedAt": "2023-12-06T12:35:34+01:00",
+  "checkedAt": "2026-12-23T02:04:50Z"
+ }
+]

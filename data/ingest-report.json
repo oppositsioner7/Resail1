@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-22T23:08:54Z",
+ "ranAt": "2026-12-23T02:16:34Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -57,7 +57,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1562,
+   "products": 1564,
    "error": "",
    "currency": "GBP"
   },
@@ -80,7 +80,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1255,
+   "products": 1254,
    "error": "",
    "currency": "USD"
   },
@@ -104,7 +104,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 724,
+   "products": 722,
    "error": "",
    "currency": "USD"
   },
@@ -144,7 +144,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 571,
+   "products": 568,
    "error": "",
    "currency": "USD"
   },
@@ -152,7 +152,7 @@
    "brand": "Denim Tears",
    "host": "denimtears.com",
    "ok": true,
-   "products": 155,
+   "products": 153,
    "error": "",
    "currency": "USD"
   },
@@ -160,7 +160,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 174,
+   "products": 173,
    "error": "",
    "currency": "USD"
   },
@@ -184,7 +184,7 @@
    "brand": "Chopova Lowena",
    "host": "www.chopovalowena.com",
    "ok": true,
-   "products": 515,
+   "products": 514,
    "error": "",
    "currency": "GBP"
   },
@@ -195,6 +195,515 @@
    "products": 111,
    "error": "",
    "currency": "GBP"
+  },
+  {
+   "brand": "ICHIGOODESIGN",
+   "host": "ichigoodesign.com",
+   "ok": true,
+   "products": 98,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Dragon Union",
+   "host": "dragonunionclo.com",
+   "ok": true,
+   "products": 120,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Galore.YYZ",
+   "host": "galoreyyz.com",
+   "ok": true,
+   "products": 53,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Brokenheart",
+   "host": "brokenheartofficial.com",
+   "ok": true,
+   "products": 10,
+   "error": "",
+   "currency": "CAD"
+  },
+  {
+   "brand": "Page Studios",
+   "host": "pagestudios.eu",
+   "ok": true,
+   "products": 12,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Fyredwrld",
+   "host": "fyredwrld.com",
+   "ok": true,
+   "products": 198,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "UNIF",
+   "host": "unifclothing.com",
+   "ok": true,
+   "products": 202,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "RIPNDIP",
+   "host": "ripndipclothing.com",
+   "ok": true,
+   "products": 616,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "BRONZE56K",
+   "host": "shop.bronze56k.com",
+   "ok": true,
+   "products": 22,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Broken Promises",
+   "host": "brokenpromisesco.com",
+   "ok": true,
+   "products": 513,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Teddy Fresh",
+   "host": "teddyfresh.com",
+   "ok": true,
+   "products": 25,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Primitive",
+   "host": "primitiveskate.com",
+   "ok": true,
+   "products": 592,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Pink Dolphin",
+   "host": "pinkdolphinonline.com",
+   "ok": false,
+   "products": 0,
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "brand": "LONG Clothing",
+   "host": "longclothing.com",
+   "ok": true,
+   "products": 272,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Former",
+   "host": "formermerchandise.com",
+   "ok": true,
+   "products": 295,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Pop Trading Company",
+   "host": "poptradingcompany.com",
+   "ok": true,
+   "products": 422,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Hélas",
+   "host": "helascaps.com",
+   "ok": true,
+   "products": 235,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Pas de Mer",
+   "host": "pasdemer.com",
+   "ok": true,
+   "products": 23,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "The Couture Club",
+   "host": "thecoutureclub.com",
+   "ok": true,
+   "products": 1231,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Raised by Wolves",
+   "host": "raisedbywolves.ca",
+   "ok": true,
+   "products": 35,
+   "error": "",
+   "currency": "CAD"
+  },
+  {
+   "brand": "Levents",
+   "host": "levents.asia",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Degrey",
+   "host": "degrey.vn",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Lady White Co.",
+   "host": "ladywhiteco.com",
+   "ok": true,
+   "products": 222,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Unfortunate Portrait",
+   "host": "unfortunateportrait.com",
+   "ok": true,
+   "products": 376,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Huffer",
+   "host": "huffer.co.nz",
+   "ok": true,
+   "products": 860,
+   "error": "",
+   "currency": "NZD"
+  },
+  {
+   "brand": "GX1000",
+   "host": "gx1000.com",
+   "ok": true,
+   "products": 177,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "JNCO",
+   "host": "jnco.com",
+   "ok": true,
+   "products": 376,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Edikted",
+   "host": "edikted.com",
+   "ok": true,
+   "products": 1694,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "REBEL8",
+   "host": "rebel8.com",
+   "ok": true,
+   "products": 26,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Black Scale",
+   "host": "black-scale.com",
+   "ok": true,
+   "products": 76,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Joe Freshgoods",
+   "host": "joefreshgoods.com",
+   "ok": true,
+   "products": 64,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Welcome Skateboards",
+   "host": "welcomeskateboards.com",
+   "ok": true,
+   "products": 181,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "The Quiet Life",
+   "host": "thequietlife.com",
+   "ok": true,
+   "products": 108,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Stay Home Club",
+   "host": "stayhomeclub.com",
+   "ok": true,
+   "products": 652,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "The People Vs",
+   "host": "thepeoplevs.com",
+   "ok": false,
+   "products": 0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "brand": "Erigo",
+   "host": "erigostore.co.id",
+   "ok": true,
+   "products": 309,
+   "error": "",
+   "currency": "IDR"
+  },
+  {
+   "brand": "Bad Habits",
+   "host": "badhabitsstore.vn",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Bluorng",
+   "host": "bluorng.com",
+   "ok": true,
+   "products": 450,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Almost Gods",
+   "host": "almostgods.com",
+   "ok": true,
+   "products": 287,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Jaywalking",
+   "host": "jaywalking.in",
+   "ok": true,
+   "products": 171,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Bonkers Corner",
+   "host": "bonkerscorner.com",
+   "ok": true,
+   "products": 1026,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Fugazee",
+   "host": "fugazee.com",
+   "ok": true,
+   "products": 322,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Urban Monkey",
+   "host": "urbanmonkey.com",
+   "ok": true,
+   "products": 219,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Huemn",
+   "host": "huemn.in",
+   "ok": true,
+   "products": 652,
+   "error": "",
+   "currency": "INR"
+  },
+  {
+   "brand": "Colorful Standard",
+   "host": "colorfulstandard.com",
+   "ok": true,
+   "products": 1722,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "ARNE",
+   "host": "arneclo.com",
+   "ok": true,
+   "products": 1298,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Sexhippies",
+   "host": "sexhippies.com",
+   "ok": true,
+   "products": 15,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "LQQK Studio",
+   "host": "store.lqqkstudio.com",
+   "ok": true,
+   "products": 33,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "NASASEASONS",
+   "host": "nasaseasons.com",
+   "ok": false,
+   "products": 0,
+   "error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+  },
+  {
+   "brand": "Jungles Jungles",
+   "host": "junglesjungles.com",
+   "ok": true,
+   "products": 191,
+   "error": "",
+   "currency": "AUD"
+  },
+  {
+   "brand": "Pestle & Mortar Clothing",
+   "host": "pestlemortarclothing.com",
+   "ok": true,
+   "products": 25,
+   "error": "",
+   "currency": "MYR"
+  },
+  {
+   "brand": "vaultroom",
+   "host": "vaultroom.shop",
+   "ok": true,
+   "products": 41,
+   "error": "",
+   "currency": "JPY"
+  },
+  {
+   "brand": "Atsuko",
+   "host": "atsuko.com",
+   "ok": true,
+   "products": 113,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Hype.",
+   "host": "justhype.co.uk",
+   "ok": true,
+   "products": 490,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "Liquor N Poker",
+   "host": "liquornpoker.co.uk",
+   "ok": true,
+   "products": 692,
+   "error": "",
+   "currency": "GBP"
+  },
+  {
+   "brand": "40s & Shorties",
+   "host": "40sandshorties.com",
+   "ok": true,
+   "products": 21,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Young & Reckless",
+   "host": "youngandreckless.com",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "DGK",
+   "host": "dgkallday.com",
+   "ok": true,
+   "products": 210,
+   "error": "",
+   "currency": "USD"
+  },
+  {
+   "brand": "Grizzly Griptape",
+   "host": "grizzlygriptape.com",
+   "ok": false,
+   "products": 0,
+   "error": "robots.txt disallows /products.json"
+  },
+  {
+   "brand": "DOPE",
+   "host": "dope.com",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
+  },
+  {
+   "brand": "Atelier New Regime",
+   "host": "ateliernewregime.com",
+   "ok": false,
+   "products": 0,
+   "error": "robots.txt disallows /products.json"
+  },
+  {
+   "brand": "Kaotiko",
+   "host": "kaotikobcn.com",
+   "ok": true,
+   "products": 1150,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "Dr. Denim",
+   "host": "drdenim.com",
+   "ok": true,
+   "products": 492,
+   "error": "",
+   "currency": "SEK"
+  },
+  {
+   "brand": "Bisous Skateboards",
+   "host": "bisousskateboards.com",
+   "ok": true,
+   "products": 305,
+   "error": "",
+   "currency": "EUR"
+  },
+  {
+   "brand": "SWE",
+   "host": "swe.vn",
+   "ok": false,
+   "products": 0,
+   "error": "HTTP 404 (store may not be on Shopify or blocks feeds)"
   },
   {
    "brand": "Dover Street Market",
@@ -224,7 +733,7 @@
    "brand": "Kith",
    "host": "kith.com",
    "ok": true,
-   "products": 561,
+   "products": 565,
    "error": "",
    "currency": "USD"
   },
@@ -272,7 +781,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 967,
+   "products": 962,
    "error": "",
    "currency": "USD"
   },
@@ -304,7 +813,7 @@
    "brand": "Oneness",
    "host": "onenessboutique.com",
    "ok": true,
-   "products": 1392,
+   "products": 1393,
    "error": "",
    "currency": "USD"
   },

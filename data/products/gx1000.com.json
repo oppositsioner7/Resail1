@@ -1,0 +1,4305 @@
+[
+ {
+  "id": "gx1000.com:10170954088532",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Hoodie [Green w/ White Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-2-bmbhlls-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Hood2Front.jpg?v=1777918180",
+  "tags": [
+   "GX1000",
+   "Hoodie",
+   "Products",
+   "SU26",
+   "SUMMER 26"
+  ],
+  "publishedAt": "2026-12-08T09:32:26-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171146043476",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Hoodie [Black w/ Tan Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-2-bmbhlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Hood1Front.jpg?v=1777918180",
+  "tags": [
+   "GX1000",
+   "Hoodie",
+   "Products",
+   "SU26",
+   "SUMMER 26"
+  ],
+  "publishedAt": "2026-11-25T10:10:16-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007987003476",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Hoodie [Brown w/ Rose Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-1-bmbhlls-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Hood5Front_54a010df-1bde-45ce-82ef-02b167be4776.jpg?v=1772255893",
+  "tags": [
+   "GX1000",
+   "Hoodie",
+   "SPRING 36"
+  ],
+  "publishedAt": "2026-11-25T10:07:26-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468845652",
+  "brand": "GX1000",
+  "title": "Quilted Mechanic Jacket  [Black]",
+  "kind": "jacket",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-j-26-1-qultjckt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_1_Front_c75687e2-d365-4680-8657-99dce15a79e8.jpg?v=1795200447",
+  "tags": [
+   "GX1000",
+   "Jacket",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-11-15T04:58:34-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7536867442772",
+  "brand": "GX1000",
+  "title": "G Hat [Black]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 25.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-hat-black",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU24Hat3Front.jpg?v=1729105316",
+  "tags": [
+   "gx1000",
+   "hat",
+   "HOLIDAY 24"
+  ],
+  "publishedAt": "2026-11-15T04:57:30-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797644884",
+  "brand": "GX1000",
+  "title": "Runner Tee  [Black]",
+  "kind": "sneaker",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-runner-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/runnerblack.jpg?v=1793671456",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-12T11:19:05-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797612116",
+  "brand": "GX1000",
+  "title": "Runner Tee  [Heather Grey]",
+  "kind": "sneaker",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-runner-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/runnergreyPS.png?v=1793671498",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-12T11:18:56-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371829844",
+  "brand": "GX1000",
+  "title": "HR Bats - [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-hrbats-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/hrbatsv2.png?v=1793639136",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:36:10-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371797076",
+  "brand": "GX1000",
+  "title": "HR Bats -[8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-hrbats-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/hrbatsv2_e747f39f-f3fe-4524-be91-fd467a48d1d5.png?v=1793639176",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:36:08-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371764308",
+  "brand": "GX1000",
+  "title": "Kerse Black [8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-kerseblk-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/kerseblack2_98a0f7df-a02b-405a-810f-84102d04cdd9.png?v=1793638503",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:36:00-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371731540",
+  "brand": "GX1000",
+  "title": "Kerse Black [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-kerseblk-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/kerseblack3_2c04e0b5-6205-44f3-8a46-2a1214735158.png?v=1793638329",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:35:59-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371698772",
+  "brand": "GX1000",
+  "title": "Kerse White [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-kersewht-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/kersewhite1.png?v=1793638652",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:35:58-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371666004",
+  "brand": "GX1000",
+  "title": "Kerse White [8.375]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-kersewht-8-375",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/kersewhite2_6a75be0b-0493-4eda-9ba9-7ba49f4f789c.png?v=1793638669",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-12T10:35:57-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340959912020",
+  "brand": "GX1000",
+  "title": "Bomb Walls Not Countries Hoodie [Heather Grey]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-3-bmbwlls-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombwallshoodgrey.png?v=1793733222",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY26",
+   "Hoodie"
+  ],
+  "publishedAt": "2026-11-12T10:35:48-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798201940",
+  "brand": "GX1000",
+  "title": "Bomb Walls Not Countries Tee  [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bmbwlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombwallsblackPS.png?v=1793670073",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-12T10:35:47-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798169172",
+  "brand": "GX1000",
+  "title": "Bomb Walls Not Countries Tee  [White]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bmbwlls-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombwallswhitePS.png?v=1793670377",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-12T10:35:46-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340959944788",
+  "brand": "GX1000",
+  "title": "Bomb Walls Not Countries Hoodie [Black]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-4-bmbwlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombwallshoodblack_e7b14b2e-7ed2-4c33-968a-1ce3ca2d2917.png?v=1793733198",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY26",
+   "Hoodie"
+  ],
+  "publishedAt": "2026-11-12T10:34:59-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10356979859540",
+  "brand": "GX1000",
+  "title": "OG Logo Beanie [ Blue w/Black Font]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/og-logo-beanie-blue-w-black-font",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS15Back.jpg?v=1793031481",
+  "tags": [
+   "FW26",
+   "GX1000",
+   "Hat",
+   "HOLIDAY26",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-11-06T11:00:37-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10356979728468",
+  "brand": "GX1000",
+  "title": "OG Logo Beanie  [Grey w/Black Font]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-4-oglogobn-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS16Back.jpg?v=1793031542",
+  "tags": [
+   "FW26",
+   "GX1000",
+   "Hat",
+   "HOLIDAY26",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-11-06T11:00:37-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10356980056148",
+  "brand": "GX1000",
+  "title": "Scrap Metal Hat [Black]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-4-scrp-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS23Front.jpg?v=1793031333",
+  "tags": [
+   "FW26",
+   "GX1000",
+   "Hat",
+   "HOLIDAY26",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-11-06T11:00:36-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10356979957844",
+  "brand": "GX1000",
+  "title": "Scrap Metal Hat  [Green]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-4-scrp-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS24Front.jpg?v=1793031408",
+  "tags": [
+   "FW26",
+   "GX1000",
+   "Hat",
+   "HOLIDAY26",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-11-06T11:00:35-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740416084",
+  "brand": "GX1000",
+  "title": "Trouser Pant -[Brown Stripe]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-4-trser-brnstr",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS22Front_446cce34-762a-4363-998f-657edadad857.jpg?v=1792771957",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Pants",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:34-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740514388",
+  "brand": "GX1000",
+  "title": "Long Sleeve Button Down -[Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-4-lsbd-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS8Front_cbb540f3-cf5c-47a4-8699-e3984a7159d5.jpg?v=1792771197",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Products",
+   "Tops"
+  ],
+  "publishedAt": "2026-11-06T11:00:33-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740448852",
+  "brand": "GX1000",
+  "title": "Trouser Pant -[Black Stripe]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-4-trser-blkstr",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS21Front_7917ec4c-0f0c-4cd9-8f50-a59f4b14ead7.jpg?v=1792771871",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Pants",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:33-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740547156",
+  "brand": "GX1000",
+  "title": "Long Sleeve Button Down - [Tan]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-4-lsbd-tan",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS7Front_d1e8052d-fbfa-4f81-822e-676941ac1425.jpg?v=1792771053",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Products",
+   "Tops"
+  ],
+  "publishedAt": "2026-11-06T11:00:32-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740481620",
+  "brand": "GX1000",
+  "title": "Baggy Pant Thermal Lined - [Black Denim]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 160.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-4-bgypntthm-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS17Front_c8a4accd-a31f-4a59-8e1e-ed8470ce60b6.jpg?v=1792771444",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Pants",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:32-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740645460",
+  "brand": "GX1000",
+  "title": "OG Logo Chenille Hoodie- [Black w/Baby Blue Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-4-ogchnle-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS12Front.jpg?v=1791593027",
+  "tags": [
+   "Fleece",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Hoodie",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:31-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740612692",
+  "brand": "GX1000",
+  "title": "OG Logo Chenille Hoodie- [Slate w/Grey Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-4-oglogohd-slte",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS11Front.jpg?v=1791593134",
+  "tags": [
+   "Fleece",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Hoodie",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:31-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740710996",
+  "brand": "GX1000",
+  "title": "Bomber Jacket CCL Ripstop - [Khaki]",
+  "kind": "jacket",
+  "type": "Apparel",
+  "price": 145.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-j-26-4-bmber-khk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS3Front.jpg?v=1791592649",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Jacket",
+   "Tops"
+  ],
+  "publishedAt": "2026-11-06T11:00:30-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740678228",
+  "brand": "GX1000",
+  "title": "Polar Hooded Fleece Reversable - [Black and Green]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 120.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-4-plrhdrev-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS5Front_b16749da-2a42-4c12-b5e8-41a788a05246.jpg?v=1792772150",
+  "tags": [
+   "Fleece",
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Hoodie",
+   "Products"
+  ],
+  "publishedAt": "2026-11-06T11:00:30-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372223060",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Salmon  [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvsalm-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvassalmon.png?v=1793637804",
+  "tags": [
+   "0"
+  ],
+  "publishedAt": "2026-11-06T11:00:29-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740743764",
+  "brand": "GX1000",
+  "title": "Bomber Jacket CCL - [Black Check]",
+  "kind": "jacket",
+  "type": "Apparel",
+  "price": 145.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-j-26-4-bmber-blkck",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS1Front.jpg?v=1791592526",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Jacket",
+   "Products",
+   "Tops"
+  ],
+  "publishedAt": "2026-11-06T11:00:29-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372255828",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Charcoal [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvchrc-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvascharcoal.png?v=1793636792",
+  "tags": [
+   "0"
+  ],
+  "publishedAt": "2026-11-06T11:00:28-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372321364",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Cream  [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvcrm-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvascream.png?v=1793636987",
+  "tags": [
+   "0"
+  ],
+  "publishedAt": "2026-11-06T11:00:27-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372288596",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Mustard  [8.375]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvmust-8-375",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvasmustard.png?v=1793637484",
+  "tags": [
+   "0"
+  ],
+  "publishedAt": "2026-11-06T11:00:27-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372386900",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Navy  [8.0]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvnav-8-0",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvasnavy.png?v=1793637665",
+  "tags": [
+   "0"
+  ],
+  "publishedAt": "2026-11-06T11:00:26-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371207252",
+  "brand": "GX1000",
+  "title": "Twin Peaks  [8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-twnpks-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/twinpeaks_2ae3b008-f005-4ff0-9d49-cade41defe66.png?v=1793570003",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:25-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371141716",
+  "brand": "GX1000",
+  "title": "Twin Peaks \"Fun Shape\" [8.6]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-twnpks-8-6",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/twinpeaksfunshape.png?v=1793570030",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:25-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371240020",
+  "brand": "GX1000",
+  "title": "Twin Peaks  [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-twnpks-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/twinpeaks.png?v=1793569981",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:24-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371272788",
+  "brand": "GX1000",
+  "title": "Sickle \"Greene\"  [8.75]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-sickle-8-75",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/sickle_6f668f47-65bb-4718-9636-6832ca282af8.png?v=1793571777",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:23-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371338324",
+  "brand": "GX1000",
+  "title": "Sickle \"Greene\"  [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-sickle-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/sickle.png?v=1793571711",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:22-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371305556",
+  "brand": "GX1000",
+  "title": "Sickle \"Greene\"  [8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-sickle-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/sickle_2b19bcac-e630-40b5-84c3-0b739217ee5a.png?v=1793571757",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:22-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371469396",
+  "brand": "GX1000",
+  "title": "Shit Head \"T4\" [8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-shithd-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/shithead1.png?v=1793636040",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:21-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371403860",
+  "brand": "GX1000",
+  "title": "Shit Head \"T4\"  [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-shithd-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/shithead3.png?v=1793636145",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:21-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371502164",
+  "brand": "GX1000",
+  "title": "Shit Head \"T4\"  [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-shithd-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/shithead2.png?v=1793635803",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:20-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372190292",
+  "brand": "GX1000",
+  "title": "OG Logo Canvas Maroon [8.75]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-ogcanvmarn-8-75",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/oglogocanvasmaroon.png?v=1793637343",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371862612",
+  "brand": "GX1000",
+  "title": "GX LIGHT \"WILLOW\" [8.50]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-light-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/gxlightv3_d9a90ed7-185c-480c-b083-1baf74459a40.png?v=1793639785",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371960916",
+  "brand": "GX1000",
+  "title": "GX LIGHT \"WILLOW\" [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-light-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/gxlightv3.png?v=1793639667",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:18-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371895380",
+  "brand": "GX1000",
+  "title": "GX LIGHT \"WILLOW\" [8.375]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-light-8-375",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/gxlightv3_837394ca-d31d-4abe-ad96-577ae0a1d2cb.png?v=1793639766",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:18-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372026452",
+  "brand": "GX1000",
+  "title": "Cradle to the Grave \"Krull\"  [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-crdgrv-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/cttgv3_607c0751-4226-4c70-81f4-d1494cccefa0.png?v=1793994213",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:17-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371993684",
+  "brand": "GX1000",
+  "title": "Cradle to the Grave \"Krull\"  [8.375]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-crdgrv-8-375",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/cttgv3_530cb39a-b631-48de-a9ec-5f7a37611253.png?v=1793994192",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:17-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372091988",
+  "brand": "GX1000",
+  "title": "Bong Boy \"Carlyle\"  [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-bngby-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bbgreen_a022fb59-1f7c-42e8-988a-6f5e26d07ab2.png?v=1793642676",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:16-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372059220",
+  "brand": "GX1000",
+  "title": "Cradle to the Grave \"Krull\"  [8.0]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-crdgrv-8-0",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/cttgv3_5501294d-30db-48bb-870d-eb027394e846.png?v=1793994229",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:16-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372157524",
+  "brand": "GX1000",
+  "title": "Bong Boy \"Carlyle\"  [8.125]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-bngby-8-125",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bbgreen.png?v=1793642578",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:15-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338372124756",
+  "brand": "GX1000",
+  "title": "Bong Boy \"Carlyle\"  [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-bngby-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bbnaturalv2_f077834a-c542-44d8-b888-831df328e721.png?v=1793994029",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-06T11:00:15-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10384201515092",
+  "brand": "GX1000",
+  "title": "Bong Boy Hoodie  [Black]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-4-bngby-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bongboyblackhood_ce76cb31-c918-46ad-8ec9-cd6e2d5c6557.png?v=1793832053",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Hoodie"
+  ],
+  "publishedAt": "2026-11-06T11:00:14-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10384201482324",
+  "brand": "GX1000",
+  "title": "Bong Boy Hoodie  [Olive]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-4-bngby-olv",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bongboyolivehood.png?v=1793831990",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Hoodie"
+  ],
+  "publishedAt": "2026-11-06T11:00:14-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798300244",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee  [Black w/ White Font]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bmbhlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombhillsblackPS.jpg?v=1793669121",
+  "tags": [
+   "HO26",
+   "HOLIDAY 26",
+   "tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:13-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798267476",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee - [Brown w/ Black Font]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bmbhlls-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombhillsbrownPS_b83430d7-3509-43cf-820e-f90acd8bf691.png?v=1793670606",
+  "tags": [
+   "HO26",
+   "HOLIDAY 26",
+   "Holiday26",
+   "tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:13-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10327740579924",
+  "brand": "GX1000",
+  "title": "Pocket Tee Thermal -[Military Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 54.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-4-thrmpckt-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Holiday26SMS6Front.jpg?v=1791593251",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "Holiday26",
+   "Products",
+   "Tops"
+  ],
+  "publishedAt": "2026-11-06T11:00:12-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797579348",
+  "brand": "GX1000",
+  "title": "Sphinx Tee  [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-sphinx-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/sphinxblackPS.png?v=1793671526",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:11-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797546580",
+  "brand": "GX1000",
+  "title": "Sphinx Tee  [Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-sphinx-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/sphinxbrownPS.jpg?v=1793671544",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:11-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797710420",
+  "brand": "GX1000",
+  "title": "Pumpkin Tee  [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-pump-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/pumpkinblackPS.png?v=1793671419",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:10-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797677652",
+  "brand": "GX1000",
+  "title": "Pumpkin Tee  [Heather Grey]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-pump-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/pumpkingreyPS.png?v=1793671435",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:10-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797874260",
+  "brand": "GX1000",
+  "title": "Jackal Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-jackal-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/jackalblackPS.png?v=1793671374",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:09-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797743188",
+  "brand": "GX1000",
+  "title": "Jackal Tee  [Navy]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-jackal-nvy",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/JackalnavyPS.jpg?v=1793671392",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:09-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797939796",
+  "brand": "GX1000",
+  "title": "Grim Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-grimm-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/grimmblackPS.png?v=1793671324",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:08-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797907028",
+  "brand": "GX1000",
+  "title": "Grim Tee [Heather Grey]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-grimm-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/grimmgrey2.png?v=1793671348",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:08-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798005332",
+  "brand": "GX1000",
+  "title": "Cradle to the Grave Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-crdlgrv-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/cradletothegraveblackPS.png?v=1793671172",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340797972564",
+  "brand": "GX1000",
+  "title": "Cradle to the Grave Tee- [Heather Grey]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-crdlgrv-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/cradletothegravegreyPS.png?v=1793671190",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798038100",
+  "brand": "GX1000",
+  "title": "Bong Boy Tee [Sand]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bngboy-sand",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bongboysandPS.png?v=1793671144",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:06-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798103636",
+  "brand": "GX1000",
+  "title": "8 Point Buck [Green]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-8point-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/8pointsurplusgreenPS.png?v=1793669080",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:05-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798070868",
+  "brand": "GX1000",
+  "title": "Bong Boy Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bngboy-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bongboyblackPS.png?v=1793671098",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:05-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798136404",
+  "brand": "GX1000",
+  "title": "8 Point Buck [Black]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-8point-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/8pointblackPS.png?v=1793669020",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:04-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10340798234708",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee  [Off White w/Black Font]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-4-bmbhlls-offwht",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/bombhillsoffwhitePS_6c6d1c91-2654-4a1c-9347-f4f18d99a6d9.png?v=1793670893",
+  "tags": [
+   "GX1000",
+   "HO26",
+   "HOLIDAY 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-11-06T11:00:03-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7740081274964",
+  "brand": "GX1000",
+  "title": "GX Hat [Green]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 25.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/gxhat-green",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP25Headwear4Front.jpg?v=1753296017",
+  "tags": [
+   "FALL 25",
+   "gx1000",
+   "hat"
+  ],
+  "publishedAt": "2026-11-06T10:36:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371633236",
+  "brand": "GX1000",
+  "title": "Petra Heart  [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-pethrt-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/heart.png?v=1793636511",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-03T09:37:58-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371534932",
+  "brand": "GX1000",
+  "title": "Petra T  [8.375]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-pett-8-375",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/t.png?v=1793636566",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-03T09:37:44-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10338371600468",
+  "brand": "GX1000",
+  "title": "Petra PE - [8.25]",
+  "kind": "other",
+  "type": "Decks",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-4-petpe-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/pe.png?v=1793636535",
+  "tags": [
+   "Boards",
+   "Deck",
+   "GX1000",
+   "HO26"
+  ],
+  "publishedAt": "2026-11-03T09:37:20-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7809907163220",
+  "brand": "GX1000",
+  "title": "Sleepwalk Tee [Sand]",
+  "kind": "tee",
+  "type": "top",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "Medium"
+  ],
+  "url": "https://gx1000.com/products/sleepwalk-tee-sand",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Fall25Tee1.jpg?v=1761168261",
+  "tags": [
+   "gx1000",
+   "Holiday 25",
+   "tee"
+  ],
+  "publishedAt": "2026-10-23T15:16:14-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7676016132180",
+  "brand": "GX1000",
+  "title": "Bart Tee [Military Green]",
+  "kind": "tee",
+  "type": "top",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "Medium",
+   "Large"
+  ],
+  "url": "https://gx1000.com/products/bart-tee-military-green",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU25Tee9.jpg?v=1746050436",
+  "tags": [
+   "gx1000",
+   "SUMMER 25",
+   "tee"
+  ],
+  "publishedAt": "2026-10-23T15:15:42-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7740077015124",
+  "brand": "GX1000",
+  "title": "PSP Tee [Black W/ Burgundy & Yellow Font]",
+  "kind": "tee",
+  "type": "top",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "Medium"
+  ],
+  "url": "https://gx1000.com/products/psp-tee-black-w-burgundy-font",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA25Tee6.jpg?v=1753464880",
+  "tags": [
+   "FALL 25",
+   "gx1000",
+   "tee"
+  ],
+  "publishedAt": "2026-10-22T12:19:04-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7676045000788",
+  "brand": "GX1000",
+  "title": "Giants Tee [Military Green]",
+  "kind": "tee",
+  "type": "top",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "Medium"
+  ],
+  "url": "https://gx1000.com/products/giants-tee-military-green",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU25Tee8.jpg?v=1746053413",
+  "tags": [
+   "gx1000",
+   "SUMMER 25",
+   "tee"
+  ],
+  "publishedAt": "2026-10-22T12:18:10-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007980384340",
+  "brand": "GX1000",
+  "title": "OG Logo Upside Down Tee [Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-oglup-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee4Front_21a2178d-9ceb-4ee9-a4ce-8f8c11e037a7.jpg?v=1772255881",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-10-22T12:07:00-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007980777556",
+  "brand": "GX1000",
+  "title": "OG Logo Upside Down Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-oglup-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee5Front_8b9a962a-90cf-4c35-a85a-c07863b950ac.jpg?v=1772255882",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-10-22T12:06:45-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007979892820",
+  "brand": "GX1000",
+  "title": "SFCA Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-sfca-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee13Front_b533cf4f-4a3a-4bc5-bf2c-e7ce47de4e2f.jpg?v=1772255881",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-10-22T12:05:31-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007983071316",
+  "brand": "GX1000",
+  "title": "Goat Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-goat-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee15Front.jpg?v=1772256522",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-10-22T12:04:58-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007982481492",
+  "brand": "GX1000",
+  "title": "Goat Tee [Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "MD",
+   "LG",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-goat-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee14Front_14ddc10c-8d60-43c5-bf6e-7897d55f05f2.jpg?v=1772255885",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-10-22T12:04:37-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7110408732756",
+  "brand": "GX1000",
+  "title": "Carpenter Short [Charcoal]",
+  "kind": "pants",
+  "type": "Shorts",
+  "price": 46.0,
+  "compareAt": 92.0,
+  "currency": "USD",
+  "sizes": [
+   "38"
+  ],
+  "url": "https://gx1000.com/products/carpenter-short-charcoal",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA23CutAndSew18Front.jpg?v=1714427147",
+  "tags": [
+   "gx1000",
+   "Shorts",
+   "Summer 24"
+  ],
+  "publishedAt": "2026-10-22T12:01:36-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7610204061780",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee [Sand w/ White Font]",
+  "kind": "tee",
+  "type": "top",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Medium"
+  ],
+  "url": "https://gx1000.com/products/bomb-hills-not-countries-tee-sand-w-white-font",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SpringTee11Front.jpg?v=1740092147",
+  "tags": [
+   "gx1000",
+   "SPRING 25",
+   "tee"
+  ],
+  "publishedAt": "2026-10-20T19:09:11-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8165450645588",
+  "brand": "GX1000",
+  "title": "Mini OG Logo Houndstooth Hat [White / Black]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-1-mlhnds-wnb",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_20_Front.jpg?v=1772492789",
+  "tags": [
+   "GX1000",
+   "Hat",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-10-19T11:26:09-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658399316",
+  "brand": "GX1000",
+  "title": "Baggy Pant [Green Denim]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 128.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-bggypnt-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_21Front_eca6494e-b826-4f89-a477-1cdb463e0bdb.jpg?v=1790193752",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:11-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658432084",
+  "brand": "GX1000",
+  "title": "Baggy Pant [Black Denim]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 128.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-bggypnt-blkdnm",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_13_Front_b3045baf-90a1-4bbf-90f9-cd71638c3f68.jpg?v=1790193650",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:10-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658464852",
+  "brand": "GX1000",
+  "title": "Trouser Pant [Black Washed]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 118.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "34",
+   "36"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-trser-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_22Front.jpg?v=1784689566",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:09-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658497620",
+  "brand": "GX1000",
+  "title": "Double Knee Pant [Black Twill]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "32",
+   "36"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-dblknee-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_20Front.jpg?v=1784823926",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:08-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658563156",
+  "brand": "GX1000",
+  "title": "Double Knee Pant  [Tree Brown]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "36"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-dblknee-rltrbrn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_19Front.jpg?v=1784689783",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:07-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256658595924",
+  "brand": "GX1000",
+  "title": "Double Knee Pant  [Tree Navy]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "32"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-3-dblknee-rltrnvy",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_18Front.jpg?v=1784689867",
+  "tags": [
+   "Bottoms",
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "pants"
+  ],
+  "publishedAt": "2026-08-06T11:01:06-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256659611732",
+  "brand": "GX1000",
+  "title": "Jacquard Knit Sweater Laced [Green and Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 98.0,
+  "compareAt": 125.0,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-3-jcqurdknt-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_1Front.jpg?v=1784726764",
+  "tags": [
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "Tops"
+  ],
+  "publishedAt": "2026-08-06T11:00:58-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10256660267092",
+  "brand": "GX1000",
+  "title": "Script Hoodie [Military Green]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 88.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-3-ogscrpt-mgrn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_12Front.jpg?v=1784727022",
+  "tags": [
+   "Fall 26",
+   "FW26",
+   "GX1000",
+   "Hoodie"
+  ],
+  "publishedAt": "2026-08-06T11:00:56-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247024724",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Cruiser Natural [9.0]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-bmbhlls-9-0",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board15Bottom.jpg?v=1784834109",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:55-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247123028",
+  "brand": "GX1000",
+  "title": "Serpents \"Greene\" [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-srpnts-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board9Bottom_618fae01-0fc3-4fc5-80d0-57f76304a19e.jpg?v=1784834043",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:52-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247155796",
+  "brand": "GX1000",
+  "title": "Serpents \"Greene\" [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-srpnts-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board9Bottom_66e160ea-a8a0-469b-a16e-49b5f227cf80.jpg?v=1784834026",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:51-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247319636",
+  "brand": "GX1000",
+  "title": "Possessed \"T4\" [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-pssd-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board8Bottom_b1b02ba0-7a40-4f4f-97de-cf9efd5fc290.jpg?v=1784833969",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:49-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247352404",
+  "brand": "GX1000",
+  "title": "Possessed \"T4\" [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-pssd-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board8Bottom.jpg?v=1784833943",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:48-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247549012",
+  "brand": "GX1000",
+  "title": "Hail Storm \"Carlyle\" [8.125]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-hailstrm-8-125",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board12Bottom_2a1613eb-c1cd-4fb2-99c9-05f864ae57a5.jpg?v=1784833879",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:45-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247581780",
+  "brand": "GX1000",
+  "title": "Hail Storm \"Carlyle\" [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-hailstrm-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board12Bottom_b8787550-a429-4cf4-ae25-c9a1d8ee26d2.jpg?v=1784833860",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:44-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247680084",
+  "brand": "GX1000",
+  "title": "Sabbath \"Krull\" [8.0]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-sabbath-8-0",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board13Bottom_2d6e3fb4-05b9-4666-8d00-003fc94d7832.jpg?v=1784833466",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:42-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247843924",
+  "brand": "GX1000",
+  "title": "Black Magic \"Willow\" [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-blkmgct-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board11Bottom_449f18d1-0007-49df-84ff-6343f7fa49a9.jpg?v=1784833272",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:39-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258247974996",
+  "brand": "GX1000",
+  "title": "Black Magic \"Willow\"  [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-blkmgc-8-50",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board11Bottom.jpg?v=1784833077",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:37-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258248106068",
+  "brand": "GX1000",
+  "title": "OG Logo Blur Black  [8.5]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-5",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board1Bottom.jpg?v=1784833058",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:36-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258248171604",
+  "brand": "GX1000",
+  "title": "OG Logo Blur Blue [8.0]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-0",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board5Bottom.jpg?v=1784833039",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:35-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258248335444",
+  "brand": "GX1000",
+  "title": "OG Logo Blur Green [8.125]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-125",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board6Bottom.jpg?v=1784833021",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:34-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258248663124",
+  "brand": "GX1000",
+  "title": "OG Logo Blur Orange [8.625]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-625",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board2Bottom.jpg?v=1784833003",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:33-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258248859732",
+  "brand": "GX1000",
+  "title": "OG Logo Blur Red [8.75]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-75",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board3Bottom.jpg?v=1784832963",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:32-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10258249023572",
+  "brand": "GX1000",
+  "title": "OG Logo Blur White [8.25]",
+  "kind": "other",
+  "type": "DECKS",
+  "price": 65.0,
+  "compareAt": 78.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-d-26-3-ogblur-8-25",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Board7Bottom.jpg?v=1784832940",
+  "tags": [
+   "Boards",
+   "Deck",
+   "FW26",
+   "GX1000"
+  ],
+  "publishedAt": "2026-08-06T11:00:31-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261739700308",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee  [Black w/Grey Font]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-bmbhlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee1Front.jpg?v=1785519197",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:30-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261739765844",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Tee [Off White w/ Yellow Font]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-bmbhlls-offwht",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee2Front.jpg?v=1785519180",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:29-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261739995220",
+  "brand": "GX1000",
+  "title": "Drunk in SF Tee [Desert Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-drnksf-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee8Front.jpg?v=1785519084",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:24-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740060756",
+  "brand": "GX1000",
+  "title": "Leaf Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-leaf-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee4Front.jpg?v=1785519062",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:23-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740093524",
+  "brand": "GX1000",
+  "title": "Leaf Tee [Surplus Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-leaf-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee5Front.jpg?v=1785519045",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:22-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740257364",
+  "brand": "GX1000",
+  "title": "Reaper Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-reaper-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee7Front.jpg?v=1785518974",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Tee"
+  ],
+  "publishedAt": "2026-08-06T11:00:20-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740322900",
+  "brand": "GX1000",
+  "title": "Reaper Tee [Surplus Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-reaper-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee6Front.jpg?v=1785518956",
+  "tags": [
+   "0",
+   "Fall 26",
+   "FW26"
+  ],
+  "publishedAt": "2026-08-06T11:00:19-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740683348",
+  "brand": "GX1000",
+  "title": "Wizard Tee [Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-3-wizard-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Tee13Front.jpg?v=1785518847",
+  "tags": [
+   "0",
+   "Fall 26",
+   "FW26"
+  ],
+  "publishedAt": "2026-08-06T11:00:13-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740814420",
+  "brand": "GX1000",
+  "title": "Bomb Hills Not Countries Hoodie  [Sand w/ Black Font]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-3-bmbhlls-sand",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Hood2Front.jpg?v=1785518804",
+  "tags": [
+   "Fall 26",
+   "FW26",
+   "hoodie"
+  ],
+  "publishedAt": "2026-08-06T11:00:10-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10261740847188",
+  "brand": "GX1000",
+  "title": "Wizard Hoodie [Black]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 60.0,
+  "compareAt": 80.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-ph-26-3-wizard-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000FA26Hood3Front.jpg?v=1785518780",
+  "tags": [
+   "0",
+   "Fall 26",
+   "FW26",
+   "hoodie"
+  ],
+  "publishedAt": "2026-08-06T11:00:09-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10266562363476",
+  "brand": "GX1000",
+  "title": "Bomb Hills Hat  [Black]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-3-bmbhlls-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_25Front.jpg?v=1785549276",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Hat",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-08-06T11:00:06-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10266562396244",
+  "brand": "GX1000",
+  "title": "Bomb Hills Hat  [White]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "OS"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-3-bmbhlls-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000fw26_26Front.jpg?v=1785549224",
+  "tags": [
+   "FALL 26",
+   "FW26",
+   "GX1000",
+   "Hat",
+   "PRODUCTS"
+  ],
+  "publishedAt": "2026-08-06T11:00:05-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156296276",
+  "brand": "GX1000",
+  "title": "Baggy Pant  [Black Twill]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 125.0,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-bggypnt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS11front_95d9723d-d0bd-4cc6-ad47-f21edae13729.jpg?v=1790194066",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "pants",
+   "Products",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:47-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156329044",
+  "brand": "GX1000",
+  "title": "Baggy Pant  [Military Green Twill]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 125.0,
+  "currency": "USD",
+  "sizes": [
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-bggypnt-mgrn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS10front_2ccfc785-98ac-4a82-a069-1792575d7267.jpg?v=1790193976",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "pants",
+   "Products",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:46-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156361812",
+  "brand": "GX1000",
+  "title": "Baggy Pant  [Wine Twill]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 125.0,
+  "currency": "USD",
+  "sizes": [
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-bggypnt-wne",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS10front_64224794-c263-4693-a0a3-9ec72f8c9f22.jpg?v=1790193895",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "pants",
+   "Products",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:45-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156427348",
+  "brand": "GX1000",
+  "title": "Dojo Pant  [Camo]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-djpnt-cmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS9front.jpg?v=1777423883",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "pants",
+   "Products",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:44-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156394580",
+  "brand": "GX1000",
+  "title": "Dojo Pant  [Black Rip Stop]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-djpnt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS8front.jpg?v=1777423835",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "pants",
+   "Products",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:44-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156460116",
+  "brand": "GX1000",
+  "title": "Mesh Shorts  [Camo]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 69.0,
+  "compareAt": 92.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-mshshrt-cmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS15front.jpg?v=1777424089",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "Products",
+   "Shorts",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:43-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156525652",
+  "brand": "GX1000",
+  "title": "Swim Trunks  [Charcoal Camo]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 66.0,
+  "compareAt": 88.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-swmtrnk-chcmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS13front.jpg?v=1777424603",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "Products",
+   "Shorts",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:41-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156558420",
+  "brand": "GX1000",
+  "title": "Swim Trunks [ Tan Camo]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 66.0,
+  "compareAt": 88.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-2-swmtrnk-tncmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS12front.jpg?v=1777424671",
+  "tags": [
+   "Bottoms",
+   "GX1000",
+   "Products",
+   "Shorts",
+   "SU 26",
+   "Summer 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:40-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156591188",
+  "brand": "GX1000",
+  "title": "Soccer Jersey  [Camo]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 58.0,
+  "compareAt": 95.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-2-socjers-cmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS2front.jpg?v=1777424723",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "Summer 26",
+   "Top",
+   "Tops"
+  ],
+  "publishedAt": "2026-05-07T11:00:38-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156689492",
+  "brand": "GX1000",
+  "title": "Polo Linen Shirt  [Black Ash]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 85.0,
+  "compareAt": 108.0,
+  "currency": "USD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-2-plolnn-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS3front.jpg?v=1777424963",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "Summer 26",
+   "Top",
+   "Tops"
+  ],
+  "publishedAt": "2026-05-07T11:00:34-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10166156787796",
+  "brand": "GX1000",
+  "title": "Leaf Hoodie  [Black]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 88.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-2-leaf-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SummerSMS16front.jpg?v=1777425189",
+  "tags": [
+   "GX1000",
+   "hoodie",
+   "Products",
+   "SU26",
+   "Summer 26",
+   "Tops"
+  ],
+  "publishedAt": "2026-05-07T11:00:29-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953564244",
+  "brand": "GX1000",
+  "title": "T4 Tee [Surplus Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-tfrt-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee14Front.jpg?v=1777917438",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:27-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953597012",
+  "brand": "GX1000",
+  "title": "T4 Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "MD",
+   "LG",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-tfrt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee15Front.jpg?v=1777917587",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:26-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953629780",
+  "brand": "GX1000",
+  "title": "Money Bunny Tee - [Cucumber]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-mnybnny-ccm",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee7Front.jpg?v=1777917643",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:25-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953662548",
+  "brand": "GX1000",
+  "title": "Money Bunny Tee - [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-mnybnny-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee8Front.jpg?v=1777917644",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:24-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953695316",
+  "brand": "GX1000",
+  "title": "Free Acid Tee [Brown]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-free-brn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee4Front.jpg?v=1777917870",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:23-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953728084",
+  "brand": "GX1000",
+  "title": "Free Acid Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-free-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee3Front.jpg?v=1777917870",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:22-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953826388",
+  "brand": "GX1000",
+  "title": "Endorphin Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-endrphn-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee12Front.jpg?v=1777917925",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:21-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953793620",
+  "brand": "GX1000",
+  "title": "Endorphin Tee [Forest Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-endrphn-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee13Front.jpg?v=1777917925",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:21-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953859156",
+  "brand": "GX1000",
+  "title": "Crab Tee [Grey]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-crab-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee2Front.jpg?v=1777917969",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:20-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10170953891924",
+  "brand": "GX1000",
+  "title": "Crab Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-crab-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee1Front.jpg?v=1777917970",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:19-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171014217812",
+  "brand": "GX1000",
+  "title": "Beaver Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-bevr-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee5Front_7acd2182-68de-4b78-a08e-64cc1f57f348.jpg?v=1777929716",
+  "tags": [
+   "GX1000",
+   "Products",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:13-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171014250580",
+  "brand": "GX1000",
+  "title": "Beaver Tee [Surplus Green]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 25.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-2-bevr-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU26Tee6Front.jpg?v=1777929669",
+  "tags": [
+   "GX1000",
+   "SU26",
+   "SUMMER 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-05-07T11:00:12-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171224260692",
+  "brand": "GX1000",
+  "title": "Tag Hat [Khaki Washed]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-2-tag-khk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_23_Front.jpg?v=1777945826",
+  "tags": [
+   "GX1000",
+   "Hat",
+   "PRODUCTS",
+   "SU26",
+   "SUMMER 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:10-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171224326228",
+  "brand": "GX1000",
+  "title": "Tag Hat  [Black Washed]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-2-tag-blkw",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_22_Front.jpg?v=1777945807",
+  "tags": [
+   "GX1000",
+   "Hat",
+   "PRODUCTS",
+   "SU26",
+   "SUMMER 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:09-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:10171230224468",
+  "brand": "GX1000",
+  "title": "Surrounded By Idiots Hat  [Royal Blue]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 32.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-2-srndbi-ryl",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_27_Front.jpg?v=1777945772",
+  "tags": [
+   "GX1000",
+   "Hat",
+   "PRODUCTS",
+   "SU26",
+   "SUMMER 26"
+  ],
+  "publishedAt": "2026-05-07T11:00:08-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468485204",
+  "brand": "GX1000",
+  "title": "Baggy Pant [Leopard Camo]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 92.0,
+  "compareAt": 125.0,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-bggypnt-cmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_15_Front_8af385b7-5160-47a2-82ba-4bc38c808220.jpg?v=1790194172",
+  "tags": [
+   "GX1000",
+   "Pants",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:21-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468452436",
+  "brand": "GX1000",
+  "title": "Baggy Pant [Indigo Denim]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 125.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-bggypnt-ind",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_14_Front_7b3ab411-7ba8-4918-971e-a65652e825d4.jpg?v=1790194232",
+  "tags": [
+   "GX1000",
+   "Pants",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:21-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468419668",
+  "brand": "GX1000",
+  "title": "Chino Pleated Pant [Black]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 88.0,
+  "compareAt": 120.0,
+  "currency": "USD",
+  "sizes": [
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-chnpnt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_17_Front_197df834-10e4-4328-94b3-b621ea5fe659.jpg?v=1771620677",
+  "tags": [
+   "GX1000",
+   "Pants",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:21-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468550740",
+  "brand": "GX1000",
+  "title": "Pocket Tee [Camo]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 40.0,
+  "compareAt": 58.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-1-pckt-cmo",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_5_Front_63e9507f-3e46-4cbd-a84d-b2bf443b9719.jpg?v=1790195714",
+  "tags": [
+   "GX1000",
+   "Shirt",
+   "SPRING 26",
+   "Top"
+  ],
+  "publishedAt": "2026-03-04T11:00:20-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468386900",
+  "brand": "GX1000",
+  "title": "Chino Pleated Pant [Navy]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 88.0,
+  "compareAt": 120.0,
+  "currency": "USD",
+  "sizes": [
+   "30",
+   "32",
+   "36",
+   "38"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-chnpnt-nvy",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_16_Front_83dfd192-a491-4224-afcb-151bb52153e0.jpg?v=1771620676",
+  "tags": [
+   "GX1000",
+   "Pants",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:20-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468649044",
+  "brand": "GX1000",
+  "title": "Short Sleeve Button Down  [Over Dyed w/ Bleach Spots]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 67.0,
+  "compareAt": 98.0,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-1-ssbtndwn-odb",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_6_Front_9af974e3-20e4-43f5-bc7c-43a801fd9db1.jpg?v=1790195814",
+  "tags": [
+   "GX1000",
+   "Shirt",
+   "Spring 26",
+   "Top"
+  ],
+  "publishedAt": "2026-03-04T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468616276",
+  "brand": "GX1000",
+  "title": "Chainsaw Hoodie [Black]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 88.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-hd-26-1-chnsw-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_2_Front_Black_7ad13520-cff4-4e0e-921e-cd74aef60348.png?v=1771620685",
+  "tags": [
+   "GX1000",
+   "Shirt",
+   "Spring 26",
+   "Top"
+  ],
+  "publishedAt": "2026-03-04T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468583508",
+  "brand": "GX1000",
+  "title": "OG Logo Crewneck Sweater [Military Green]",
+  "kind": "hoodie",
+  "type": "Apparel",
+  "price": 78.0,
+  "compareAt": 98.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-1-oglgocrew-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_4_Front_b2f2edcf-1015-4a5c-8f4e-14a5a510ea28.jpg?v=1771620681",
+  "tags": [
+   "GX1000",
+   "Shirt",
+   "Spring 26",
+   "Top"
+  ],
+  "publishedAt": "2026-03-04T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468354132",
+  "brand": "GX1000",
+  "title": "Sweat Short [Black]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 68.0,
+  "compareAt": 98.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-swtshrt-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_12_Front_2a4c7d02-e4d8-4ccf-b482-942805e99332.jpg?v=1771620675",
+  "tags": [
+   "GX1000",
+   "Shorts",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468321364",
+  "brand": "GX1000",
+  "title": "Sweat Short  [Heather Grey]",
+  "kind": "pants",
+  "type": "Apparel",
+  "price": 68.0,
+  "compareAt": 98.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-b-26-1-swtshrt-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_11_Front_42d2c50e-2bfd-4908-9de6-bd3434c3376e.jpg?v=1771620674",
+  "tags": [
+   "GX1000",
+   "Shorts",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:19-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7910468780116",
+  "brand": "GX1000",
+  "title": "Long Sleeve Button Down Flannel  [Green Plaid]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 80.0,
+  "compareAt": 108.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://gx1000.com/products/g-s-tp-26-1-lsflnl-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_9_Front_76d6eb05-bfbd-4517-b9b0-926170c74b28.jpg?v=1790196112",
+  "tags": [
+   "GX1000",
+   "Shirt",
+   "Spring 26",
+   "Top"
+  ],
+  "publishedAt": "2026-03-04T11:00:18-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007981498452",
+  "brand": "GX1000",
+  "title": "Man With Duck Tee [Black]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-mnwdck-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee11Front.jpg?v=1772256649",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-03-04T11:00:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8007981170772",
+  "brand": "GX1000",
+  "title": "Man With Duck Tee [Grey]",
+  "kind": "tee",
+  "type": "Apparel",
+  "price": 28.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://gx1000.com/products/g-s-tss-26-1-mnwdck-gry",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000Spring26_Tee10Front_7bf26764-3ad5-4034-af05-88a203ac3a0f.jpg?v=1772255883",
+  "tags": [
+   "GX1000",
+   "SPRING 26",
+   "Tee"
+  ],
+  "publishedAt": "2026-03-04T11:00:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:8165451759700",
+  "brand": "GX1000",
+  "title": "Chainsaw Beanie [Black]",
+  "kind": "other",
+  "type": "Apparel",
+  "price": 20.0,
+  "compareAt": 35.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/g-s-hw-26-1-chnsw-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SP26_SMS_19_Front.jpg?v=1772492848",
+  "tags": [
+   "Beanie",
+   "GX1000",
+   "SPRING 26"
+  ],
+  "publishedAt": "2026-03-04T11:00:01-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7676009873492",
+  "brand": "GX1000",
+  "title": "SF Trucker Hat [Orange / Black]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 25.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/sf-trucker-hat-orange-black",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000_SMS24_Headwear7Front.jpg?v=1746049837",
+  "tags": [
+   "gx1000",
+   "hat",
+   "SUMMER 25"
+  ],
+  "publishedAt": "2025-05-09T11:00:21-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7676002959444",
+  "brand": "GX1000",
+  "title": "Sweat Short [Khaki]",
+  "kind": "pants",
+  "type": "Shorts",
+  "price": 68.0,
+  "compareAt": 98.0,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://gx1000.com/products/sweat-short-khaki",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000_SMS24_CutAndSew13Front.jpg?v=1746058429",
+  "tags": [
+   "gx1000",
+   "Shorts",
+   "SUMMER 25"
+  ],
+  "publishedAt": "2025-05-09T11:00:18-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7675999060052",
+  "brand": "GX1000",
+  "title": "OG Logo Hoodie [Khaki]",
+  "kind": "hoodie",
+  "type": "hoodie",
+  "price": 88.0,
+  "compareAt": 128.0,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://gx1000.com/products/og-logo-hoodie-khaki",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000_SMS24_CutAndSew10Front_1c06ce00-9694-48a0-818f-5a74f92d5da1.jpg?v=1746048873",
+  "tags": [
+   "gx1000",
+   "hoodie",
+   "SUMMER 25"
+  ],
+  "publishedAt": "2025-05-09T11:00:17-07:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7610218086484",
+  "brand": "GX1000",
+  "title": "Engine Oil Beanie [Forest Green]",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 28.0,
+  "compareAt": 35.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/engine-oil-beanie-forest-green",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU25Beanie3Front.jpg?v=1740091716",
+  "tags": [
+   "beanie",
+   "gx1000",
+   "SPRING 25"
+  ],
+  "publishedAt": "2025-03-05T11:00:43-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7610217594964",
+  "brand": "GX1000",
+  "title": "Engine Oil Beanie [Black]",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 28.0,
+  "compareAt": 35.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/engine-oil-beanie-black",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU25Beanie4Front.jpg?v=1738981349",
+  "tags": [
+   "beanie",
+   "gx1000",
+   "SPRING 25"
+  ],
+  "publishedAt": "2025-03-05T11:00:43-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7610214809684",
+  "brand": "GX1000",
+  "title": "Cursive SF Hat [Green]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 25.0,
+  "compareAt": 40.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/cursive-sf-hat-green",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU25Hat4Front.jpg?v=1738980889",
+  "tags": [
+   "gx1000",
+   "hat",
+   "SPRING 25"
+  ],
+  "publishedAt": "2025-03-05T11:00:40-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7536872423508",
+  "brand": "GX1000",
+  "title": "Paint Beanie [Navy]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 20.0,
+  "compareAt": 35.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/paint-beanie-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU24Beanie1Front.jpg?v=1729105957",
+  "tags": [
+   "beanie",
+   "gx1000",
+   "HOLIDAY 24"
+  ],
+  "publishedAt": "2024-11-06T11:00:33-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:7536870719572",
+  "brand": "GX1000",
+  "title": "OG Logo Beanie [Brown]",
+  "kind": "other",
+  "type": "Clothing",
+  "price": 28.0,
+  "compareAt": 35.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/og-logo-beanie-brown-1",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/files/GX1000SU24Beanie4Front.jpg?v=1729105767",
+  "tags": [
+   "beanie",
+   "gx1000",
+   "HOLIDAY 24"
+  ],
+  "publishedAt": "2024-11-06T11:00:32-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:6803304874068",
+  "brand": "GX1000",
+  "title": "Grip",
+  "kind": "other",
+  "type": "OPTIONS_HIDDEN_PRODUCT",
+  "price": 5.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Jessup Griptape"
+  ],
+  "url": "https://gx1000.com/products/grip",
+  "image": "",
+  "tags": [
+   "BOLD_HIDDEN_PRODUCT",
+   "OPTIONS_HIDDEN_PRODUCT",
+   "Tools ignore"
+  ],
+  "publishedAt": "2022-11-10T23:50:37-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ },
+ {
+  "id": "gx1000.com:6794507386964",
+  "brand": "GX1000",
+  "title": "Pepper \"Midnight\" Griptape",
+  "kind": "other",
+  "type": "Grip",
+  "price": 7.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://gx1000.com/products/jessup-griptape",
+  "image": "https://cdn.shopify.com/s/files/1/0063/4358/9961/products/grip_1024x1024_ce5968d2-8882-4d69-961d-ee9833f0468b.png?v=1666049822",
+  "tags": [
+   "griptape",
+   "gx1000",
+   "Tools ignore"
+  ],
+  "publishedAt": "2022-11-10T23:49:07-08:00",
+  "checkedAt": "2026-12-23T02:05:41Z"
+ }
+]

@@ -1,0 +1,727 @@
+[
+ {
+  "id": "rebel8.com:10948021485727",
+  "brand": "REBEL8",
+  "title": "8 Logo Snapback",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 38.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://rebel8.com/products/8-logo-snapback",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/115010200_BLK_1.jpg?v=1797921188",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "hats",
+   "headwear"
+  ],
+  "publishedAt": "2026-12-21T22:33:53-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10945673003167",
+  "brand": "REBEL8",
+  "title": "8 Logo Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-tee-5",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010608_COB_2.jpg?v=1796767682",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "cobalt",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-12-08T14:08:05-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10944750420127",
+  "brand": "REBEL8",
+  "title": "Plead The Fifth LS Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/plead-the-fifth-ls-tee-1",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110040155_BLK_1.jpg?v=1796767622",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "black",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-12-08T14:07:10-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10944750387359",
+  "brand": "REBEL8",
+  "title": "Plead The Fifth LS Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 78.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/plead-the-fifth-ls-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110040155_ASH_1.jpg?v=1796767458",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "ash",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-12-08T14:05:57-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10944750354591",
+  "brand": "REBEL8",
+  "title": "8 Logo Raglan",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 48.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-raglan",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110050094_WHT_2.jpg?v=1796767412",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "tees",
+   "usa",
+   "white"
+  ],
+  "publishedAt": "2026-12-08T14:03:40-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10944750289055",
+  "brand": "REBEL8",
+  "title": "California Originals Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/california-originals-tee-5",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010607_CLV_2.jpg?v=1796767330",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "clove",
+   "news-261215",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-12-08T14:02:17-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10944750256287",
+  "brand": "REBEL8",
+  "title": "California Originals Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/california-originals-tee-4",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010607_DKR_2.jpg?v=1796767363",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "dark red",
+   "news-261215",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-11-30T14:37:05-08:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10934343532703",
+  "brand": "REBEL8",
+  "title": "CA Originals Drip Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/ca-originals-drip-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010606_BLK_2.jpg?v=1790305643",
+  "tags": [
+   "2609",
+   "2612",
+   "2612-261130",
+   "black",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-09-24T20:08:50-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10934343565471",
+  "brand": "REBEL8",
+  "title": "CA Originals Drip Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/ca-originals-drip-tee-1",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010606_WHT_2.jpg?v=1790305491",
+  "tags": [
+   "2609",
+   "2612",
+   "2612-261130",
+   "tees",
+   "usa",
+   "white"
+  ],
+  "publishedAt": "2026-09-24T20:05:19-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10934343631007",
+  "brand": "REBEL8",
+  "title": "CA Originals Drip Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://rebel8.com/products/ca-originals-drip-tee-2",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010606_VBK_2.jpg?v=1790305274",
+  "tags": [
+   "2609",
+   "2612",
+   "2612-261130",
+   "tees",
+   "usa",
+   "vintage black"
+  ],
+  "publishedAt": "2026-09-24T20:01:50-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10687014535327",
+  "brand": "REBEL8",
+  "title": "8 Logo Bandana",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 10.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://rebel8.com/products/8-logo-bandana",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/116080162_BLK_01_5c1d2641-c5bd-4ace-ad8c-7e4e05761e27.jpg?v=1762458803",
+  "tags": [
+   "080826",
+   "2603",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "accessories",
+   "black",
+   "core"
+  ],
+  "publishedAt": "2026-08-08T08:03:00-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10738712969375",
+  "brand": "REBEL8",
+  "title": "Short Sleeve Full Zip Shirt",
+  "kind": "jacket",
+  "type": "Shirts & Jackets",
+  "price": 62.0,
+  "compareAt": 88.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://rebel8.com/products/short-sleeve-full-zip-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/112010009_BLK_02.jpg?v=1769663932",
+  "tags": [
+   "080826",
+   "2506",
+   "2603",
+   "2609",
+   "2612",
+   "2612-261130",
+   "8825sale",
+   "88sale2026-2",
+   "black",
+   "shirts"
+  ],
+  "publishedAt": "2026-08-08T08:02:22-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10869936685215",
+  "brand": "REBEL8",
+  "title": "8 Logo Zip-up",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 158.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/logo-u-s-a-zip-up",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111020035_BLK_1.jpg?v=1762231403",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "hoodies",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T08:01:41-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251421343",
+  "brand": "REBEL8",
+  "title": "8 Logo Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 158.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-hoodie-5",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010132_ASH_2.jpg?v=1780767157",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "ash",
+   "hoodies",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T08:00:18-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251454111",
+  "brand": "REBEL8",
+  "title": "8 Logo Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 103.0,
+  "compareAt": 158.0,
+  "currency": "USD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-hoodie-6",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010132_MAV_2.jpg?v=1780767155",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "hoodies",
+   "mauve",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T08:00:12-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251552415",
+  "brand": "REBEL8",
+  "title": "California Originals Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "url": "https://rebel8.com/products/california-originals-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010601_BLK_2.jpg?v=1780767148",
+  "tags": [
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "news-261215",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T08:00:06-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915252830367",
+  "brand": "REBEL8",
+  "title": "California Originals Zip-up",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 158.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/california-originals-zip-up",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111020036_BLK_2.jpg?v=1780767125",
+  "tags": [
+   "080826",
+   "2606",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "black",
+   "hoodies",
+   "news-261215",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T07:59:44-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915252994207",
+  "brand": "REBEL8",
+  "title": "Sport Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 119.0,
+  "compareAt": 158.0,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://rebel8.com/products/sport-hoodie",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010133_BRN.jpg?v=1780767106",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "cocoa",
+   "hoodies",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T07:59:23-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915253026975",
+  "brand": "REBEL8",
+  "title": "Sport Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 103.0,
+  "compareAt": 158.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://rebel8.com/products/sport-hoodie-1",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010133_BLU.jpg?v=1780767098",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "hoodies",
+   "indigo",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T07:59:18-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915253125279",
+  "brand": "REBEL8",
+  "title": "Sport Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 119.0,
+  "compareAt": 158.0,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://rebel8.com/products/sport-hoodie-2",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010133_BLK.jpg?v=1780767088",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "88sale2026",
+   "carbon black",
+   "hoodies",
+   "usa"
+  ],
+  "publishedAt": "2026-08-08T07:59:15-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251355807",
+  "brand": "REBEL8",
+  "title": "8 Logo Hoodie",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 158.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-hoodie-4",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/111010132_BLK_2.jpg?v=1780771639",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "hoodies",
+   "usa"
+  ],
+  "publishedAt": "2026-08-02T11:28:29-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251191967",
+  "brand": "REBEL8",
+  "title": "8 Logo Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-tee-4",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010603_BLK_2.jpg?v=1780771648",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "tees",
+   "usa"
+  ],
+  "publishedAt": "2026-08-02T11:28:25-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10915251159199",
+  "brand": "REBEL8",
+  "title": "8 Logo Tee",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 58.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "url": "https://rebel8.com/products/8-logo-tee-3",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/110010603_WHT_2.jpg?v=1780767141",
+  "tags": [
+   "080826",
+   "2606",
+   "2609",
+   "2612",
+   "2612-261130",
+   "core",
+   "tees",
+   "usa",
+   "white"
+  ],
+  "publishedAt": "2026-08-02T11:28:22-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10895093891231",
+  "brand": "REBEL8",
+  "title": "8 Logo Trucker",
+  "kind": "other",
+  "type": "Headwear",
+  "price": 38.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://rebel8.com/products/8-logo-trucker",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/115010194-BLK-1.jpg?v=1773203465",
+  "tags": [
+   "080826",
+   "2603",
+   "2609",
+   "2612",
+   "2612-261130",
+   "black",
+   "core",
+   "hats",
+   "headwear"
+  ],
+  "publishedAt": "2026-08-02T11:28:20-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:10482538414239",
+  "brand": "REBEL8",
+  "title": "8 Logo Crew Socks 3-Pack",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://rebel8.com/products/8-logo-crew-socks-3-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/116010031_BLK_01_e3c55f2a-c6d8-4678-8896-38d39eb00b7c.jpg?v=1762458382",
+  "tags": [
+   "080826",
+   "2603",
+   "2609",
+   "2612",
+   "2612-261130",
+   "accessories",
+   "black",
+   "core"
+  ],
+  "publishedAt": "2026-08-02T11:28:16-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ },
+ {
+  "id": "rebel8.com:7076234395807",
+  "brand": "REBEL8",
+  "title": "8 Logo Crew Socks 3-Pack",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 36.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://rebel8.com/products/logo-white-socks-3-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0239/1371/files/116010031_WHT_01_f4c0d598-2631-4e89-876d-36eafc95dbd8.jpg?v=1762457192",
+  "tags": [
+   "080826",
+   "2603",
+   "2609",
+   "2612",
+   "2612-261130",
+   "accessories",
+   "core",
+   "white"
+  ],
+  "publishedAt": "2026-08-02T11:28:11-07:00",
+  "checkedAt": "2026-12-23T02:06:00Z"
+ }
+]

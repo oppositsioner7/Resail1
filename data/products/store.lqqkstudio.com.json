@@ -1,0 +1,703 @@
+[
+ {
+  "id": "store.lqqkstudio.com:11001288753317",
+  "brand": "LQQK Studio",
+  "title": "LQQK x NEW ERA - 5950 Retro Crown (Burgundy)",
+  "kind": "other",
+  "type": "Hats",
+  "price": 75.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "7 1/4",
+   "7 3/8",
+   "7 1/2",
+   "7 5/8",
+   "7 3/4"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-x-new-era-5950-retro-crown",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/195211798.png?v=1797440634",
+  "tags": [],
+  "publishedAt": "2026-12-16T12:19:09-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:11001300811941",
+  "brand": "LQQK Studio",
+  "title": "LQQK x NEW ERA - 5950 Retro Crown (Tan)",
+  "kind": "other",
+  "type": "Hats",
+  "price": 75.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "7 1/4",
+   "7 3/8",
+   "7 1/2",
+   "7 5/8",
+   "7 3/4"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-x-new-era-5950-retro-crown-tan",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/195211765.png?v=1797441239",
+  "tags": [],
+  "publishedAt": "2026-12-16T12:18:53-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10925766541477",
+  "brand": "LQQK Studio",
+  "title": "LQQK 3L Wading Puffer - GREEN/GREY",
+  "kind": "jacket",
+  "type": "",
+  "price": 280.0,
+  "compareAt": 369.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-3l-wading-puffer-green-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/01_LQA26PD01_green.png?v=1795624210",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-11-25T12:06:01-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10925765492901",
+  "brand": "LQQK Studio",
+  "title": "LQQK 3L Wading Puffer - BLACK",
+  "kind": "jacket",
+  "type": "",
+  "price": 369.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-3l-wading-puffer-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/02_LQA26PD01_black.png?v=1795624209",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-11-25T12:06:00-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10901008122021",
+  "brand": "LQQK Studio",
+  "title": "Moleskin Jam pant - CAMEL",
+  "kind": "pants",
+  "type": "",
+  "price": 190.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/moleskin-jam-pant-camel",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/15_LQA26JP09_khaki.png?v=1794953129",
+  "tags": [
+   "Bottoms"
+  ],
+  "publishedAt": "2026-11-25T12:05:54-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10901007270053",
+  "brand": "LQQK Studio",
+  "title": "Moleskin Jam pant - BLACK",
+  "kind": "pants",
+  "type": "",
+  "price": 190.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/moleskin-jam-pant-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/16_LQA26JP09_black.png?v=1794952914",
+  "tags": [
+   "Bottoms"
+  ],
+  "publishedAt": "2026-11-25T12:05:53-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10909398204581",
+  "brand": "LQQK Studio",
+  "title": "SPORTS x LQQK Headphones",
+  "kind": "other",
+  "type": "",
+  "price": 20.0,
+  "compareAt": 25.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://store.lqqkstudio.com/products/sports-x-lqqk-headphones",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/38_LQA26HP29.png?v=1795189970",
+  "tags": [
+   "Accessories"
+  ],
+  "publishedAt": "2026-11-20T10:39:32-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:8882087690405",
+  "brand": "LQQK Studio",
+  "title": "Signature Snap Hoodie RED/BLACK",
+  "kind": "hoodie",
+  "type": "",
+  "price": 120.0,
+  "compareAt": 160.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/signature-snap-hoodie-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/09_LQA26HD06_red.png?v=1795032543",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-11-20T10:32:57-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10907511193765",
+  "brand": "LQQK Studio",
+  "title": "Signature Snap Hoodie BLACK/GREY",
+  "kind": "hoodie",
+  "type": "",
+  "price": 120.0,
+  "compareAt": 160.0,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://store.lqqkstudio.com/products/signature-snap-hoodie-black-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/10_LQA26HD06_black.png?v=1795120114",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-11-20T10:32:41-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10900959821989",
+  "brand": "LQQK Studio",
+  "title": "Shaggy Check Wool KOKO Jacket",
+  "kind": "jacket",
+  "type": "",
+  "price": 220.0,
+  "compareAt": 290.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/shaggy-check-wool-koko-jacket",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/03_LQA26CF02.png?v=1794951663",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-11-20T10:32:40-05:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845809344677",
+  "brand": "LQQK Studio",
+  "title": "SPIRIT OF YOUTH Mix Cassette",
+  "kind": "other",
+  "type": "",
+  "price": 15.0,
+  "compareAt": 20.0,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://store.lqqkstudio.com/products/spirit-of-youth-tape",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/SOY3.png?v=1793281804",
+  "tags": [],
+  "publishedAt": "2026-10-29T10:06:50-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845448143013",
+  "brand": "LQQK Studio",
+  "title": "Cordura Nylon Flight Pant - Navy",
+  "kind": "pants",
+  "type": "",
+  "price": 198.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/cordura-nylon-flight-pant-navy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/06_LQA26FP04_NAVY.png?v=1792775593",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:59:05-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845447749797",
+  "brand": "LQQK Studio",
+  "title": "Cordura Nylon Flight Pant - Olive",
+  "kind": "pants",
+  "type": "",
+  "price": 198.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://store.lqqkstudio.com/products/cordura-nylon-flight-pant-olive",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/06_LQA26FP04_KHAKI.png?v=1792775622",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:59:04-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845418029221",
+  "brand": "LQQK Studio",
+  "title": "Waffle Knit Sweater - Multi Color",
+  "kind": "tee",
+  "type": "",
+  "price": 160.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/waffle-knit-sweater-faded-navy-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/07_LQA26WK05_multi.png?v=1792775897",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:59:03-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845407805605",
+  "brand": "LQQK Studio",
+  "title": "SPIRIT OF YOUTH Crewneck sweatshirt - Faded Navy",
+  "kind": "hoodie",
+  "type": "",
+  "price": 160.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/spirit-of-youth-crewneck-sweatshirt-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/11_LQA26WS07_washedblue.png?v=1792775971",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:59:00-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845390766245",
+  "brand": "LQQK Studio",
+  "title": "Noise Control Long sleeve",
+  "kind": "tee",
+  "type": "",
+  "price": 60.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/noise-control-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/23_LQA26LT14.png?v=1792776045",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:58:58-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845371105445",
+  "brand": "LQQK Studio",
+  "title": "Cordura Nylon Quilted Vest",
+  "kind": "jacket",
+  "type": "",
+  "price": 210.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/tribal-scorp-deconstruct-l-s-blue-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/04_LQA26QV03_black.png?v=1792776069",
+  "tags": [],
+  "publishedAt": "2026-10-29T09:58:55-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845348790437",
+  "brand": "LQQK Studio",
+  "title": "Snap Button Typewriter shirt - Sage",
+  "kind": "tee",
+  "type": "",
+  "price": 170.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/snap-button-typewriter-shirt-blue-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/13_LQA26SH05_green.png?v=1792776196",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-10-29T09:58:52-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10845248192677",
+  "brand": "LQQK Studio",
+  "title": "Snap Button Typewriter shirt - Pale Blue",
+  "kind": "tee",
+  "type": "",
+  "price": 170.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/snap-button-typewriter-shirt-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/14_LQA26SH05_blue.png?v=1792776265",
+  "tags": [
+   "Tops"
+  ],
+  "publishedAt": "2026-10-29T09:58:50-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10820923883685",
+  "brand": "LQQK Studio",
+  "title": "LQQK x SEXHIPPIES Hooded long sleeve shirt",
+  "kind": "hoodie",
+  "type": "",
+  "price": 140.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-x-sexhippies-hooded-long-sleeve-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/17_LQA26BH10.png?v=1791931414",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-10-16T09:56:11-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10820924801189",
+  "brand": "LQQK Studio",
+  "title": "LQQK x SEXHIPPIES Stripe T-Shirt",
+  "kind": "tee",
+  "type": "",
+  "price": 70.0,
+  "compareAt": 90.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/lqqk-x-sexhippies-stripe-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/18_LQA26BS11.png?v=1791931798",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-10-16T09:55:55-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10777520472229",
+  "brand": "LQQK Studio",
+  "title": "Cruel Barb Dragon  - Gray",
+  "kind": "other",
+  "type": "",
+  "price": 32.0,
+  "compareAt": 42.0,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/cruel-barb-dragon-gray",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/30_LQA26ST21_stoneUPDATE.png?v=1790089913",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-09-24T10:54:56-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:7983817228453",
+  "brand": "LQQK Studio",
+  "title": "HIPPIE CRIPPLER Incense Pack",
+  "kind": "other",
+  "type": "",
+  "price": 20.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://store.lqqkstudio.com/products/hippie-crippler-incense-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/LQA23AC09.jpg?v=1694185768",
+  "tags": [
+   "FW24"
+  ],
+  "publishedAt": "2026-09-22T14:33:35-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10733849804965",
+  "brand": "LQQK Studio",
+  "title": "FROGMAN tee",
+  "kind": "tee",
+  "type": "",
+  "price": 42.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/the-kids-are-ok-tee-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/26_LQA26ST17.png?v=1788447817",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-09-03T11:36:18-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10733845905573",
+  "brand": "LQQK Studio",
+  "title": "The Kids are OK tee",
+  "kind": "tee",
+  "type": "",
+  "price": 42.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://store.lqqkstudio.com/products/spirit-of-youth-tee-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/27_LQA26ST18.png?v=1788447848",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-09-03T11:31:00-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10733632553125",
+  "brand": "LQQK Studio",
+  "title": "Fingerprint Tee",
+  "kind": "tee",
+  "type": "",
+  "price": 42.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://store.lqqkstudio.com/products/fingerprint-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/25_LQA26ST16_2895b0f4-4a69-4bc4-8f7f-e7cbf5000c82.png?v=1788448560",
+  "tags": [
+   "T-Shirt",
+   "Tops"
+  ],
+  "publishedAt": "2026-09-03T11:30:46-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609104879781",
+  "brand": "LQQK Studio",
+  "title": "White Label - Anarchy Tee (Black)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/white-label-anarchy-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/anarchyblackAsset11.png?v=1780947141",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:33:23-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609104486565",
+  "brand": "LQQK Studio",
+  "title": "White Label - Anarchy Tee (White)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/white-label-anarchy-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/anarchywhiteAsset12.png?v=1780946996",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:31:49-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609103274149",
+  "brand": "LQQK Studio",
+  "title": "White Label - Freaks Tee (Black)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "L",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/white-label-freaks-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/freaksfrontAsset9.png?v=1780946860",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:29:13-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609100161189",
+  "brand": "LQQK Studio",
+  "title": "White Label - Club Star Tee (Black)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/white-label-club-star-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/clubstarfrontAsset7.png?v=1780946548",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:26:36-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609090363557",
+  "brand": "LQQK Studio",
+  "title": "Bossa Nova - Logo Tee (White)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/bossa-nova-logo-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/bossawhiteshirtAsset6.png?v=1780945889",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:12:35-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609084203173",
+  "brand": "LQQK Studio",
+  "title": "Bossa Nova - Logo Tee (Black)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/bossa-nova-logo-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/bossablackshirtAsset5.png?v=1780945375",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:04:51-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ },
+ {
+  "id": "store.lqqkstudio.com:10609079746725",
+  "brand": "LQQK Studio",
+  "title": "Paragon - Spectrum Tee (Black)",
+  "kind": "tee",
+  "type": "Shirt",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://store.lqqkstudio.com/products/paragon-spectrum-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0565/2889/files/paragonfrontAsset3.png?v=1780944603",
+  "tags": [],
+  "publishedAt": "2026-06-08T15:00:36-04:00",
+  "checkedAt": "2026-12-23T02:08:02Z"
+ }
+]
