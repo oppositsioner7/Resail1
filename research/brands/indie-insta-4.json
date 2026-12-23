@@ -1,0 +1,167 @@
+[
+ {
+  "name": "ICHIGOODESIGN",
+  "aliases": [
+   "Ichigoo Design",
+   "ichigoodesign"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "anime",
+   "graphic",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "ichigoodesign.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Official store ichigoodesign.com, also listed on shop.app/m/ichigoodesign. Anime-inspired tees, baby tees, hoodies. IG handle not verified."
+ },
+ {
+  "name": "Dragon Union",
+  "aliases": [
+   "Dragon Union Clo",
+   "dragonunionclo",
+   "Dragon union.store"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "dragonunionclo.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Official store dragonunionclo.com (Trigger Monogram tees, 250gsm). Copies of this brand circulate on Yupoo-type replica catalogs: link only the official store. IG handle not verified."
+ },
+ {
+  "name": "Galore.YYZ",
+  "aliases": [
+   "Galore",
+   "Galore YYZ",
+   "galoreyyz"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Toronto",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "heavyweight",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "galoreyyz.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Toronto heavyweight basics (360-1000 GSM hoodies, sweatpants, tees). Official store galoreyyz.com. IG handle not verified."
+ },
+ {
+  "name": "Brokenheart",
+  "aliases": [
+   "Broken Heart",
+   "brokenheart_777"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "grunge",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "brokenheartofficial.com",
+  "instagram": "brokenheart_777",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Montreal clothing brand and record label; waxed baggy jeans. Official site brokenheartofficial.com links IG @brokenheart_777. Not the same as Broken Hearts London or BrokenHearted."
+ },
+ {
+  "name": "Page Studios",
+  "aliases": [
+   "PAGE STUDIOS",
+   "pagestudios"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "pagestudios.eu",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Official site pagestudios.eu (Italian): baggy archive-wash denim and tees, made in Italy. IG handle not verified."
+ },
+ {
+  "name": "Fyredwrld",
+  "aliases": [
+   "Fyred",
+   "Fyred World"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "selvedge",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "fyredwrld.com",
+  "instagram": "fyredwrld",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Selvedge / Japanese-style denim, knits, tees. TikTok @fyredwrld names fyredwrld.com as the official site and warns about fake accounts; IG @fyredwrld."
+ }
+]

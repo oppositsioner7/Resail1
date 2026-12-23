@@ -100,6 +100,30 @@
     {
       "brand": "Mowalola",
       "host": "www.mowalola.com"
+    },
+    {
+      "brand": "ICHIGOODESIGN",
+      "host": "ichigoodesign.com"
+    },
+    {
+      "brand": "Dragon Union",
+      "host": "dragonunionclo.com"
+    },
+    {
+      "brand": "Galore.YYZ",
+      "host": "galoreyyz.com"
+    },
+    {
+      "brand": "Brokenheart",
+      "host": "brokenheartofficial.com"
+    },
+    {
+      "brand": "Page Studios",
+      "host": "pagestudios.eu"
+    },
+    {
+      "brand": "Fyredwrld",
+      "host": "fyredwrld.com"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",

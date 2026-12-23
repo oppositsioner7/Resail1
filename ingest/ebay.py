@@ -96,8 +96,14 @@ def search(tok, market, q, limit, ship_to, campaign):
         return json.loads(r.read()).get("itemSummaries") or []
 
 
+# Brands whose name is also a colour: "off white" in a title is usually the colour.
+COLOUR_BRANDS = {"Off-White": re.compile(r"^(?:vintage |vtg |new |nwt )?off[- ]?white\b|\bx off[- ]?white\b|\boff[- ]?white x\b|c/o|virgil|abloh", re.I)}
+
+
 def matches_brand(title, brand, aliases):
     t = norm(title)
+    if brand in COLOUR_BRANDS and not COLOUR_BRANDS[brand].search(title):
+        return False
     return any(len(norm(n)) >= 3 and norm(n) in t for n in [brand, *aliases])
 
 
