@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-23T02:16:34Z",
+ "ranAt": "2026-12-23T06:09:00Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -57,7 +57,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1564,
+   "products": 1560,
    "error": "",
    "currency": "GBP"
   },
@@ -80,7 +80,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1254,
+   "products": 1250,
    "error": "",
    "currency": "USD"
   },
@@ -104,7 +104,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 722,
+   "products": 719,
    "error": "",
    "currency": "USD"
   },
@@ -136,7 +136,7 @@
    "brand": "Eric Emanuel",
    "host": "ericemanuel.com",
    "ok": true,
-   "products": 816,
+   "products": 818,
    "error": "",
    "currency": "USD"
   },
@@ -256,7 +256,7 @@
    "brand": "RIPNDIP",
    "host": "ripndipclothing.com",
    "ok": true,
-   "products": 616,
+   "products": 615,
    "error": "",
    "currency": "USD"
   },
@@ -288,7 +288,7 @@
    "brand": "Primitive",
    "host": "primitiveskate.com",
    "ok": true,
-   "products": 592,
+   "products": 591,
    "error": "",
    "currency": "USD"
   },
@@ -327,7 +327,7 @@
    "brand": "Hélas",
    "host": "helascaps.com",
    "ok": true,
-   "products": 235,
+   "products": 240,
    "error": "",
    "currency": "EUR"
   },
@@ -343,7 +343,7 @@
    "brand": "The Couture Club",
    "host": "thecoutureclub.com",
    "ok": true,
-   "products": 1231,
+   "products": 1230,
    "error": "",
    "currency": "GBP"
   },
@@ -413,7 +413,7 @@
    "brand": "Edikted",
    "host": "edikted.com",
    "ok": true,
-   "products": 1694,
+   "products": 1690,
    "error": "",
    "currency": "USD"
   },
@@ -491,7 +491,7 @@
    "brand": "Bluorng",
    "host": "bluorng.com",
    "ok": true,
-   "products": 450,
+   "products": 449,
    "error": "",
    "currency": "INR"
   },
@@ -515,7 +515,7 @@
    "brand": "Bonkers Corner",
    "host": "bonkerscorner.com",
    "ok": true,
-   "products": 1026,
+   "products": 1030,
    "error": "",
    "currency": "INR"
   },
@@ -523,7 +523,7 @@
    "brand": "Fugazee",
    "host": "fugazee.com",
    "ok": true,
-   "products": 322,
+   "products": 321,
    "error": "",
    "currency": "INR"
   },
@@ -555,7 +555,7 @@
    "brand": "ARNE",
    "host": "arneclo.com",
    "ok": true,
-   "products": 1298,
+   "products": 1314,
    "error": "",
    "currency": "GBP"
   },
@@ -781,7 +781,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 962,
+   "products": 963,
    "error": "",
    "currency": "USD"
   },
