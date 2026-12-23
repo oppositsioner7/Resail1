@@ -1,0 +1,1538 @@
+[
+ {
+  "name": "UNIF",
+  "aliases": [
+   "Unif Clothing"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "grunge",
+   "denim",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "unifclothing.com",
+  "instagram": "unif",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "LA cult label: vintage-inspired grunge/y2k tees, denim, platforms. Domain confirmed via the brand's own store pages; IG @unif profile bio names LA brand. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "RIPNDIP",
+  "aliases": [
+   "Rip N Dip",
+   "Ripndip Clothing",
+   "Lord Nermal"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "2009",
+  "designer": "Ryan O'Connor",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "skate",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "ripndipclothing.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate/streetwear brand with the Lord Nermal cat graphics: tees, hoodies, decks. Domain confirmed via 'Ripndip Official' store pages (also named by FashionUnited). Shopify-style /collections/ and /products/ URLs seen on the domain; IG main handle not confirmed (only store/regional accounts found)."
+ },
+ {
+  "name": "BRONZE56K",
+  "aliases": [
+   "Bronze 56k",
+   "Bronze56k"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "New York",
+  "founded": "",
+  "designer": "Pat Murray, Peter Sidlauskas",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "shop.bronze56k.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NYC lo-fi skate brand: tees, hats, 56 denim jeans. Official store lives on the shop. subdomain (shop.bronze56k.com), confirmed from the store's own pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Broken Promises",
+  "aliases": [
+   "Broken Promises Co.",
+   "brokenpromisesco"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "2017",
+  "designer": "Jason & Mandee (co-founders)",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "grunge",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "brokenpromisesco.com",
+  "instagram": "brokenpromisesco",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Mall-goth / emo graphic streetwear with weekly drops. Domain confirmed via the brand's own brand-story and zine pages; IG @brokenpromisesco (weekly Saturday drop bio). Shopify-style /pages/ and /blogs/ URLs seen."
+ },
+ {
+  "name": "Teddy Fresh",
+  "aliases": [
+   "Teddy Fresh Official"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "2017",
+  "designer": "Hila Klein",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "teddyfresh.com",
+  "instagram": "teddyfresh",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Colourful graphic hoodies, tees, sweats and licensed collabs. Domain confirmed via the site's own llms/store info file, which states it runs on Shopify; IG @teddyfresh."
+ },
+ {
+  "name": "Primitive",
+  "aliases": [
+   "Primitive Skateboarding",
+   "Primitive Skate"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Paul Rodriguez",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "anime",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "primitiveskate.com",
+  "instagram": "primitiveskate",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Skate brand known for official anime collabs (Dragon Ball Z, Naruto, Sailor Moon, Attack on Titan). Domain confirmed via the brand's own /blogs/news posts; IG @primitiveskate (lookalike account points to it). Shopify-style /blogs/ URLs seen."
+ },
+ {
+  "name": "Pink Dolphin",
+  "aliases": [
+   "Pink+Dolphin",
+   "Pink + Dolphin"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "San Francisco",
+  "founded": "2008",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "pinkdolphinonline.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "SF graphic streetwear label from the 2010s blog era: tees, hats, bottoms. Domain confirmed via the brand's own About/Locations pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "LONG Clothing",
+  "aliases": [
+   "LONG",
+   "Long Clothing"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "gothic",
+   "grunge",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "longclothing.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "UK dark/gothic alternative streetwear (tees, long sleeves, hoodies, dresses), collabs with Boy London and Mishka. Domain confirmed via the brand's own store and 'Our Brands' pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Former",
+  "aliases": [
+   "Former Merchandise",
+   "FORMER"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "2017",
+  "designer": "Craig Anderson, Dane Reynolds, Austyn Gillette, Dylan Rieder",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "formermerchandise.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Rider-owned surf/skate apparel: tees, hoodies, pants, headwear. Domain confirmed via the brand's own Story/About/Team pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Pop Trading Company",
+  "aliases": [
+   "Pop Trading Co.",
+   "Pop"
+  ],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "poptradingcompany.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Amsterdam skate/clothing brand: outerwear, headwear, basics, decks. Domain confirmed via its own pages (Amsterdam shop address); shop also at webshop.poptradingcompany.com. Shopify-style /collections/ and /products/ URLs seen on the domain, Shop Pay listed as payment."
+ },
+ {
+  "name": "Hélas",
+  "aliases": [
+   "Helas",
+   "Hélas Caps"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "2011",
+  "designer": "Lucas Puig, Clément Brunel, Stephen Khou",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "helascaps.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "French skate label that grew from caps into full apparel (tees, knits, pants). Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Pas de Mer",
+  "aliases": [
+   "Pasdemer"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "Olbia",
+  "founded": "2015",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "pasdemer.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Sardinian independent label with sarcastic graphics, shirts and tees (~€35–175). Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "The Couture Club",
+  "aliases": [
+   "Couture Club",
+   "TCC"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Manchester",
+  "founded": "2015",
+  "designer": "Ross Worswick, Scott Shashua",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "thecoutureclub.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Manchester streetwear brand that began on Instagram: hoodies, cargos, co-ords. Domain confirmed via the brand's own About/Legacy pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Raised by Wolves",
+  "aliases": [
+   "RBW"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Ottawa",
+  "founded": "2008",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "raisedbywolves.ca",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Ottawa streetwear: hoodies, pocket tees, outerwear, incense. Domain confirmed via the brand's own About/FAQ pages. Shopify evidence: /products/ URLs and a Shopify /password page."
+ },
+ {
+  "name": "Levents",
+  "aliases": [
+   "Levents®"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "levents.asia",
+  "instagram": "levents.official",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Popular Vietnamese streetwear (oversized tees, hoodies, jeans, Triple Star motif). Domain and IG @levents.official both stated on the brand's site. Shopify-style /collections/ /products/ URLs (could also be a Shopify-like local platform)."
+ },
+ {
+  "name": "Degrey",
+  "aliases": [
+   "DEGREY"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "founded": "2016",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "degrey.vn",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vietnamese streetwear blending local motifs: hoodies, bombers, pants, leather bags. Domain confirmed via the brand's own About/Stores pages. Shopify-style /pages/ /products/ URLs (possibly a Shopify-like local platform)."
+ },
+ {
+  "name": "Lady White Co.",
+  "aliases": [
+   "Lady White Company",
+   "LWC"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "2015",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "heavyweight",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "ladywhiteco.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LA-made heavyweight tees, sweatshirts and fleece. Domain confirmed via the brand's own About/Stores pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Unfortunate Portrait",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Max (illustrator)",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "unfortunateportrait.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Hand-drawn pop-culture pun graphic tees and sweatshirts. Domain confirmed via the brand's own store and collaborations pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Huffer",
+  "aliases": [],
+  "parent": "",
+  "country": "New Zealand",
+  "city": "",
+  "founded": "1997",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "huffer.co.nz",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "NZ snow-and-street label: puffers, hoodies, tees. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "GX1000",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "denim",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "gx1000.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate brand from the GX1000 video crew: hoodies, fleece, baggy denim pants, decks. Domain confirmed via the brand's own store/contact pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "JNCO",
+  "aliases": [
+   "JNCO Jeans"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "y2k",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "jnco.com",
+  "instagram": "jncolosangeles",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Original '90s wide-leg jeans brand, reissued baggy denim. Domain confirmed via the brand's own store; IG @jncolosangeles (bio 'The Original Wide Leg Jeans'). Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Edikted",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "edikted.com",
+  "instagram": "edikted",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Gen-Z y2k womenswear: baby tees, hoodies, sweatpants, sets. Domain confirmed via the brand's own Our Story/Stores pages; IG @edikted. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "REBEL8",
+  "aliases": [
+   "Rebel 8"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "San Francisco",
+  "founded": "2003",
+  "designer": "Josh D (art by Mike Giant)",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "skate"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "rebel8.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "SF punk-DIY graphic tees and hoodies. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Black Scale",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "San Francisco",
+  "founded": "2007",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "gothic",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "black-scale.com",
+  "instagram": "blackscale",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Dark SF streetwear: jackets, sweatshirts, jewelry. Domain and IG @blackscale both named on the brand's own shipping page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Joe Freshgoods",
+  "aliases": [
+   "JFG"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Chicago",
+  "founded": "",
+  "designer": "Joe Freshgoods",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "joefreshgoods.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Chicago designer label (New Balance collabs) with graphic apparel drops. Domain confirmed via the site's own shop/bio pages. Shopify-style /collections/ and /products/ URLs seen on the domain; store is sometimes password-locked between drops."
+ },
+ {
+  "name": "Welcome Skateboards",
+  "aliases": [
+   "Welcome Skate"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "2010",
+  "designer": "Jason Celaya",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "gothic",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "welcomeskateboards.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Occult-leaning skate brand with band collabs (Bauhaus, Slipknot): decks, tees, hoodies. Domain confirmed via 'Official Store' pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "The Quiet Life",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "1997",
+  "designer": "Andy Mueller",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "thequietlife.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Independent LA streetwear: hoodies, tees, camper hats. Domain confirmed via the brand's own About/Flagship pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Stay Home Club",
+  "aliases": [
+   "SHC"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "2012",
+  "designer": "Olivia Mew",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "stayhomeclub.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Quirky graphic apparel, patches and stickers. Domain confirmed via the brand's own About/FAQ pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "The People Vs",
+  "aliases": [
+   "The People Vs.",
+   "TPV"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Sydney",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "grunge",
+   "graphic",
+   "washed",
+   "denim"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "thepeoplevs.com",
+  "instagram": "thepeoplevs",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Vintage-inspired rock/grunge graphic tees and jeans, Bondi flagship. Domain confirmed via the brand's own About page; IG @thepeoplevs. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Erigo",
+  "aliases": [],
+  "parent": "",
+  "country": "Indonesia",
+  "city": "",
+  "founded": "2013",
+  "designer": "Muhammad Sadad",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "erigostore.co.id",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Indonesian casual streetwear (NYFW shows): tees, pants, jackets. Domain confirmed via the brand's own About/blog pages. Shopify-style /collections/ and /products/ URLs seen on the domain (/blogs/blogs/ pattern typical of Shopify)."
+ },
+ {
+  "name": "Bad Habits",
+  "aliases": [
+   "DoubleBad Company"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "badhabitsstore.vn",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vietnamese streetwear: tees, jerseys, jorts, baggy pants, boxy hoodies. Domain confirmed via 'Bad Habits Official Store' pages. Shopify-style URLs and title format (possibly a Shopify-like local platform)."
+ },
+ {
+  "name": "Bluorng",
+  "aliases": [
+   "BLUORNG",
+   "Blue Orange"
+  ],
+  "parent": "",
+  "country": "India",
+  "city": "New Delhi",
+  "founded": "2020",
+  "designer": "Siddhant Sabharwal, Mokam Singh",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "heavyweight"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "bluorng.com",
+  "instagram": "bluorng",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Premium Indian oversized tees, sweatshirts and hoodies. Domain confirmed via the brand's own About/Stores pages; IG @bluorng (bio lists store cities). Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Almost Gods",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "New Delhi",
+  "founded": "2018",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "almostgods.com",
+  "instagram": "almostgods",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Mythology-driven oversized graphic streetwear (FILA collab). Domain confirmed via the brand's own About/Stores pages; IG @almostgods. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Jaywalking",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "Mumbai",
+  "founded": "2019",
+  "designer": "Jay Jajal",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "jaywalking.in",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Indian streetwear with original illustrated prints and oversized cuts. Domain confirmed via the brand's own About/press pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Bonkers Corner",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "Mumbai",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic",
+   "basics",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "bonkerscorner.com",
+  "instagram": "bonkers.corner",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Affordable Indian unisex y2k streetwear with licensed drops. Domain confirmed via the brand's own About page; IG @bonkers.corner. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Fugazee",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "Gurugram",
+  "founded": "2015",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "denim",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "fugazee.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Indian men's streetwear: joggers, denim, bombers, tees. Domain confirmed via the brand's own About/Contact pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Urban Monkey",
+  "aliases": [
+   "UrbanMonkey",
+   "URBNMNKY"
+  ],
+  "parent": "",
+  "country": "India",
+  "city": "Mumbai",
+  "founded": "2013",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "street",
+   "techwear"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "urbanmonkey.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Mumbai skate-rooted brand best known for caps, plus tees, hoodies and a technical line. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Huemn",
+  "aliases": [
+   "HUEMN"
+  ],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "2012",
+  "designer": "Pranav Misra, Shyma Shetty",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "denim",
+   "avant"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "huemn.in",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Indian ready-to-wear label: graphic tees, hoodies, denim, handcrafted pieces. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Colorful Standard",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "knit",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "colorfulstandard.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Organic-cotton basics (tees, sweats, knits) in many custom colours. Domain confirmed via the brand's own Promise/FAQ pages. Shopify-style /collections/ and /products/ URLs seen on the domain (Shopify Markets /en-us/ paths)."
+ },
+ {
+  "name": "ARNE",
+  "aliases": [
+   "Arne Clothing"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "2018",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "basics",
+   "street",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "arneclo.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Minimal UK menswear: tracksuits, hoodies, denim, cargos. Domain confirmed via the brand's own About pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Sexhippies",
+  "aliases": [
+   "Sex Hippies"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "Benjamin Baptiste",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "sexhippies.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate meets workwear: tees, hats, fleece shorts. Domain confirmed via the brand's own About/Shop pages. Shopify-style /collections/ URL seen."
+ },
+ {
+  "name": "LQQK Studio",
+  "aliases": [
+   "LQQK"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "New York",
+  "founded": "2010",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "skate",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "store.lqqkstudio.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Brooklyn print studio's own label: NYC-printed tees, crewnecks, headwear. Store on store.lqqkstudio.com, linked from lqqkstudio.com. /collections/ and /products/ URLs seen (likely Shopify)."
+ },
+ {
+  "name": "NASASEASONS",
+  "aliases": [
+   "Nasa Seasons"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Paris",
+  "founded": "2015",
+  "designer": "Millinsky",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "nasaseasons.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Paris slogan caps, tees and hoodies. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Jungles Jungles",
+  "aliases": [
+   "Jungles"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "Melbourne",
+  "founded": "",
+  "designer": "Jack Ferguson",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "knit"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "junglesjungles.com",
+  "instagram": "junglesjungles",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "Melbourne graphic streetwear and knits, Fitzroy flagship. Domain confirmed on the site; IG @junglesjungles named on the brand's own contact page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Pestle & Mortar Clothing",
+  "aliases": [
+   "Pestle Mortar",
+   "PMC"
+  ],
+  "parent": "",
+  "country": "Malaysia",
+  "city": "Kuala Lumpur",
+  "founded": "2010",
+  "designer": "Hugh Koh, Arnold Loh, Arthur Loh",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "pestlemortarclothing.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Malaysia's best-known streetwear label: illustration-heavy tees, jerseys, hoodies (Ultraman collab). Domain named in The Star and confirmed by the store pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "vaultroom",
+  "aliases": [
+   "vault room"
+  ],
+  "parent": "",
+  "country": "Japan",
+  "city": "Tokyo",
+  "founded": "2020",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "anime",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "vaultroom.shop",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Tokyo gaming-community apparel brand (hoodies, tees; FFXIV/APEX collabs). Domain named in news coverage and confirmed as 'vaultroom Official Online Store'. Shopify-style /collections/ /blogs/news/ URLs seen."
+ },
+ {
+  "name": "Atsuko",
+  "aliases": [],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "anime",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "atsuko.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Officially licensed anime streetwear (Naruto, Berserk, Evangelion, Junji Ito). Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Hype.",
+  "aliases": [
+   "Hype",
+   "Just Hype"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "2011",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "y2k"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "justhype.co.uk",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "UK printed streetwear with licensed collabs (Sonic, PlayStation). Domain confirmed via the brand's own bio page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Liquor N Poker",
+  "aliases": [
+   "Liquor n Poker",
+   "LNP"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "graphic",
+   "y2k",
+   "washed"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "liquornpoker.co.uk",
+  "instagram": "liquornpoker",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "UK graphic denim brand: jeans, jorts, hoodies, tracksuits. Domain confirmed via the brand's own About/Wholesale pages; IG @liquornpoker ('LNP Official'). Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "40s & Shorties",
+  "aliases": [
+   "40s and Shorties"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "2013",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "40sandshorties.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LA hip-hop graphic tees, hoodies, caps. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Young & Reckless",
+  "aliases": [
+   "Young and Reckless"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "Chris 'Drama' Pfaff",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "street",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "youngandreckless.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Graphic tees, hoodies and tanks. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "DGK",
+  "aliases": [
+   "Dirty Ghetto Kids"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Carlsbad",
+  "founded": "",
+  "designer": "Stevie Williams",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "dgkallday.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate brand: graphic tees, hoodies, jackets, decks. Domain confirmed via 'DGK Official Website' pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Grizzly Griptape",
+  "aliases": [
+   "Grizzly"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "grizzlygriptape.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Skate griptape brand with an OG Bear apparel line (tees ~$22–38, hoodies ~$65). Domain confirmed via the brand's own store pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "DOPE",
+  "aliases": [
+   "Dope Clothing"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "dope.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "LA streetwear: hoodies, tees, denim, joggers (~$30–120). Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Atelier New Regime",
+  "aliases": [
+   "ANR"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montreal",
+  "founded": "2009",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "basics",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "ateliernewregime.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Montreal slogan streetwear: tracksuits, sweaters, co-ords. Domain confirmed via the brand's own About/Contact pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Kaotiko",
+  "aliases": [
+   "Kaotiko BCN"
+  ],
+  "parent": "",
+  "country": "Spain",
+  "city": "Barcelona",
+  "founded": "1999",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "graphic",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "kaotikobcn.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Affordable Barcelona streetwear and sneakers. Domain confirmed via 'Kaotiko Official Store' pages. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Dr. Denim",
+  "aliases": [
+   "Dr Denim"
+  ],
+  "parent": "",
+  "country": "Sweden",
+  "city": "",
+  "founded": "2004",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "basics"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "drdenim.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Affordable Swedish jeans from skinny to baggy/relaxed fits (~$90–110). Domain confirmed via the brand's own store. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "Bisous Skateboards",
+  "aliases": [
+   "Bisous"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "Montpellier",
+  "founded": "2018",
+  "designer": "Laurent Pastor, Théo Monelli",
+  "segment": "indie-insta",
+  "tags": [
+   "skate",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "bisousskateboards.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "80s/90s-inspired skate apparel and decks. Domain confirmed via the brand's own About page. Shopify-style /collections/ and /products/ URLs seen on the domain."
+ },
+ {
+  "name": "SWE",
+  "aliases": [
+   "Street Wear Eazy"
+  ],
+  "parent": "",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "founded": "2016",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "street",
+   "washed",
+   "denim"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "swe.vn",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Vietnamese y2k-leaning streetwear: tees, washed jeans, varsity jackets. Domain confirmed via the brand's own About page. Shopify-style URLs and title format (possibly a Shopify-like local platform)."
+ }
+]

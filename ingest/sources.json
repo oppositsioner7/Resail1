@@ -124,6 +124,242 @@
     {
       "brand": "Fyredwrld",
       "host": "fyredwrld.com"
+    },
+    {
+      "brand": "UNIF",
+      "host": "unifclothing.com"
+    },
+    {
+      "brand": "RIPNDIP",
+      "host": "ripndipclothing.com"
+    },
+    {
+      "brand": "BRONZE56K",
+      "host": "shop.bronze56k.com"
+    },
+    {
+      "brand": "Broken Promises",
+      "host": "brokenpromisesco.com"
+    },
+    {
+      "brand": "Teddy Fresh",
+      "host": "teddyfresh.com"
+    },
+    {
+      "brand": "Primitive",
+      "host": "primitiveskate.com"
+    },
+    {
+      "brand": "Pink Dolphin",
+      "host": "pinkdolphinonline.com"
+    },
+    {
+      "brand": "LONG Clothing",
+      "host": "longclothing.com"
+    },
+    {
+      "brand": "Former",
+      "host": "formermerchandise.com"
+    },
+    {
+      "brand": "Pop Trading Company",
+      "host": "poptradingcompany.com"
+    },
+    {
+      "brand": "Hélas",
+      "host": "helascaps.com"
+    },
+    {
+      "brand": "Pas de Mer",
+      "host": "pasdemer.com"
+    },
+    {
+      "brand": "The Couture Club",
+      "host": "thecoutureclub.com"
+    },
+    {
+      "brand": "Raised by Wolves",
+      "host": "raisedbywolves.ca"
+    },
+    {
+      "brand": "Levents",
+      "host": "levents.asia"
+    },
+    {
+      "brand": "Degrey",
+      "host": "degrey.vn"
+    },
+    {
+      "brand": "Lady White Co.",
+      "host": "ladywhiteco.com"
+    },
+    {
+      "brand": "Unfortunate Portrait",
+      "host": "unfortunateportrait.com"
+    },
+    {
+      "brand": "Huffer",
+      "host": "huffer.co.nz"
+    },
+    {
+      "brand": "GX1000",
+      "host": "gx1000.com"
+    },
+    {
+      "brand": "JNCO",
+      "host": "jnco.com"
+    },
+    {
+      "brand": "Edikted",
+      "host": "edikted.com"
+    },
+    {
+      "brand": "REBEL8",
+      "host": "rebel8.com"
+    },
+    {
+      "brand": "Black Scale",
+      "host": "black-scale.com"
+    },
+    {
+      "brand": "Joe Freshgoods",
+      "host": "joefreshgoods.com"
+    },
+    {
+      "brand": "Welcome Skateboards",
+      "host": "welcomeskateboards.com"
+    },
+    {
+      "brand": "The Quiet Life",
+      "host": "thequietlife.com"
+    },
+    {
+      "brand": "Stay Home Club",
+      "host": "stayhomeclub.com"
+    },
+    {
+      "brand": "The People Vs",
+      "host": "thepeoplevs.com"
+    },
+    {
+      "brand": "Erigo",
+      "host": "erigostore.co.id"
+    },
+    {
+      "brand": "Bad Habits",
+      "host": "badhabitsstore.vn"
+    },
+    {
+      "brand": "Bluorng",
+      "host": "bluorng.com"
+    },
+    {
+      "brand": "Almost Gods",
+      "host": "almostgods.com"
+    },
+    {
+      "brand": "Jaywalking",
+      "host": "jaywalking.in"
+    },
+    {
+      "brand": "Bonkers Corner",
+      "host": "bonkerscorner.com"
+    },
+    {
+      "brand": "Fugazee",
+      "host": "fugazee.com"
+    },
+    {
+      "brand": "Urban Monkey",
+      "host": "urbanmonkey.com"
+    },
+    {
+      "brand": "Huemn",
+      "host": "huemn.in"
+    },
+    {
+      "brand": "Colorful Standard",
+      "host": "colorfulstandard.com"
+    },
+    {
+      "brand": "ARNE",
+      "host": "arneclo.com"
+    },
+    {
+      "brand": "Sexhippies",
+      "host": "sexhippies.com"
+    },
+    {
+      "brand": "LQQK Studio",
+      "host": "store.lqqkstudio.com"
+    },
+    {
+      "brand": "NASASEASONS",
+      "host": "nasaseasons.com"
+    },
+    {
+      "brand": "Jungles Jungles",
+      "host": "junglesjungles.com"
+    },
+    {
+      "brand": "Pestle & Mortar Clothing",
+      "host": "pestlemortarclothing.com"
+    },
+    {
+      "brand": "vaultroom",
+      "host": "vaultroom.shop"
+    },
+    {
+      "brand": "Atsuko",
+      "host": "atsuko.com"
+    },
+    {
+      "brand": "Hype.",
+      "host": "justhype.co.uk"
+    },
+    {
+      "brand": "Liquor N Poker",
+      "host": "liquornpoker.co.uk"
+    },
+    {
+      "brand": "40s & Shorties",
+      "host": "40sandshorties.com"
+    },
+    {
+      "brand": "Young & Reckless",
+      "host": "youngandreckless.com"
+    },
+    {
+      "brand": "DGK",
+      "host": "dgkallday.com"
+    },
+    {
+      "brand": "Grizzly Griptape",
+      "host": "grizzlygriptape.com"
+    },
+    {
+      "brand": "DOPE",
+      "host": "dope.com"
+    },
+    {
+      "brand": "Atelier New Regime",
+      "host": "ateliernewregime.com"
+    },
+    {
+      "brand": "Kaotiko",
+      "host": "kaotikobcn.com"
+    },
+    {
+      "brand": "Dr. Denim",
+      "host": "drdenim.com"
+    },
+    {
+      "brand": "Bisous Skateboards",
+      "host": "bisousskateboards.com"
+    },
+    {
+      "brand": "SWE",
+      "host": "swe.vn"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",
