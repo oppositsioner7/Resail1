@@ -3,7 +3,7 @@
   "id": "braveststudios.com:15423090229428",
   "brand": "Bravest Studios",
   "title": "Mystery Shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 98.0,
   "compareAt": null,
@@ -31,13 +31,13 @@
    "SS25"
   ],
   "publishedAt": "2026-12-10T16:26:30-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15418100678836",
   "brand": "Bravest Studios",
   "title": "Mystery shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 60.0,
   "compareAt": null,
@@ -65,7 +65,7 @@
    "SS25"
   ],
   "publishedAt": "2026-12-10T16:26:24-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8120850219188",
@@ -96,7 +96,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-27T14:40:58-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15414614098100",
@@ -125,7 +125,7 @@
    "shopchannelonly"
   ],
   "publishedAt": "2026-11-27T12:03:45-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15414614229172",
@@ -156,7 +156,7 @@
    "shopchannelonly"
   ],
   "publishedAt": "2026-11-27T11:37:56-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15417785450676",
@@ -185,7 +185,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:17-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15411768262836",
@@ -216,7 +216,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:42:16-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15408507257012",
@@ -247,7 +247,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:42:16-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15408506962100",
@@ -278,7 +278,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:42:15-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406854176948",
@@ -309,7 +309,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:14-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406852538548",
@@ -340,7 +340,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:13-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406607663284",
@@ -378,7 +378,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-11-26T09:42:12-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15405379977396",
@@ -412,7 +412,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:11-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15402215178420",
@@ -440,7 +440,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:10-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399504281780",
@@ -472,7 +472,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:42:09-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399503003828",
@@ -504,13 +504,13 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:42:08-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15408507191476",
   "brand": "Bravest Studios",
   "title": "Cargo Dagger Hoodie",
-  "kind": "hoodie",
+  "kind": "pants",
   "type": "2 Discontinued Hoodie",
   "price": 152.0,
   "compareAt": null,
@@ -535,7 +535,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:37:07-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406854439092",
@@ -567,7 +567,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:37:06-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406853685428",
@@ -597,7 +597,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:37:05-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406852898996",
@@ -628,7 +628,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:37:04-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406852243636",
@@ -659,7 +659,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:37:03-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15404930695348",
@@ -691,7 +691,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:37:02-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15402215243956",
@@ -723,7 +723,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:37:01-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15402215211188",
@@ -754,7 +754,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:37:00-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15401776414900",
@@ -793,7 +793,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-11-26T09:36:59-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399503986868",
@@ -825,7 +825,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-26T09:36:58-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399502741684",
@@ -856,7 +856,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:36:57-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399502512308",
@@ -888,7 +888,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:36:55-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15397583683764",
@@ -927,7 +927,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-11-26T09:36:54-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15395936141492",
@@ -966,7 +966,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-11-26T09:36:53-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393832140980",
@@ -998,7 +998,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:36:52-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8120850186420",
@@ -1030,7 +1030,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-26T09:36:51-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15407374172340",
@@ -1068,7 +1068,7 @@
    "unreleased"
   ],
   "publishedAt": "2026-11-20T16:45:23-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8119263428788",
@@ -1100,7 +1100,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-20T16:43:54-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15407374401716",
@@ -1138,13 +1138,13 @@
    "unreleased"
   ],
   "publishedAt": "2026-11-20T16:29:47-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8115764297908",
   "brand": "Bravest Studios",
   "title": "Blue Clay Shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -1173,7 +1173,7 @@
    "silktiktok"
   ],
   "publishedAt": "2026-11-20T10:27:52-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393831944372",
@@ -1205,7 +1205,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-06T15:28:57-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393832009908",
@@ -1237,7 +1237,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-06T15:28:53-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15394781757620",
@@ -1267,7 +1267,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-06T15:23:37-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15394781692084",
@@ -1299,7 +1299,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-06T15:23:36-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15394781626548",
@@ -1330,7 +1330,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-06T15:23:35-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393832239284",
@@ -1360,7 +1360,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-06T15:23:34-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393832206516",
@@ -1390,7 +1390,7 @@
    "SS26"
   ],
   "publishedAt": "2026-11-06T15:23:33-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15393831846068",
@@ -1422,7 +1422,7 @@
    "vault"
   ],
   "publishedAt": "2026-11-06T15:23:31-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15406540554420",
@@ -1453,7 +1453,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-30T13:57:08-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15404930597044",
@@ -1484,7 +1484,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-30T13:57:07-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15394781561012",
@@ -1513,7 +1513,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-30T13:57:03-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399504937140",
@@ -1545,7 +1545,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-16T13:50:01-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:15399504609460",
@@ -1577,7 +1577,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-16T13:50:00-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8486742851764",
@@ -1616,13 +1616,13 @@
    "unreleased"
   ],
   "publishedAt": "2026-10-16T13:49:59-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8100181278900",
   "brand": "Bravest Studios",
   "title": "Camo Patches Bomber Jacket",
-  "kind": "hoodie",
+  "kind": "jacket",
   "type": "2 Discontinued Hoodie",
   "price": 216.0,
   "compareAt": null,
@@ -1649,7 +1649,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-16T13:49:58-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8096384090292",
@@ -1680,13 +1680,13 @@
    "SS26"
   ],
   "publishedAt": "2026-10-16T13:49:56-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8031454167220",
   "brand": "Bravest Studios",
   "title": "Green Italy Windbreaker",
-  "kind": "hoodie",
+  "kind": "jacket",
   "type": "2 Discontinued Hoodie",
   "price": 172.0,
   "compareAt": null,
@@ -1710,7 +1710,7 @@
    "SS26"
   ],
   "publishedAt": "2026-10-16T13:49:55-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729307316",
@@ -1742,7 +1742,7 @@
    "vault"
   ],
   "publishedAt": "2026-10-06T16:26:32-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729471156",
@@ -1775,13 +1775,13 @@
    "SS25"
   ],
   "publishedAt": "2026-10-06T16:24:00-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8115750011060",
   "brand": "Bravest Studios",
   "title": "Brazil Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -1815,7 +1815,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-25T13:49:07-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042229694644",
@@ -1849,7 +1849,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-16T18:07:06-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068728258740",
@@ -1883,7 +1883,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-16T17:18:35-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068728619188",
@@ -1913,7 +1913,7 @@
    "SS25"
   ],
   "publishedAt": "2026-09-16T17:18:27-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8116052492468",
@@ -1950,7 +1950,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-16T17:13:36-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7996086321332",
@@ -1977,7 +1977,7 @@
    "silktiktok"
   ],
   "publishedAt": "2026-09-15T19:26:40-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8117259174068",
@@ -2016,7 +2016,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-11T13:39:29-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8096384647348",
@@ -2047,7 +2047,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-11T13:39:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8094289690804",
@@ -2078,7 +2078,7 @@
    "SS26"
   ],
   "publishedAt": "2026-09-11T13:39:26-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7996086419636",
@@ -2110,7 +2110,7 @@
    "silktiktok"
   ],
   "publishedAt": "2026-09-09T13:34:32-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8089867649204",
@@ -2148,7 +2148,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-08-28T13:50:17-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729798836",
@@ -2182,7 +2182,7 @@
    "SS26"
   ],
   "publishedAt": "2026-08-28T13:50:14-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068728783028",
@@ -2219,7 +2219,7 @@
    "SS26"
   ],
   "publishedAt": "2026-08-28T13:50:09-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068728520884",
@@ -2255,7 +2255,7 @@
    "SS26"
   ],
   "publishedAt": "2026-08-28T13:50:06-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8094287659188",
@@ -2285,13 +2285,13 @@
    "SS26"
   ],
   "publishedAt": "2026-08-28T13:50:02-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729209012",
   "brand": "Bravest Studios",
   "title": "Breathe Flip Flops",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 88.0,
   "compareAt": null,
@@ -2317,7 +2317,7 @@
    "SS26"
   ],
   "publishedAt": "2026-08-14T13:48:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042228416692",
@@ -2350,7 +2350,7 @@
    "unreleased"
   ],
   "publishedAt": "2026-07-31T13:46:16-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8084689780916",
@@ -2381,7 +2381,7 @@
    "SS26"
   ],
   "publishedAt": "2026-07-24T13:50:29-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8084689715380",
@@ -2412,7 +2412,7 @@
    "SS26"
   ],
   "publishedAt": "2026-07-24T13:50:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8076347048116",
@@ -2445,7 +2445,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:26-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8076347015348",
@@ -2477,7 +2477,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:25-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8076346851508",
@@ -2507,13 +2507,13 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:23-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729700532",
   "brand": "Bravest Studios",
   "title": "White All Star Jersey Tee",
-  "kind": "tee",
+  "kind": "sneaker",
   "type": "T-Shirt",
   "price": 74.0,
   "compareAt": null,
@@ -2539,7 +2539,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:22-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729667764",
@@ -2569,7 +2569,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:20-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729634996",
@@ -2599,7 +2599,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:19-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729503924",
@@ -2632,7 +2632,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-24T13:50:17-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068727505076",
@@ -2667,7 +2667,7 @@
    "SS26"
   ],
   "publishedAt": "2026-07-24T13:50:16-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068727111860",
@@ -2701,13 +2701,13 @@
    "SS25"
   ],
   "publishedAt": "2026-07-24T13:50:14-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042232185012",
   "brand": "Bravest Studios",
   "title": "Black 2016 Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -2736,7 +2736,7 @@
    "SS26"
   ],
   "publishedAt": "2026-07-10T13:50:14-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8066377646260",
@@ -2767,7 +2767,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-03T11:46:25-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042233200820",
@@ -2803,7 +2803,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-07-03T11:46:21-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042227695796",
@@ -2833,7 +2833,7 @@
    "tees"
   ],
   "publishedAt": "2026-07-03T11:46:13-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729405620",
@@ -2864,7 +2864,7 @@
    "vault"
   ],
   "publishedAt": "2026-07-03T11:46:08-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7900874145972",
@@ -2895,7 +2895,7 @@
    "silktiktok"
   ],
   "publishedAt": "2026-07-01T12:35:49-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068729241780",
@@ -2930,7 +2930,7 @@
    "vault"
   ],
   "publishedAt": "2026-06-26T13:52:15-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8068727963828",
@@ -2960,7 +2960,7 @@
    "SS26"
   ],
   "publishedAt": "2026-06-26T13:46:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042233659572",
@@ -2990,7 +2990,7 @@
    "SS26"
   ],
   "publishedAt": "2026-05-22T14:03:53-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042234085556",
@@ -3020,13 +3020,13 @@
    "SS26"
   ],
   "publishedAt": "2026-05-22T13:31:58-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7991825399988",
   "brand": "Bravest Studios",
   "title": "Glo Gang Suede Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -3045,13 +3045,13 @@
    "silktiktok"
   ],
   "publishedAt": "2026-05-07T13:43:42-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7918089732276",
   "brand": "Bravest Studios",
   "title": "Chief Keef Glorange Bear Claws",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -3086,13 +3086,13 @@
    "SS25"
   ],
   "publishedAt": "2026-05-07T13:12:44-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7991838441652",
   "brand": "Bravest Studios",
   "title": "Chief Keef Tiger Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -3113,13 +3113,13 @@
    "silktiktok"
   ],
   "publishedAt": "2026-05-07T13:07:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8020257964212",
   "brand": "Bravest Studios",
   "title": "Fawn Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -3152,7 +3152,7 @@
    "SS26"
   ],
   "publishedAt": "2026-04-24T13:51:32-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028489285812",
@@ -3186,7 +3186,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-16T12:36:05-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028489056436",
@@ -3217,7 +3217,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-16T12:36:01-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028488728756",
@@ -3250,7 +3250,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-16T12:34:24-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042453106868",
@@ -3289,7 +3289,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2026-04-16T12:32:38-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042230939828",
@@ -3319,7 +3319,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-13T14:29:35-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042231267508",
@@ -3352,7 +3352,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-13T14:29:26-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028488663220",
@@ -3382,7 +3382,7 @@
    "vault"
   ],
   "publishedAt": "2026-04-13T14:28:50-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8042231791796",
@@ -3416,13 +3416,13 @@
    "vault"
   ],
   "publishedAt": "2026-04-13T14:28:35-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7998745149620",
   "brand": "Bravest Studios",
   "title": "Monster Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -3453,13 +3453,13 @@
    "silktiktok"
   ],
   "publishedAt": "2026-04-03T13:51:20-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8032981319860",
   "brand": "Bravest Studios",
   "title": "2016 Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -3489,7 +3489,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-27T13:54:57-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028497182900",
@@ -3521,7 +3521,7 @@
    "vault"
   ],
   "publishedAt": "2026-03-20T13:53:58-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8028496265396",
@@ -3552,7 +3552,7 @@
    "vault"
   ],
   "publishedAt": "2026-03-20T13:53:57-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8027873280180",
@@ -3587,7 +3587,7 @@
    "SS26"
   ],
   "publishedAt": "2026-03-20T13:53:55-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8021035450548",
@@ -3632,13 +3632,13 @@
    "unreleased"
   ],
   "publishedAt": "2026-03-13T13:51:37-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8023828791476",
   "brand": "Bravest Studios",
   "title": "Cognac Bag Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -3661,13 +3661,13 @@
    "SS26"
   ],
   "publishedAt": "2026-03-06T13:54:33-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7946810556596",
   "brand": "Bravest Studios",
   "title": "Rock Shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 135.0,
   "compareAt": null,
@@ -3689,7 +3689,7 @@
    "SS25"
   ],
   "publishedAt": "2026-03-06T13:54:30-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8021037154484",
@@ -3734,7 +3734,7 @@
    "unreleased"
   ],
   "publishedAt": "2026-02-27T13:59:45-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8027105329332",
@@ -3772,7 +3772,7 @@
    "SS26"
   ],
   "publishedAt": "2026-02-20T12:25:53-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8027105624244",
@@ -3806,7 +3806,7 @@
    "tees"
   ],
   "publishedAt": "2026-02-20T11:30:10-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8023844880564",
@@ -3839,13 +3839,13 @@
    "SS26"
   ],
   "publishedAt": "2026-02-20T11:30:08-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8022915514548",
   "brand": "Bravest Studios",
   "title": "Pink Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -3879,13 +3879,13 @@
    "SS26"
   ],
   "publishedAt": "2026-02-13T13:55:22-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8019875954868",
   "brand": "Bravest Studios",
   "title": "Pink Wing Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 160.0,
   "compareAt": null,
@@ -3914,7 +3914,7 @@
    "wing boots"
   ],
   "publishedAt": "2026-02-06T13:55:09-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8022408036532",
@@ -3942,13 +3942,13 @@
    "SS26"
   ],
   "publishedAt": "2026-01-30T13:57:05-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8023828824244",
   "brand": "Bravest Studios",
   "title": "Purple Snakeskin Bag Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -3977,7 +3977,7 @@
    "SS26"
   ],
   "publishedAt": "2026-01-23T13:43:37-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8021495087284",
@@ -4008,7 +4008,7 @@
    "vault"
   ],
   "publishedAt": "2026-01-16T13:26:11-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8021491744948",
@@ -4043,13 +4043,13 @@
    "SS26"
   ],
   "publishedAt": "2026-01-16T13:26:08-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8020772454580",
   "brand": "Bravest Studios",
   "title": "Fronto Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 135.0,
   "compareAt": null,
@@ -4073,13 +4073,13 @@
    "SS26"
   ],
   "publishedAt": "2026-01-09T14:15:49-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8019875791028",
   "brand": "Bravest Studios",
   "title": "Black Wing Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 160.0,
   "compareAt": null,
@@ -4101,13 +4101,13 @@
    "wing boots"
   ],
   "publishedAt": "2026-01-02T12:05:36-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7983941386420",
   "brand": "Bravest Studios",
   "title": "Red Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -4141,7 +4141,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-12-26T13:46:34-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8015409184948",
@@ -4179,7 +4179,7 @@
    "SS26"
   ],
   "publishedAt": "2025-12-19T13:39:50-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8012267389108",
@@ -4218,7 +4218,7 @@
    "shop all"
   ],
   "publishedAt": "2025-12-19T13:39:43-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8015407218868",
@@ -4250,7 +4250,7 @@
    "SS26"
   ],
   "publishedAt": "2025-12-19T13:39:39-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8015406366900",
@@ -4286,7 +4286,7 @@
    "SS26"
   ],
   "publishedAt": "2025-12-19T13:39:33-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8012267094196",
@@ -4325,7 +4325,7 @@
    "r-8/28/26"
   ],
   "publishedAt": "2025-12-19T13:39:30-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8015407415476",
@@ -4357,13 +4357,13 @@
    "SS26"
   ],
   "publishedAt": "2025-12-19T13:39:26-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8009885876404",
   "brand": "Bravest Studios",
   "title": "Wing Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 160.0,
   "compareAt": null,
@@ -4394,13 +4394,13 @@
    "wing boots"
   ],
   "publishedAt": "2025-12-12T13:45:31-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7993559941300",
   "brand": "Bravest Studios",
   "title": "Black Clay Shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -4428,7 +4428,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-11-16T13:52:52-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8004822433972",
@@ -4465,7 +4465,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-11-14T12:29:01-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8004815782068",
@@ -4493,7 +4493,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-11-14T12:29:00-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8004813324468",
@@ -4528,7 +4528,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-11-14T12:28:59-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:8004811030708",
@@ -4564,7 +4564,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-11-14T12:28:58-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7996947529908",
@@ -4592,7 +4592,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-11-14T12:28:57-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7919752315060",
@@ -4617,7 +4617,7 @@
    "notrunnersync"
   ],
   "publishedAt": "2025-11-06T13:04:52-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7919750611124",
@@ -4641,7 +4641,7 @@
    "notrunnersync"
   ],
   "publishedAt": "2025-11-06T13:04:51-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7986845384884",
@@ -4668,7 +4668,7 @@
    "vault"
   ],
   "publishedAt": "2025-10-17T12:01:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7986836209844",
@@ -4699,7 +4699,7 @@
    "vault"
   ],
   "publishedAt": "2025-10-17T12:01:44-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7986835816628",
@@ -4729,7 +4729,7 @@
    "vault"
   ],
   "publishedAt": "2025-10-17T12:01:44-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7993556959412",
@@ -4763,7 +4763,7 @@
    "vault"
   ],
   "publishedAt": "2025-10-16T17:20:09-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7946828578996",
@@ -4807,7 +4807,7 @@
    "unreleased"
   ],
   "publishedAt": "2025-10-10T13:53:51-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985606820020",
@@ -4839,7 +4839,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-10-09T13:25:50-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985606164660",
@@ -4875,7 +4875,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-10-09T13:25:37-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7971130605748",
@@ -4910,13 +4910,13 @@
    "shop all"
   ],
   "publishedAt": "2025-10-09T13:25:21-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7986907709620",
   "brand": "Bravest Studios",
   "title": "Clay Shoe",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -4945,13 +4945,13 @@
    "silktiktok"
   ],
   "publishedAt": "2025-09-25T13:51:30-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7605045854388",
   "brand": "Bravest Studios",
   "title": "Black Suede Paisley Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -4981,7 +4981,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-09-23T13:36:01-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7971132145844",
@@ -5007,7 +5007,7 @@
    "r-9/12/25"
   ],
   "publishedAt": "2025-09-12T13:43:20-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7948111773876",
@@ -5038,7 +5038,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-09-12T13:42:46-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985608032436",
@@ -5077,7 +5077,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2025-09-12T13:37:35-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985607737524",
@@ -5111,7 +5111,7 @@
    "shop all"
   ],
   "publishedAt": "2025-09-12T13:37:34-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985606328500",
@@ -5144,7 +5144,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-09-12T13:37:29-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7985605804212",
@@ -5176,7 +5176,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-09-12T13:37:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7983258599604",
@@ -5208,13 +5208,13 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-09-12T13:37:27-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7982402338996",
   "brand": "Bravest Studios",
   "title": "Wheat Loafers",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -5241,7 +5241,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-08-29T12:34:10-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7980143902900",
@@ -5273,7 +5273,7 @@
    "tees"
   ],
   "publishedAt": "2025-08-15T13:50:15-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7980153077940",
@@ -5308,7 +5308,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-08-15T13:46:35-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7980140396724",
@@ -5338,7 +5338,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-08-15T13:46:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7980137414836",
@@ -5368,7 +5368,7 @@
    "SS25"
   ],
   "publishedAt": "2025-08-15T13:46:27-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7980358631604",
@@ -5399,7 +5399,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-08-13T13:22:49-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7964248670388",
@@ -5425,7 +5425,7 @@
    "tops"
   ],
   "publishedAt": "2025-07-11T12:30:37-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7964215410868",
@@ -5458,7 +5458,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-07-06T14:34:27-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7964199518388",
@@ -5489,13 +5489,13 @@
    "silktiktok"
   ],
   "publishedAt": "2025-07-06T14:34:04-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7968383991988",
   "brand": "Bravest Studios",
   "title": "Dark Leopard Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -5528,13 +5528,13 @@
    "silktiktok"
   ],
   "publishedAt": "2025-07-06T14:31:00-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7946828251316",
   "brand": "Bravest Studios",
   "title": "Leopard Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -5567,7 +5567,7 @@
    "SS25"
   ],
   "publishedAt": "2025-06-27T13:45:13-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7948114264244",
@@ -5597,7 +5597,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-06-20T13:46:30-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7948274630836",
@@ -5628,7 +5628,7 @@
    "SS25"
   ],
   "publishedAt": "2025-06-11T20:29:19-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7948274729140",
@@ -5658,7 +5658,7 @@
    "SS25"
   ],
   "publishedAt": "2025-06-11T20:29:10-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7942838124724",
@@ -5703,7 +5703,7 @@
    "unreleased"
   ],
   "publishedAt": "2025-05-16T13:48:24-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7944182759604",
@@ -5738,7 +5738,7 @@
    "SS25"
   ],
   "publishedAt": "2025-05-09T11:54:47-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7937301315764",
@@ -5771,7 +5771,7 @@
    "SS25"
   ],
   "publishedAt": "2025-05-09T11:54:46-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7942024626356",
@@ -5815,7 +5815,7 @@
    "unreleased"
   ],
   "publishedAt": "2025-05-02T13:23:56-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7937301840052",
@@ -5847,13 +5847,13 @@
    "SS25"
   ],
   "publishedAt": "2025-05-02T13:23:48-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7900879847604",
   "brand": "Bravest Studios",
   "title": "White Snakeskin Bag Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -5884,13 +5884,13 @@
    "SS25"
   ],
   "publishedAt": "2025-04-25T12:29:37-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7900879749300",
   "brand": "Bravest Studios",
   "title": "Black Bag Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -5919,13 +5919,13 @@
    "SS25"
   ],
   "publishedAt": "2025-04-25T12:29:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7940598661300",
   "brand": "Bravest Studios",
   "title": "Bag Clogs (Two Colorways)",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 108.0,
   "compareAt": null,
@@ -5954,7 +5954,7 @@
    "SS25"
   ],
   "publishedAt": "2025-04-24T09:51:07-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7937297612980",
@@ -5993,7 +5993,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-04-11T13:38:28-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7936141426868",
@@ -6030,7 +6030,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2025-04-04T13:26:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7936141230260",
@@ -6067,7 +6067,7 @@
    "wdwfactory"
   ],
   "publishedAt": "2025-04-04T13:26:44-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7936139067572",
@@ -6099,7 +6099,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-04-04T13:26:42-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7934812553396",
@@ -6130,7 +6130,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-04-04T13:26:42-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7883875614900",
@@ -6156,7 +6156,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-03-28T13:30:45-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7901225287860",
@@ -6181,13 +6181,13 @@
    "sale25"
   ],
   "publishedAt": "2025-03-24T16:37:11-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7923578241204",
   "brand": "Bravest Studios",
   "title": "Black Bear Claw Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -6211,13 +6211,13 @@
    "silktiktok"
   ],
   "publishedAt": "2025-03-14T10:36:46-04:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7911105822900",
   "brand": "Bravest Studios",
   "title": "Chief Boot Black",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 135.0,
   "compareAt": null,
@@ -6236,13 +6236,13 @@
    "SS25"
   ],
   "publishedAt": "2025-02-27T13:50:00-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7923577684148",
   "brand": "Bravest Studios",
   "title": "Brown Bear Claw Boots",
-  "kind": "boot",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 115.0,
   "compareAt": null,
@@ -6268,7 +6268,7 @@
    "shoes"
   ],
   "publishedAt": "2025-02-21T13:43:51-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7922395513012",
@@ -6302,7 +6302,7 @@
    "r-4/17/26"
   ],
   "publishedAt": "2025-02-21T13:43:50-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7922395185332",
@@ -6333,7 +6333,7 @@
    "r-4/11/25"
   ],
   "publishedAt": "2025-02-21T13:43:49-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7911378288820",
@@ -6366,7 +6366,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2025-02-21T13:43:45-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7900874342580",
@@ -6398,13 +6398,13 @@
    "silktiktok"
   ],
   "publishedAt": "2025-02-21T13:43:44-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7840307019956",
   "brand": "Bravest Studios",
   "title": "Red Foot Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -6428,7 +6428,7 @@
    "silktiktok"
   ],
   "publishedAt": "2025-02-06T13:43:47-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7907722231988",
@@ -6463,13 +6463,13 @@
    "SS25"
   ],
   "publishedAt": "2025-01-24T13:39:32-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7806804230324",
   "brand": "Bravest Studios",
   "title": "Green Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6502,13 +6502,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-12-13T12:18:35-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7806804492468",
   "brand": "Bravest Studios",
   "title": "Purple Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6541,13 +6541,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-12-13T12:18:17-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7871628345524",
   "brand": "Bravest Studios",
   "title": "Toe Slides",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -6578,13 +6578,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-12-12T13:24:14-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7742601068724",
   "brand": "Bravest Studios",
   "title": "Foot Clogs",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -6615,7 +6615,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-27T16:59:47-05:00",
-  "checkedAt": "2026-12-24T05:57:52Z"
+  "checkedAt": "2026-12-24T13:44:29Z"
  },
  {
   "id": "braveststudios.com:7870936678580",
@@ -6642,7 +6642,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-23T11:03:16-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7883334975668",
@@ -6673,7 +6673,7 @@
    "tempinventoryrev12525"
   ],
   "publishedAt": "2024-11-21T13:24:20-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7870934450356",
@@ -6701,13 +6701,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-21T13:24:05-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7720039121076",
   "brand": "Bravest Studios",
   "title": "Blue Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6743,13 +6743,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-15T13:45:22-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7720038170804",
   "brand": "Bravest Studios",
   "title": "Grey Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6784,13 +6784,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-15T13:45:21-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7880912928948",
   "brand": "Bravest Studios",
   "title": "Brown Toe Slides",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 110.0,
   "compareAt": null,
@@ -6813,7 +6813,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-11-08T13:44:56-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7627686641844",
@@ -6850,7 +6850,7 @@
    "shorts"
   ],
   "publishedAt": "2024-10-18T13:52:33-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7861893726388",
@@ -6880,7 +6880,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-10-18T13:29:44-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7432445690036",
@@ -6914,13 +6914,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-10-18T13:29:39-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7666308939956",
   "brand": "Bravest Studios",
   "title": "Black Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6952,13 +6952,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-10-04T12:29:18-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7531913380020",
   "brand": "Bravest Studios",
   "title": "White Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -6994,13 +6994,13 @@
    "silktiktok"
   ],
   "publishedAt": "2024-10-04T12:29:17-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7464004452532",
   "brand": "Bravest Studios",
   "title": "Brown Bear Claw Mules",
-  "kind": "other",
+  "kind": "sneaker",
   "type": "Shoes",
   "price": 125.0,
   "compareAt": null,
@@ -7034,7 +7034,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-10-04T12:29:16-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7848396587188",
@@ -7072,7 +7072,7 @@
    "shorts"
   ],
   "publishedAt": "2024-09-20T13:53:12-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7673658540212",
@@ -7118,7 +7118,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-09-20T13:53:08-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7673655263412",
@@ -7167,7 +7167,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-09-20T13:53:07-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7630922514612",
@@ -7216,7 +7216,7 @@
    "vault"
   ],
   "publishedAt": "2024-09-20T13:53:05-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7673656279220",
@@ -7248,7 +7248,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-09-01T17:30:35-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7819453661364",
@@ -7287,7 +7287,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-08-16T13:44:38-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7817486205108",
@@ -7321,7 +7321,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-08-16T13:44:27-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7161862881460",
@@ -7357,7 +7357,7 @@
    "r-7/22/22-2"
   ],
   "publishedAt": "2024-06-21T13:11:04-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7382737223860",
@@ -7390,7 +7390,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-06-14T13:20:13-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7708743008436",
@@ -7419,7 +7419,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-06-07T13:29:19-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702327099572",
@@ -7446,7 +7446,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-06-07T13:29:12-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702336602292",
@@ -7474,7 +7474,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:49-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702333259956",
@@ -7502,7 +7502,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:47-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702331654324",
@@ -7531,7 +7531,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:46-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702328410292",
@@ -7563,7 +7563,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:44-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702325166260",
@@ -7592,7 +7592,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:43-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7702322872500",
@@ -7620,7 +7620,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:41-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7646603673780",
@@ -7647,7 +7647,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-24T13:16:40-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7613185884340",
@@ -7674,7 +7674,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-05-23T12:50:35-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7613207412916",
@@ -7702,7 +7702,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-05-23T12:50:07-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7646605934772",
@@ -7730,7 +7730,7 @@
    "unreleased"
   ],
   "publishedAt": "2024-05-17T13:24:26-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7613188833460",
@@ -7757,7 +7757,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-05-02T15:40:47-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7613205184692",
@@ -7786,7 +7786,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-04-30T14:16:53-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7553443954868",
@@ -7814,7 +7814,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-04-19T13:46:03-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7378011717812",
@@ -7850,7 +7850,7 @@
    "r-9/8/23"
   ],
   "publishedAt": "2024-04-19T13:45:58-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7553450967220",
@@ -7881,7 +7881,7 @@
    "summerpack"
   ],
   "publishedAt": "2024-04-05T13:34:10-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7553449885876",
@@ -7911,7 +7911,7 @@
    "summerpack"
   ],
   "publishedAt": "2024-04-05T13:34:08-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7403924521140",
@@ -7947,7 +7947,7 @@
    "summerpack"
   ],
   "publishedAt": "2024-04-05T13:34:05-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7382740205748",
@@ -7980,7 +7980,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-04-05T13:34:00-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7379425853620",
@@ -8015,7 +8015,7 @@
    "shorts"
   ],
   "publishedAt": "2024-03-08T13:39:05-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7361422688436",
@@ -8049,7 +8049,7 @@
    "silktiktok"
   ],
   "publishedAt": "2024-03-08T13:39:03-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7117989576884",
@@ -8083,7 +8083,7 @@
    "shipmonk"
   ],
   "publishedAt": "2024-03-08T13:39:01-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7111607386292",
@@ -8120,7 +8120,7 @@
    "r-5/13/22"
   ],
   "publishedAt": "2024-03-08T13:39:00-05:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  },
  {
   "id": "braveststudios.com:7378752667828",
@@ -8152,6 +8152,6 @@
    "silktiktok"
   ],
   "publishedAt": "2023-08-11T13:11:41-04:00",
-  "checkedAt": "2026-12-24T05:57:54Z"
+  "checkedAt": "2026-12-24T13:44:31Z"
  }
 ]
