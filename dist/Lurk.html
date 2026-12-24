@@ -747,41 +747,41 @@ const QSTOP=/^(с|со|и|в|во|на|для|под|из|от|без|по|ка�
 const TERMS=[
  [/^(худи|худак|худос|толстовк|кофт|hood(ie|y|ies)?|hooded)/,/hood/,'hoodie',1,'hoodie'],[/^(зип|зипк|zip|zipper|молни)/,/zip/,'hoodie',0,'zip'],
  [/^(свитшот|crewneck|sweatshirt)/,/sweatshirt|crew/,'hoodie',1,'sweatshirt'],
- [/^(футболк|тишк|футб|tee|tees|t-?shirts?)$/,/\btees?\b|t-?shirt|shirt/,'tee',1,'t-shirt'],[/^(лонгслив|long-?sleeve|longsleeve)/,/long ?sleeve|l\/s|\bls\b/,'tee',0,'long sleeve'],
- [/^(рубашк|shirt)$/,/shirt/,'tee',1,'shirt'],[/^(майк|tank)/,/tank|vest top|singlet/,'tee',0,'tank top'],[/^(поло|polo)/,/polo/,'tee',0,'polo'],
+ [/^(футболк|тишк|tees?$|t-?shirts?$)/,/\btees?\b|t-?shirt|shirt/,'tee',1,'t-shirt'],[/^(лонгслив|long-?sleeve|longsleeve)/,/long ?sleeve|l\/s|\bls\b/,'tee',0,'long sleeve'],
+ [/^(шерст|wool)/,/wool|merino/,'',0,'wool'],[/^(пальто|coat|тренч|trench)/,/coat|trench/,'jacket',0,'coat'],[/^(вельвет|corduroy|cord$)/,/corduroy|cord\b/,'',0,'corduroy'],[/^(флис|fleece)/,/fleece/,'',0,'fleece'],[/^(жилет|vest$|gilet)/,/vest|gilet/,'jacket',0,'vest'],[/^(фланел|flannel|клетч|plaid)/,/flannel|plaid|check/,'',0,'flannel'],[/^(рубашк|shirts?$)/,/(^|[^-])\bshirt|button[- ]?(up|down)|flannel|overshirt/,'tee',0,'shirt'],[/^(майк|tank)/,/tank|vest top|singlet/,'tee',0,'tank top'],[/^(поло|polo)/,/polo/,'tee',0,'polo'],
  [/^(джинс|jean|denim|деним)/,/jean|denim/,'pants',0,'jeans'],[/^(штан|брюк|pants|trouser)/,/pant|trouser|jean|cargo|jogger/,'pants',1,'pants'],
  [/^(спортивк|треник|джоггер|sweatpant|jogger)/,/sweat ?pant|jogger|track ?pant/,'pants',0,'sweatpants'],[/^(карго|cargo)/,/cargo/,'pants',0,'cargo'],[/^(шорт|short|jorts)/,/short|jort/,'pants',0,'shorts'],
  [/^(кед)/,/sneaker|chuck|all ?star|old skool|sk8|canvas shoe|plimsoll|trainer|schuh/,'sneaker',1,'sneakers'],
- [/^(кросс|кроссов|sneaker|trainer|shoes?)$/,/sneaker|trainer|shoe|schuh|zapatilla/,'sneaker',1,'sneakers'],
+ [/^(кроссовк|кроссы$|кросс$|кроссов$|sneakers?$|trainers?$|shoes?$)/,/sneaker|trainer|shoe|schuh|zapatilla/,'sneaker',1,'sneakers'],
  [/^(ботин|сапог|берц|угги|boots?)/,/boot|stiefel|bota/,'boot',1,'boots'],
- [/^(кожанк)/,/leather/,'jacket',0,'leather jacket'],[/^(куртк|jacket|джекет)/,/jacket|bomber|varsity|coat|parka|puffer/,'jacket',1,'jacket'],
+ [/^(кожанк)/,/leather/,'jacket',2,'leather jacket'],[/^(куртк|jacket|джекет)/,/jacket|bomber|varsity|coat|parka|puffer/,'jacket',1,'jacket'],
  [/^(бомбер|bomber)/,/bomber/,'jacket',0,'bomber'],[/^(варсити|varsity|letterman|колледж|бейсбольн)/,/varsity|letterman|baseball jacket/,'',0,'varsity'],
- [/^(пухов|puffer|down)$/,/puffer|down/,'jacket',0,'puffer'],[/^(ветровк|windbreaker)/,/windbreaker|track jacket|shell/,'jacket',0,'windbreaker'],
+ [/^(пухов|puffer|down$)/,/puffer|down/,'jacket',0,'puffer'],[/^(ветровк|windbreaker)/,/windbreaker|track jacket|shell/,'jacket',0,'windbreaker'],
  [/^(свитер|sweater|knit|вязан)/,/sweater|knit|jumper|mohair/,'',0,'knit'],[/^(мохер|mohair)/,/mohair/,'',0,'mohair'],
- [/^(сумк|bag)/,/bag|tote|clutch|purse/,'other',0,'bag'],[/^(клатч|clutch)/,/clutch/,'other',0,'clutch'],[/^(ремен|ремн|пояс|belt)/,/belt/,'other',0,'belt'],
- [/^(кепк|cap|бейсболк)/,/\bcap\b|hat/,'other',0,'cap'],[/^(шапк|beanie)/,/beanie/,'other',0,'beanie'],[/^(очк|sunglass)/,/sunglass|glasses/,'other',0,'sunglasses'],
+ [/^(сумк|bags?$)/,/bag|tote|clutch|purse/,'other',0,'bag'],[/^(клатч|clutch)/,/clutch/,'other',0,'clutch'],[/^(ремен|ремн|пояс|belt)/,/belt/,'other',0,'belt'],
+ [/^(кепк|caps?$|бейсболк)/,/\bcap\b|hat/,'other',0,'cap'],[/^(шапк|beanie)/,/beanie/,'other',0,'beanie'],[/^(очк|sunglass)/,/sunglass|glasses/,'other',0,'sunglasses'],
  [/^(заклеп|заклёп|шип|stud|spike|rivet)/,/\bstud(s|ded)?\b|spiked|rivet|nieten/,'',0,'studded'],[/^(страз|rhinestone|crystal)/,/rhinestone|crystal|strass/,'',0,'rhinestone'],
  [/^(принт|графи|graphic|print|рисун)/,/graphic|print|artwork/,'',0,'graphic'],[/^(вышив|embroider)/,/embroider/,'',0,'embroidered'],
- [/^(кож|leather)/,/leather|leder|cuero/,'',0,'leather'],[/^(замш|suede)/,/suede|wildleder/,'',0,'suede'],[/^(мех|fur|шерп|sherpa|shearling)/,/fur|sherpa|shearling/,'',0,'fur'],
+ [/^(кож(а|ан|ен)|leather)/,/leather|leder|cuero/,'',0,'leather'],[/^(замш|suede)/,/suede|wildleder/,'',0,'suede'],[/^(мех$|мехов|furr?y?$|шерп|sherpa|shearling)/,/fur|sherpa|shearling/,'',0,'fur'],
  [/^(потерт|потёрт|рван|distress|ripped|destroy|трэш|трешн)/,/distress|ripped|destroy|trash|thrash|worn|scuff/,'',0,'distressed'],
  [/^(вар[её]н|выбел|стиран|washed|faded|fade|bleach|отбел)/,/wash|fade|bleach|acid|stone/,'',0,'washed'],
  [/^(багги|baggy|широк|мешковат|wide|loose|оверсайз|oversize)/,/baggy|wide|loose|relaxed|barrel|oversize|boxy/,'',0,'baggy'],
  [/^(кл[её]ш|flare|flared|bootcut|буткат)/,/flare|boot ?cut/,'',0,'flare'],[/^(скинни|skinny|узк)/,/skinny|slim/,'',0,'skinny'],
  [/^(камуфл|камо|camo|camouflage|милитари|military)/,/camo|camouflage|military/,'',0,'camo'],[/^(леопард|leopard|cheetah)/,/leopard|cheetah/,'',0,'leopard'],
  [/^(зме[ий]|snake|python|питон)/,/snake|python/,'',0,'snake print'],[/^(череп|skull|скелет|skeleton)/,/skull|skeleton|bones/,'',0,'skull'],
- [/^(крест|cross)/,/cross/,'',0,'cross'],[/^(звезд|звёзд|star)/,/star/,'',0,'star'],[/^(сердц|сердеч|heart)/,/heart/,'',0,'heart'],
- [/^(пламя|огон|flame|fire)/,/flame|fire/,'',0,'flame'],[/^(аниме|anime|манга)/,/anime|manga/,'',0,'anime'],[/^(групп|band|рок|rock|метал|metal|tour|тур)$/,/band|rock|metal|tour|concert/,'',0,'band'],
- [/^(готик|гот|goth|gothic)$/,/goth/,'',0,'gothic'],[/^(гранж|grunge)/,/grunge/,'',0,'grunge'],[/^(y2k|нулев|2000)/,/y2k|2000s|00s/,'',0,'y2k'],
+ [/^(крест|cross$|crosses$)/,/cross/,'',0,'cross'],[/^(звезд|звёзд|stars?$)/,/star/,'',0,'star'],[/^(сердц|сердеч|heart)/,/heart/,'',0,'heart'],
+ [/^(пламя|огон|flame|fire)/,/flame|fire/,'',0,'flame'],[/^(аниме|anime|манга)/,/anime|manga/,'',0,'anime'],[/^(групп|bands?$|рок$|rock$|метал|metal$|tour$|тур$)/,/band|rock|metal|tour|concert/,'',0,'band'],
+ [/^(готик|гот$|goth)/,/goth/,'',0,'gothic'],[/^(гранж|grunge)/,/grunge/,'',0,'grunge'],[/^(y2k|нулев|2000)/,/y2k|2000s|00s/,'',0,'y2k'],
  [/^(винтаж|vintage|vtg|ретро|retro)/,/vintage|vtg|retro|90s|00s/,'',0,'vintage'],[/^(хеви|heavyweight|плотн)/,/heavyweight|heavy/,'',0,'heavyweight'],
- [/^(цеп|chain)/,/chain/,'',0,'chain'],[/^(платформ|platform|chunky|массивн)/,/platform|chunky/,'',0,'platform'],
- [/^(высок|high-?top|hi)$/,/high|hi-top|hi top|\bhi\b/,'',0,'high top'],[/^(низк|low-?top|low)$/,/\blow\b/,'',0,'low top'],
- [/^(ч[её]рн|black|blk)/,/black|schwarz|negro|noir/,'',0,'black'],[/^(бел|white)/,/white|weiss|weiß|blanco|cream|ivory|off white/,'',0,'white'],
- [/^(сер|grey|gray)/,/gr[ae]y|charcoal|grau/,'',0,'grey'],[/^(син|голуб|blue|navy|indigo)/,/blue|navy|indigo|blau/,'',0,'blue'],
- [/^(красн|red)$/,/\bred\b|rot\b|rojo/,'',0,'red'],[/^(розов|pink)/,/pink|rosa/,'',0,'pink'],[/^(зел[её]н|green|olive|хаки|khaki)/,/green|olive|khaki|grün/,'',0,'green'],
- [/^(бежев|beige|cream|tan)/,/beige|cream|tan\b|sand|ecru/,'',0,'beige'],[/^(коричн|brown)/,/brown|chocolate|braun/,'',0,'brown'],
+ [/^(цеп(ь|и|ям|очк)|chains?$)/,/chain/,'',0,'chain'],[/^(платформ|platform|chunky|массивн)/,/platform|chunky/,'',0,'platform'],
+ [/^(высок|high-?tops?$|hi$)/,/high|hi-top|hi top|\bhi\b/,'',0,'high top'],[/^(низк|low-?tops?$|low$)/,/\blow\b/,'',0,'low top'],
+ [/^(ч[её]рн|black|blk)/,/black|schwarz|negro|noir/,'',0,'black'],[/^(бел(ый|ая|ое|ые|ого|ую|ой|ых)$|white)/,/white|weiss|weiß|blanco|cream|ivory|off white/,'',0,'white'],
+ [/^(сер(ый|ая|ое|ые|ого|ую|ой|ых)$|grey|gray)/,/gr[ae]y|charcoal|grau/,'',0,'grey'],[/^(син(ий|яя|ее|ие|его|юю)$|голуб|blue|navy|indigo)/,/blue|navy|indigo|blau/,'',0,'blue'],
+ [/^(красн|red$)/,/\bred\b|rot\b|rojo/,'',0,'red'],[/^(розов|pink)/,/pink|rosa/,'',0,'pink'],[/^(зел[её]н|green|olive|хаки|khaki)/,/green|olive|khaki|grün/,'',0,'green'],
+ [/^(бежев|beige|cream|tan$)/,/beige|cream|tan\b|sand|ecru/,'',0,'beige'],[/^(коричн|brown)/,/brown|chocolate|braun/,'',0,'brown'],
  [/^(бордов|burgundy|maroon|вишн)/,/burgundy|maroon|oxblood|wine|bordeaux/,'',0,'burgundy'],[/^(фиолет|purple)/,/purple|violet|lila/,'',0,'purple'],[/^(ж[её]лт|yellow)/,/yellow|gelb/,'',0,'yellow'],
  [/^(серебр|silver)/,/silver/,'',0,'silver'],[/^(золот|gold)/,/gold/,'',0,'gold']];
-const termOf=w=>{for(const t of TERMS)if(t[0].test(w))return {n:t[1],k:t[2],ko:!!t[3],en:t[4]};return null};
+const termOf=w=>{for(const t of TERMS)if(t[0].test(w))return {n:t[1],k:t[2],ko:t[3]===1,both:t[3]===2,en:t[4]};return null};
 const QC=new Map();let LIT='';
 function qparse(q){q=ruModel(String(q||'').trim());const ck=(LIT===q?'!':'')+q;if(QC.has(ck))return QC.get(ck);
  const raw=nrm(q).split(/[\s,]+/).filter(Boolean).slice(0,8);const toks=raw.map(lat);const L=bix();let best=null;
@@ -800,11 +800,11 @@ function qparse(q){q=ruModel(String(q||'').trim());const ck=(LIT===q?'!':'')+q;i
  const tk=terms.find(t=>t&&t.k&&t.k!=='other'&&t.ko)||terms.find(t=>t&&t.k);
  const R={q,era,ext:[...rest.map((w,i)=>terms[i]?terms[i].en:EN[SYN[w]]||w),...era].join(' '),br:best?best.e:null,exact:!!best&&best.sc===1,name:best?best.e.name:'',keys,raw,rest,terms,kind:tk?tk.k:SYN[rest.find(x=>SYN[x])]||null,alts:rest.map(altsOf),
   arch:/(^|\D)(19[6-9]\d|200\d|201\d)(\D|$)|\b(aw|fw|ss)\s?'?\d{2}\b|архив|archive|vintage|винтаж|стар(ая|ые|ый)|grail|runway|подиум/i.test(q)};
- if(QC.size>300)QC.clear();QC.set(ck,R);return R}
+ R.loose=!!R.br||terms.some(Boolean);if(QC.size>300)QC.clear();QC.set(ck,R);return R}
 function brandHit(x,Q){const b=x._bc||(x._bc=cmp(x.b));for(const k of Q.keys)if(b===k||(k.length>=4&&b.startsWith(k)))return true;
  const h=x._hc||(x._hc=cmp(x.n));for(const k of Q.keys)if(k.length>=6&&!COLK.has(k)&&h.includes(k))return true;return false}
 const COLK=new Set(['offwhite','offwhites','naturalwhite','offblack']);
-function qHit(x,Q,h){if(Q.br&&!brandHit(x,Q))return false;return Q.rest.every((y,i)=>{const t=Q.terms&&Q.terms[i];if(t)return t.n.test(h)||(t.ko&&x.k===t.k);return Q.alts[i].some(a=>h.includes(a))||(Q.kind&&SYN[y]===Q.kind&&x.k===Q.kind)})}
+function qHit(x,Q,h){if(Q.br&&!brandHit(x,Q))return false;return Q.rest.every((y,i)=>{const t=Q.terms&&Q.terms[i];if(t)return t.both?t.n.test(h)&&x.k===t.k:t.n.test(h)||(t.ko&&x.k===t.k);return Q.alts[i].some(a=>h.includes(a))||(Q.kind&&SYN[y]===Q.kind&&x.k===Q.kind)||(Q.loose&&/[а-яё]/.test(y)&&!SYN[y])})}
 function plainHit(x,q,h){const w=nrm(q.trim()).split(/\s+/).filter(Boolean);const k=SYN[w.find(y=>SYN[y])]||null;return w.length&&w.every(y=>h.includes(y)||(k&&SYN[y]===k&&x.k===k))}
 function rpSearch(q){const Q=qparse(q);if(!Q.br&&!Q.rest.length)return [];const H=x=>x._h||(x._h=nrm(x.b+' '+x.n+' '+x.k+' '+(x.st||'')));
  const r=RP.filter(x=>qHit(x,Q,H(x)));return r.length||!Q.br||Q.exact?r:RP.filter(x=>plainHit(x,q,H(x)))}
