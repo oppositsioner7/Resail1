@@ -1,0 +1,59 @@
+[
+ {
+  "name": "SUMSHITIFOUND",
+  "aliases": [
+   "sumshitifound",
+   "Sum Shit I Found"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "Abe Lange",
+  "segment": "indie-insta",
+  "tags": [
+   "vintage",
+   "archive",
+   "grunge",
+   "y2k",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "sumshitifound.com",
+  "instagram": "sumshitifound",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference. Vintage and archive store run by Abe Lange (@sumshitifound, cofounder of Distressed Fest) per a Highsnobiety interview; sells 2000s vintage (Champion, band tees) on sumshitifound.com."
+ },
+ {
+  "name": "Satoshi Nakamoto",
+  "aliases": [
+   "Satoshi Nakamoto Clothing",
+   "SatoshiNakamoto.cloud"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "Los Angeles",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "street",
+   "grunge",
+   "moto",
+   "y2k"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "satoshinakamoto.cloud",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (custom Vans). Los Angeles label; vans.com 'OTW by Vans x Satoshi Nakamoto' story names SatoshiNakamoto.cloud as its site. Era 95 collabs with Vans (2026). IG handle not verified."
+ }
+]

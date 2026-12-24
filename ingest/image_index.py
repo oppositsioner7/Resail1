@@ -171,7 +171,36 @@ def main():
             "mean": b64(mean), "proj": b64(P), "ids": ids}
     (PROTO / "vis.json").write_text(json.dumps(meta, separators=(",", ":")), encoding="utf-8")
     print(f"index: {len(ids)} products x {DIM} -> vis.bin {q.nbytes / 1e6:.1f} MB")
+    add_taste(ids, E)
     return 0
+
+
+def add_taste(ids, E):
+    """Score every photo by how close it looks to the reference photos in
+    ingest/taste.json (what the default feed should look like) and store it as
+    "v" (0..100) on products.json and resale.json rows. The app ranks the feed
+    with it, separately within each kind of garment."""
+    tf = Path(__file__).resolve().parent / "taste.json"
+    if not tf.exists():
+        return
+    t = json.loads(tf.read_text())
+    R = np.frombuffer(base64.b64decode(t["emb"]), dtype="<f4").reshape(t["n"], -1)
+    R = R / np.linalg.norm(R, axis=1, keepdims=True)
+    S = E @ R.T
+    S.sort(axis=1)
+    v = dict(zip(ids, np.clip(np.round(S[:, -2:].mean(axis=1) * 100), 0, 100).astype(int).tolist()))
+    for name in ("products.json", "resale.json"):
+        f = PROTO / name
+        if not f.exists():
+            continue
+        rows = json.loads(f.read_text(encoding="utf-8"))
+        for r in rows:
+            if r.get("id") in v:
+                r["v"] = v[r["id"]]
+            else:
+                r.pop("v", None)
+        f.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"taste scores for {len(v)} photos")
 
 
 def run(sess, inp, out_i, batch, cache):

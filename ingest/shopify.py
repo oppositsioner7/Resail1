@@ -72,8 +72,20 @@ def currency(host):
     return ""
 
 
+# Clear signals checked before the keyword list ("High Top" is not a top,
+# "Boot Cut Jeans" are not boots, "Nike Blazer" is a shoe).
+KIND_FIRST = [
+    ("sneaker", re.compile(r"sneakers?|trainers?|chuck ?(70|taylor)|all ?star|old skool|sk8|air force|air max|\bdunks?\b|jordan \d|samba|gazelle|campus 00|slip-?on|nike blazer|\bshoes?\b|schuhe")),
+    ("jacket", re.compile(r"jacket|puffer|bomber|parka|\bcoat\b|gilet|windbreaker|anorak")),
+    ("pants", re.compile(r"jeans|\bjean\b|denim pants?|trousers?|cargos?|chinos?|corduroys?|sweatpants?|joggers?|cordhose|\bpants?\b|(boot ?cut|flare|baggy) denim")),
+]
+
+
 def kind_of(p):
     text = f"{p.get('product_type', '')} {p.get('title', '')}".lower()
+    for kind, rx in KIND_FIRST:
+        if rx.search(text):
+            return kind
     for kind, words in KINDS:
         if any(re.search(r"\b" + re.escape(w) + (r"(?!cut|leg)" if w == "boot" else ""), text) for w in words):
             return kind

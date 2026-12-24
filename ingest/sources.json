@@ -360,6 +360,14 @@
     {
       "brand": "SWE",
       "host": "swe.vn"
+    },
+    {
+      "brand": "SUMSHITIFOUND",
+      "host": "sumshitifound.com"
+    },
+    {
+      "brand": "Satoshi Nakamoto",
+      "host": "satoshinakamoto.cloud"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",
