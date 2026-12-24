@@ -368,6 +368,26 @@
     {
       "brand": "Satoshi Nakamoto",
       "host": "satoshinakamoto.cloud"
+    },
+    {
+      "brand": "feelalive",
+      "host": "feelalive.us"
+    },
+    {
+      "brand": "NUMERIŚ",
+      "host": "numerisfootwear.com"
+    },
+    {
+      "brand": "whathappenedtogod",
+      "host": "whathappenedtogod.co"
+    },
+    {
+      "brand": "K'otic",
+      "host": "kotic.store"
+    },
+    {
+      "brand": "save me plz",
+      "host": "savemeplz.com"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",

@@ -11739,6 +11739,36 @@
   ]
  },
  {
+  "name": "feelalive",
+  "aliases": [
+   "feelalive.us",
+   "feel alive"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "graphic",
+   "grunge",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "feelalive.us",
+  "instagram": "feelalive.us",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Store feelalive.us (REBIRTH collection, 'girl is a gun' hoodie), weekly updates on IG @feelalive.us; Trustpilot/ScamAdviser list the domain. Young domain.",
+  "_src": [
+   "indie-insta-6.json"
+  ]
+ },
+ {
   "name": "Fendi",
   "aliases": [],
   "parent": "",
@@ -17332,6 +17362,37 @@
   "notes": "Gender-fluid London label; designer now at Dior",
   "_src": [
    "europe-designer.json"
+  ]
+ },
+ {
+  "name": "K'otic",
+  "aliases": [
+   "Kotic",
+   "K.otic",
+   "kotic.store"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "faith",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "kotic.store",
+  "instagram": "k.otic_official",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). 'Jesus Saves' sweats; shop.app store titled Kotic matches kotic.store; IG @k.otic_official.",
+  "_src": [
+   "indie-insta-6.json"
   ]
  },
  {
@@ -24801,6 +24862,37 @@
   ]
  },
  {
+  "name": "NUMERIŚ",
+  "aliases": [
+   "Numeris",
+   "Numeris Footwear",
+   "NUMERIS"
+  ],
+  "parent": "",
+  "country": "UK",
+  "city": "Swansea",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "sneakers",
+   "minimal",
+   "street"
+  ],
+  "priceTier": "$$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "numerisfootwear.com",
+  "instagram": "numerisfootwear",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). NUMERIS FOOTWEAR LIMITED (Companies House 13299700, Swansea); chunky suede and leather sneakers made in Portugal; stocked by Flannels.",
+  "_src": [
+   "indie-insta-6.json"
+  ]
+ },
+ {
   "name": "OAK NYC",
   "aliases": [
    "OAK"
@@ -30892,6 +30984,36 @@
   "notes": "Performance-driven sportswear from a dancer-designer; LVMH Prize finalist.",
   "_src": [
    "europe-street.json"
+  ]
+ },
+ {
+  "name": "save me plz",
+  "aliases": [
+   "savemeplz",
+   "Save Me Please"
+  ],
+  "parent": "",
+  "country": "unverified",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "grunge",
+   "graphic",
+   "street"
+  ],
+  "priceTier": "$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "savemeplz.com",
+  "instagram": "savemeplz.us",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app). Store savemeplz.com (Shop page 'SAVE ME PLZ'), IG and TikTok @savemeplz.us; hoodies, thermals, denim.",
+  "_src": [
+   "indie-insta-6.json"
   ]
  },
  {
@@ -37591,6 +37713,38 @@
   "fakeStoreWarning": false,
   "confidence": "medium",
   "notes": "Japanese denim and overalls."
+ },
+ {
+  "name": "whathappenedtogod",
+  "aliases": [
+   "OVD",
+   "What Happened To God",
+   "whathappenedtogod.co"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "grunge",
+   "leather",
+   "mohair",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "whathappenedtogod.co",
+  "instagram": "whathappenedtogod",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "User reference (Shop app, logo 'OVD'). Site whathappenedtogod.co titled 'ovd'; mohair zip hoodies and leather jackets; Complex brand page, shop.app/m/whathappenedtogod.",
+  "_src": [
+   "indie-insta-6.json"
+  ]
  },
  {
   "name": "White Mountaineering",

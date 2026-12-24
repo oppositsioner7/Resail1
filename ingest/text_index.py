@@ -82,6 +82,18 @@ DETAILS = [
     ("with rhinestones", "со стразами", "rhinestone"),
     ("with contrast stripes", "с контрастными полосками", ""),
     ("plain minimal", "без принта", ""),
+    ("in camouflage print", "камуфляж", "camo"),
+    ("in leopard print", "леопардовый принт", "leopard"),
+    ("in snakeskin print", "змеиный принт", "snake"),
+    ("with skull print", "с черепами", "skull"),
+    ("with star print", "со звёздами", "star"),
+    ("in checkerboard pattern", "шахматная клетка", "checkerboard"),
+    ("made of fuzzy mohair", "пушистый мохер", "mohair"),
+    ("made of shiny leather", "кожаный", "leather"),
+    ("made of suede", "замшевый", "suede"),
+    ("with flame print", "с огнём", "flame"),
+    ("in tie-dye", "тай-дай", "tie dye"),
+    ("with metal chains", "с цепями", "chain"),
 ]
 BRAND_T = ["a photo of {} clothing.", "a {} logo.", "a product photo by {}.", "{} fashion item."]
 KIND_T = ["a photo of a {}.", "a product photo of a {}.", "a {} on a person."]

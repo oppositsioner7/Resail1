@@ -75,6 +75,8 @@ def currency(host):
 # Clear signals checked before the keyword list ("High Top" is not a top,
 # "Boot Cut Jeans" are not boots, "Nike Blazer" is a shoe).
 KIND_FIRST = [
+    ("pants", re.compile(r"jeans|\bjean\b|boot ?cut|denim pants?")),
+    ("boot", re.compile(r"\bboots?\b|stiefel|booties|\bbotas?\b")),
     ("sneaker", re.compile(r"sneakers?|trainers?|chuck ?(70|taylor)|all ?star|old skool|sk8|air force|air max|\bdunks?\b|jordan \d|samba|gazelle|campus 00|slip-?on|nike blazer|\bshoes?\b|schuhe")),
     ("jacket", re.compile(r"jacket|puffer|bomber|parka|\bcoat\b|gilet|windbreaker|anorak")),
     ("pants", re.compile(r"jeans|\bjean\b|denim pants?|trousers?|cargos?|chinos?|corduroys?|sweatpants?|joggers?|cordhose|\bpants?\b|(boot ?cut|flare|baggy) denim")),
