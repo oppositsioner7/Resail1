@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-23T23:07:47Z",
+ "ranAt": "2026-12-24T06:14:29Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -58,7 +58,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1581,
+   "products": 1571,
    "error": "",
    "currency": "GBP"
   },
@@ -81,7 +81,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1451,
+   "products": 1445,
    "error": "",
    "currency": "USD"
   },
@@ -105,7 +105,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 743,
+   "products": 734,
    "error": "",
    "currency": "USD"
   },
@@ -121,7 +121,7 @@
    "brand": "Aelfric Eden",
    "host": "aelfriceden.com",
    "ok": true,
-   "products": 638,
+   "products": 654,
    "error": "",
    "currency": "USD"
   },
@@ -145,7 +145,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 581,
+   "products": 580,
    "error": "",
    "currency": "USD"
   },
@@ -161,7 +161,7 @@
    "brand": "A Bathing Ape",
    "host": "us.bape.com",
    "ok": true,
-   "products": 170,
+   "products": 169,
    "error": "",
    "currency": "USD"
   },
@@ -209,7 +209,7 @@
    "brand": "Dragon Union",
    "host": "dragonunionclo.com",
    "ok": true,
-   "products": 122,
+   "products": 121,
    "error": "",
    "currency": "GBP"
   },
@@ -249,7 +249,7 @@
    "brand": "UNIF",
    "host": "unifclothing.com",
    "ok": true,
-   "products": 202,
+   "products": 201,
    "error": "",
    "currency": "USD"
   },
@@ -257,7 +257,7 @@
    "brand": "RIPNDIP",
    "host": "ripndipclothing.com",
    "ok": true,
-   "products": 613,
+   "products": 612,
    "error": "",
    "currency": "USD"
   },
@@ -273,7 +273,7 @@
    "brand": "Broken Promises",
    "host": "brokenpromisesco.com",
    "ok": true,
-   "products": 514,
+   "products": 513,
    "error": "",
    "currency": "USD"
   },
@@ -320,7 +320,7 @@
    "brand": "Pop Trading Company",
    "host": "poptradingcompany.com",
    "ok": true,
-   "products": 422,
+   "products": 421,
    "error": "",
    "currency": "EUR"
   },
@@ -344,7 +344,7 @@
    "brand": "The Couture Club",
    "host": "thecoutureclub.com",
    "ok": true,
-   "products": 1263,
+   "products": 1259,
    "error": "",
    "currency": "GBP"
   },
@@ -414,7 +414,7 @@
    "brand": "Edikted",
    "host": "edikted.com",
    "ok": true,
-   "products": 1700,
+   "products": 1706,
    "error": "",
    "currency": "USD"
   },
@@ -492,7 +492,7 @@
    "brand": "Bluorng",
    "host": "bluorng.com",
    "ok": true,
-   "products": 178,
+   "products": 173,
    "error": "",
    "currency": "INR"
   },
@@ -500,7 +500,7 @@
    "brand": "Almost Gods",
    "host": "almostgods.com",
    "ok": true,
-   "products": 283,
+   "products": 282,
    "error": "",
    "currency": "INR"
   },
@@ -516,7 +516,7 @@
    "brand": "Bonkers Corner",
    "host": "bonkerscorner.com",
    "ok": true,
-   "products": 1045,
+   "products": 967,
    "error": "",
    "currency": "INR"
   },
@@ -548,7 +548,7 @@
    "brand": "Colorful Standard",
    "host": "colorfulstandard.com",
    "ok": true,
-   "products": 1773,
+   "products": 1771,
    "error": "",
    "currency": "EUR"
   },
@@ -556,7 +556,7 @@
    "brand": "ARNE",
    "host": "arneclo.com",
    "ok": true,
-   "products": 1307,
+   "products": 1322,
    "error": "",
    "currency": "GBP"
   },
@@ -587,7 +587,7 @@
    "brand": "Jungles Jungles",
    "host": "junglesjungles.com",
    "ok": true,
-   "products": 191,
+   "products": 190,
    "error": "",
    "currency": "AUD"
   },
@@ -611,7 +611,7 @@
    "brand": "Atsuko",
    "host": "atsuko.com",
    "ok": true,
-   "products": 114,
+   "products": 112,
    "error": "",
    "currency": "USD"
   },
@@ -687,7 +687,7 @@
    "brand": "Dr. Denim",
    "host": "drdenim.com",
    "ok": true,
-   "products": 492,
+   "products": 493,
    "error": "",
    "currency": "SEK"
   },
@@ -782,7 +782,7 @@
    "brand": "Maxfield",
    "host": "maxfieldla.com",
    "ok": true,
-   "products": 996,
+   "products": 994,
    "error": "",
    "currency": "USD"
   },
@@ -790,7 +790,7 @@
    "brand": "Blue in Green",
    "host": "blueingreensoho.com",
    "ok": true,
-   "products": 167,
+   "products": 165,
    "error": "",
    "currency": "USD"
   },
