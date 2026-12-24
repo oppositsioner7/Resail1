@@ -3571,6 +3571,37 @@
   ]
  },
  {
+  "name": "Badson",
+  "aliases": [
+   "Badson US",
+   "badson.us"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "distressed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "badson.us",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Like Racer Worldwide (owner's request). badson.us/products/core-denim-pants: vintage-fading wash, distressed 'Overgrowth' denim.",
+  "_src": [
+   "indie-insta-6.json"
+  ]
+ },
+ {
   "name": "BAGGY",
   "aliases": [],
   "parent": "",
@@ -5690,17 +5721,18 @@
   "tags": [
    "skate",
    "street",
-   "graphic"
+   "graphic",
+   "denim"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
-  "website": "",
+  "website": "buttergoods.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Skate/streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "confidence": "medium",
+  "notes": "Skate/streetwear label. Not re-verified by search this pass (search budget ran out); core facts from general knowledge. Official store verified: buttergoods.com/collections/denim-jeans: Serif Baggy, Sunfade Blue.",
   "_src": [
    "indie-insta-2.json"
   ]
@@ -10827,17 +10859,18 @@
   "tags": [
    "washed",
    "basics",
-   "street"
+   "street",
+   "denim"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
-  "website": "",
+  "website": "elwoodclothing.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Listed in Discobrands LA streetwear roundup; washed basics (general knowledge).",
+  "confidence": "medium",
+  "notes": "Listed in Discobrands LA streetwear roundup; washed basics (general knowledge). Official store verified: elwoodclothing.com/products/baggy-denim-pant-worn-out-wash: LA, sun-faded baggy denim.",
   "_src": [
    "indie-insta-3.json"
   ]
@@ -15644,17 +15677,18 @@
   "tags": [
    "y2k",
    "street",
-   "graphic"
+   "graphic",
+   "denim"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "official-site",
-  "website": "",
+  "website": "iamgia.com",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Y2K-leaning Australian womenswear label popular on Instagram. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "notes": "Y2K-leaning Australian womenswear label popular on Instagram. Not re-verified by search this pass (search budget ran out); core facts from general knowledge. Official store verified: iamgia.com/collections/denim: y2k low-rise wide and flared jeans, Sydney.",
   "_src": [
    "indie-insta-2.json"
   ]
@@ -22877,17 +22911,18 @@
   "tags": [
    "y2k",
    "vintage",
-   "grunge"
+   "grunge",
+   "denim"
   ],
   "priceTier": "$",
   "status": "active",
   "archiveValue": "low",
   "whereSold": "official-site",
-  "website": "",
+  "website": "motelrocks.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "Y2K/90s-revival womenswear brand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge.",
+  "confidence": "medium",
+  "notes": "Y2K/90s-revival womenswear brand. Not re-verified by search this pass (search budget ran out); core facts from general knowledge. Official store verified: motelrocks.com/collections/low-rise-jeans: y2k low-rise jeans.",
   "_src": [
    "indie-insta-2.json"
   ]
@@ -23810,11 +23845,11 @@
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
-  "website": "",
+  "website": "neuwdenim.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "General knowledge: rock-inspired denim label.",
+  "confidence": "medium",
+  "notes": "General knowledge: rock-inspired denim label. Official store verified: neuwdenim.com/products/julian-flare-archer: vintage-wash flares and wide jeans.",
   "_src": [
    "indie-insta-3.json"
   ]
@@ -24252,11 +24287,11 @@
   "status": "active",
   "archiveValue": "low",
   "whereSold": "drops-only",
-  "website": "",
+  "website": "nofaithstudios.com",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Founded by Luis Dobbelgarten (around 2020, not confirmed). PUMA partnership covered by Hypebeast in 2026.",
+  "notes": "Founded by Luis Dobbelgarten (around 2020, not confirmed). PUMA partnership covered by Hypebeast in 2026. Official store verified: nofaithstudios.com/collections/denim: washed and repaired loose and bootcut denim.",
   "_src": [
    "indie-brands.json"
   ]
@@ -27053,17 +27088,18 @@
   "tags": [
    "skate",
    "street",
-   "graphic"
+   "graphic",
+   "denim"
   ],
   "priceTier": "$$",
   "status": "active",
   "archiveValue": "medium",
   "whereSold": "retailers",
-  "website": "",
+  "website": "polarskateco.com",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Skate brand from Malmö."
+  "notes": "Skate brand from Malmö. Official store verified: polarskateco.com/products/big-boy-jeans: Malmö skate brand, Big Boy baggy jeans."
  },
  {
   "name": "Polo Sport",
@@ -28121,17 +28157,18 @@
    "street",
    "graphic",
    "washed",
-   "y2k"
+   "y2k",
+   "denim"
   ],
   "priceTier": "$$",
   "status": "active",
   "archiveValue": "medium",
   "whereSold": "mixed",
-  "website": "",
+  "website": "racerworldwide.net",
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "Baltics/Estonia: streetwear label started by Tallinn teenagers in 2017; strong Grailed presence.",
+  "notes": "Baltics/Estonia: streetwear label started by Tallinn teenagers in 2017; strong Grailed presence. Official store verified: racerworldwide.net/pages/about: founded 2017 in Tallinn by 16-year-old friends; washed flag jeans, ultra wide jeans.",
   "_src": [
    "regions.json"
   ]
@@ -29876,11 +29913,11 @@
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
-  "website": "",
+  "website": "rollasjeans.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "General knowledge: Aussie retro denim incl. flares.",
+  "confidence": "medium",
+  "notes": "General knowledge: Aussie retro denim incl. flares. Official store verified: rollasjeans.com/products/kate-baggy-90s-blue: 90s worn-wash baggy jeans.",
   "_src": [
    "indie-insta-3.json"
   ]
@@ -30543,6 +30580,35 @@
   "notes": "Search (Complex): Atlanta label by Antuan Felton, 2022; many SEO spam 'Saint Vanity clothing' sites suggest lookalike stores.",
   "_src": [
    "indie-insta-3.json"
+  ]
+ },
+ {
+  "name": "Saintwoods",
+  "aliases": [
+   "Saint Woods"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montréal",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "saintwoods.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Like Racer Worldwide (owner's request). saintwoods.com/products/sw-black-denim (faded washed black oversized denim), cowboy flares.",
+  "_src": [
+   "indie-insta-6.json"
   ]
  },
  {
@@ -34407,11 +34473,11 @@
   "status": "active",
   "archiveValue": "low",
   "whereSold": "mixed",
-  "website": "",
+  "website": "theraggedpriest.com",
   "instagram": "",
   "fakeStoreWarning": false,
-  "confidence": "low",
-  "notes": "General knowledge: grunge/punk denim and Y2K pieces.",
+  "confidence": "medium",
+  "notes": "General knowledge: grunge/punk denim and Y2K pieces. Official store verified: theraggedpriest.com/collections/baggy-jeans: dirty-wash studded baggy jeans, London.",
   "_src": [
    "indie-insta-3.json"
   ]

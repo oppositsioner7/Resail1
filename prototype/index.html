@@ -570,8 +570,8 @@ const phB=()=>PH.d&&PH.pick>=0&&PH.d.cand[PH.pick]?PH.d.cand[PH.pick].b:'';
 /* the search words for resale sites: brand + clear detail + garment type */
 function phQ(){const d=PH.d,c=d.cand[PH.pick];if(c&&c.ai&&PH.ai&&PH.ai.r.query)return PH.ai.r.query;const b=phB(),dt=(d.dts||[]).map(o=>o.v[2]).join(' ');return (b+' '+dt+' '+d.k.v[0]).replace(/\s+/g,' ').trim()}
 /* the photo described in words ("camo studded sneakers"): items whose names say it, closest-looking first */
-function phDesc(){const d=PH.d;if(!d||!d.dts||!d.dts.length)return null;const q=(d.dts.map(o=>o.v[2]).join(' ')+' '+(d.k.v[2]==='other'?d.k.v[0]:EN[d.k.v[2]]||d.k.v[0])).trim();
- const kw=d.k.v[2]==='other'?d.k.v[0]:EN[d.k.v[2]]||d.k.v[0],qs=[q,...d.dts.map(o=>o.v[2]+' '+kw)],seen=new Set(),L=[];
+function phDesc(){const d=PH.d;if(!d||!d.dts||!d.dts.length)return null;const q=(d.dts.map(o=>o.v[2]).join(' ')+' '+d.k.v[0].split(' ').pop()).trim();
+ const kw=d.k.v[0].split(' ').pop(),qs=[q,...d.dts.map(o=>o.v[2]+' '+kw)],seen=new Set(),L=[];
  for(const qq of qs){for(const x of rpSearch(qq))if(!seen.has(x)){seen.add(x);L.push({x,l:rLanded(x).eur,n:qq===q?1:0})}for(const x of rsSearch(qq))if(!seen.has(x)){seen.add(x);L.push({x,l:rsLanded(x).eur,rs:1,n:qq===q?1:0})}}
  const sim=new Map(PH.res.map(r=>[r.x,r.s]));for(let i=L.length-1;i>=0;i--)if(FKID.test(L[i].x.n))L.splice(i,1);
  L.sort((a,b)=>b.n-a.n||(sim.get(b.x)||0)-(sim.get(a.x)||0));return {q,L:L.slice(0,12)}}

@@ -388,6 +388,66 @@
     {
       "brand": "save me plz",
       "host": "savemeplz.com"
+    },
+    {
+      "brand": "Racer Worldwide",
+      "host": "racerworldwide.net"
+    },
+    {
+      "brand": "Wasted Paris",
+      "host": "wasted.fr"
+    },
+    {
+      "brand": "Polar Skate Co.",
+      "host": "polarskateco.com"
+    },
+    {
+      "brand": "Butter Goods",
+      "host": "buttergoods.com"
+    },
+    {
+      "brand": "Dime",
+      "host": "dimemtl.com"
+    },
+    {
+      "brand": "The Ragged Priest",
+      "host": "theraggedpriest.com"
+    },
+    {
+      "brand": "I.AM.GIA",
+      "host": "iamgia.com"
+    },
+    {
+      "brand": "Motel Rocks",
+      "host": "motelrocks.com"
+    },
+    {
+      "brand": "Rolla's",
+      "host": "rollasjeans.com"
+    },
+    {
+      "brand": "Badson",
+      "host": "badson.us"
+    },
+    {
+      "brand": "Elwood",
+      "host": "elwoodclothing.com"
+    },
+    {
+      "brand": "Saintwoods",
+      "host": "saintwoods.com"
+    },
+    {
+      "brand": "No/Faith Studios",
+      "host": "nofaithstudios.com"
+    },
+    {
+      "brand": "thisisneverthat",
+      "host": "intl.thisisneverthat.com"
+    },
+    {
+      "brand": "Neuw Denim",
+      "host": "neuwdenim.com"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",

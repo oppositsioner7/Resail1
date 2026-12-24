@@ -194,5 +194,59 @@
   "fakeStoreWarning": false,
   "confidence": "medium",
   "notes": "User reference (Shop app). Store savemeplz.com (Shop page 'SAVE ME PLZ'), IG and TikTok @savemeplz.us; hoodies, thermals, denim."
+ },
+ {
+  "name": "Badson",
+  "aliases": [
+   "Badson US",
+   "badson.us"
+  ],
+  "parent": "",
+  "country": "US",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "distressed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "badson.us",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Like Racer Worldwide (owner's request). badson.us/products/core-denim-pants: vintage-fading wash, distressed 'Overgrowth' denim."
+ },
+ {
+  "name": "Saintwoods",
+  "aliases": [
+   "Saint Woods"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "Montréal",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "denim",
+   "washed",
+   "street"
+  ],
+  "priceTier": "$$",
+  "status": "active",
+  "archiveValue": "low",
+  "whereSold": "official-site",
+  "website": "saintwoods.com",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "Like Racer Worldwide (owner's request). saintwoods.com/products/sw-black-denim (faded washed black oversized denim), cowboy flares."
  }
 ]

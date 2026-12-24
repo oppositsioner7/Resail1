@@ -171,6 +171,11 @@ POPULAR = [
     ("Fear of God", "Fear of God Essentials hoodie"), ("Burberry", "Burberry nova check"), ("Lacoste", "Lacoste vintage"),
     ("Maison Margiela", "Margiela Tabi"), ("Rick Owens", "Rick Owens Geobasket"), ("Yeezy", "Yeezy 350"),
     ("Juicy Couture", "Juicy Couture tracksuit"), ("Von Dutch", "Von Dutch cap"),
+    # asked for by the owner (resale of small brands and collabs)
+    ("Satoshi Nakamoto", "Satoshi Nakamoto Vans"), ("Satoshi Nakamoto", "Satoshi Nakamoto"),
+    ("Racer Worldwide", "Racer Worldwide jeans"), ("Racer Worldwide", "Racer Worldwide"),
+    ("Vans", "Vans OTW Era 95"), ("Fyredwrld", "Fyredwrld"), ("Jaded London", "Jaded London jeans"),
+    ("Warren Lotas", "Warren Lotas"), ("Hellstar", "Hellstar"), ("Broken Planet", "Broken Planet"),
 ]
 POPULAR_MARKETS = ["EBAY_DE", "EBAY_GB"]
 
@@ -191,11 +196,13 @@ def pick_brands(limit, only):
         want = {norm(x) for x in only}
         return [b for b in db if norm(b["name"]) in want]
     rank = {"high": 0, "medium": 1, "low": 2}
-    keep = [b for b in db if b.get("confidence") != "low" and b.get("archiveValue") in ("high", "medium")]
+    # brands the owner showed as references always get their resale searched
+    asked = [b for b in db if "user reference" in (b.get("notes") or "").lower()]
+    keep = [b for b in db if b.get("confidence") != "low" and b.get("archiveValue") in ("high", "medium") and b not in asked]
     # big resale names first among the medium ones (luxury, mainstream), then the rest
     big = lambda b: 0 if b.get("priceTier") == "$$$$" or b.get("segment") in ("eu-luxury", "contemporary") else 1
     keep.sort(key=lambda b: (rank.get(b.get("archiveValue"), 3), big(b), rank.get(b.get("confidence"), 3), b["name"]))
-    return keep[:limit]
+    return asked + keep[:max(0, limit - len(asked))]
 
 
 def compact(x):
