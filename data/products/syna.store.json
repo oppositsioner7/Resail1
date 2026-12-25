@@ -1,5 +1,1230 @@
 [
  {
+  "id": "syna.store:7666674270364",
+  "brand": "Syna World",
+  "title": "SYNA 3 PACK BOXER",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 25.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/syna-3-pack-boxer",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BOXANGLE1_BLACK.jpg?v=1697994548",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:11+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7536210673820",
+  "brand": "Syna World",
+  "title": "SYNA TEE RED",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/syna-tee-red",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/products/SYNA_WORLD_ECOM_12_01_231212.jpg?v=1673818043",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:11+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7743539773596",
+  "brand": "Syna World",
+  "title": "OG TEE - BLACK/GREEN",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "L",
+   "XL"
+  ],
+  "url": "https://syna.store/products/og-tee-black-green",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BLACKGREENSYNATEEFRONT-min.jpg?v=1697729422",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:10+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7667389431964",
+  "brand": "Syna World",
+  "title": "SYNA EYE BALACLAVA",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 20.0,
+  "currency": "GBP",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://syna.store/products/syna-eye-balaclava",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/OVERFACEPRINT2.jpg?v=1700656988",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:10+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7667389333660",
+  "brand": "Syna World",
+  "title": "SYNA MOUTH BALACLAVA",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 20.0,
+  "currency": "GBP",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://syna.store/products/syna-mouth-balaclava",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BALLY12.jpg?v=1702056690",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:10+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7743541969052",
+  "brand": "Syna World",
+  "title": "SYNARCHY LONGSLEEVE TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "L"
+  ],
+  "url": "https://syna.store/products/synarchy-longsleeve-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYNARCHYTEEGREEN4-min.jpg?v=1697728823",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:09+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7743541051548",
+  "brand": "Syna World",
+  "title": "SCREAM TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://syna.store/products/scream-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SCREEM_TEE_FRONT_48cd6fe1-f826-4b89-9462-09ed76c9c383.jpg?v=1698444715",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:09+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7743540560028",
+  "brand": "Syna World",
+  "title": "LIGHT ME UP TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "L"
+  ],
+  "url": "https://syna.store/products/light-me-up-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/LIGHT_ME_UP_BACK_5635277c-36e1-4b88-aff4-f0b632ab2c02.jpg?v=1697723698",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:09+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790024753308",
+  "brand": "Syna World",
+  "title": "CHROME TEE - BLACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "M"
+  ],
+  "url": "https://syna.store/products/chrome-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYNACHROMEBLKFRONT.jpg?v=1700583276",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:08+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790018560156",
+  "brand": "Syna World",
+  "title": "CHROME TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/chrome-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/REDCHROMEFRONT.jpg?v=1700583175",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:08+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7743542460572",
+  "brand": "Syna World",
+  "title": "SLIME TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/slime-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SLIME_TEE_FRONT_ef2c81a4-6ec1-4bcb-ba47-77e2b0b58190.jpg?v=1698444846",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:08+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790044414108",
+  "brand": "Syna World",
+  "title": "PIXEL TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/pixel-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/LOADINGTEEFRONMT.jpg?v=1700583683",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:07+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790035009692",
+  "brand": "Syna World",
+  "title": "PILL TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/pill-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/PILLTEEFRONT.jpg?v=1700583527",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:07+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790031208604",
+  "brand": "Syna World",
+  "title": "PILL TEE - BLACK no",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "XL"
+  ],
+  "url": "https://syna.store/products/pill-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYNAPILLTEEFRONT.jpg?v=1700583547",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:07+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7807661736092",
+  "brand": "Syna World",
+  "title": "SYNA ICE TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://syna.store/products/syna-ice-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/TEE-FROST-FRONT.jpg?v=1701958040",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:06+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7807654002844",
+  "brand": "Syna World",
+  "title": "SYNARCHY LONGSLEEVE TEE -",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/synarchy-longsleeve-tee-1",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/LONGSLEEVE-SYNARCHY-BLUE-BACK.jpg?v=1702051581",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:06+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7790049722524",
+  "brand": "Syna World",
+  "title": "SYNARCHY LONGSLEEVE TEE - BLACK/GREY",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://syna.store/products/synarchy-longsleeve-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYNARCHYLONGSLEEVE1.jpg?v=1700583800",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:06+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7849903128732",
+  "brand": "Syna World",
+  "title": "SYNARCHY LONGSLEEVE TEE - BROWN/CREAM",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://syna.store/products/synarchy-longsleeve-tee-brown-cream",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BROWNLONGSLEEVEFRONT.jpg?v=1706279646",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:05+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7808124453020",
+  "brand": "Syna World",
+  "title": "SYNA 2 PACK SOCK - GREY/WHITE",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 15.0,
+  "currency": "GBP",
+  "sizes": [
+   "GREY/WHITE"
+  ],
+  "url": "https://syna.store/products/syna-2-pack-sock-grey-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SOCKS-GREYWHITE.jpg?v=1701962512",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:05+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7808107741340",
+  "brand": "Syna World",
+  "title": "SYNA WORLD TEE - BLUE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://syna.store/products/syna-world-tee-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/TEE-GTA-FRONT.jpg?v=1701963210",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:05+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7863972823196",
+  "brand": "Syna World",
+  "title": "WOMENS LIL SYNA TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 30.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://syna.store/products/womens-lil-syna-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/LILSYNA-WHITE.jpg?v=1707746033",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:04+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7850294706332",
+  "brand": "Syna World",
+  "title": "SYNA LEAF TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 35.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/syna-leaf-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/WHITECAMOTEE.jpg?v=1706279620",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:04+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7850294050972",
+  "brand": "Syna World",
+  "title": "SYNA 2 PACK SOCK - BLACK/YELLOW",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 15.0,
+  "currency": "GBP",
+  "sizes": [
+   "BLACK/YELLOW"
+  ],
+  "url": "https://syna.store/products/syna-2-pack-sock-black-yellow",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SOCKSBLACK.png?v=1709288008",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:04+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7863974330524",
+  "brand": "Syna World",
+  "title": "WOMENS DON'T BE A PUSSY TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 30.0,
+  "currency": "GBP",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://syna.store/products/womens-cat-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/DBAP-WHITE.jpg?v=1707747419",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:03+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7865664536732",
+  "brand": "Syna World",
+  "title": "DO ONE TEE - BLACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XXL"
+  ],
+  "url": "https://syna.store/products/do-one-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/DOONETEEFRONT.png?v=1709287940",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:02+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7865664372892",
+  "brand": "Syna World",
+  "title": "KITCHEN TEE - BLACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/kitchen-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/KITCHENTEEFRONT.png?v=1709287985",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:02+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7914373447836",
+  "brand": "Syna World",
+  "title": "HUNTING SEASON TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/hunting-season-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/7.png?v=1711880873",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:01+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7914373087388",
+  "brand": "Syna World",
+  "title": "RED SYNA TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/devil-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/devilteefront.jpg?v=1711534347",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:01+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7914372137116",
+  "brand": "Syna World",
+  "title": "PLAYER TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://syna.store/products/player-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/8.png?v=1711880905",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:01+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7914371743900",
+  "brand": "Syna World",
+  "title": "WAGES TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/wages-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/6.png?v=1711880924",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:01+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8096661012636",
+  "brand": "Syna World",
+  "title": "LANDMARK LONGSLEEVE TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://syna.store/products/radio-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SIGNTEEBACK.jpg?v=1716556268",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:00+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8059755593884",
+  "brand": "Syna World",
+  "title": "EXPLOSION TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S"
+  ],
+  "url": "https://syna.store/products/explosion-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SMASHTEEWHITE.png?v=1715076557",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:00+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:7990744121500",
+  "brand": "Syna World",
+  "title": "GRIND NEVER STOPS TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "M"
+  ],
+  "url": "https://syna.store/products/grind-never-stops-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/WHITETEE.png?v=1713351118",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:51:00+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8096661700764",
+  "brand": "Syna World",
+  "title": "SYNA LONGSLEEVE TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/syna-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/DOUBLELOGOTEEBACK.jpg?v=1716556302",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:59+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8096661504156",
+  "brand": "Syna World",
+  "title": "SYMS TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S"
+  ],
+  "url": "https://syna.store/products/syms-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYMSTEEFRONT.jpg?v=1716550253",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:59+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8096661405852",
+  "brand": "Syna World",
+  "title": "STRIP CLUB TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://syna.store/products/club-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/SYNACLUBTEEBACK.jpg?v=1716550235",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:59+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226706948252",
+  "brand": "Syna World",
+  "title": "FLOAT T-SHIRT",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "url": "https://syna.store/products/float-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/ILLUSTARTEDTEE.png?v=1723202644",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:58+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8174302331036",
+  "brand": "Syna World",
+  "title": "PALM TREE TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S"
+  ],
+  "url": "https://syna.store/products/beach-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/synaislandtee.png?v=1719586048",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:58+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8174300463260",
+  "brand": "Syna World",
+  "title": "BORN SYNA TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/born-syna-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BORNSYNATEE.png?v=1719586008",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:58+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226708062364",
+  "brand": "Syna World",
+  "title": "CAR CHASE T-SHIRT",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S"
+  ],
+  "url": "https://syna.store/products/car-chase-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/CARCHASETEEWHITTE.png?v=1723202568",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:57+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226707800220",
+  "brand": "Syna World",
+  "title": "SYNA OUTLINE T-SHIRT",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "XL"
+  ],
+  "url": "https://syna.store/products/syna-outline-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/Synaline.png?v=1723206221",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:57+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226707243164",
+  "brand": "Syna World",
+  "title": "CARNIVAL T-SHIRT",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/carnival-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/NOTTINGHILL2024TEE.png?v=1723202631",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:57+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226717696156",
+  "brand": "Syna World",
+  "title": "SYNA OUTLINE SWIM SHORT",
+  "kind": "pants",
+  "type": "Shorts",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/syna-outline-short",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BLACKSYNATRUNKS.png?v=1723202816",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:56+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226717040796",
+  "brand": "Syna World",
+  "title": "SYNA TRUCKER - BLACK",
+  "kind": "other",
+  "type": "Accessories",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://syna.store/products/syna-trucker-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/sep2_56d63d56-3654-485a-91db-be118b8f8b33.png?v=1731944413",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:56+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8226708291740",
+  "brand": "Syna World",
+  "title": "BILLBOARD T-SHIRT",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS"
+  ],
+  "url": "https://syna.store/products/billboard-t-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BILLBOARDTEE.png?v=1723202412",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:56+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8250689716380",
+  "brand": "Syna World",
+  "title": "PROMO TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://syna.store/products/promo-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/WHITRTEE.png?v=1725289032",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:55+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8250688536732",
+  "brand": "Syna World",
+  "title": "VOID HOODY - BLACK",
+  "kind": "other",
+  "type": "Hoods",
+  "price": 0.99,
+  "compareAt": 80.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://syna.store/products/void-hood-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BLACKZIPUP.png?v=1725289170",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:55+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8250688176284",
+  "brand": "Syna World",
+  "title": "VOID HOODY - BLUE",
+  "kind": "other",
+  "type": "Hoods",
+  "price": 0.99,
+  "compareAt": 80.0,
+  "currency": "GBP",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://syna.store/products/void-hood-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BLUEZIPUP.png?v=1725289258",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:55+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8286744248476",
+  "brand": "Syna World",
+  "title": "REPENT TEE - BLACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/ignite-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/blackteeback.png?v=1729786101",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:54+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8286742577308",
+  "brand": "Syna World",
+  "title": "REPENT TEE - WHITE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://syna.store/products/ignite-tee-white",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/whiteteeback.png?v=1729786050",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:54+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8286720327836",
+  "brand": "Syna World",
+  "title": "SYNARCHY TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 50.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/synarchy-long-sleeved-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/BLACKLONGSLEEVEFRONT.png?v=1729785851",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:54+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8302613069980",
+  "brand": "Syna World",
+  "title": "FORGIVE ME TEE - WHITE 3 PACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 30.0,
+  "currency": "GBP",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/forgive-me-tee-white-3-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/FORGIVEMETEEBACK.png?v=1732722644",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:53+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8287781552284",
+  "brand": "Syna World",
+  "title": "'IN MY BAG' JACKET - BLACK",
+  "kind": "jacket",
+  "type": "Tracksuit",
+  "price": 0.99,
+  "compareAt": 20.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://syna.store/products/storm-jacket-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/coat1.png?v=1729786448",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:53+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8286746214556",
+  "brand": "Syna World",
+  "title": "JAS-YNA TEE",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "url": "https://syna.store/products/halloween-phone-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/JASONFRONT.png?v=1729786198",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:53+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8302613135516",
+  "brand": "Syna World",
+  "title": "LDN FIGHT TEE - BLACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 40.0,
+  "currency": "GBP",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://syna.store/products/ldn-fight-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/tee2.png?v=1732284251",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:52+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
+  "id": "syna.store:8302613102748",
+  "brand": "Syna World",
+  "title": "FORGIVE ME TEE - BLACK 3 PACK",
+  "kind": "tee",
+  "type": "Tees",
+  "price": 0.99,
+  "compareAt": 30.0,
+  "currency": "GBP",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://syna.store/products/forgive-me-tee-black-3-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0599/6612/8284/files/FORGIVEMETEEBLACKBACK.png?v=1732722606",
+  "tags": [
+   "MAD SHIT FROM BITD"
+  ],
+  "publishedAt": "2026-12-25T12:50:52+00:00",
+  "checkedAt": "2026-12-25T13:39:06Z"
+ },
+ {
   "id": "syna.store:7807655149724",
   "brand": "Syna World",
   "title": "SYNA WHEELS TEE - BLACK",
@@ -18,7 +1243,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:23+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7666672173212",
@@ -42,7 +1267,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:23+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7807659737244",
@@ -63,7 +1288,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:22+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7807658721436",
@@ -86,7 +1311,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:22+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7807656296604",
@@ -109,7 +1334,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:22+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7808111411356",
@@ -130,7 +1355,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7808110461084",
@@ -151,7 +1376,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7807659999388",
@@ -175,7 +1400,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7850293297308",
@@ -199,7 +1424,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7819918278812",
@@ -224,7 +1449,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7865663881372",
@@ -247,7 +1472,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7850294149276",
@@ -268,7 +1493,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7850294083740",
@@ -289,7 +1514,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7914369253532",
@@ -310,7 +1535,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7865665421468",
@@ -333,7 +1558,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7914389373084",
@@ -354,7 +1579,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7914382753948",
@@ -375,7 +1600,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8059760148636",
@@ -396,7 +1621,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8059755397276",
@@ -418,7 +1643,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:7914394976412",
@@ -439,7 +1664,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8059762507932",
@@ -460,7 +1685,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8059760312476",
@@ -481,7 +1706,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8174321762460",
@@ -502,7 +1727,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8174314913948",
@@ -523,7 +1748,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8174308032668",
@@ -547,7 +1772,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8226708684956",
@@ -568,7 +1793,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8226707439772",
@@ -589,7 +1814,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250695352476",
@@ -610,7 +1835,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250689978524",
@@ -631,7 +1856,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8226717794460",
@@ -653,7 +1878,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:11:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250697482396",
@@ -674,7 +1899,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250696204444",
@@ -695,7 +1920,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250703577244",
@@ -716,7 +1941,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250702659740",
@@ -737,7 +1962,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250697613468",
@@ -758,7 +1983,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8263406387356",
@@ -780,7 +2005,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8263405928604",
@@ -801,7 +2026,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:11:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8250705117340",
@@ -822,7 +2047,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8263407304860",
@@ -843,7 +2068,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:11:08+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8263407009948",
@@ -864,7 +2089,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:08+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8286753390748",
@@ -885,7 +2110,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8286747787420",
@@ -906,7 +2131,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186637468",
@@ -931,7 +2156,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186473628",
@@ -952,7 +2177,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186408092",
@@ -976,7 +2201,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186703004",
@@ -998,7 +2223,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:11:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186670236",
@@ -1023,7 +2248,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186932380",
@@ -1044,7 +2269,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186899612",
@@ -1065,7 +2290,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186834076",
@@ -1086,7 +2311,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:11:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187063452",
@@ -1107,7 +2332,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187030684",
@@ -1128,7 +2353,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298186997916",
@@ -1149,7 +2374,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187128988",
@@ -1172,7 +2397,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187096220",
@@ -1193,7 +2418,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187227292",
@@ -1214,7 +2439,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187194524",
@@ -1235,7 +2460,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187161756",
@@ -1256,7 +2481,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187358364",
@@ -1277,7 +2502,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187260060",
@@ -1298,7 +2523,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:11:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8300109201564",
@@ -1319,7 +2544,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187980956",
@@ -1341,7 +2566,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8298187849884",
@@ -1365,7 +2590,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334083850396",
@@ -1387,7 +2612,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8300109299868",
@@ -1413,7 +2638,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8300109267100",
@@ -1437,7 +2662,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334083915932",
@@ -1461,7 +2686,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334083883164",
@@ -1483,7 +2708,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084341916",
@@ -1504,7 +2729,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084309148",
@@ -1526,7 +2751,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334083948700",
@@ -1548,7 +2773,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084472988",
@@ -1569,7 +2794,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:55+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084407452",
@@ -1591,7 +2816,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:55+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084374684",
@@ -1612,7 +2837,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:55+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084571292",
@@ -1634,7 +2859,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:54+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084538524",
@@ -1655,7 +2880,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:54+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334085292188",
@@ -1680,7 +2905,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:53+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084636828",
@@ -1704,7 +2929,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:53+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334084604060",
@@ -1726,7 +2951,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:53+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334085980316",
@@ -1748,7 +2973,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:52+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334085816476",
@@ -1770,7 +2995,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:52+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334085324956",
@@ -1794,7 +3019,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:52+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086078620",
@@ -1815,7 +3040,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:51+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086045852",
@@ -1836,7 +3061,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:51+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086930588",
@@ -1862,7 +3087,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:50+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086504604",
@@ -1888,7 +3113,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:50+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334087028892",
@@ -1909,7 +3134,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:49+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086996124",
@@ -1930,7 +3155,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:49+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334086963356",
@@ -1952,7 +3177,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:49+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334087585948",
@@ -1975,7 +3200,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:47+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334087749788",
@@ -1999,7 +3224,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:46+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088175772",
@@ -2020,7 +3245,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:45+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088143004",
@@ -2043,7 +3268,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:45+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088208540",
@@ -2065,7 +3290,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:44+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088241308",
@@ -2088,7 +3313,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:43+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088470684",
@@ -2114,7 +3339,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:42+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088405148",
@@ -2140,7 +3365,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:42+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088503452",
@@ -2165,7 +3390,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:41+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088601756",
@@ -2187,7 +3412,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:40+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088536220",
@@ -2209,7 +3434,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:40+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088667292",
@@ -2235,7 +3460,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:39+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088863900",
@@ -2256,7 +3481,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:38+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088765596",
@@ -2281,7 +3506,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:38+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088732828",
@@ -2305,7 +3530,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:38+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088962204",
@@ -2330,7 +3555,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:37+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334088929436",
@@ -2354,7 +3579,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:37+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334089912476",
@@ -2376,7 +3601,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:36+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334089846940",
@@ -2399,7 +3624,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:36+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334089158812",
@@ -2420,7 +3645,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:36+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090109084",
@@ -2441,7 +3666,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:35+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334089945244",
@@ -2464,7 +3689,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:35+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090240156",
@@ -2490,7 +3715,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:34+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090174620",
@@ -2515,7 +3740,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:34+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090141852",
@@ -2538,7 +3763,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:34+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090436764",
@@ -2564,7 +3789,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:33+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090371228",
@@ -2590,7 +3815,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:33+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090305692",
@@ -2616,7 +3841,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:33+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091485340",
@@ -2641,7 +3866,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:32+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334090502300",
@@ -2666,7 +3891,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:32+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091583644",
@@ -2687,7 +3912,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:31+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091550876",
@@ -2711,7 +3936,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:31+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091518108",
@@ -2735,7 +3960,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:31+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091780252",
@@ -2760,7 +3985,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:30+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091649180",
@@ -2782,7 +4007,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:30+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092435612",
@@ -2804,7 +4029,7 @@
    "EBAY"
   ],
   "publishedAt": "2026-12-24T16:10:29+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091976860",
@@ -2827,7 +4052,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:29+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334091944092",
@@ -2851,7 +4076,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:29+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092533916",
@@ -2876,7 +4101,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:28+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092501148",
@@ -2900,7 +4125,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:28+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092664988",
@@ -2922,7 +4147,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:27+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092632220",
@@ -2947,7 +4172,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:27+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092566684",
@@ -2971,7 +4196,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:27+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092730524",
@@ -2994,7 +4219,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:26+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092697756",
@@ -3017,7 +4242,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:26+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092927132",
@@ -3038,7 +4263,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:25+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092861596",
@@ -3062,7 +4287,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:25+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334092828828",
@@ -3085,7 +4310,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:25+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093549724",
@@ -3107,7 +4332,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:24+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093516956",
@@ -3132,7 +4357,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:24+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093156508",
@@ -3153,7 +4378,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:24+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093746332",
@@ -3178,7 +4403,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:23+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093680796",
@@ -3200,7 +4425,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:23+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334094434460",
@@ -3225,7 +4450,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:22+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334093942940",
@@ -3249,7 +4474,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:22+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334094794908",
@@ -3273,7 +4498,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334094729372",
@@ -3296,7 +4521,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334094532764",
@@ -3318,7 +4543,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334095188124",
@@ -3344,7 +4569,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334095089820",
@@ -3370,7 +4595,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334094893212",
@@ -3394,7 +4619,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334095483036",
@@ -3416,7 +4641,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334095417500",
@@ -3442,7 +4667,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334096171164",
@@ -3463,7 +4688,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334096072860",
@@ -3489,7 +4714,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334095581340",
@@ -3513,7 +4738,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334097023132",
@@ -3535,7 +4760,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334096335004",
@@ -3559,7 +4784,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334096203932",
@@ -3580,7 +4805,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334097744028",
@@ -3602,7 +4827,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334097645724",
@@ -3625,7 +4850,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098137244",
@@ -3647,7 +4872,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334097940636",
@@ -3669,7 +4894,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334097776796",
@@ -3691,7 +4916,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098235548",
@@ -3714,7 +4939,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098202780",
@@ -3737,7 +4962,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098497692",
@@ -3759,7 +4984,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098366620",
@@ -3780,7 +5005,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098301084",
@@ -3801,7 +5026,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098694300",
@@ -3824,7 +5049,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098628764",
@@ -3846,7 +5071,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098595996",
@@ -3871,7 +5096,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098759836",
@@ -3895,7 +5120,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098727068",
@@ -3917,7 +5142,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098890908",
@@ -3941,7 +5166,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098858140",
@@ -3964,7 +5189,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334098825372",
@@ -3986,7 +5211,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334099808412",
@@ -4010,7 +5235,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334099284124",
@@ -4033,7 +5258,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334099087516",
@@ -4054,7 +5279,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334099873948",
@@ -4075,7 +5300,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:08+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334099841180",
@@ -4100,7 +5325,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:08+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8338232967324",
@@ -4123,7 +5348,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8334101479580",
@@ -4147,7 +5372,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T16:10:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8388591517852",
@@ -4168,7 +5393,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8388591419548",
@@ -4189,7 +5414,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8338233000092",
@@ -4214,7 +5439,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8415908233372",
@@ -4235,7 +5460,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8388592304284",
@@ -4256,7 +5481,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:10:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8415908528284",
@@ -4277,7 +5502,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8415908462748",
@@ -4301,7 +5526,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8415908397212",
@@ -4323,7 +5548,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8485676318876",
@@ -4345,7 +5570,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:06Z"
  },
  {
   "id": "syna.store:8416749387932",
@@ -4366,7 +5591,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8487396769948",
@@ -4387,7 +5612,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8487359545500",
@@ -4409,7 +5634,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8487358103708",
@@ -4430,7 +5655,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8490573332636",
@@ -4453,7 +5678,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:10:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8487396835484",
@@ -4474,7 +5699,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213417628",
@@ -4496,7 +5721,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557212598428",
@@ -4518,7 +5743,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:10:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8490573562012",
@@ -4539,7 +5764,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:10:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213778076",
@@ -4560,7 +5785,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:09:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213614236",
@@ -4582,7 +5807,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:09:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213548700",
@@ -4604,7 +5829,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:09:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385238172",
@@ -4626,7 +5851,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:09:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213876380",
@@ -4647,7 +5872,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:09:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385434780",
@@ -4668,7 +5893,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:09:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385369244",
@@ -4689,7 +5914,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T16:09:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385303708",
@@ -4711,7 +5936,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T16:09:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385664156",
@@ -4733,7 +5958,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:09:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8603430846620",
@@ -4754,7 +5979,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T16:09:55+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385729692",
@@ -4777,7 +6002,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T16:09:55+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287316045980",
@@ -4800,7 +6025,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:21+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287316013212",
@@ -4824,7 +6049,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:20+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315980444",
@@ -4849,7 +6074,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315947676",
@@ -4874,7 +6099,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:19+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315914908",
@@ -4898,7 +6123,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:18+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315882140",
@@ -4924,7 +6149,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315816604",
@@ -4950,7 +6175,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:17+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315783836",
@@ -4975,7 +6200,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:16+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9287315751068",
@@ -5000,7 +6225,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:15+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199343141020",
@@ -5022,7 +6247,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199342911644",
@@ -5044,7 +6269,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:14+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199342387356",
@@ -5066,7 +6291,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:02:13+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199341863068",
@@ -5090,7 +6315,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:12+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199341764764",
@@ -5114,7 +6339,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199341535388",
@@ -5140,7 +6365,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:11+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199341404316",
@@ -5166,7 +6391,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:10+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9199341306012",
@@ -5192,7 +6417,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8977861378204",
@@ -5213,7 +6438,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:02:09+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8810687561884",
@@ -5236,7 +6461,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:08+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8810687529116",
@@ -5260,7 +6485,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8786480038044",
@@ -5281,7 +6506,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:07+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771776118940",
@@ -5304,7 +6529,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:06+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771776086172",
@@ -5326,7 +6551,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:02:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771776053404",
@@ -5348,7 +6573,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:05+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771775987868",
@@ -5372,7 +6597,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:04+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740598428",
@@ -5394,7 +6619,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740532892",
@@ -5418,7 +6643,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:02:03+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740500124",
@@ -5439,7 +6664,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:02:02+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740467356",
@@ -5460,7 +6685,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:02:01+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740401820",
@@ -5481,7 +6706,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:02:00+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771740139676",
@@ -5502,7 +6727,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:01:59+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771739975836",
@@ -5523,7 +6748,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771739910300",
@@ -5546,7 +6771,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:01:58+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8771739877532",
@@ -5571,7 +6796,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:01:57+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655884124316",
@@ -5593,7 +6818,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655884058780",
@@ -5615,7 +6840,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:01:56+00:00",
-  "checkedAt": "2026-12-25T05:54:35Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655884026012",
@@ -5637,7 +6862,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:55+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655820095644",
@@ -5662,7 +6887,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:01:55+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655820030108",
@@ -5684,7 +6909,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:01:54+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819997340",
@@ -5708,7 +6933,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:53+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819931804",
@@ -5729,7 +6954,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:01:53+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819899036",
@@ -5750,7 +6975,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:01:52+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819800732",
@@ -5772,7 +6997,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:01:52+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819767964",
@@ -5795,7 +7020,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:01:51+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819735196",
@@ -5818,7 +7043,7 @@
    "SALE TEE"
   ],
   "publishedAt": "2026-12-24T15:01:50+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819538588",
@@ -5840,7 +7065,7 @@
    "SALE BOTTOMS"
   ],
   "publishedAt": "2026-12-24T15:01:50+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819505820",
@@ -5863,7 +7088,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:49+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819473052",
@@ -5888,7 +7113,7 @@
    "SALE TOPS"
   ],
   "publishedAt": "2026-12-24T15:01:48+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819047068",
@@ -5909,7 +7134,7 @@
    "BOXING DAY SALE"
   ],
   "publishedAt": "2026-12-24T15:01:48+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8603430912156",
@@ -5930,7 +7155,7 @@
    "SALE ACCESSORIES"
   ],
   "publishedAt": "2026-12-24T15:01:47+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101414044",
@@ -5952,7 +7177,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:41+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101381276",
@@ -5976,7 +7201,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:41+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101315740",
@@ -5997,7 +7222,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:41+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101282972",
@@ -6019,7 +7244,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:40+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101250204",
@@ -6043,7 +7268,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:40+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334101020828",
@@ -6064,7 +7289,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:40+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334100988060",
@@ -6087,7 +7312,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:39+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334100365468",
@@ -6109,7 +7334,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:39+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334100332700",
@@ -6134,7 +7359,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:39+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334091813020",
@@ -6158,7 +7383,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:38+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334091387036",
@@ -6182,7 +7407,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:38+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089748636",
@@ -6207,7 +7432,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:37+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089486492",
@@ -6231,7 +7456,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:37+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089453724",
@@ -6255,7 +7480,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:37+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089322652",
@@ -6280,7 +7505,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:36+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089289884",
@@ -6302,7 +7527,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:36+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089257116",
@@ -6327,7 +7552,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:35+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334089191580",
@@ -6352,7 +7577,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:35+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334087913628",
@@ -6376,7 +7601,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:34+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086439068",
@@ -6400,7 +7625,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:34+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086406300",
@@ -6425,7 +7650,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:34+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086373532",
@@ -6448,7 +7673,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:33+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086340764",
@@ -6473,7 +7698,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:33+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086307996",
@@ -6496,7 +7721,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:32+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086275228",
@@ -6521,7 +7746,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:32+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086242460",
@@ -6544,7 +7769,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:32+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086176924",
@@ -6566,7 +7791,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:31+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086144156",
@@ -6590,7 +7815,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:31+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086111388",
@@ -6613,7 +7838,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:31+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7863972888732",
@@ -6634,7 +7859,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:30+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7825410064540",
@@ -6659,7 +7884,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:30+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7825409409180",
@@ -6684,7 +7909,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:30+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7825408032924",
@@ -6709,7 +7934,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:29+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7825406492828",
@@ -6734,7 +7959,7 @@
    "SALE WOMENS"
   ],
   "publishedAt": "2026-12-24T14:43:29+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8963444015260",
@@ -6755,7 +7980,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:32+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655883862172",
@@ -6778,7 +8003,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:32+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655883829404",
@@ -6803,7 +8028,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:31+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655883796636",
@@ -6827,7 +8052,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:30+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655883763868",
@@ -6853,7 +8078,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:30+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655818850460",
@@ -6876,7 +8101,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:29+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8602476150940",
@@ -6899,7 +8124,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:29+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8602476085404",
@@ -6924,7 +8149,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:28+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385139868",
@@ -6947,7 +8172,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:27+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8582385107100",
@@ -6970,7 +8195,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:27+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213122716",
@@ -6995,7 +8220,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:26+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8557213057180",
@@ -7021,7 +8246,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:25+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334094401692",
@@ -7046,7 +8271,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:25+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334094368924",
@@ -7072,7 +8297,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:24+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334094205084",
@@ -7099,7 +8324,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:23+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334094172316",
@@ -7126,7 +8351,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:23+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334088077468",
@@ -7148,7 +8373,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:22+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334088044700",
@@ -7171,7 +8396,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:21+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334087979164",
@@ -7195,7 +8420,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:21+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086897820",
@@ -7222,7 +8447,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:20+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8334086865052",
@@ -7249,7 +8474,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:19+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8298187817116",
@@ -7271,7 +8496,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:19+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8298187784348",
@@ -7297,7 +8522,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:18+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8298187751580",
@@ -7321,7 +8546,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:17+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8298187718812",
@@ -7345,7 +8570,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:17+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8298186604700",
@@ -7371,7 +8596,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:16+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8286730584220",
@@ -7397,7 +8622,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:15+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7849890545820",
@@ -7422,7 +8647,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:15+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7807581880476",
@@ -7444,7 +8669,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:14+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7807581487260",
@@ -7470,7 +8695,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:13+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:7789980582044",
@@ -7495,7 +8720,7 @@
    "SALE OUTERWEAR"
   ],
   "publishedAt": "2026-12-24T14:32:13+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008436892",
@@ -7519,7 +8744,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:15+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008371356",
@@ -7543,7 +8768,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:15+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008273052",
@@ -7571,7 +8796,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:14+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008207516",
@@ -7599,7 +8824,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:14+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008109212",
@@ -7627,7 +8852,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:14+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530008043676",
@@ -7655,7 +8880,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:13+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530007945372",
@@ -7683,7 +8908,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:13+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530007879836",
@@ -7711,7 +8936,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:13+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530007748764",
@@ -7739,7 +8964,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:12+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530007683228",
@@ -7767,7 +8992,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:12+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9530007519388",
@@ -7795,7 +9020,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:12+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450361159836",
@@ -7823,7 +9048,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:11+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450361127068",
@@ -7851,7 +9076,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:11+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450361061532",
@@ -7879,7 +9104,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:10+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450360995996",
@@ -7908,7 +9133,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:10+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450360963228",
@@ -7933,7 +9158,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:10+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450360832156",
@@ -7960,7 +9185,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:09+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450360766620",
@@ -7987,7 +9212,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:09+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9450360733852",
@@ -8014,7 +9239,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:08+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9428832419996",
@@ -8043,7 +9268,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:07+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9428832321692",
@@ -8072,7 +9297,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:07+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9428588953756",
@@ -8101,7 +9326,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:06+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:9428588920988",
@@ -8130,7 +9355,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:06+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819407516",
@@ -8159,7 +9384,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:06+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819374748",
@@ -8186,7 +9411,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:05+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819341980",
@@ -8215,7 +9440,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:05+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819309212",
@@ -8243,7 +9468,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:04+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819276444",
@@ -8272,7 +9497,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:04+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819243676",
@@ -8299,7 +9524,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:04+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819210908",
@@ -8328,7 +9553,7 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:03+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  },
  {
   "id": "syna.store:8655819178140",
@@ -8356,6 +9581,6 @@
    "NOTARCHIVE"
   ],
   "publishedAt": "2026-12-24T13:59:03+00:00",
-  "checkedAt": "2026-12-25T05:54:36Z"
+  "checkedAt": "2026-12-25T13:39:07Z"
  }
 ]
