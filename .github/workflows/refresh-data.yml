@@ -24,7 +24,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tests
-        run: python -m unittest discover ingest/tests
+        run: |
+          python -m unittest discover ingest/tests
+          node --test ingest/tests/words.test.mjs
       - name: Brand stores (Shopify)
         run: python ingest/shopify.py
       - name: Resale (eBay)

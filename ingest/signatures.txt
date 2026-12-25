@@ -1,0 +1,363 @@
+# What gives a brand away: Brand | words printed on its items and labels | collaborations
+# Used by ingest/brand_words.py: the words are looked for on the photo, the partners name a collaboration.
+Vans|off the wall;otw by vans;vault by vans|Satoshi Nakamoto;Supreme;Fear of God;Golf Wang;WTAPS;Bianca Chandon;Comme des Garçons;Karl Lagerfeld;Marc Jacobs;Undercover;Stray Rats;Aries;Palace;Taka Hayashi;Kenzo;Rhude;Raised by Wolves;Hockey;Denim Tears;Fucking Awesome;Engineered Garments;Neighborhood;Bape;Needles;Imran Potato;Proenza Schouler;S.R. Studio;Mastermind Japan;Real Mad Hectic;Brain Dead;Noah;Metallica;Peanuts;KAWS
+Satoshi Nakamoto|satoshi;ask satoshi;satoshinakamoto;not just a machine|Vans;Spunge
+Converse|all star;chuck taylor;jack purcell;one star|Comme des Garçons Play;Rick Owens;DRKSHDW;Off-White;Golf Wang;Fear of God Essentials;Maison Margiela;Undercover;Stüssy;JW Anderson;Ambush;Feng Chen Wang;Kim Jones;A-Cold-Wall*;Missoni;Undefeated;Brain Dead;Telfar;Isabel Marant;Neighborhood;Fragment Design
+Nike|nike;just do it;nike air;swoosh;air max;nike sb;nocta;acg|Off-White;Travis Scott;Sacai;Comme des Garçons;Stüssy;Supreme;Undercover;Fragment Design;Ambush;Martine Rose;Jacquemus;Corteiz;Cactus Plant Flea Market;Tom Sachs;A-Cold-Wall*;Matthew Williams;Patta;CLOT;Acronym;Riccardo Tisci;Kim Jones;Fear of God;Skepta;Readymade;Kith;Union LA;Parra;Louis Vuitton;Tiffany & Co.;Yohji Yamamoto;Drake NOCTA;Skims
+Jordan Brand|jordan;jumpman;air jordan;flight|Travis Scott;Off-White;Dior;Union LA;Fragment Design;A Ma Maniére;Trophy Room;J Balvin;Undefeated;KAWS;Eminem;Carhartt;Levi's;Awake NY;Nina Chanel Abney;Clot;Facetasm
+Nike SB|nike sb;sb dunk|Supreme;Travis Scott;Concepts;Diamond Supply Co.;Stüssy;Parra;StrangeLove;Ben & Jerry's;Grateful Dead;Yuto Horigome;Jarritos;Born x Raised
+Adidas|adidas;adidas originals;the brand with the three stripes;trefoil;spezial;climacool|Yohji Yamamoto;Raf Simons;Rick Owens;Jeremy Scott;Pharrell Williams;Wales Bonner;Bad Bunny;Gucci;Prada;Balenciaga;Sean Wotherspoon;Palace;Song for the Mute;Alexander Wang;Neighborhood;Bape;Craig Green;Stella McCartney;Moncler;Kerwin Frost;Sporty & Rich;Song for the Mute;Edison Chen CLOT;Korn;Fear of God;Missy Elliott;Opening Ceremony;Avavav
+Yeezy|yeezy;yzy;calabasas|Adidas;Gap;Nike;Balenciaga
+Puma|puma;suede classic|Fenty;Ferrari;BMW;Mihara Yasuhiro;Alexander McQueen;Hussein Chalayan;Rhuigi Villaseñor;Ami Paris;KidSuper;ASAP Rocky;Jil Sander;Diesel;Sophia Webster;Coperni;Open YY
+Reebok|reebok;reebok classic;the pump|Maison Margiela;Pyer Moss;Vetements;Cardi B;Kendrick Lamar;Palace;Bape;Cottweiler;Chanel;Gigi Hadid;Botter;Hed Mayner;Juun.J
+New Balance|new balance;nb|Aimé Leon Dore;Salehe Bembury;JJJJound;Joe Freshgoods;Kith;Miu Miu;Comme des Garçons;Stone Island;Teddy Santis;Action Bronson;Junya Watanabe;Ganni;Bodega;Levi's;Casablanca;Auralee;Tokyo Design Studio;Concepts;Jaden Smith
+Asics|asics;asicstiger;gel-kayano;gel kayano;gel lyte|Kiko Kostadinov;Cecilie Bahnsen;JJJJound;Kith;Vivienne Westwood;GmbH;Hal Studios;A.P.C.;Andersson Bell;Comme des Garçons;Sean Wotherspoon;Awake NY;Angelo Baque;Naked;Affix;Dime;Brain Dead;Above the Clouds
+Salomon|salomon;xt-6;contagrip|Maison Margiela;MM6 Maison Margiela;Comme des Garçons;Boris Bidjan Saberi;Palace;And Wander;Sandy Liang;Dover Street Market;Carhartt WIP;Fumito Ganryu;11 by Boris Bidjan Saberi;Broken Arm
+Onitsuka Tiger|onitsuka tiger|Givenchy;Andrea Pompilio
+Hoka|hoka;hoka one one|Bodega;Engineered Garments;Opening Ceremony;Moncler;Marni;Satisfy;Cotopaxi;Nicole McLaughlin
+On|cloudmonster;cloudtec|Loewe;Post Archive Faction;Kith;Zendaya
+Mizuno|mizuno;wave rider;wave prophecy|Margaret Howell;Maharishi;Roksanda;Patta;Kazuki
+Crocs|crocs;classic clog|Salehe Bembury;Balenciaga;Bad Bunny;Justin Bieber;Christopher Kane;Post Malone;Simone Rocha;Lightning McQueen;Swarovski;Levi's;Jaded London;MSCHF;Futura;Chinatown Market
+UGG|ugg;ugg australia|Telfar;Y/Project;Jeremy Scott;Jimmy Choo;Opening Ceremony;Heron Preston;Feng Chen Wang;Molly Goddard;Children of the Discordance;Palace;Collina Strada;Stampd;Eckhaus Latta;Neighborhood
+Dr. Martens|dr martens;doc martens;airwair;with bouncing soles;air wair|Rick Owens;Yohji Yamamoto;Supreme;Undercover;Raf Simons;Comme des Garçons;A-Cold-Wall*;Marc Jacobs;Vivienne Westwood;Heaven by Marc Jacobs;Neighborhood;Needles;Stüssy;Bape;Palace;Ganni;Lazy Oaf;WTAPS;Pleasures;JJJJound
+Timberland|timberland|Supreme;Bape;Louis Vuitton;Telfar;Veneda Carter;Jimmy Choo;Off-White;Undercover;Raeburn;Cav Empt;Stüssy;Humberto Leon;Moncler
+Clarks Originals|clarks;clarks originals|Supreme;Wu-Tang;Drake OVO;Aimé Leon Dore;Kith;Bape;Stüssy;Palace;Sporty & Rich;Neighborhood;Martine Rose
+Birkenstock|birkenstock|Rick Owens;Dior;Manolo Blahnik;Valentino;Fear of God;Stüssy;Proenza Schouler;Jil Sander;Kith;Union LA;Toogood;Magliano;Tekla;CSM;Staud
+Buffalo London|buffalo;buffalo london|Junya Watanabe;Opening Ceremony;Patrick Mohr;Spice Girls
+New Rock|new rock|Rick Owens;Vetements;Marine Serre
+Demonia|demonia;demonia cult|Dolls Kill
+MSCHF|mschf|Crocs;Tyga;Jimmy Fallon;Lil Nas X;Rick Owens
+Spunge|spunge|Satoshi Nakamoto;Salehe Bembury;Beams
+Osiris|osiris|
+DC Shoes|dcshoecousa;dc shoes|Supreme;Slipknot;Bape;Deftones;Andy Warhol
+Etnies|etnies|
+Supreme|supreme;supreme new york;sup;supremenyc|Louis Vuitton;The North Face;Nike;Comme des Garçons;Stone Island;Vans;Timberland;Undercover;Yohji Yamamoto;Jean Paul Gaultier;Burberry;Lacoste;Hysteric Glamour;Schott;Levi's;Tiffany & Co.;Bape;KAWS;Playboy;Number (N)ine;Mitchell & Ness;Junya Watanabe;Emilio Pucci;Margiela;MM6 Maison Margiela;Bounty Hunter;Blackmeans;Vanson Leathers;Akira;South2 West8;Corteiz;Bernadette Corporation;Aeon Flux;Thrasher;Independent;Spitfire
+Stüssy|stussy;stussy tribe;international stussy tribe;stussy world tour;ss link|Nike;Our Legacy;Dior;Bape;Comme des Garçons;Supreme;Dries Van Noten;CDG;Converse;Denim Tears;Tekla;Birkenstock;Levi's;Martine Rose;Rick Owens;Fragment Design;Neighborhood;Cactus Plant Flea Market;Porter;Born x Raised;Patta
+Palace|palace;palace skateboards;pwlwce;tri-ferg|Adidas;Gucci;Ralph Lauren;Moschino;Vans;Arc'teryx;C.P. Company;Stella Artois;Mercedes AMG;Reebok;Evisu;Umbro;Salomon;Nike;Juventus;The North Face;Harrods;Rapha;Calvin Klein;Vivienne Westwood;Carhartt WIP
+A Bathing Ape|bape;a bathing ape;ape shall never kill ape;bapesta;busy works;baby milo;wgm|Undefeated;Neighborhood;Adidas;Coach;KAWS;Comme des Garçons;Pharrell;Kid Cudi;Kanye West;Marvel;Dr. Martens;Stüssy;OVO;Mastermind Japan;Supreme;Swarovski;Levi's;Asics;Timberland;Highsnobiety;JJJJound;Barbour;Tommy Hilfiger;Assc;UGG;Moncler;Sega;SpongeBob;The Weeknd XO;Fragment Design
+Human Made|human made;gears for futuristic teenagers;dry alls|Adidas;Kaws;Girls Don't Cry;Pharrell;Lil Uzi Vert;Bape;Levi's;Victor Victor;Ryan Tedder;Pusha T;Keith Haring
+Billionaire Boys Club|billionaire boys club;bbc;wealth is of the heart and mind|Bape;Adidas;Reebok;Ice Cream;Bee Line Timberland;Mitchell & Ness;Moncler;Louis Vuitton
+Undercover|undercover;undercoverism;jun takahashi;we make noise not clothes;chaos balance;but beautiful;undercover records;madstore|Nike;Supreme;Valentino;The North Face;Uniqlo;Sacai;Fragment Design;Eastpak;Jordan Brand;Converse;Champion;Verdy;Nonnative;A Clockwork Orange;2001 A Space Odyssey;Evangelion;Lee;Takahiromiyashita;Medicom
+Number (N)ine|number nine;number n ine;numbernine|Kurt Cobain;Marlboro;Star Wars;The Beatles;Disney;Guns N' Roses
+Hysteric Glamour|hysteric glamour;hysteric;hys;hystericglamour|Supreme;Playboy;Courtney Love;Sonic Youth;WTAPS;Andy Warhol;X-girl;Neighborhood;Wind and Sea;Fender
+Neighborhood|neighborhood;nbhd;craft with pride;motorcycles and customs|Adidas;WTAPS;Bape;Supreme;Converse;Porter;Medicom;Mastermind Japan;Undefeated;Gramicci;Casio G-Shock;Clarks;Lucky Strike;Hysteric Glamour
+WTAPS|wtaps;placing things where they should be|Vans;Neighborhood;New Balance;Supreme;Uniform Experiment;Carhartt WIP;Champion;Union
+Wacko Maria|wacko maria;guilty parties;paradise tokyo;heaven's saloon|Wolf's Head;Hiroshi Sugimoto;Dickies;Tim Lehi;Neck Face;Porter;Playboy;High Times;Vans
+Kapital|kapital;kountry;kapital kountry|
+Visvim|visvim;fbt;free international laboratory|Fragment Design;John Mayer
+Mastermind Japan|mastermind;mastermind japan;mastermind world;mmj|Adidas;Bape;Stüssy;Rimowa;Porter;Neighborhood;Playboy;Vans;Dr. Martens;Champion;New Era;Moncler;Timberland;C.P. Company;A Bathing Ape;Goyard
+Comme des Garçons|comme des garcons;cdg;rei kawakubo;my energy comes from freedom|Nike;Supreme;Junya Watanabe;Converse;Louis Vuitton;H&M;Levi's;Stüssy;The North Face;KAWS;Matt Groening;The Beatles;Speedo;Salomon;Lacoste;Denim Tears;Stephen Jones
+Comme des Garçons Play|play;comme des garcons play|Converse;Nike;Invader;Pan Am;K-Way
+Comme des Garçons Shirt|comme des garcons shirt|KAWS;Supreme;Brett Westfall;Futura;Christian Marclay;Jean-Michel Basquiat;Andy Warhol;Asics;Vilebrequin;Yue Minjun;Lacoste
+Junya Watanabe|junya watanabe;junya watanabe man;eye junya|Levi's;Carhartt;The North Face;New Balance;Comme des Garçons;Stüssy;Nike;Canada Goose;Brooks Brothers;Karrimor;Hervier;Lewis Leathers;Tricker's;Buffalo;Palace;Innerraum
+Sacai|sacai|Nike;The North Face;Undercover;Fragment Design;Carhartt WIP;Jean Paul Gaultier;Moncler;KAWS;Dr. Woo;Acronym;Levi's;Cartier;J.M. Weston;Birkenstock;Dior;Moynat;UGG
+Yohji Yamamoto|yohji yamamoto;yohji;pour homme|Adidas;Supreme;Dr. Martens;New Era;Hermès;Mandarina Duck;Neighborhood;Spotted Horse;Needles;X-girl;Wildside
+Y-3|y-3;y3;yohji yamamoto adidas|Adidas;James Bond;Real Madrid
+Issey Miyake|issey miyake;pleats please;homme plisse;a-poc;miyake|Apple;Ikko Tanaka;Dyson;Nobuyoshi Araki;Yasumasa Morimura;Tim Hawkinson;Swatch
+Rick Owens|rick owens;drkshdw;rickowens;owenscorp|Adidas;Converse;Birkenstock;Moncler;Champion;Dr. Martens;Eastpak;Veja;Swampgod;Levi's;Bonotto;Aesop
+Maison Margiela|maison margiela;margiela;martin margiela;0 1 2 3 4 5 6 7 8 9 10|Reebok;H&M;Converse;Salomon;Supreme;The North Face;Gentle Monster;Swarovski;Dr. Martens;Hermès;Opening Ceremony;Eastpak;Barneys;Pendleton
+Raf Simons|raf simons;robert mapplethorpe;youth project;riot riot riot;history of my world;replicant;closer;power corruption lies|Adidas;Fred Perry;Eastpak;Sterling Ruby;Dr. Martens;Joy Division;New Order;Peter Saville;Kvadrat;Smiley;Templa;Linda Farrow;Asics
+Helmut Lang|helmut lang;helmut lang jeans|Jenny Holzer;Shayne Oliver;Travis Scott;Jeremy Deller;Isabelle Cornaro
+Vivienne Westwood|vivienne westwood;anglomania;worlds end;gold label;red label;man label;seditionaries|Supreme;Palace;Asics;Melissa;Dr. Martens;Swatch;Buffalo;Burberry;Eastpak;Nana;Swarovski;Kappa;Lee
+Jean Paul Gaultier|jean paul gaultier;jpg;gaultier jeans;gaultier;jpg jeans;gaultier soleil;gaultier maille femme;jean s paul gaultier;fuzeau|Supreme;Sacai;Y/Project;Levi's;Glenn Martens;Olivier Rousteing;Haider Ackermann;Simone Rocha;Madonna;Shayne Oliver;KNWLS;Marili Andre;Diesel;Ludovic de Saint Sernin
+Mugler|mugler;thierry mugler|H&M;Jimmy Choo;Wolford
+Balenciaga|balenciaga;blcg|Gucci;Adidas;Crocs;Yeezy Gap;Fortnite;The Simpsons;Vibram;Under Armour;Mattel;Hello Kitty;Bernie;Puma;Beats
+Gucci|gucci;guccy;gucci ghost|Adidas;The North Face;Balenciaga;Palace;Disney;Dapper Dan;Coco Capitán;Doraemon;Supreme;Bananya;Yankees;Xbox;Harry Styles;Kai;Vault
+Prada|prada;milano dal 1913;prada sport;linea rossa;prada milano|Adidas;Luna Rossa;Axiom;Miu Miu
+Miu Miu|miu miu|New Balance;Church's;Levi's;Upcycled
+Chanel|chanel;chanel paris;coco chanel;no 5|Pharrell;Reebok;Adidas;Colette
+Louis Vuitton|louis vuitton;lv;malletier a paris;trunks and bags|Supreme;Takashi Murakami;Nike;Fragment Design;Stephen Sprouse;Yayoi Kusama;NIGO;Kanye West;Jeff Koons;Timberland;Tyler, the Creator;Chapman Brothers;Rei Kawakubo;NBA;Christopher Nemeth;Richard Prince
+Dior|dior;christian dior;j'adore dior;jadior;cd;dior homme;dior addict|KAWS;Stüssy;Air Jordan;Rimowa;Sacai;Travis Scott;Birkenstock;Daniel Arsham;Hajime Sorayama;Shawn Stussy;Denim Tears;Peter Doig;ERL;Kenny Scharf;Judy Blame;Amoako Boafo;Stone Island;Lewis Hamilton
+Saint Laurent|saint laurent;yves saint laurent;ysl;saint laurent paris;rive gauche|Everlast;Bearbrick;Colette;Vespa
+Celine|celine;celine paris;phoebe philo|David Kramer;Tyson Reeder
+Bottega Veneta|bottega veneta|
+Hermès|hermes;hermes paris|Apple;Comme des Garçons;Leica
+Fendi|fendi;fendi roma;fendirama|Versace;Skims;Fila;Marc Jacobs;Tiffany & Co.;Stefano Pilati;Nicki Minaj;Porter;Pokémon;Friends With You
+Versace|versace;gianni versace;versace jeans couture;versus;medusa;versace sport;versace jeans|H&M;Fendi;Kith;2 Chainz;Dua Lipa;Supreme;Ford;Onitsuka Tiger
+Moschino|moschino;moschino jeans;cheap and chic;love moschino;moschino couture;milano|H&M;Barbie;Palace;McDonald's;SpongeBob;Looney Tunes;Sesame Street;The Sims
+Dolce & Gabbana|dolce gabbana;d g;dolce and gabbana;d g dolce gabbana;d&g|Skims;Kim Kardashian;DJ Khaled;Smeg;Havaianas
+Roberto Cavalli|roberto cavalli;just cavalli;cavalli;cavalli class|H&M;Coca-Cola;Playboy
+Burberry|burberry;burberrys;burberry london;burberry prorsum;blue label;black label;burberry brit|Supreme;Gosha Rubchinskiy;Vivienne Westwood;Minecraft;Popeye;Pop Trading;Bella;Kris Wu
+Givenchy|givenchy;givenchy paris|Chito;Josh Smith;Nike;Onitsuka Tiger;Disney;Trompe
+Valentino|valentino;valentino garavani;vltn;red valentino;pp|Undercover;Birkenstock;Moncler;Vans;Zandra Rhodes;Levi's
+Loewe|loewe;anagram;eye loewe nature;paula's ibiza|On;Studio Ghibli;Totoro;Howl's Moving Castle;William Morris;Suna Fujita;Joe Brainard;Lynda Benglis
+Alexander McQueen|alexander mcqueen;mcqueen;mcq|Puma;Damien Hirst;Target;H Lorenzo
+Balmain|balmain;balmain paris;pierre balmain|H&M;Puma;Barbie;Beyoncé;Netflix;Pokémon
+Marc Jacobs|marc jacobs;the tote bag;marc by marc jacobs;heaven by marc jacobs;heaven|Vans;Peanuts;Converse;Deftones;Sofia Coppola;Stussy;New York Magazine;Dr. Martens;Kiki's;Fendi
+Chrome Hearts|chrome hearts;fuck you;ch;chrome hearts hollywood|Rolling Stones;Comme des Garçons;Off-White;Rick Owens;Matty Boy;Drake;Bella Hadid;Levi's;Baccarat;Gianni;The Row;Jordan
+Gallery Dept.|gallery dept;gallery department;art that kills;atk;beverly hills;dept de la galerie|Lanvin;Asspizza;Migos;Vans;Drake;Chrome Hearts
+Off-White|off-white;off white;for walking;c/o virgil abloh;industrial belt;sculpture;temperature;seeing things|Nike;Jordan;Levi's;Moncler;Jimmy Choo;Champion;Umbro;Rimowa;IKEA;Undercover;Vogue;Timberland;Dr. Martens;Takashi Murakami;Browns;Ssense;Majid Jordan;Church's;AC Milan;Lebron
+Vetements|vetements;dhl;polizei;security;total fucking darkness;metal|Champion;Reebok;Levi's;Juicy Couture;Manolo Blahnik;Tommy Hilfiger;Star Wars;Canada Goose;Brioni;Schott;Dr. Martens;Eastpak;Alpha Industries;Umbro;Hanes;Carhartt
+Fear of God|fear of god;fog;fear of god athletics|Nike;Vans;Zegna;Adidas;Barneys;Converse;Birkenstock;New Era;RRR 123;Jerry Lorenzo;PacSun
+Fear of God Essentials|essentials;essentials fear of god;fear of god essentials|Converse;TMC Nipsey Hussle;SSENSE;PacSun
+Amiri|amiri;mike amiri;core logo|Playboy;Wes Lang;Guns N' Roses;Motley Crue;Eric Clapton;Chemist;Lil Baby;DJ Premier
+Denim Tears|denim tears;the cotton wreath;tyrell winston|Levi's;Champion;Converse;Dior;Stüssy;UGG;Our Legacy;Comme des Garçons;Adidas;Arthur Jafa;Champion;Offset;Canada Goose;Asics;Vans
+Hellstar|hellstar;hellstar studios;yellow records;hellstar sports;path to paradise|Nike;Fanatics
+Sp5der|sp5der;spider worldwide;555;spider;sp5der worldwide;number one|Playboi;Young Thug;Atlanta Hawks;Champion
+Broken Planet|broken planet;broken planet market;there is no planet b;bpm|
+Corteiz|corteiz;crtz;crtz rtw;rules the world;alcatraz;c r t z;rtw|Nike;Supreme;Denim Tears;Umbro;Levi's;Oakley
+Trapstar|trapstar;its a secret;trapstar london;irongate;shooters|Puma;Jay-Z;Rihanna;Fortnite
+Represent|represent;owners club;represent clo;initial;247|Belstaff;Puma;Metallica;Motörhead;Manchester United;Feature;Guns N' Roses;Iron Maiden
+Cole Buxton|cole buxton;cb;cb sportswear;cb ldn|Pronounce;Browns
+Jaded London|jaded london;jaded ldn;jaded man|Crocs;Playboy;Betty Boop;Tekken;Hello Kitty;Ed Hardy
+Warren Lotas|warren lotas;warren lotas forever|Crocs;Playboy;Halloween;MLB
+Racer Worldwide|racer worldwide;racer|
+Fyredwrld|fyredwrld;fyred|
+Enfants Riches Déprimés|enfants riches deprimes;erd;henri alexander levy;deprimes;benny's video;bohemian scum|
+Affliction|affliction;live fast;affliction live fast;affliction black premium;sinful by affliction|
+Ed Hardy|ed hardy;don ed hardy;love kills slowly;christian audigier;by christian audigier|Jaded London;Christian Audigier;Forever 21;Missguided;Illesteva
+Christian Audigier|christian audigier;audigier|Ed Hardy;Von Dutch
+Von Dutch|von dutch;von dutch originals;kustom made;von dutch kustom made|Paris Hilton;Overtime;Jnco
+True Religion|true religion;true religion brand jeans;world tour;super t;buddha|Supreme;Chief Keef;2 Chainz;Rilakkuma;B. Smyth;Jelly
+Juicy Couture|juicy couture;juicy;g&p;choose juicy;j juicy|Vetements;Forever 21;Kappa;Swarovski
+Diesel|diesel;diesel industry;for successful living;d diesel;55dsl;only the brave|Supreme;Coca-Cola;A-Cold-Wall*;Shayne Oliver;Glenn Martens;Savage X;GR-Uniforma;Lee;Durex;Adidas;Fiorucci;Damson Madder
+Evisu|evisu;evisu genes;no 1 special;lot 2000;yamane|Palace;Puma;Supreme;Levi's
+Levi's|levis;levi strauss;levi's;red tab;san francisco cal;sta-prest;silvertab;engineered jeans|Supreme;Jordan;Junya Watanabe;Vetements;Off-White;Undercover;Bape;Sacai;Nigo;Miu Miu;Valentino;Denim Tears;Ganni;JJJJound;Stüssy;Barbour;ERL;Kiko Kostadinov;Pokémon;Star Wars;McLaren;Sankuanz;Clot;Fragment Design
+Wrangler|wrangler;wrancher|Fred Segal;Peter Max;Yellowstone;Staud;Off-White;Kendra Scott
+Lee|lee;lee riders;union made lee;storm rider|Undercover;H&M;Alife;The Brooklyn Circus;Supreme;Paul's Boutique;Diesel;Basquiat
+Carhartt|carhartt;detroit;carhartt since 1889|Sacai;Junya Watanabe;Eminem;Jordan;Guinness;Hurley;Bethany Yellowtail
+Carhartt WIP|carhartt;carhartt wip;work in progress|Sacai;A.P.C.;Junya Watanabe;Awake NY;Marni;New Balance;Salomon;WTAPS;Converse;Invincible;Ramidus;Slam Jam;Patta;Vetements;Wacko Maria;Trojan;Motown;Palace;Toogood;Pop Trading;Rassvet;Relevant Parties
+Dickies|dickies;dickies 1922|Gucci Vault;Supreme;Palm Angels;Wacko Maria;Opening Ceremony;Jungles;Willy Chavarria;Needles;Harley-Davidson;New York Sunshine;Stray Rats;Lucky Strike
+Ralph Lauren|ralph lauren;polo ralph lauren;polo;polo sport;rlx;rl 67;chaps;lauren;polo country;stadium 1992;p-wing;snow beach;purple label;double rl|Palace;Fortnite;Morehouse;Element Skateboards;Beams;J Balvin;Naiomi Glasses;MLB;Wimbledon
+Tommy Hilfiger|tommy hilfiger;tommy;tommy jeans;tommy sport;hilfiger athletics;th|Zendaya;Aaliyah;Bape;Kith;Vetements;Romeo Hunte;Patta;Gigi Hadid;Lewis Hamilton;Timberland;Aries;Richard Quinn;Martine Rose;Keith Haring
+Nautica|nautica;nautica competition;n83;j class|Lil Yachty;Urban Outfitters;Bape;Fragment
+Lacoste|lacoste;chemise lacoste;lacoste sport;izod lacoste|Supreme;Comme des Garçons Shirt;Yazbukey;Golf le Fleur;Keith Haring;Polaroid;Bruno Mars;Minecraft;Chinatown Market;Goop;Thrasher;Netflix;A.P.C.;Opening Ceremony;Zaha Hadid;Novak Djokovic;Le Fleur;Ricky Regal
+Fred Perry|fred perry;laurel wreath|Raf Simons;Comme des Garçons;Amy Winehouse;Charles Jeffrey Loverboy;Palace;Gosha;Miles Kane;Stüssy;George Cox;Akane Utsunomiya;Art Comes First;Craig Green;Casely-Hayford;Beams;Nicholas Daley;Margaret Howell
+Stone Island|stone island;stone island shadow project;tinto terra;marina;ice jacket;sportswear company|Supreme;Nike;New Balance;Dior;Converse;Persol;Adidas;Porter
+C.P. Company|cp company;c p company;mille miglia;massimo osti;metropolis;c.p. company;chrome-r|Adidas;Palace;Patta;Barbour;Bape;Mastermind Japan;Emporio Armani;Aitor Throup;Kiko Kostadinov;Undercover;Retropia;Brain Dead;Clarks;Rolf;Manchester City
+Moncler|moncler;genius;grenoble;moncler gamme bleu;moncler gamme rouge|Craig Green;Rick Owens;Palm Angels;Fragment Design;Off-White;JW Anderson;Pharrell;Simone Rocha;Alicia Keys;Adidas;Hyke;Kith;Greg Lauren;Pierpaolo Piccioli;1017 ALYX 9SM;Valextra;Willow Smith;Jay-Z Roc Nation;Balmain;Undefeated;Sacai;White Mountaineering;Frgmt;Salehe Bembury;Gentle Monster;Mercedes-Benz;Edward Enninful;Junya Watanabe;Thom Browne;Billionaire Boys Club
+The North Face|the north face;north face;never stop exploring;steep tech;gore-tex;summit series;nuptse;flight series|Supreme;Gucci;Junya Watanabe;Undercover;Sacai;Comme des Garçons;MM6 Maison Margiela;Brain Dead;Kaws;Skims;Hyke;Online Ceramics;Vans;Timberland;Cecilie Bahnsen;Kith;Nanamica;Elena Velez;Clot;Kazuki Kuraishi
+Patagonia|patagonia;synchilla;retro-x;capilene;baggies|Danner;Grateful Dead;Porter;Fletcher Chouinard;Tin Shed;Worn Wear;Stormy Kromer
+Arc'teryx|arcteryx;arc'teryx;veilance;leaf;arc teryx|Palace;Jil Sander;Beams;Songzio;Dead Bird;Reigning Champ;Concepts;Bird;Kith;Wing Lee
+Canada Goose|canada goose;arctic program;snow goose|OVO;Vetements;Y/Project;Union;NBA;Juun.J;Angel Chen;Bape;Pyer Moss;Haider Ackermann;Concepts;Feng Chen Wang;Rokh;Junya Watanabe;Salehe Bembury;KidSuper
+Columbia Sportswear|columbia;columbia sportswear company;bugaboo;titanium;pfg;omni-heat|Kith;Star Wars;Opening Ceremony;Atmos;Disney;Madhappy;Chinatown Market;Bodega
+Barbour|barbour;j barbour and sons;barbour international;south shields;beacon|Supreme;Alexa Chung;Noah;Engineered Garments;C.P. Company;Ganni;Bape;Margaret Howell;Aimé Leon Dore;Gucci;Kaptain Sunshine;Chloé;House of Hackney;Levi's;Rag & Bone;Tokihito Yoshida;Norse Projects;Land Rover;Maison Kitsuné;Erdem;Feng Chen Wang
+Belstaff|belstaff;trialmaster;belstaff international|Sophnet;Represent;McLaren;Castore;Liv Tyler;David Beckham
+Schott NYC|schott;schott nyc;schott bros;perfecto|Supreme;Undercover;Wacko Maria;Number (N)ine;Jeremy Scott;Vetements;N.Hoolywood;Noah;Carhartt WIP;Beams;Hiroshi Fujiwara;The Who
+Avirex|avirex;avirex sportswear;avirex varsity;u.s. avirex|Jadakiss;Sean John;Top Gun;Denim Tears
+Alpha Industries|alpha industries;ma-1;n-3b;remove before flight|Vetements;Opening Ceremony;NASA;Liam Hodges;Kith;Overlook;Setchu;Concepts;Bape;Basketcase
+Harley-Davidson|harley-davidson;harley davidson;motor cycles;motor harley davidson cycles;hog;harley owners group|H-D Collections;Supreme;Dickies;Oakley;Fred Segal;Wacko Maria;Neighborhood;The Real McCoy's
+Jeff Hamilton|jeff hamilton;nba;racing|Drake;Supreme;Fear of God;Kith;Bape;Louis Vuitton
+Pelle Pelle|pelle pelle;marc buchanan;soda club;pelle|
+Coogi|coogi;coogi australia|Rag & Bone;Cookies;Puma;Notorious B.I.G.;Iceberg
+FUBU|fubu;for us by us;05;fubu platinum;fatty girl;fubu jeans|Pyer Moss;Puma;Century 21;Samsung;Teddy
+Rocawear|rocawear;roc nation;r;roca wear;roc|Jay-Z
+Sean John|sean john;sj|Missguided
+Ecko Unltd|ecko unltd;ecko;marc ecko;g-unit|Star Wars;Marvel
+Phat Farm|phat farm;baby phat;classic american flava;phat|Kimora Lee Simmons
+Baby Phat|baby phat;kimora lee simmons;baby phat by kimora|Forever 21;Puma
+Akademiks|akademiks;ak|
+Karl Kani|karl kani;kani;kk|Lil' Kim;Tupac;PLNY LALA;Puma
+Southpole|southpole|
+JNCO|jnco;jnco jeans;judge none choose one|Von Dutch;Slam Jam;Kylie;Babylon LA
+Tripp NYC|tripp;tripp nyc;daang goodman|Hot Topic
+Lip Service|lip service|
+Champion|champion;reverse weave;c|Supreme;Vetements;Off-White;Bape;Todd Snyder;Undefeated;Rick Owens;Undercover;Kith;Beams;Wood Wood;Clothsurgeon;Coca-Cola;Stüssy;Craig Green;Denim Tears;Paul Smith;Wacko Maria
+Russell Athletic|russell athletic;russell;pro cotton|Aries;Kith;Aimé Leon Dore;Noah;Patta;Awake;Hoddle
+Starter|starter;starter black label;nfl;look for the star|Supreme;Drake;Kith;Aimé Leon Dore;BBC;Public School;Dapper Dan
+Mitchell & Ness|mitchell and ness;mitchell & ness;hardwood classics;nostalgia co|Supreme;Kith;Just Don;Bape;Fear of God;BBC;Travis Scott;Takashi Murakami;Undefeated
+New Era|new era;59fifty;9forty;genuine merchandise|Supreme;Fear of God;Yohji Yamamoto;Bape;Kith;Aimé Leon Dore;Undefeated;Eric Emanuel;Joe Freshgoods;Palace;Moma;Human Made
+Kappa|kappa;robe di kappa;kontroll;omini|Gosha Rubchinskiy;Marcelo Burlon;Juicy Couture;Danielle Cathari;Charli XCX;Faith Connexion;Opening Ceremony;Caliroots;C2H4
+Fila|fila;fila italia;fila sport;biella italia|Fendi;Gosha Rubchinskiy;BTS;Astrid Andersen;Liam Hodges;Baja East;Jason Wu;Y/Project;Haider Ackermann;Bjorn Borg;Pink Dolphin;Staple
+Umbro|umbro;england|Off-White;Supreme;Kim Jones;Vetements;House of Holland;Aitor Throup;Palace;Peter Saville;Slam Jam;Nigel Cabourn;Corteiz;Kappa;Rowing Blazers
+Oakley|oakley;oakley software;thermonuclear protection;factory pilot|Brain Dead;Palace;Undefeated;Fragment Design;Samuel Ross;Vetements;Piet;Kith;Satisfy;Jeff Staple;Travis Scott;Neighborhood;Corteiz;Meta;Fear of God
+Oakley Factory Team|oakley factory team|Brain Dead
+Acne Studios|acne studios;acne jeans;face;acne paper|Fjällräven;Mulberry;Starter;Lanvin;Robyn;Bianca Saunders;Candy;Kylie Jenner
+Our Legacy|our legacy;work shop;stockholm work shop|Stüssy;Denim Tears;Armani;Byredo;Eytys;Dr. Martens;Magliano;Converse;No Vacancy Inn;Emporio Armani;Satisfy
+A.P.C.|apc;a.p.c.;atelier de production et de creation;rue madame paris;vpc|Kanye West;Carhartt WIP;Nike;Kid Cudi;Jessica Ogden;Asics;Sacai;Brain Dead;JJJJound;Lacoste;Supreme;RTH;Goop;Jean Touitou;Vans;Butler Worn Out;Suzanne Koller;Outdoor Voices
+Kith|kith;kith nyc;just us;kith treats;kith classics|New Balance;Asics;Coca-Cola;Versace;Tommy Hilfiger;BMW;Nike;Adidas;Bergdorf Goodman;Star Wars;Disney;Clarks;Wilson;Knicks;Giorgio Armani;Marvel;Columbia;Vogue;Colette;Birkenstock;TaylorMade
+Aimé Leon Dore|aime leon dore;ald;world borough of queens;aimeleondore;leon dore|New Balance;Porsche;Clarks;Timberland;Drake's;Woolrich;Suicoke;New Era;Barbour;Technics;La Marzocco;Kith;Puma;Paraboot
+Awake NY|awake;awake ny;awake new york|Asics;Lacoste;Carhartt WIP;Jordan;UPS;Crocs;Tommy Hilfiger;Moncler;Reebok;Yankees
+Noah|noah;noah ny;noah clothing|Adidas;Barbour;Puma;Vans;The Cure;Timex;Union;Paraboot;Rowing;Youth of Today;Depeche Mode;Frog;L.L.Bean
+Brain Dead|brain dead;braindead;brain dead studios;brain dead equipment|The North Face;Converse;Reebok;Oakley;Carhartt WIP;Adidas;A.P.C.;Vans;Magic the Gathering;Dungeons & Dragons;Asics;Marni;Clarks;Sega;Mobile Suit Gundam;Hoka;Nanga;C.P. Company
+Online Ceramics|online ceramics|A24;Grateful Dead;Dead & Company;Hereditary;Dover Street Market;Marni
+Cactus Plant Flea Market|cactus plant flea market;cpfm;cpfm xyz;cactus plant;flea market|Nike;Kanye West;McDonald's;Kid Cudi;Human Made;Stüssy;Marc Jacobs;Comme des Garçons;Complexcon;Playboi Carti;Hello Kitty;Denim Tears
+Travis Scott|travis scott;cactus jack;astroworld;wish you were here;utopia;jackboys;la flame;look mom i can fly;circus maximus|Nike;Jordan;McDonald's;Dior;Fragment Design;Playstation;Fortnite;Helmut Lang;Mitchell & Ness;Bape;Byredo;Audemars Piguet;Oakley
+Playboi Carti|playboi carti;whole lotta red;narcissist;opium;die lit;wlr;king vamp;vamp|Givenchy;ASAP Mob;Brain Dead;Nike;Balenciaga;Alyx
+Drew House|drew;drew house;justin bieber|Crocs;Vespa
+Madhappy|madhappy;local optimist;mental health|Columbia;Vans;NBA;Lululemon;Gap;Beats;Dodgers;Colette;Pixar;UGG;Lakers;Salomon
+Eric Emanuel|eric emanuel;ee;ee basic|Reebok;Adidas;New Era;Bape;McDonald's;Mitchell & Ness;NFL;UNC;Hot Wheels
+Rhude|rhude;rhuigi;rhacing|Puma;McLaren;Vans;Formula 1;Lakers;Thierry Lasry;Marlboro;Bally;Zara
+Palm Angels|palm angels|Moncler;Under Armour;Clarks;Suicoke;Missoni;Dickies;Mercedes;Haas F1;Sundek;Tesla;Vilebrequin;Playboy
+Heron Preston|heron preston;стиль;nasa;dsny;ctnmb;herons|Nike;NASA;Carhartt WIP;Levi's;Calvin Klein;UGG;Zellerfeld;Gentle Monster;Mercedes-Benz;Caterpillar;Louis Vuitton;H&M;StockX
+Vlone|vlone;v;live alone die alone;every living creature dies alone;friends|Nike;Off-White;Juice WRLD;Playboi Carti;Palm Angels;Fragment Design;Pop Smoke;Neighborhood;Clot
+Anti Social Social Club|anti social social club;assc;get weird;mind games|Undefeated;Bape;Hello Kitty;Playboy;Neighborhood;BT21;Dodge;Formula 1;USPS;Honda;Case Study;Marvel;DHL;Panda Express;Mastermind;Godzilla
+Undefeated|undefeated;undftd;play dirty;five strikes|Nike;Jordan;Bape;Adidas;Converse;ASSC;Vans;Champion;Fragment;Mastermind;Tapatio;Dodgers;Casio
+The Hundreds|the hundreds;hundreds;adam bomb;the hundreds is huge|Garfield;Adidas;Disney;Roger Rabbit;Modelo;Animal Chin;Akomplice;Casio;Jackass;Hidden Characters
+Obey|obey;obey propaganda;shepard fairey;andre the giant has a posse|Levi's;Misfits;Keith Haring;Public Enemy;LEVI'S;Napapijri
+HUF|huf;huf worldwide;huf dbc|Marvel;Playboy;Popeye;Snoopy;Kodak;Street Fighter;Pulp Fiction;Budweiser;Nike;Goodyear;Cypress Hill;Thrasher;Minions
+Diamond Supply Co.|diamond supply co;diamond;diamond supply|Nike SB;Simpsons;Bruce Lee;Marilyn;Michael Jackson;Asics
+Thrasher|thrasher;thrasher magazine;skate and destroy;skate goat|Supreme;Vans;Alien Workshop;Santa Cruz;Neckface;Huf;Spitfire;Lacoste;Volcom;Baker;Independent;Comme des Garçons
+Santa Cruz|santa cruz;santa cruz skateboards;speed wheels;screaming hand;independent truck company|Vans;TMNT;Pokémon;Star Wars;Marvel;Stranger Things;Hot Wheels;Thrasher;Nike
+Fucking Awesome|fucking awesome;fa;fa world|Adidas;Independent;Vans;Burberry
+Polar Skate Co.|polar;polar skate co;big boy;no complies forever|Converse;Iggy;Last Resort AB
+RIPNDIP|ripndip;rip n dip;lord nermal;must be nice|Vans;Death Row;Champion;Playboy;Santa Cruz;Tyga;Spaceballs
+Golf Wang|golf wang;golf;le fleur;golf le fleur;odd future;wolf gang;igor;tyler the creator;flower boy|Converse;Vans;Lacoste;Jeni's;Suicoke;Levi's;Globe-Trotter;Louis Vuitton;Gucci
+Ice Cream|ice cream;running dog;bbc ice cream|Reebok;Billionaire Boys Club;NIGO
+KAWS|kaws;companion;bff;original fake;holiday;kaws tokyo first|Uniqlo;Dior;Nike;Jordan;Bape;Supreme;Comme des Garçons;Undercover;Sacai;The North Face;Peanuts;Sesame Street;Vans;Human Made;Kid Cudi;Audemars Piguet;Cactus Plant Flea Market;Travis Scott
+Takashi Murakami|murakami;takashi murakami;kaikai kiki;tonari no zingaro;kaikaikiki|Louis Vuitton;Supreme;Vans;Off-White;ComplexCon;Billie Eilish;Uniqlo;OVO;Hublot;Porter;Blackpink;Crocs;Kanye West;J Balvin;Perrier
+Girls Don't Cry|girls don't cry;wasted youth;verdy;verdy harajuku day|Human Made;Nike SB;Undercover;Levi's;Carrots;Union;Vick;Amkk;Blackpink;Peggy Gou;Sky High Farm;Coachella
+Wasted Youth|wasted youth;verdy;i've been wasted my youth|Undercover;Nike SB;Levi's;Budweiser;Human Made;Carrots;Minions;Barriers;Neighborhood;Beams;Fragment Design
+Acronym|acronym;acrnm;acronymjutsu;errolson hugh|Nike;Stone Island;Sacai;Adidas;Death Stranding;Bagjack;Kojima Productions;Burton;Umbro
+1017 ALYX 9SM|alyx;1017 alyx 9sm;9sm;alyx studio|Moncler;Nike;Dior;Mackintosh;Fragment Design;Vibram;Heliot Emil;Stüssy;Audemars Piguet
+A-Cold-Wall*|a-cold-wall;a cold wall;acw;samuel ross|Nike;Dr. Martens;Converse;Diesel;Mackintosh;Oakley;Retrosuperfuture;Levi's;Timberland;Eastpak;Hublot;Fragment
+Marine Serre|marine serre;futurewear|Nike;Jimmy Choo;Converse;New Rock;R13
+Martine Rose|martine rose;expensive sweets;crap;napa martine|Nike;Napapijri;Stüssy;Clarks;Supreme;Slam Jam;Tommy Hilfiger;Timberland
+Y/Project|y/project;y project|UGG;Jean Paul Gaultier;Fila;Diesel;Melissa;Canada Goose;Linda Farrow;Converse;Net-a-Porter;Brand Black
+Ann Demeulemeester|ann demeulemeester|Patti Smith;Jackson Pollock;Serax;Jim Dine;Converse
+Dries Van Noten|dries van noten|Christian Lacroix;Marilyn Monroe;Stüssy;Len Lye;Verner Panton;James Reeve
+Walter Van Beirendonck|walter van beirendonck;w<;wild and lethal trash;w l t|Mustang;Ikea;Bernhard Willhelm;Eastpak;Folkert de Jong;Henrik Vibskov
+Dsquared2|dsquared2;dsquared;dean and dan caten;d2;icon;canadian brothers|Ibrahimović;Pac-Man;Pepsi;Netflix;Mustang;Invicta;K-Way;Smurfs;Manchester City;Bettie Page;Juventus;Magic Hustler
+Philipp Plein|philipp plein;plein sport;pp;plein|Playboy;AC Milan;Sorayama;Snoop Dogg;Tom and Jerry;South Park;Scarface
+Calvin Klein|calvin klein;calvin klein jeans;ck;cK one;205w39nyc;ck jeans|Raf Simons;Sterling Ruby;Andy Warhol;Heron Preston;Palace;Jungkook;Kith;Willy Chavarria;Jennie;Amber Valletta;Yankees
+Guess|guess;guess usa;guess jeans;georges marciano;guess originals;guess los angeles|ASAP Rocky;Sean Wotherspoon;J Balvin;Places+Faces;Infinite Archives;Babylon;FriendsWithYou;Brandalised;Joshua Vides;Aries;Anna Nicole Smith;Market;88rising;Gang Starr;Verdy;Pleasures;Betty Boop
+Coach|coach;coach new york;coachtopia;est 1941|Bape;Disney;Keith Haring;Basquiat;Champion;Supreme;Selena Gomez;Michael B. Jordan;Peanuts;Schott;Tom Wesselmann;Observed by Us;NASA
+Michael Kors|michael kors;mk;michael michael kors|Ellesse;MKGO;SuperDry
+MCM|mcm;mcm worldwide;modern creation munchen|Puma;Bape;Phenomenon;Billionaire Boys Club;Crocs;Joshua Vides;Eddie Kang;Beats
+Goyard|goyard;goyard paris;honore|Supreme;Mastermind;Barneys
+Golden Goose|golden goose;ggdb;golden goose deluxe brand|Suicoke;Sneakersnstuff;Lakers;Hey Dude
+Common Projects|common projects|Robert Geller;Tres Bien
+Axel Arigato|axel arigato|
+Alexander Wang|alexander wang;t by alexander wang;alexanderwang;a w|Adidas;H&M;Trojan;Uniqlo;Bulgari;McDonald's;Juul
+Proenza Schouler|proenza schouler;white label|Birkenstock;Vans;Mercedes-Benz;Barneys;Sorel
+Telfar|telfar;telfar clemens;tc;not for you it's for everyone|UGG;Converse;Gap;Moose Knuckles;Eastpak;Liberia;Budweiser;White Castle;Wilson
+Jacquemus|jacquemus;la bomba;le jacquemus|Nike;Woolmark;Fujifilm;Pentalon
+Ami Paris|ami;ami paris;ami de coeur;ami alexandre mattiussi|Puma;Moncler;Gap;Eastpak;Salomon;Wham-O
+Casablanca|casablanca;casa sport;apres sport;casablanca tennis club|New Balance;Bulgari;Caviar Kaspia;Globe-Trotter
+Kenzo|kenzo;kenzo paris;kenzo jeans;kenzo jungle|H&M;Vans;Opening Ceremony;Nigo;Verdy;Levi's;WWF;Britney Spears;Pucci;Disney;Asics;Converse
+Marni|marni;marni market|Uniqlo;H&M;Carhartt WIP;No Vacancy Inn;Hoka;Brain Dead;Porter;Zara;Flea market;Veja;Erykah Badu
+Thom Browne|thom browne;thom browne new york|Barcelona FC;Samsung;Brooks Brothers;Moncler Gamme Bleu;Asics;Adidas;Cleveland Cavaliers;Supreme;Colette
+Engineered Garments|engineered garments;new york engineered garments|Vans;Hoka;Barbour;Uniqlo;Dr. Martens;K-Swiss;Tricker's;Sebago;Reebok;Converse;Canada Goose;Totem Brand;Woolrich Woolen Mills
+Needles|needles;nepenthes;rebuild by needles;papillon|Undercover;DC Shoes;Asap Rocky AWGE;Union;Dr. Martens;Beams;Vans;Smith's;Tricker's;Asap Rocky;Dickies;Yohji Yamamoto;Studio Nicholson
+Cav Empt|cav empt;c.e;ce;c e;caveat emptor|Nike;Timberland;Sorry in Advance
+Doublet|doublet|Tabasco;Suicoke;Kids Love Gaite;Ozworld;Puma;Mihara;Asics;Foot the Coacher
+Maison MIHARA YASUHIRO|mihara yasuhiro;maison mihara yasuhiro;mihara;miharayasuhiro|Puma;Modernica;Nigel Cabourn;Hender Scheme;Fruit of the Loom;Blackpink;Theophilus
+Kiko Kostadinov|kiko kostadinov;otto 958;0002|Asics;Stüssy;Mackintosh;Camper;Levi's;Eastpak;Medea;Hysteric Glamour;Crocs
+Craig Green|craig green|Moncler;Adidas;Grenson;Fred Perry;Champion;Nike;Björk;Eastpak;Alien Covenant
+Gosha Rubchinskiy|гоша рубчинский;gosha rubchinskiy;рассвет;спаси и сохрани;футбол;гоша;готов к труду и обороне|Adidas;Kappa;Fila;Burberry;Reebok;Sergio Tacchini;Dr. Martens;Levi's;Diadora;Superga;Stephen Jones;Vans
+Rassvet|paccbet;рассвет;rassvet|Carhartt WIP;Gosha Rubchinskiy;Vans;Converse;Ralph Lauren;Moet;Russell Athletic
+Bode|bode;emily bode|Nike;Astor;R. Swiader;Rec
+Marcelo Burlon County of Milan|marcelo burlon;county of milan;mb|Kappa;Reebok;Eastpak;NBA;Off-White;Muhammad Ali;Pepe Jeans;Champion;Mickey Mouse;Pantera;Space Jam;NBA;New Era
+Ksubi|ksubi;tsubi;kow;ksubi kow krow;krow|Travis Scott;Trippie Redd;ASAP Mob;Juice WRLD;Kendrick Lamar;Vans;Milk Bar;Dollar;Post Malone;Richie Le;Hidji
+Purple Brand|purple brand;purple;purple-brand|Mitchell & Ness;Wallace Mills;Kidsuper
+Who Decides War|who decides war;wdw;murder bravado;ev bravado|Barriers;Clarks;New Era;Pelle Pelle;Union;Off-White;Timberland;True Religion;Pepsi
+Barriers Worldwide|barriers;barriers worldwide|
+Bravest Studios|bravest;bravest studios;bravest studio|Bravest Mini;Shop with Google
+Saint Michael|saint michael;saint mxxxxxx;saint michael mxxxxxx;saint mxxxxxx|Berberjin;Shermer Academy;Fear of God;Denim Tears;Neighborhood;Bape;Travis Scott;Seven;Lasthope;Biohazard
+Readymade|readymade;made in usa|Bape;Nike;Travis Scott;Dr. Woo;Disney;The Shop;Fred Segal;KAWS;Denim Tears;Pan-Am;Air Force
+Children of the Discordance|children of the discordance|UGG;Pro-Keds;Converse;Wrangler;MCM
+Facetasm|facetasm|Levi's;Jordan;Coca-Cola;Woolmark;Converse;Dickies
+Blackmeans|blackmeans|Supreme;Kapital;Number (N)ine;Attachment;Porter;Mastermind;Vans;Blackrainbow
+Fragment Design|fragment design;frgmt;fragment;goodenough;the conveni;hiroshi fujiwara;thunderbolt|Nike;Jordan;Moncler;Louis Vuitton;Travis Scott;Converse;Stüssy;Undercover;Sacai;Neighborhood;Levi's;Maserati;Pokemon;Tag Heuer;Starbucks;Bulgari;Oakley;Cole Haan;Beats;Off-White;Head Porter;Supreme;Uniform Experiment
+Ambush|ambush;ambush design;yoon|Nike;Converse;Bulgari;Moët;Rimowa;Undercover;Sacai;Reebok;Gentle Monster;Shu Uemura;Beats;Off-White;Louis Vuitton;Hello Kitty;Medicom;SK-II;Levi's;Moon Boot;Carlsberg
+Boris Bidjan Saberi|boris bidjan saberi;bbs;11 by boris bidjan saberi;11|Salomon;Reebok;Oakley
+Carol Christian Poell|carol christian poell|
+Guidi|guidi;guidi rosellini|MCM;Undercover;Rick Owens;Ann Demeulemeester;Sasquatchfabrix.
+Julius|julius;_julius;julius 7;ma julius|Nike;Undercover;Porter
+L.G.B.|lgb;le grand bleu;l g b;legrandbleu|In The Attic;Yohji;Kiryuyrik;Kmrii
+Roen|roen;roen jeans|Hello Kitty;Playboy;Disney;Undercover;Motorhead;Rolling Stones;Sega
+Tornado Mart|tornado mart|
+If Six Was Nine|if six was nine;ifsixwasnine;maniac corp|Share Spirit
+14th Addiction|14th addiction;fourteenth addiction|
+Hollister|hollister;hollister co;hco;california 1922;hollister surf|
+Abercrombie & Fitch|abercrombie;abercrombie and fitch;a&f;abercrombie & fitch;fitch|
+Zara|zara;zara man;srpls;zara trafaluc|Ader Error;Rhuigi Villaseñor;Narciso Rodriguez;Charlotte Gainsbourg;Kate Moss;Everlast;Studio Nicholson;Stefano Pilati;Disney
+H&M|h&m;divided;h & m;conscious|Karl Lagerfeld;Balmain;Versace;Comme des Garçons;Margiela;Moschino;Kenzo;Mugler;Rabanne;Alexander Wang;Erdem;Isabel Marant;Toga;Simone Rocha;Marni;Lanvin;Roberto Cavalli;Sonia Rykiel;Jimmy Choo;Giambattista Valli;Rokh;Eytys;Glenn Martens;Stella McCartney
+Uniqlo|uniqlo;ut;uniqlo u;airism;heattech|KAWS;JW Anderson;Jil Sander;Marni;Undercover;Lemaire;Theory;Engineered Garments;White Mountaineering;Alexander Wang;Mame Kurogouchi;Takashi Murakami;Billie Eilish;Keith Haring;Basquiat;Ines de la Fressange;Clare Waight Keller;Nigo;Attack on Titan;Naruto
+Bershka|bershka;bsk|Pokemon;Playstation;Nasa
+Urban Outfitters|bdg;urban outfitters;iets frans;iets frans...|Champion;Juicy Couture;Kappa;Adidas;Fila
+Miss Me|miss me;miss me jeans|
+Rock Revival|rock revival|
+Miss Sixty|miss sixty;m60;miss 60|Bella Hadid;Keith Haring;Andy Warhol
+G-Star RAW|g-star;g-star raw;g star raw;raw;gstar;g-raw denim|Pharrell;Marc Newson;Jaden Smith;Burna Boy;Snoop Dogg;Botter;Land Rover
+Liquid Blue|liquid blue|Grateful Dead;Pink Floyd;Metallica
+Brockum|brockum;brockum worldwide;the brockum group|Metallica;Megadeth;Pantera
+Winterland|winterland;winterland productions|Nirvana;Madonna;Michael Jackson
+Iceberg|iceberg;iceberg history;ice iceberg;iceberg jeans|Looney Tunes;Snoopy;Mickey Mouse;Coogi;Kailand Morris;Lil' Kim
+Trussardi|trussardi;trussardi jeans;trussardi action|
+Exté|exte;exté|
+Fiorucci|fiorucci;love therapy;fiorucci safety jeans|Adidas;Barbie;Kappa;Schott;Diesel;Mickey Mouse;Levi's;Off-White
+Benetton|united colors of benetton;benetton;012 benetton;benetton formula 1;sisley|Mickey Mouse;Keith Haring;Pantone;Ghali;Formula 1
+Paul Frank|paul frank;julius and friends;paul frank industries;julius the monkey|Hello Kitty;Barbie;Andy Warhol;Star Wars
+Tokidoki|tokidoki;simone legno|LeSportsac;Karl Lagerfeld;Hello Kitty;Fujitsu;Onitsuka Tiger;Sephora;Marvel
+Famous Stars and Straps|famous;famous stars and straps;fsas;travis barker|Blink-182;DTA
+Metal Mulisha|metal mulisha|
+Fox Racing|fox;fox racing;fox head;foxhead|Supreme;Pit Viper;Honda
+Alpinestars|alpinestars;astars|Diesel;Balmain;Rhude;Mike Amiri;Honda
+Volcom|volcom;volcom stone;youth against establishment;volcom entertainment|Schroff;Girl Skateboards;Outer Spaced;Metallica
+No Fear|no fear;no fear gear;second place is the first loser|Primark
+Tribal Gear|tribal;tribal gear;tribal streetwear;t-star|Levi's;Neighborhood
+Kangol|kangol|H&M;Supreme;Stüssy;Bape;The Notorious;Wu-Tang;Heaven by Marc Jacobs;Lacoste
+Goorin Bros.|goorin;goorin bros;the farm;animal farm;the cock;panther|
+Ray-Ban|ray-ban;ray ban;b&l ray-ban|Supreme;Meta;Lenny Kravitz;ASAP Rocky;Kith;Ferrari
+Gentle Monster|gentle monster|Maison Margiela;Moncler;Fendi;Marine Serre;Hood By Air;Jennie;Mugler;Ambush;1017 ALYX 9SM;Heron Preston;Bratz;Tekken;Maison Kitsune
+Porter|yoshida;porter;yoshida & co;head porter;porter tokyo japan;yoshida and co|Stüssy;Supreme;Undercover;Neighborhood;Mastermind;Fendi;Marni;Sacai;Fragment Design;Jordan;Comme des Garçons;A.P.C.;Maison Kitsuné;Moncler;Bape
+Eastpak|eastpak|Raf Simons;Vetements;Undercover;Maison Margiela;Ami;Telfar;Kiko;Rick Owens;Marcelo Burlon;A-Cold-Wall*;Andy Warhol;Wtaps;Jean Paul Gaultier;MM6 Maison Margiela;White Mountaineering
+Jeremy Scott|jeremy scott;adult only|Adidas;Longchamp;UGG;Moschino;Swatch
+Katharine Hamnett|katharine hamnett;choose life;katharine hamnett london;58% don't want pershing;katharine hamnett denim|YMC;Patta;Kinfolk
+Boy London|boy london;boy|Joyrich;Long Clothing
+Cyberdog|cyberdog;cyberdog london|Ribena
+Killstar|killstar|Marilyn Manson;Rob Zombie;Beetlejuice
+Dropdead|drop dead;dropdead;drop dead clothing;oli sykes|Bring Me The Horizon;Resident Evil;Disney Villains;Dungeons & Dragons;Godzilla;Hell Bunny
+Minga London|minga;minga london|Sonic;Miffy;Hello Kitty
+Aelfric Eden|aelfric eden|Sonic
+Badson|badson;badson us|
+Divine Lyfe|divine lyfe;divinelyfe|
+Ryder Studios|ryder;ryder studios|
+Syna World|syna;syna world;synaworld;central cee|Nike;Trapstar
+Vultures|vultures;yzy;ye|
+Yeezy Gap|yeezy gap;yeezygap|Balenciaga
+Hood By Air|hba;hood by air;never trust a church girl;hood by air new york|Forfex;Pornhub;Barneys;Been Trill;Puma
+Been Trill|been trill;been # trill;beentrill|Stüssy;PacSun;Kanye West;Harvey Nichols;Colette;Union
+Pyrex Vision|pyrex;pyrex vision;pyrex 23;caravaggio;youth always wins|Been Trill
+Married to the Mob|married to the mob;mttm;supreme bitch|Colette;Kaws;Reebok
+Opening Ceremony|opening ceremony;oc|Vans;Adidas;Kenzo;UGG;Maison Margiela;Chloe Sevigny;Rodarte;Intel;Esprit;Birkenstock;Teva;Disney;Dr. Martens;Pendleton;The Matrix;Vetements;Beijing Opera;Umbro
+Sporty & Rich|sporty & rich;sporty and rich;health is wealth;wellness club;be nice get lots of sleep|Adidas;Lacoste;Prince;Solid & Striped;Le Bristol;Carlyle Hotel;Clarks
+JJJJound|jjjjound;j90|New Balance;Vans;Reebok;Asics;A.P.C.;Levi's;Dr. Martens;Needles;Bape;Puma;Timberland;Kith;Salomon;Eytys;G.H. Bass
+Patta|patta;patta soundsystem;patta running team;out of love and necessity|Nike;New Balance;Tommy Hilfiger;Converse;C.P. Company;Asics;Umbro;Stüssy;Carhartt WIP;Reebok;Levi's;Kappa;Karhu;Experimental Jetset;Alpine;Mitchell & Ness;Tribal;Havaianas;Missoni
+Daily Paper|daily paper;dpaper;daily paper amsterdam|Adidas;Puma;Van Gogh Museum;Off-White;Beats by Dre;Havana Club;Ajax;UNHCR;Bacardi;Marvel Black Panther
+Filling Pieces|filling pieces|Daily Paper;Adidas;Edwin;Atelier New Regime;AMI
+Hélas|helas|Asics;Lafayette;Lacoste;Umbro;Le Coq Sportif
+Wind and Sea|wind and sea;windandsea;wds;a wds|Nike;Hysteric Glamour;Undercover;Disney;Casetify;Godzilla;Bape;Neighborhood;Fila;Gap;Dickies;Playboy;Hummer
+X-Large|x-large;xlarge;x large;xlarge los angeles|Beastie Boys;Carhartt;Champion;Neighborhood;Cookies;Bape;Akira;Dickies;D*Face
+X-girl|x-girl;xgirl;x-girl los angeles|Hysteric Glamour;Supreme;Pornhub;Sofia Coppola;Betty Boop;Kim Gordon;Pretty Guardian Sailor Moon;Playboy;Adidas;Cherry LA
+MILKBOY|milkboy;milk boy|Astro Boy;My Melody;Garfield;South Park
+MILK|milk;milk harajuku|Jane Marple;Judy and Mary
+ANREALAGE|anrealage|Fendi;Netflix Belle;Ground Y;Converse;Dr. Martens;Pokemon
+Final Home|final home;kosuke tsumura;finalhome|Puma;Asics;Freitag;Issey Miyake
+20471120|20471120;twenty forty seven eleven twenty;hyoma;recycle project|Beauty:Beast
+Beauty:Beast|beauty beast;beauty:beast;beautybeast|Disney;20471120;Puma
+Marithé + François Girbaud|marithe francois girbaud;girbaud;marithe et francois girbaud;m+fg;marithe|
+Etro|etro;etro milano|Star Wars;Harris Reed;Karate Kid
+Emilio Pucci|emilio pucci;pucci|Supreme;Guerlain;Fusalp;Tomo Koizumi;Christelle Kocher Koché;Puma
+Missoni|missoni;m missoni|Converse;Target;Adidas;Supreme;Havaianas;Palm Angels;Mike Maignan
+Blumarine|blumarine;blugirl;blumarine jeans|Hello Kitty;Hot Topic
+Sergio Tacchini|sergio tacchini;st;tacchini|Gosha Rubchinskiy;Slam Jam;Hydrogen;Snoop Dogg;Cold Wall
+Ellesse|ellesse;ellesse perugia italia|House of Holland;Michael Kors;Feng Chen Wang;Moncler;Unknown;Rowing Blazers
+Le Coq Sportif|le coq sportif|Stella McCartney;Foot Patrol;Stephane Ashpool Pigalle;Concepts;Descente
+Marlboro|marlboro;marlboro classics;marlboro adventure team;marlboro unlimited|Ferrari;McLaren;Number (N)ine
+Camel Trophy|camel trophy;camel;camel trophy adventure wear|Land Rover;Seiko
+Bogner|bogner;fire and ice;bogner fire + ice|Rossignol;Fire+Ice;Adidas;Woolrich
+Spyder|spyder;spyder us ski team|Balenciaga;Eric Emanuel;Marvel Venom
+Burton|burton;burton snowboards|Playboy;Undefeated;Mine77;Supreme;L.A.M.B.;Neighborhood;Virgil Abloh;Adidas;Paul Smith;Hiroshi Fujiwara
+Skims|skims|Fendi;Swarovski;Dolce & Gabbana;The North Face;NikeSkims;Team USA
+Victoria's Secret|victoria's secret;victorias secret;pink;love pink|Balmain;NFL;Supreme;Frankies Bikinis;Pat McGrath
+Lululemon|lululemon;athletica|Madhappy;Roksanda;Robert Geller;Disney;Peloton;Barry's
+Tiffany & Co.|tiffany;tiffany & co;tiffany and co;t&co;return to tiffany;925|Supreme;Nike;Daniel Arsham;Fendi;Patek Philippe;Pokémon;NBA;Pharrell
+Ottolinger|ottolinger|Puma;Rabens Saloner;Camper;Salomon;Rosenthal;Beats
+Praying|praying;god's favorite;gods favorite;they don't build statues of critics|Adidas;Twilight;Fendi;Bratz
+Protect LDN|protect ldn;protect|
+Unknown London|unknown;unknown london;unknown ldn|Slazenger;Umbro;Ellesse;Champion;Ellesse
+Cold Culture|cold culture|
+Scuffers|scuffers|Champion;Nude Project
+Nude Project|nude project;nude;for artists by artists;by artists for artists|Ibai;Playboy;Smiley;Rusia
+Wasted Paris|wasted;wasted paris;w worldwide|Reebok;Metallica
+Pas de Mer|pas de mer;pdm|Lacoste;Reebok
+Iuter|iuter|Marlboro;Asics;Diadora
+Octopus|octopus;octopus brand;i love my friends|Iuter;Playstation;Naruto;Bonnie;Triumph
+Volchok|волчок;volchok|
+Sputnik1985|sputnik 1985;спутник 1985;спутник1985;sputnik1985|Reebok
+Anteater|anteater;запорожец;запорожец heritage|
+Krakatau|krakatau|
+Riot Division|riot division|
+Ksenia Schnaider|ksenia schnaider;ksenia schnaider reworked|Adidas;DressX

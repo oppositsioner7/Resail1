@@ -157,10 +157,16 @@ def main():
         return 1
     E = np.stack(vecs)
     E /= np.linalg.norm(E, axis=1, keepdims=True)
-    mean = E.mean(axis=0)
-    # principal directions of the photo vectors (eigen-decomposition of the covariance)
-    w, V = np.linalg.eigh(np.cov((E - mean).T.astype(np.float64)))
-    P = V[:, np.argsort(w)[::-1][:DIM]].astype(np.float32)   # 512 x DIM
+    # The app keeps a person's taste as a vector in this space, so the axes must stay the same
+    # from one refresh to the next: reuse the saved ones, compute them only the first time.
+    old = saved_axes()
+    if old:
+        mean, P = old
+    else:
+        mean = E.mean(axis=0)
+        # principal directions of the photo vectors (eigen-decomposition of the covariance)
+        w, V = np.linalg.eigh(np.cov((E - mean).T.astype(np.float64)))
+        P = V[:, np.argsort(w)[::-1][:DIM]].astype(np.float32)   # 512 x DIM
     Z = (E - mean) @ P
     Z /= np.linalg.norm(Z, axis=1, keepdims=True)
     q = np.clip(np.round(Z * 127), -127, 127).astype(np.int8)
@@ -173,6 +179,17 @@ def main():
     print(f"index: {len(ids)} products x {DIM} -> vis.bin {q.nbytes / 1e6:.1f} MB")
     add_taste(ids, E)
     return 0
+
+
+def saved_axes():
+    f = PROTO / "vis.json"
+    if not f.exists():
+        return None
+    m = json.loads(f.read_text(encoding="utf-8"))
+    if m.get("model") != "Xenova/mobileclip_s0" or m.get("dim") != DIM:
+        return None
+    a = lambda k: np.frombuffer(base64.b64decode(m[k]), dtype="<f4")
+    return a("mean"), a("proj").reshape(-1, DIM)
 
 
 def add_taste(ids, E):

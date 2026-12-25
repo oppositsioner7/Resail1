@@ -91,6 +91,26 @@ class Keys(unittest.TestCase):
             self.assertEqual(ebay.main([]), 0)
         self.assertIn("client authentication failed", out.getvalue())
 
+    def test_rotation_covers_every_other_brand_once(self):
+        db = [{"name": f"Brand{i}x"} for i in range(50)] + [{"name": "Next"}]
+        telling = {ebay.norm(b["name"]) for b in db[:50]}
+        parts = [ebay.pick_rotating(db, db[:5], telling, s) for s in range(ebay.ROUNDS)]
+        names = [b["name"] for p in parts for b in p]
+        self.assertEqual(sorted(names), sorted(b["name"] for b in db[5:50]))
+
+    def test_whole_name(self):
+        self.assertTrue(ebay.whole_name("NEW Arne hoodie", "Arne"))
+        self.assertTrue(ebay.whole_name("satoshi-nakamoto tee", "Satoshi Nakamoto"))
+        self.assertFalse(ebay.whole_name("Barneys New York coat", "Arne"))
+
+    def test_carry_over_keeps_only_fresh_rotating_listings(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 25, 12, tzinfo=timezone.utc)
+        x = lambda **k: {"id": "1", "brand": "A", "rot": True, "checkedAt": "2026-12-24T12:00:00Z", **k}
+        self.assertEqual(len(ebay.carry_over([x()], set(), now)), 1)
+        self.assertEqual(ebay.carry_over([x(rot=False), x(checkedAt="2026-12-20T12:00:00Z")], set(), now), [])
+        self.assertEqual(ebay.carry_over([x()], {"A"}, now), [])     # searched again this run
+
 
 if __name__ == "__main__":
     unittest.main()

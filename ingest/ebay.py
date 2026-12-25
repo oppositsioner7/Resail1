@@ -7,9 +7,11 @@ Optional:
   EBAY_CAMPAIGN_ID     eBay Partner Network campaign id -> affiliate links
   EBAY_MARKETS         comma list, default "EBAY_US,EBAY_DE,EBAY_GB"
   EBAY_SHIP_TO         country for shipping estimates, default "EE"
-  EBAY_MAX_BRANDS      how many brands to query, default 260 (x3 markets, plus the popular
-                       models below x2 markets, 4 runs a day: about 3600 of the 5000 daily
-                       Browse API calls)
+  EBAY_MAX_BRANDS      how many main brands to query every run, default 260 (US and DE always,
+                       GB every other run), plus the popular models below x2 markets
+  EBAY_ROTATE          the other ~1700 brands take turns: 1/8 of them per run, so each is
+                       refreshed every two days, default on ("0" turns it off).
+                       All together about 4000 of the 5000 daily Browse API calls
   EBAY_PER_BRAND       listings per brand and market, default 40
 
 Writes:
@@ -174,7 +176,7 @@ POPULAR = [
     # asked for by the owner (resale of small brands and collabs)
     ("Satoshi Nakamoto", "Satoshi Nakamoto Vans"), ("Satoshi Nakamoto", "Satoshi Nakamoto"),
     ("Racer Worldwide", "Racer Worldwide jeans"), ("Racer Worldwide", "Racer Worldwide"),
-    ("Vans", "Vans OTW Era 95"), ("Fyredwrld", "Fyredwrld"), ("Jaded London", "Jaded London jeans"),
+    ("Vans", "Vans OTW Era 95"), ("Satoshi Nakamoto", "Vans Old Skool 36 Satoshi Nakamoto"), ("Fyredwrld", "Fyredwrld"), ("Jaded London", "Jaded London jeans"),
     ("Warren Lotas", "Warren Lotas"), ("Hellstar", "Hellstar"), ("Broken Planet", "Broken Planet"),
 ]
 POPULAR_MARKETS = ["EBAY_DE", "EBAY_GB"]
@@ -201,8 +203,56 @@ def pick_brands(limit, only):
     keep = [b for b in db if b.get("confidence") != "low" and b.get("archiveValue") in ("high", "medium") and b not in asked]
     # big resale names first among the medium ones (luxury, mainstream), then the rest
     big = lambda b: 0 if b.get("priceTier") == "$$$$" or b.get("segment") in ("eu-luxury", "contemporary") else 1
-    keep.sort(key=lambda b: (rank.get(b.get("archiveValue"), 3), big(b), rank.get(b.get("confidence"), 3), b["name"]))
+    # names added only for recognition (no checked website) wait for their turn in the rotation
+    keep.sort(key=lambda b: (not b.get("website") and "world-gaps.json" in (b.get("_src") or []), rank.get(b.get("archiveValue"), 3), big(b), rank.get(b.get("confidence"), 3), b["name"]))
     return asked + keep[:max(0, limit - len(asked))]
+
+
+ROUNDS = 8        # runs until every rotating brand had its turn (4 runs a day -> 2 days)
+ROT_KEEP = 12     # listings kept per rotating brand
+ROT_HOURS = 54    # a rotating brand's listing is dropped if it was not seen again for this long
+
+
+def slot_now(now):
+    return (now.toordinal() * 4 + now.hour // 6) % ROUNDS
+
+
+def telling_names():
+    """Brands whose name proves itself in a title. "Next" or "Gap" would match anything."""
+    f = ROOT / "prototype" / "lex.json"
+    if not f.exists():
+        return set()
+    lex = json.loads(f.read_text())
+    own = {norm(n): i for i, n in enumerate(lex["brands"])}
+    return {k for k, i, w in lex["words"] if w >= .8 and len(k) >= 5 and own.get(k) == i}
+
+
+def pick_rotating(db, main, telling, slot):
+    """Every brand outside the main list with a telling name, split into ROUNDS parts."""
+    taken = {b["name"] for b in main}
+    rest = [b for b in db if b["name"] not in taken and norm(b["name"]) in telling]
+    return rest[slot::ROUNDS]
+
+
+def whole_name(title, brand):
+    """The brand's name as separate words ("Arne" is not in "Barneys")."""
+    words = [re.escape(w) for w in re.findall(r"\w+", brand)]
+    return bool(words) and re.search(r"(?<!\w)" + r"\W*".join(words) + r"(?!\w)", title, re.I) is not None
+
+
+def carry_over(old, brands_now, now):
+    """Rotating brands' listings from earlier runs that are still fresh enough to show."""
+    keep = []
+    for x in old:
+        if not x.get("rot") or x["brand"] in brands_now:
+            continue
+        try:
+            at = datetime.strptime(x["checkedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except (KeyError, ValueError):
+            continue
+        if (now - at).total_seconds() < ROT_HOURS * 3600:
+            keep.append(x)
+    return keep
 
 
 def compact(x):
@@ -235,7 +285,15 @@ def main(argv):
               "the Production Cert ID, and that the keyset is enabled on developer.ebay.com.")
         return 0
     out, seen, errors, calls = [], set(), [], 0
-    jobs = [(b, b["name"], m) for b in brands for m in markets] + [(b, q, m) for b, q in popular for m in POPULAR_MARKETS]
+    now = datetime.now(timezone.utc)
+    slot = slot_now(now)
+    every = [m for m in markets if m != "EBAY_GB" or slot % 2 == 0 or argv]
+    rot = [] if argv or os.environ.get("EBAY_ROTATE", "1") == "0" else pick_rotating(db, brands, telling_names(), slot)
+    rotating = {b["name"] for b in rot}
+    old_file = ROOT / "data" / "resale" / "ebay.json"
+    old = json.loads(old_file.read_text()) if old_file.exists() and rot else []
+    jobs = ([(b, b["name"], m) for b in brands for m in every] + [(b, q, m) for b, q in popular for m in POPULAR_MARKETS]
+            + [(b, b["name"], markets[0]) for b in rot])
     for b, q, m in jobs:
         if True:
             try:
@@ -250,17 +308,25 @@ def main(argv):
                 errors.append(f"{q} {m}: {type(e).__name__}")
                 continue
             checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            kept = 0
             for it in items:
                 x = normalise(it, b["name"], b.get("aliases") or [], m, checked)
+                if b["name"] in rotating:
+                    if not x or kept >= ROT_KEEP or not whole_name(x["title"], b["name"]):
+                        continue
+                    x["rot"] = True
+                    kept += 1
                 if x and x["id"] not in seen:
                     seen.add(x["id"])
                     out.append(x)
             time.sleep(0.2)
+    failed = {e.split(" EBAY_")[0] for e in errors}     # a failed request must not empty a brand
+    out += [x for x in carry_over(old, rotating - failed, now) if x["id"] not in seen]
     (ROOT / "data" / "resale").mkdir(parents=True, exist_ok=True)
     (ROOT / "data" / "resale" / "ebay.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     (ROOT / "prototype" / "resale.json").write_text(json.dumps([compact(x) for x in out], ensure_ascii=False, separators=(",", ":")))
     (ROOT / "data" / "ebay-report.json").write_text(json.dumps({
-        "ranAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "brands": len(brands), "popular": len(popular), "markets": markets,
+        "ranAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "brands": len(brands), "popular": len(popular), "rotating": len(rot), "markets": markets,
         "calls": calls, "listings": len(out), "errors": errors[:200]}, ensure_ascii=False, indent=1))
     print(f"eBay: {len(brands)} brands x {len(markets)} markets, {calls} calls, {len(out)} listings, {len(errors)} errors")
     return 0

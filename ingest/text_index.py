@@ -158,6 +158,8 @@ def calibration_photos(products):
     rng = np.random.default_rng(0)
     out = {}
     for k, L in by.items():
+        if not L:
+            continue
         E = np.stack(L)
         E = E[rng.choice(len(E), min(800, len(E)), replace=False)]
         out[k] = E / np.linalg.norm(E, axis=1, keepdims=True)
@@ -192,14 +194,15 @@ def main():
         print("run ingest/image_index.py first (needs its photo cache)", file=sys.stderr)
         return 1
     photos = calibration_photos(json.loads((PROTO / "products.json").read_text(encoding="utf-8")))
-    cal = np.stack([(photos[k] @ TB.T).mean(0) for k in APP_KINDS]).mean(0).astype(np.float32)   # one per row, kinds weighted equally
+    kinds = [k for k in APP_KINDS if k in photos]
+    cal = np.stack([(photos[k] @ TB.T).mean(0) for k in kinds]).mean(0).astype(np.float32)   # one per row, kinds weighted equally
 
     M = np.concatenate([TB, TK, TC, TD])
     sc = np.abs(M).max(axis=1) / 127
     q = np.clip(np.round(M / sc[:, None]), -127, 127).astype(np.int8)
     (PROTO / "zs.bin").write_bytes(q.tobytes())
     b64 = lambda a: base64.b64encode(np.ascontiguousarray(a, dtype="<f4").tobytes()).decode()
-    meta = {"model": "Xenova/mobileclip_s0", "v": 2, "dim": 512,
+    meta = {"model": "Xenova/mobileclip_s0", "v": 3, "dim": 512,
             "built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "brands": brands, "rb": rb, "rg": rg, "groups": [g[0] for g in GROUPS],
             "kinds": KINDS, "colours": COLOURS, "details": DETAILS,
