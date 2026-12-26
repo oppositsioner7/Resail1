@@ -20,7 +20,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-12-24T23:45:53-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7093014364230",
@@ -32,8 +32,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
-   "M/L"
+   "S"
   ],
   "url": "https://badson.us/products/overgrowth-utility-pant",
   "image": "https://cdn.shopify.com/s/files/1/0015/8151/4799/products/uu2.jpg?v=1676403470",
@@ -43,7 +42,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-12-24T15:49:01-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7093009186886",
@@ -51,7 +50,7 @@
   "title": "PAINT HOODED SWEATSHIRT",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 180.0,
+  "price": 160.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -65,7 +64,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-12-24T15:49:00-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447429075014",
@@ -73,7 +72,7 @@
   "title": "‘WITHER’ HOODED SWEATSHIRT",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 100.0,
+  "price": 80.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -89,7 +88,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-24T15:00:10-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447429009478",
@@ -113,7 +112,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-24T15:00:10-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447428911174",
@@ -121,7 +120,7 @@
   "title": "WHITE 'STAR' PUFFER HOODIE",
   "kind": "jacket",
   "type": "Jackets",
-  "price": 260.0,
+  "price": 250.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -137,7 +136,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-24T15:00:09-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:6622021451846",
@@ -145,7 +144,7 @@
   "title": "'OLYMPIA' PUFFER PULLOVER",
   "kind": "jacket",
   "type": "Jackets",
-  "price": 250.0,
+  "price": 300.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -159,7 +158,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-12-24T15:00:09-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:6950272106566",
@@ -183,7 +182,7 @@
    "slider"
   ],
   "publishedAt": "2026-12-24T14:54:47-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10462029709382",
@@ -205,7 +204,7 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:40:01-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10461160144966",
@@ -227,7 +226,7 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:40:00-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10461125083206",
@@ -249,7 +248,7 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:39:59-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10454971416646",
@@ -271,7 +270,7 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:39:58-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10454966403142",
@@ -293,7 +292,7 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:39:58-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10454961487942",
@@ -315,29 +314,29 @@
    "sample"
   ],
   "publishedAt": "2026-12-24T14:39:57-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
-  "id": "badson.us:10447429763142",
+  "id": "badson.us:10447429468230",
   "brand": "Badson",
-  "title": "BROWN SIBERIAN 'OVERGROWTH' DENIM PANT (SAMPLE)",
-  "kind": "pants",
-  "type": "Pants",
+  "title": "STARFRUIT PUFFY BOMBER JACKET (SAMPLE)",
+  "kind": "jacket",
+  "type": "Jackets",
   "price": 1000.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "M"
+   "L"
   ],
-  "url": "https://badson.us/products/brown-siberian-overgrowth-denim-pant-sample",
-  "image": "https://cdn.shopify.com/s/files/1/0015/8151/4799/files/kose52.jpg?v=1797973478",
+  "url": "https://badson.us/products/starfruit-puffy-bomber-jacket-sample",
+  "image": "https://cdn.shopify.com/s/files/1/0015/8151/4799/files/kose12.jpg?v=1797962784",
   "tags": [
    "archive",
    "final-sale",
    "sample"
   ],
-  "publishedAt": "2026-12-24T14:39:56-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "publishedAt": "2026-12-24T14:39:55-07:00",
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447429238854",
@@ -345,7 +344,7 @@
   "title": "‘WITHERS’ SLIP-ON SHOE",
   "kind": "sneaker",
   "type": "Footwear",
-  "price": 140.0,
+  "price": 120.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -364,7 +363,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-23T17:15:25-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447429304390",
@@ -386,7 +385,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-23T17:15:13-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10447428976710",
@@ -408,7 +407,7 @@
    "final-sale"
   ],
   "publishedAt": "2026-12-23T16:52:03-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7092832436294",
@@ -416,12 +415,11 @@
   "title": "BLACK 'STAR' PUFFER HOODIE",
   "kind": "jacket",
   "type": "Jackets",
-  "price": 300.0,
+  "price": 280.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
    "S",
-   "XL",
    "2XL"
   ],
   "url": "https://badson.us/products/black-star-puffer-hoodie",
@@ -431,7 +429,7 @@
    "slider"
   ],
   "publishedAt": "2026-12-23T13:31:09-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10346757750854",
@@ -457,7 +455,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:01:02-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10330911998022",
@@ -483,7 +481,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:58-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10330880180294",
@@ -510,7 +508,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:55-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10281042739270",
@@ -537,7 +535,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:53-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277347328070",
@@ -563,7 +561,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:51-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277345951814",
@@ -592,7 +590,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:50-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277339627590",
@@ -621,7 +619,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:49-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277330878534",
@@ -649,7 +647,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:48-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277155078214",
@@ -677,7 +675,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:47-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277143117894",
@@ -705,7 +703,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:45-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277109465158",
@@ -734,7 +732,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:44-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277094719558",
@@ -760,7 +758,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:43-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10277084627014",
@@ -783,7 +781,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:42-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256226975814",
@@ -812,7 +810,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:41-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256198008902",
@@ -840,7 +838,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:40-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256194994246",
@@ -866,7 +864,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:39-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256194863174",
@@ -895,7 +893,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:38-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256192143430",
@@ -922,7 +920,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:37-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256142925894",
@@ -950,7 +948,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:36-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256114712646",
@@ -978,7 +976,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:35-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10256109797446",
@@ -1005,7 +1003,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:34-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10255121186886",
@@ -1033,7 +1031,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:33-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10255119417414",
@@ -1060,7 +1058,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:32-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8527749447750",
@@ -1088,7 +1086,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-25T15:00:30-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10266270105670",
@@ -1103,7 +1101,6 @@
    "8",
    "9",
    "9.5",
-   "10",
    "12"
   ],
   "url": "https://badson.us/products/pinch-max",
@@ -1114,7 +1111,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-11T10:10:57-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:10281037365318",
@@ -1136,7 +1133,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-11-10T14:03:27-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8492759515206",
@@ -1164,7 +1161,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-08-05T10:11:53-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8492764299334",
@@ -1187,7 +1184,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-08-04T10:12:29-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8452113006662",
@@ -1209,7 +1206,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-07-03T16:28:18-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8412362833990",
@@ -1232,7 +1229,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-06-09T11:01:51-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7265036173382",
@@ -1254,7 +1251,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-27T21:49:33-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7582913658950",
@@ -1262,7 +1259,7 @@
   "title": "LIMESTONE ‘OXYGEN’ PADDED CANVAS PANTS",
   "kind": "pants",
   "type": "Pants",
-  "price": 200.0,
+  "price": 180.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -1277,29 +1274,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-27T16:35:14-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
- },
- {
-  "id": "badson.us:7131542159430",
-  "brand": "Badson",
-  "title": "‘OVERGROWTH’ CONVERTIBLE PANTS",
-  "kind": "pants",
-  "type": "Pants",
-  "price": 250.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "M/L"
-  ],
-  "url": "https://badson.us/products/overgrowth-convertible-pants",
-  "image": "https://cdn.shopify.com/s/files/1/0015/8151/4799/files/WOSE18.jpg?v=1798064451",
-  "tags": [
-   "PUL",
-   "slider",
-   "spctrm"
-  ],
-  "publishedAt": "2026-04-15T13:44:37-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7141077811270",
@@ -1311,8 +1286,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "L",
-   "2XL"
+   "L"
   ],
   "url": "https://badson.us/products/black-paint-tee-shirt",
   "image": "https://cdn.shopify.com/s/files/1/0015/8151/4799/files/bluk1.jpg?v=1690850255",
@@ -1321,7 +1295,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-15T13:44:00-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7302882361414",
@@ -1344,7 +1318,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-15T13:40:06-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7306282631238",
@@ -1352,13 +1326,12 @@
   "title": "‘CARBON’ CONVERTIBLE CARGO PANTS",
   "kind": "pants",
   "type": "Pants",
-  "price": 240.0,
+  "price": 250.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
    "XS",
    "S",
-   "M",
    "L",
    "XL"
   ],
@@ -1370,7 +1343,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-14T12:04:34-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7227863433286",
@@ -1392,7 +1365,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-04-07T14:14:55-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7631878324294",
@@ -1413,7 +1386,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-03-31T11:37:49-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7975739850822",
@@ -1421,7 +1394,7 @@
   "title": "'ARRAY' HEAVY PANELED HOODIE IN ORCA",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 200.0,
+  "price": 180.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
@@ -1435,7 +1408,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-03-31T11:36:17-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7973796511814",
@@ -1457,7 +1430,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-03-31T11:32:25-06:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8170336452678",
@@ -1484,7 +1457,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-03-04T13:24:12-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8170335993926",
@@ -1513,7 +1486,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-02-24T13:51:24-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8170334912582",
@@ -1536,7 +1509,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-02-24T13:51:23-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8144228974662",
@@ -1548,7 +1521,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "L",
    "XL"
   ],
   "url": "https://badson.us/products/single-dart-jacket-in-black-lambskin",
@@ -1559,7 +1531,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-02-24T13:51:22-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8144225337414",
@@ -1583,7 +1555,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-02-24T13:51:20-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8135943880774",
@@ -1610,7 +1582,7 @@
    "spctrm"
   ],
   "publishedAt": "2026-02-24T13:51:19-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7306282139718",
@@ -1638,7 +1610,7 @@
    "spctrm"
   ],
   "publishedAt": "2025-11-28T21:01:50-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7975777108038",
@@ -1660,7 +1632,7 @@
    "spctrm"
   ],
   "publishedAt": "2025-11-28T21:01:13-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:8048658743366",
@@ -1684,7 +1656,7 @@
    "spctrm"
   ],
   "publishedAt": "2025-11-21T19:08:23-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7795931545670",
@@ -1710,7 +1682,7 @@
    "spctrm"
   ],
   "publishedAt": "2025-02-17T13:01:49-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  },
  {
   "id": "badson.us:7706071498822",
@@ -1737,6 +1709,6 @@
    "spctrm"
   ],
   "publishedAt": "2024-11-13T12:01:55-07:00",
-  "checkedAt": "2026-12-26T05:56:44Z"
+  "checkedAt": "2026-12-26T13:04:16Z"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-26T06:04:57Z",
+ "ranAt": "2026-12-26T13:11:42Z",
  "stores": [
   {
    "brand": "Alurehope",
@@ -59,7 +59,7 @@
    "brand": "Jaded London",
    "host": "jadedldn.com",
    "ok": true,
-   "products": 1550,
+   "products": 1537,
    "error": "",
    "currency": "GBP"
   },
@@ -67,7 +67,7 @@
    "brand": "Cole Buxton",
    "host": "colebuxton.com",
    "ok": true,
-   "products": 413,
+   "products": 411,
    "error": "",
    "currency": "GBP"
   },
@@ -82,7 +82,7 @@
    "brand": "Represent",
    "host": "representclo.com",
    "ok": true,
-   "products": 1417,
+   "products": 1415,
    "error": "",
    "currency": "USD"
   },
@@ -106,7 +106,7 @@
    "brand": "Mnml",
    "host": "mnml.la",
    "ok": true,
-   "products": 718,
+   "products": 716,
    "error": "",
    "currency": "USD"
   },
@@ -122,7 +122,7 @@
    "brand": "Aelfric Eden",
    "host": "aelfriceden.com",
    "ok": true,
-   "products": 640,
+   "products": 641,
    "error": "",
    "currency": "USD"
   },
@@ -146,7 +146,7 @@
    "brand": "Madhappy",
    "host": "madhappy.com",
    "ok": true,
-   "products": 579,
+   "products": 578,
    "error": "",
    "currency": "USD"
   },
@@ -154,7 +154,7 @@
    "brand": "Denim Tears",
    "host": "denimtears.com",
    "ok": true,
-   "products": 147,
+   "products": 146,
    "error": "",
    "currency": "USD"
   },
@@ -258,7 +258,7 @@
    "brand": "RIPNDIP",
    "host": "ripndipclothing.com",
    "ok": true,
-   "products": 609,
+   "products": 608,
    "error": "",
    "currency": "USD"
   },
@@ -345,7 +345,7 @@
    "brand": "The Couture Club",
    "host": "thecoutureclub.com",
    "ok": true,
-   "products": 1213,
+   "products": 1201,
    "error": "",
    "currency": "GBP"
   },
@@ -391,7 +391,7 @@
    "brand": "Huffer",
    "host": "huffer.co.nz",
    "ok": true,
-   "products": 842,
+   "products": 841,
    "error": "",
    "currency": "NZD"
   },
@@ -415,7 +415,7 @@
    "brand": "Edikted",
    "host": "edikted.com",
    "ok": true,
-   "products": 1664,
+   "products": 1662,
    "error": "",
    "currency": "USD"
   },
@@ -492,7 +492,7 @@
    "brand": "Bluorng",
    "host": "bluorng.com",
    "ok": true,
-   "products": 151,
+   "products": 449,
    "error": "",
    "currency": "INR"
   },
@@ -500,7 +500,7 @@
    "brand": "Almost Gods",
    "host": "almostgods.com",
    "ok": true,
-   "products": 278,
+   "products": 277,
    "error": "",
    "currency": "INR"
   },
@@ -516,7 +516,7 @@
    "brand": "Bonkers Corner",
    "host": "bonkerscorner.com",
    "ok": true,
-   "products": 920,
+   "products": 928,
    "error": "",
    "currency": "INR"
   },
@@ -548,7 +548,7 @@
    "brand": "Colorful Standard",
    "host": "colorfulstandard.com",
    "ok": true,
-   "products": 1767,
+   "products": 1757,
    "error": "",
    "currency": "EUR"
   },
@@ -556,7 +556,7 @@
    "brand": "ARNE",
    "host": "arneclo.com",
    "ok": true,
-   "products": 1314,
+   "products": 1310,
    "error": "",
    "currency": "GBP"
   },
@@ -627,7 +627,7 @@
    "brand": "Liquor N Poker",
    "host": "liquornpoker.co.uk",
    "ok": true,
-   "products": 692,
+   "products": 691,
    "error": "",
    "currency": "GBP"
   },
@@ -679,7 +679,7 @@
    "brand": "Kaotiko",
    "host": "kaotikobcn.com",
    "ok": true,
-   "products": 1148,
+   "products": 1144,
    "error": "",
    "currency": "EUR"
   },
@@ -789,7 +789,7 @@
    "brand": "Butter Goods",
    "host": "buttergoods.com",
    "ok": true,
-   "products": 213,
+   "products": 209,
    "error": "",
    "currency": "AUD"
   },
@@ -797,7 +797,7 @@
    "brand": "Dime",
    "host": "dimemtl.com",
    "ok": true,
-   "products": 475,
+   "products": 650,
    "error": "",
    "currency": "CAD"
   },
@@ -805,7 +805,7 @@
    "brand": "The Ragged Priest",
    "host": "theraggedpriest.com",
    "ok": true,
-   "products": 192,
+   "products": 189,
    "error": "",
    "currency": "GBP"
   },
@@ -813,7 +813,7 @@
    "brand": "I.AM.GIA",
    "host": "iamgia.com",
    "ok": true,
-   "products": 608,
+   "products": 613,
    "error": "",
    "currency": "USD"
   },
@@ -821,7 +821,7 @@
    "brand": "Motel Rocks",
    "host": "motelrocks.com",
    "ok": true,
-   "products": 1510,
+   "products": 1507,
    "error": "",
    "currency": "GBP"
   },
@@ -836,7 +836,7 @@
    "brand": "Badson",
    "host": "badson.us",
    "ok": true,
-   "products": 70,
+   "products": 69,
    "error": "",
    "currency": "USD"
   },
@@ -844,7 +844,7 @@
    "brand": "Elwood",
    "host": "elwoodclothing.com",
    "ok": true,
-   "products": 266,
+   "products": 264,
    "error": "",
    "currency": "USD"
   },
@@ -882,7 +882,7 @@
    "brand": "Dover Street Market",
    "host": "shop.doverstreetmarket.com",
    "ok": true,
-   "products": 2104,
+   "products": 2099,
    "error": "",
    "currency": "GBP"
   },
@@ -978,7 +978,7 @@
    "brand": "Smets",
    "host": "smets.lu",
    "ok": true,
-   "products": 416,
+   "products": 399,
    "error": "",
    "currency": "EUR"
   },
@@ -986,7 +986,7 @@
    "brand": "Oneness",
    "host": "onenessboutique.com",
    "ok": true,
-   "products": 1391,
+   "products": 1390,
    "error": "",
    "currency": "USD"
   },
