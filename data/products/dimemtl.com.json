@@ -27,7 +27,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:19-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932430799007",
@@ -43,8 +43,7 @@
    "White - Small",
    "White - Medium",
    "White - Large",
-   "White - Xlarge",
-   "White - XXlarge"
+   "White - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-login-t-shirt-white",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_LOGIN_WHITE_PRODUCT.png?v=1790703880",
@@ -57,7 +56,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:18-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932430733471",
@@ -69,11 +68,7 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "White - Xsmall",
-   "White - Small",
-   "White - Medium",
-   "White - Large",
-   "White - Xlarge"
+   "White - Medium"
   ],
   "url": "https://dimemtl.com/products/fa26d2-dime-montreal-t-shirt-white",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_MTL_WHITE_PRODUCT.png?v=1790703889",
@@ -86,7 +81,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:17-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932430700703",
@@ -98,10 +93,7 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Xsmall",
-   "Black - Small",
    "Black - Medium",
-   "Black - Large",
    "Black - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-dime-montreal-t-shirt-black",
@@ -115,7 +107,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:16-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932430635167",
@@ -127,11 +119,8 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Heather Gray - Xsmall",
    "Heather Gray - Small",
-   "Heather Gray - Medium",
-   "Heather Gray - Large",
-   "Heather Gray - Xlarge"
+   "Heather Gray - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d2-evolution-t-shirt-heather-gray",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_EVOLUTION_HEATHERGRAY_PRODUCT.png?v=1790704352",
@@ -144,7 +133,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:16-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932430274719",
@@ -170,107 +159,7 @@
    "FA26D2"
   ],
   "publishedAt": "2026-12-26T05:47:15-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932430241951",
-  "brand": "Dime",
-  "title": "Crochet Skully",
-  "kind": "other",
-  "type": "BEANIE",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-crochet-skully-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D2_CROCHETSKULLY_BLACK_PRODUCT.png?v=1792414753",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HATS"
-  ],
-  "publishedAt": "2026-12-26T05:47:14-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932430209183",
-  "brand": "Dime",
-  "title": "Crochet Skully",
-  "kind": "other",
-  "type": "BEANIE",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Brown - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-crochet-skully-brown",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D2_CROCHETSKULLY_BROWN_PRODUCT.png?v=1792414752",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HATS"
-  ],
-  "publishedAt": "2026-12-26T05:47:13-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932430045343",
-  "brand": "Dime",
-  "title": "Mohair Striped Beanie",
-  "kind": "other",
-  "type": "BEANIE",
-  "price": 28.0,
-  "compareAt": 56.0,
-  "currency": "CAD",
-  "sizes": [
-   "Blue - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-mohair-striped-beanie-blue",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D2_MOHAIR_BLUE_PRODUCT_100a3498-cb60-4a91-b4a7-f458c24be3de.png?v=1792414752",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HATS"
-  ],
-  "publishedAt": "2026-12-26T05:47:13-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932430012575",
-  "brand": "Dime",
-  "title": "Mohair Striped Beanie",
-  "kind": "other",
-  "type": "BEANIE",
-  "price": 28.0,
-  "compareAt": 56.0,
-  "currency": "CAD",
-  "sizes": [
-   "Cream - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-mohair-striped-beanie-cream",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D2_MOHAIR_CREAM_PRODUCT.png?v=1792414753",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HATS"
-  ],
-  "publishedAt": "2026-12-26T05:47:12-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429717663",
@@ -295,7 +184,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:47:11-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429684895",
@@ -320,7 +209,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:47:10-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429619359",
@@ -333,9 +222,7 @@
   "currency": "CAD",
   "sizes": [
    "Pirate Black - Xsmall",
-   "Pirate Black - Small",
-   "Pirate Black - Medium",
-   "Pirate Black - Xlarge"
+   "Pirate Black - Small"
   ],
   "url": "https://dimemtl.com/products/fa26d2-classic-logo-sweatpants-pirate-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/SWEAT_FA26D2_CLASSIC_PIRATE_PRODUCT_72b37952-2e62-4bd7-b5bc-a41e64d8c922.png?v=1792093774",
@@ -349,7 +236,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-12-26T05:47:10-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429488287",
@@ -380,7 +267,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:47:09-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429455519",
@@ -411,7 +298,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:47:08-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429389983",
@@ -441,7 +328,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-12-26T05:47:07-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429193375",
@@ -472,7 +359,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:47:07-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429160607",
@@ -501,7 +388,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:47:06-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932429029535",
@@ -517,8 +404,7 @@
    "Black (White Paint) - 30",
    "Black (White Paint) - 32",
    "Black (White Paint) - 34",
-   "Black (White Paint) - 36",
-   "Black (White Paint) - 38"
+   "Black (White Paint) - 36"
   ],
   "url": "https://dimemtl.com/products/fa26d2-baggy-denim-pants-black-white-paint",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/BOTTOMS_FA26D2_BAGGYDENIM_PAINT_PRODUCT.png?v=1790698976",
@@ -532,7 +418,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:47:05-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932428603551",
@@ -561,7 +447,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:05-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932428505247",
@@ -589,7 +475,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:04-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932427882655",
@@ -618,61 +504,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:03-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932427849887",
-  "brand": "Dime",
-  "title": "Classic Bella Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 80.0,
-  "compareAt": 160.0,
-  "currency": "CAD",
-  "sizes": [
-   "Pirate Black - Small",
-   "Pirate Black - Medium",
-   "Pirate Black - Large",
-   "Pirate Black - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-bella-hoodie-pirate-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D2_BELLA_BLACK_PRODUCT.png?v=1790697555",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HOODIE",
-   "TOPS"
-  ],
-  "publishedAt": "2026-12-26T05:47:02-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10932427489439",
-  "brand": "Dime",
-  "title": "Spinal Zip Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 89.0,
-  "compareAt": 178.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - Large",
-   "Black - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-spinal-zip-hoodie-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D2_SPINAL_BLACK_PRODUCT.png?v=1790775335",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HOODIE",
-   "TOPS"
-  ],
-  "publishedAt": "2026-12-26T05:47:02-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932427358367",
@@ -700,7 +532,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:01-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932427194527",
@@ -712,10 +544,7 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Pirate Black - Small",
-   "Pirate Black - Medium",
-   "Pirate Black - Large",
-   "Pirate Black - Xlarge"
+   "Pirate Black - Small"
   ],
   "url": "https://dimemtl.com/products/fa26d2-classic-logo-t-shirt-pirate-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_CLASSIC_PIRATE_PRODUCT_e57890d5-c13a-4a37-94d4-b1a346d9bbbf.png?v=1792093706",
@@ -729,7 +558,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932427161759",
@@ -760,7 +589,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:47:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426703007",
@@ -772,7 +601,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Pirate Black - Small",
    "Pirate Black - Medium",
    "Pirate Black - Large",
    "Pirate Black - Xlarge"
@@ -788,7 +616,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:59-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426670239",
@@ -816,7 +644,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:58-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426506399",
@@ -829,8 +657,7 @@
   "currency": "CAD",
   "sizes": [
    "Black - Small",
-   "Black - Medium",
-   "Black - Large"
+   "Black - Medium"
   ],
   "url": "https://dimemtl.com/products/fa26d2-hug-t-shirt-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_HUG_BLACK_PRODUCT_b273b58e-1315-4789-9d94-17bcf1f03741.png?v=1790704890",
@@ -843,7 +670,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:57-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426408095",
@@ -857,10 +684,7 @@
   "sizes": [
    "White - Xsmall",
    "White - Small",
-   "White - Medium",
-   "White - Large",
-   "White - Xlarge",
-   "White - XXlarge"
+   "White - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-exterminator-t-shirt-white",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_EXTERMINATOR_WHITE_PRODUCT.png?v=1790704940",
@@ -873,7 +697,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:57-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426277023",
@@ -885,7 +709,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Heather Gray - Medium",
    "Heather Gray - Large",
    "Heather Gray - Xlarge",
    "Heather Gray - XXlarge"
@@ -901,7 +724,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:56-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932426113183",
@@ -929,7 +752,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425851039",
@@ -957,7 +780,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:54-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425588895",
@@ -969,8 +792,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Medium",
-   "Black - Large",
    "Black - Xlarge",
    "Black - XXlarge"
   ],
@@ -985,7 +806,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425523359",
@@ -997,7 +818,6 @@
   "compareAt": 188.0,
   "currency": "CAD",
   "sizes": [
-   "Dark Navy - Large",
    "Dark Navy - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-knitted-pique-zip-sweater-dark-navy",
@@ -1011,7 +831,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425490591",
@@ -1023,10 +843,7 @@
   "compareAt": 188.0,
   "currency": "CAD",
   "sizes": [
-   "Camel - Xsmall",
-   "Camel - Small",
    "Camel - Medium",
-   "Camel - Large",
    "Camel - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-knitted-pique-zip-sweater-camel",
@@ -1040,7 +857,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425195679",
@@ -1052,8 +869,7 @@
   "compareAt": 154.0,
   "currency": "CAD",
   "sizes": [
-   "Bordeaux - Small",
-   "Bordeaux - Medium"
+   "Bordeaux - Small"
   ],
   "url": "https://dimemtl.com/products/fa26d2-premium-flannel-shirt-bordeaux",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D2_FLANNEL_BORDEAUX_PRODUCT.png?v=1790703659",
@@ -1066,7 +882,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425425055",
@@ -1093,7 +909,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425097375",
@@ -1121,7 +937,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425392287",
@@ -1134,10 +950,7 @@
   "currency": "CAD",
   "sizes": [
    "Brown - Xsmall",
-   "Brown - Small",
-   "Brown - Medium",
-   "Brown - Large",
-   "Brown - Xlarge"
+   "Brown - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d2-polar-fleece-sherpa-zip-brown",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D2_SHERPA_BROWN_PRODUCT.png?v=1790703614",
@@ -1150,7 +963,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425359519",
@@ -1162,10 +975,8 @@
   "compareAt": 198.0,
   "currency": "CAD",
   "sizes": [
-   "Navy - Medium",
    "Navy - Large",
-   "Navy - Xlarge",
-   "Navy - XXlarge"
+   "Navy - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-polar-fleece-sherpa-zip-navy",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D2_SHERPA_NAVY_PRODUCT.png?v=1790703631",
@@ -1178,7 +989,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425064607",
@@ -1206,7 +1017,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425031839",
@@ -1233,7 +1044,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425326751",
@@ -1248,8 +1059,7 @@
    "White - Small",
    "White - Medium",
    "White - Large",
-   "White - Xlarge",
-   "White - XXlarge"
+   "White - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-polar-fleece-sherpa-zip-white",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D2_SHERPA_WHITE_PRODUCT.png?v=1790703639",
@@ -1262,7 +1072,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:49-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932424999071",
@@ -1289,7 +1099,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:49-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425293983",
@@ -1302,9 +1112,7 @@
   "currency": "CAD",
   "sizes": [
    "Black - Xsmall",
-   "Black - Large",
-   "Black - Xlarge",
-   "Black - XXlarge"
+   "Black - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d2-reversed-french-terry-crewneck-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D2_TERRYCREWNECK_BLACK_PRODUCT.png?v=1790694304",
@@ -1317,7 +1125,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923770347679",
@@ -1330,7 +1138,6 @@
   "currency": "CAD",
   "sizes": [
    "Ivy Green - Xsmall",
-   "Ivy Green - Small",
    "Ivy Green - Xlarge",
    "Ivy Green - XXlarge"
   ],
@@ -1347,7 +1154,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923770118303",
@@ -1359,7 +1166,6 @@
   "compareAt": 55.0,
   "currency": "CAD",
   "sizes": [
-   "Ash - Small",
    "Ash - Medium",
    "Ash - Large",
    "Ash - Xlarge"
@@ -1376,7 +1182,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10932425261215",
@@ -1389,7 +1195,6 @@
   "currency": "CAD",
   "sizes": [
    "Ash - Xsmall",
-   "Ash - Small",
    "Ash - Medium",
    "Ash - Large",
    "Ash - Xlarge",
@@ -1406,34 +1211,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:46:47-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10923770085535",
-  "brand": "Dime",
-  "title": "Box Logo T-Shirt",
-  "kind": "tee",
-  "type": "T-SHIRT",
-  "price": 27.5,
-  "compareAt": 55.0,
-  "currency": "CAD",
-  "sizes": [
-   "Navy - Small",
-   "Navy - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d1-box-logo-t-shirt-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D1_BOX_NAVY_PRODUCT.png?v=1785940134",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D1",
-   "PROMOGOD",
-   "T-SHIRT",
-   "Tops"
-  ],
-  "publishedAt": "2026-12-26T05:46:47-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769987231",
@@ -1445,11 +1223,7 @@
   "compareAt": 55.0,
   "currency": "CAD",
   "sizes": [
-   "White - Xsmall",
-   "White - Small",
-   "White - Medium",
-   "White - Large",
-   "White - Xlarge"
+   "White - Xsmall"
   ],
   "url": "https://dimemtl.com/products/fa26d1-wink-t-shirt-white",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D1_WINK_WHITE_PRODUCT.png?v=1785940170",
@@ -1463,7 +1237,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:46-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769626783",
@@ -1490,7 +1264,7 @@
    "FA26D1"
   ],
   "publishedAt": "2026-12-26T05:46:45-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769462943",
@@ -1516,7 +1290,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:46:45-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769430175",
@@ -1542,7 +1316,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:46:44-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769397407",
@@ -1570,7 +1344,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:43-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769364639",
@@ -1598,33 +1372,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:42-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10923769266335",
-  "brand": "Dime",
-  "title": "Classic Mesh Cap",
-  "kind": "other",
-  "type": "CAP",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Gray - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d1-classic-mesh-cap-gray",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D1_MESH_GRAY_PRODUCT_01.png?v=1786543994",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D1",
-   "HATS",
-   "PROMOGOD"
-  ],
-  "publishedAt": "2026-12-26T05:46:41-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769233567",
@@ -1650,7 +1398,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:41-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769200799",
@@ -1676,7 +1424,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:40-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923769168031",
@@ -1702,7 +1450,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:39-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768905887",
@@ -1732,7 +1480,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:46:38-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768742047",
@@ -1761,7 +1509,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:38-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768709279",
@@ -1791,7 +1539,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:37-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768676511",
@@ -1804,7 +1552,6 @@
   "currency": "CAD",
   "sizes": [
    "Black - 30",
-   "Black - 32",
    "Black - 34",
    "Black - 36",
    "Black - 38"
@@ -1821,7 +1568,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:46:36-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768643743",
@@ -1835,7 +1582,6 @@
   "sizes": [
    "Gray - 28",
    "Gray - 30",
-   "Gray - 32",
    "Gray - 34",
    "Gray - 38"
   ],
@@ -1851,7 +1597,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:46:35-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768610975",
@@ -1866,7 +1612,6 @@
    "Light Military - 30",
    "Light Military - 32",
    "Light Military - 34",
-   "Light Military - 36",
    "Light Military - 38"
   ],
   "url": "https://dimemtl.com/products/fa26d1-baggy-chino-pants-light-military",
@@ -1882,7 +1627,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:46:34-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768578207",
@@ -1898,7 +1643,6 @@
    "Navy - 30",
    "Navy - 32",
    "Navy - 34",
-   "Navy - 36",
    "Navy - 38"
   ],
   "url": "https://dimemtl.com/products/fa26d1-baggy-chino-pants-navy",
@@ -1914,7 +1658,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:46:34-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768545439",
@@ -1944,7 +1688,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:33-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768414367",
@@ -1956,12 +1700,10 @@
   "compareAt": 170.0,
   "currency": "CAD",
   "sizes": [
-   "Faded Black - 28",
    "Faded Black - 30",
    "Faded Black - 32",
    "Faded Black - 34",
-   "Faded Black - 36",
-   "Faded Black - 38"
+   "Faded Black - 36"
   ],
   "url": "https://dimemtl.com/products/fa26d1-baggy-wink-denim-pants-faded-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/BOTTOMS_FA26D1_BAGGYDENIM_FADEDBLACK_PRODUCT-01.png?v=1785787271",
@@ -1975,7 +1717,7 @@
    "PROMOGOD"
   ],
   "publishedAt": "2026-12-26T05:46:32-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768348831",
@@ -2006,7 +1748,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:46:31-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768021151",
@@ -2018,10 +1760,8 @@
   "compareAt": 144.0,
   "currency": "CAD",
   "sizes": [
-   "Iron - Xsmall",
    "Iron - Medium",
    "Iron - Large",
-   "Iron - Xlarge",
    "Iron - XXlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-small-logo-crewneck-iron",
@@ -2037,7 +1777,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:31-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767988383",
@@ -2065,7 +1805,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:30-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767890079",
@@ -2077,11 +1817,8 @@
   "compareAt": 154.0,
   "currency": "CAD",
   "sizes": [
-   "Navy - Xsmall",
-   "Navy - Small",
    "Navy - Medium",
-   "Navy - Large",
-   "Navy - Xlarge"
+   "Navy - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-small-logo-hoodie-navy",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D1_CLASSICS_NAVY_PRODUCT.png?v=1786371994",
@@ -2096,7 +1833,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:29-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767824543",
@@ -2126,7 +1863,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767693471",
@@ -2154,7 +1891,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923765399711",
@@ -2184,7 +1921,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759501471",
@@ -2196,7 +1933,6 @@
   "compareAt": 55.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Small",
    "Black - Medium",
    "Black - Large",
    "Black - Xlarge",
@@ -2214,7 +1950,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767496863",
@@ -2226,10 +1962,7 @@
   "compareAt": 154.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Small",
-   "Black - Medium",
-   "Black - Large",
-   "Black - Xlarge"
+   "Black - Medium"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-dime-mtl-hoodie-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D1_MTL_BLACK_PRODUCT.png?v=1786372232",
@@ -2243,7 +1976,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:27-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759304863",
@@ -2273,7 +2006,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:27-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767431327",
@@ -2285,11 +2018,6 @@
   "compareAt": 154.0,
   "currency": "CAD",
   "sizes": [
-   "Ash - Xsmall",
-   "Ash - Small",
-   "Ash - Medium",
-   "Ash - Large",
-   "Ash - Xlarge",
    "Ash - XXlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-dime-mtl-hoodie-ash",
@@ -2304,7 +2032,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:26-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759272095",
@@ -2334,7 +2062,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:26-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923767398559",
@@ -2346,11 +2074,7 @@
   "compareAt": 154.0,
   "currency": "CAD",
   "sizes": [
-   "Navy - Xsmall",
-   "Navy - Small",
-   "Navy - Medium",
-   "Navy - Large",
-   "Navy - Xlarge"
+   "Navy - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-dime-mtl-hoodie-navy",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D1_MTL_NAVY_PRODUCT.png?v=1786372337",
@@ -2364,7 +2088,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:25-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759239327",
@@ -2393,7 +2117,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:25-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766808735",
@@ -2406,10 +2130,8 @@
   "currency": "CAD",
   "sizes": [
    "Dark Brown - Small",
-   "Dark Brown - Medium",
    "Dark Brown - Large",
-   "Dark Brown - Xlarge",
-   "Dark Brown - XXlarge"
+   "Dark Brown - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-cursive-hoodie-dark-brown",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D1_CURSIVE_DKBROWN_PRODUCT.png?v=1786372834",
@@ -2423,7 +2145,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:24-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766775967",
@@ -2435,7 +2157,6 @@
   "compareAt": 144.0,
   "currency": "CAD",
   "sizes": [
-   "Gloom - Small",
    "Gloom - Medium",
    "Gloom - Large",
    "Gloom - Xlarge",
@@ -2453,7 +2174,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:24-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759206559",
@@ -2482,7 +2203,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:24-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766743199",
@@ -2510,7 +2231,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:23-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759173791",
@@ -2540,7 +2261,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:23-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766710431",
@@ -2553,8 +2274,7 @@
   "currency": "CAD",
   "sizes": [
    "Ash - Large",
-   "Ash - Xlarge",
-   "Ash - XXlarge"
+   "Ash - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-cursive-hoodie-ash",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA26D1_CURSIVE_ASH_PRODUCT.png?v=1786372859",
@@ -2568,7 +2288,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:22-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759141023",
@@ -2597,7 +2317,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:22-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766284447",
@@ -2627,7 +2347,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:21-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766251679",
@@ -2640,7 +2360,6 @@
   "currency": "CAD",
   "sizes": [
    "Black - Small",
-   "Black - Medium",
    "Black - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-dime-mtl-t-shirt-black",
@@ -2655,7 +2374,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:21-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759108255",
@@ -2684,7 +2403,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:21-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759075487",
@@ -2713,7 +2432,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:21-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923766218911",
@@ -2727,9 +2446,7 @@
   "sizes": [
    "Iron - Xsmall",
    "Iron - Small",
-   "Iron - Medium",
-   "Iron - Large",
-   "Iron - XXlarge"
+   "Iron - Large"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-dime-mtl-t-shirt-iron",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D1_MTL_IRON_PRODUCT.png?v=1785940505",
@@ -2743,7 +2460,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:20-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759042719",
@@ -2773,7 +2490,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:20-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923765858463",
@@ -2785,11 +2502,8 @@
   "compareAt": 55.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Xsmall",
    "Black - Small",
-   "Black - Medium",
-   "Black - Large",
-   "Black - Xlarge"
+   "Black - Medium"
   ],
   "url": "https://dimemtl.com/products/fa26d1-classic-future-t-shirt-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D1_FUTURE_BLACK_PRODUCT.png?v=1785941001",
@@ -2803,7 +2517,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:19-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923759009951",
@@ -2833,7 +2547,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:19-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923765792927",
@@ -2864,7 +2578,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:18-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758977183",
@@ -2878,8 +2592,7 @@
   "sizes": [
    "Acid Brown - Medium",
    "Acid Brown - Large",
-   "Acid Brown - Xlarge",
-   "Acid Brown - XXlarge"
+   "Acid Brown - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-distressed-terry-zip-hoodie-acid-brown",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA26D1_TERRYZIP_BROWN_PRODUCT.png?v=1785849950",
@@ -2893,7 +2606,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:18-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923765498015",
@@ -2906,9 +2619,7 @@
   "currency": "CAD",
   "sizes": [
    "Black - Xsmall",
-   "Black - Small",
-   "Black - Xlarge",
-   "Black - XXlarge"
+   "Black - Small"
   ],
   "url": "https://dimemtl.com/products/fa26d1-101-t-shirt-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D1_101_BLACK_PRODUCT.png?v=1785941432",
@@ -2922,7 +2633,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:17-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758944415",
@@ -2934,7 +2645,6 @@
   "compareAt": 194.0,
   "currency": "CAD",
   "sizes": [
-   "Acid Black - Small",
    "Acid Black - Medium",
    "Acid Black - Large",
    "Acid Black - Xlarge",
@@ -2952,7 +2662,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:16-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758911647",
@@ -2964,7 +2674,6 @@
   "compareAt": 192.0,
   "currency": "CAD",
   "sizes": [
-   "Indigo - Xsmall",
    "Indigo - Small",
    "Indigo - Medium",
    "Indigo - Large",
@@ -2982,7 +2691,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:16-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758878879",
@@ -2994,8 +2703,6 @@
   "compareAt": 192.0,
   "currency": "CAD",
   "sizes": [
-   "Reversed Indigo - Xsmall",
-   "Reversed Indigo - Small",
    "Reversed Indigo - Medium",
    "Reversed Indigo - Large",
    "Reversed Indigo - Xlarge"
@@ -3012,7 +2719,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:15-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758780575",
@@ -3027,8 +2734,7 @@
    "Black - Small",
    "Black - Medium",
    "Black - Large",
-   "Black - Xlarge",
-   "Black - XXlarge"
+   "Black - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa26d1-reversible-vest-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/JACKETS_FA26D1_VEST_BLACK_PRODUCT_01_14018e7a-5196-47eb-95e1-cb5fb165b3a4.png?v=1786469878",
@@ -3042,7 +2748,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:14-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923758715039",
@@ -3054,11 +2760,8 @@
   "compareAt": 260.0,
   "currency": "CAD",
   "sizes": [
-   "Dark Navy - Xsmall",
    "Dark Navy - Small",
-   "Dark Navy - Medium",
-   "Dark Navy - Large",
-   "Dark Navy - Xlarge"
+   "Dark Navy - Medium"
   ],
   "url": "https://dimemtl.com/products/fa26d1-crinkled-tech-windbreaker-dark-navy",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/JACKETS_FA26D1_WINDBREAKER_DKNAVY_PRODUCT.png?v=1785780326",
@@ -3072,7 +2775,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:13-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909506535583",
@@ -3084,7 +2787,6 @@
   "compareAt": 160.0,
   "currency": "CAD",
   "sizes": [
-   "Charcoal Grape - Xsmall",
    "Charcoal Grape - Medium",
    "Charcoal Grape - Large"
   ],
@@ -3100,7 +2802,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:12-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909505159327",
@@ -3114,8 +2816,6 @@
   "sizes": [
    "Black - 7",
    "Black - 7 1/8",
-   "Black - 7 3/8",
-   "Black - 7 1/2",
    "Black - 7 5/8",
    "Black - 7 3/4"
   ],
@@ -3132,7 +2832,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:11-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504798879",
@@ -3147,7 +2847,6 @@
    "Black Washed - XXsmall",
    "Black Washed - Xsmall",
    "Black Washed - Small",
-   "Black Washed - Medium",
    "Black Washed - Large",
    "Black Washed - Xlarge",
    "Black Washed - XXlarge"
@@ -3164,7 +2863,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:10-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504733343",
@@ -3191,7 +2890,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:09-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504569503",
@@ -3222,7 +2921,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:08-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504536735",
@@ -3236,8 +2935,7 @@
   "sizes": [
    "Sandblasted Indigo - 32",
    "Sandblasted Indigo - 34",
-   "Sandblasted Indigo - 36",
-   "Sandblasted Indigo - 38"
+   "Sandblasted Indigo - 36"
   ],
   "url": "https://dimemtl.com/products/su26-classic-denim-shorts-sandblasted-indigo",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/SHORTS_SU26_DENIM_SANDBLASTEDINDIGO_PRODUCT_e3ca34a8-00d9-43e7-9fb4-3221f0c79657.png?v=1787338145",
@@ -3253,7 +2951,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:07-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504372895",
@@ -3265,8 +2963,6 @@
   "compareAt": 175.0,
   "currency": "CAD",
   "sizes": [
-   "Black (Contrast Stitch) - 28",
-   "Black (Contrast Stitch) - 34",
    "Black (Contrast Stitch) - 36"
   ],
   "url": "https://dimemtl.com/products/su26-relaxed-denim-pants-black-contrast-stitch",
@@ -3281,7 +2977,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:06-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504340127",
@@ -3295,7 +2991,6 @@
   "sizes": [
    "Sandblasted Indigo - 30",
    "Sandblasted Indigo - 32",
-   "Sandblasted Indigo - 34",
    "Sandblasted Indigo - 36",
    "Sandblasted Indigo - 38"
   ],
@@ -3311,7 +3006,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:06-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504274591",
@@ -3343,7 +3038,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:05-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504241823",
@@ -3355,7 +3050,6 @@
   "compareAt": 175.0,
   "currency": "CAD",
   "sizes": [
-   "Black (Contrast Stitch) - 34",
    "Black (Contrast Stitch) - 36"
   ],
   "url": "https://dimemtl.com/products/su26-baggy-denim-pants-black-contrast-stitch",
@@ -3370,7 +3064,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:04-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504209055",
@@ -3401,7 +3095,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:03-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909504143519",
@@ -3432,7 +3126,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:46:02-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909503619231",
@@ -3444,10 +3138,7 @@
   "compareAt": 178.0,
   "currency": "CAD",
   "sizes": [
-   "Charcoal Grape - Medium",
-   "Charcoal Grape - Large",
-   "Charcoal Grape - Xlarge",
-   "Charcoal Grape - XXlarge"
+   "Charcoal Grape - Large"
   ],
   "url": "https://dimemtl.com/products/su26-classic-small-logo-zip-hoodie-charcoal-grape",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_SU26_CLASSIC_GRAPE_PRODUCT.png?v=1779204943",
@@ -3461,7 +3152,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:01-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909502800031",
@@ -3473,9 +3164,7 @@
   "compareAt": 178.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Medium",
-   "Black - Large",
-   "Black - Xlarge"
+   "Black - Medium"
   ],
   "url": "https://dimemtl.com/products/su26-classic-veins-zip-hoodie-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_SU26_VEINS_BLACK_PRODUCT.png?v=1779201782",
@@ -3488,7 +3177,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:46:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909502406815",
@@ -3500,10 +3189,7 @@
   "compareAt": 150.0,
   "currency": "CAD",
   "sizes": [
-   "Ash - Xsmall",
    "Ash - Small",
-   "Ash - Medium",
-   "Ash - Large",
    "Ash - Xlarge"
   ],
   "url": "https://dimemtl.com/products/su26-mural-hoodie-ash",
@@ -3517,58 +3203,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:45:59-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10909502275743",
-  "brand": "Dime",
-  "title": "Classic Spiked Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 75.0,
-  "compareAt": 150.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - Medium",
-   "Black - XXlarge"
-  ],
-  "url": "https://dimemtl.com/products/su26-classic-spiked-hoodie-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_SU26_SPIKED_BLACK_PRODUCT.png?v=1779200552",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "HOODIE",
-   "SU26",
-   "Tops"
-  ],
-  "publishedAt": "2026-12-26T05:45:58-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10909502144671",
-  "brand": "Dime",
-  "title": "Classic Spiked Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 75.0,
-  "compareAt": 150.0,
-  "currency": "CAD",
-  "sizes": [
-   "Ash - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/su26-classic-spiked-hoodie-ash",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_SU26_SPIKED_ASH_PRODUCT.png?v=1779200461",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "HOODIE",
-   "SU26",
-   "Tops"
-  ],
-  "publishedAt": "2026-12-26T05:45:58-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909502046367",
@@ -3583,7 +3218,6 @@
    "Fog - Xsmall",
    "Fog - Small",
    "Fog - Medium",
-   "Fog - Xlarge",
    "Fog - XXlarge"
   ],
   "url": "https://dimemtl.com/products/su26-classic-small-logo-t-shirt-fog",
@@ -3598,7 +3232,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:45:57-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909502013599",
@@ -3611,7 +3245,6 @@
   "currency": "CAD",
   "sizes": [
    "Military Olive - XXsmall",
-   "Military Olive - Xsmall",
    "Military Olive - Small",
    "Military Olive - Medium",
    "Military Olive - Large",
@@ -3629,7 +3262,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:45:56-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870102229151",
@@ -3658,7 +3291,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:45:56-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10909500702879",
@@ -3671,8 +3304,7 @@
   "currency": "CAD",
   "sizes": [
    "Black - Medium",
-   "Black - Large",
-   "Black - Xlarge"
+   "Black - Large"
   ],
   "url": "https://dimemtl.com/products/su26-cursive-paper-cut-t-shirt-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_SU26_PAPERCUT_BLACK_PRODUCT.png?v=1779215357",
@@ -3685,7 +3317,7 @@
    "Tops"
   ],
   "publishedAt": "2026-12-26T05:45:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870102032543",
@@ -3710,32 +3342,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10909500113055",
-  "brand": "Dime",
-  "title": "Classic Terry Quarter Zip",
-  "kind": "tee",
-  "type": "TOPS",
-  "price": 80.0,
-  "compareAt": 160.0,
-  "currency": "CAD",
-  "sizes": [
-   "Navy - Small"
-  ],
-  "url": "https://dimemtl.com/products/su26-classic-terry-quarter-zip-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_SU26_TERRYZIP_NAVY_PRODUCT_5358e03e-0fd8-4e9b-b86a-7b9ff0914b53.png?v=1787338599",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "Knitwear",
-   "SU26",
-   "TOPS"
-  ],
-  "publishedAt": "2026-12-26T05:45:54-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870101508255",
@@ -3761,7 +3368,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:54-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892829884575",
@@ -3791,7 +3398,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:45:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870101475487",
@@ -3817,7 +3424,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892829851807",
@@ -3829,8 +3436,6 @@
   "compareAt": 175.0,
   "currency": "CAD",
   "sizes": [
-   "Overdyed Blue - 30",
-   "Overdyed Blue - 32",
    "Overdyed Blue - 34"
   ],
   "url": "https://dimemtl.com/products/sp26-baggy-denim-pants-overdyed-blue",
@@ -3846,7 +3451,7 @@
    "SU26"
   ],
   "publishedAt": "2026-12-26T05:45:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870101442719",
@@ -3861,8 +3466,7 @@
    "Ash - Small",
    "Ash - Medium",
    "Ash - Large",
-   "Ash - Xlarge",
-   "Ash - XXlarge"
+   "Ash - Xlarge"
   ],
   "url": "https://dimemtl.com/products/ho25-cursive-t-shirt-ash",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_HO25_CURSIVE_ASH_PRODUCT_f95eea40-43e3-4489-bab8-b42120e93f12.png?v=1761752988",
@@ -3874,7 +3478,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892829687967",
@@ -3887,7 +3491,6 @@
   "currency": "CAD",
   "sizes": [
    "White - XXsmall",
-   "White - Xsmall",
    "White - Large",
    "White - Xlarge",
    "White - XXlarge"
@@ -3904,7 +3507,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868105379999",
@@ -3931,7 +3534,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868105347231",
@@ -3958,7 +3561,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892829655199",
@@ -3987,7 +3590,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104954015",
@@ -3999,7 +3602,6 @@
   "compareAt": 194.0,
   "currency": "CAD",
   "sizes": [
-   "Mocha - Small",
    "Mocha - Medium",
    "Mocha - Large",
    "Mocha - Xlarge"
@@ -4014,7 +3616,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:50-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892827033759",
@@ -4044,7 +3646,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:49-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104888479",
@@ -4056,8 +3658,6 @@
   "compareAt": 194.0,
   "currency": "CAD",
   "sizes": [
-   "Latte - XXsmall",
-   "Latte - Small",
    "Latte - Medium",
    "Latte - Large",
    "Latte - Xlarge"
@@ -4072,7 +3672,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:49-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10892826837151",
@@ -4084,7 +3684,6 @@
   "compareAt": 178.0,
   "currency": "CAD",
   "sizes": [
-   "Midnight Navy - Medium",
    "Midnight Navy - Large",
    "Midnight Navy - Xlarge"
   ],
@@ -4101,7 +3700,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104528031",
@@ -4113,11 +3712,8 @@
   "compareAt": 156.0,
   "currency": "CAD",
   "sizes": [
-   "Heather Gray - XXsmall",
    "Heather Gray - Xsmall",
-   "Heather Gray - Small",
-   "Heather Gray - Medium",
-   "Heather Gray - Large"
+   "Heather Gray - Medium"
   ],
   "url": "https://dimemtl.com/products/fa25n-cursive-hoodie-heather-gray",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_FA25_CURSIVE_HEATHERGRAY_PRODUCT_97b56525-07f2-49d0-8c88-369536415cdc.png?v=1760631554",
@@ -4129,7 +3725,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10870102392991",
@@ -4154,7 +3750,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:47-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104462495",
@@ -4182,7 +3778,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:47-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104429727",
@@ -4211,7 +3807,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:46-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104167583",
@@ -4241,7 +3837,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:45-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104134815",
@@ -4271,7 +3867,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:45-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104102047",
@@ -4300,7 +3896,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:44-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104069279",
@@ -4329,7 +3925,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:43-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104036511",
@@ -4359,7 +3955,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:42-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868104003743",
@@ -4371,8 +3967,7 @@
   "compareAt": 146.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Medium",
-   "Black - Large"
+   "Black - Medium"
   ],
   "url": "https://dimemtl.com/products/fa25n-cursive-small-logo-crewneck-black",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/CREW_FA25_SMALLOGO_BLACK_MODEL_dd6f2eea-25a4-4c91-8098-bd66b36c0230.png?v=1760631523",
@@ -4385,7 +3980,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:41-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868103217311",
@@ -4413,7 +4008,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:40-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868103184543",
@@ -4426,11 +4021,9 @@
   "currency": "CAD",
   "sizes": [
    "Dark Purple - XXsmall",
-   "Dark Purple - Xsmall",
    "Dark Purple - Medium",
    "Dark Purple - Large",
-   "Dark Purple - Xlarge",
-   "Dark Purple - XXlarge"
+   "Dark Purple - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa25n-cursive-zip-hoodie-dark-purple",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_FA25_SMALLOGO_DKPURPLE_MODEL_7b113113-eb02-49d4-b459-79b0bd8fd287.png?v=1760631494",
@@ -4442,7 +4035,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:39-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868103151775",
@@ -4454,7 +4047,6 @@
   "compareAt": 166.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Small",
    "Black - Medium",
    "Black - Large",
    "Black - Xlarge"
@@ -4469,7 +4061,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:39-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868103119007",
@@ -4498,7 +4090,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:38-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868102496415",
@@ -4526,7 +4118,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-12-26T05:45:37-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100759711",
@@ -4538,8 +4130,6 @@
   "compareAt": 54.0,
   "currency": "CAD",
   "sizes": [
-   "White - Xsmall",
-   "White - Medium",
    "White - Large",
    "White - Xlarge",
    "White - XXlarge"
@@ -4556,7 +4146,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:36-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100726943",
@@ -4569,8 +4159,6 @@
   "currency": "CAD",
   "sizes": [
    "Light Indigo - Xsmall",
-   "Light Indigo - Small",
-   "Light Indigo - Medium",
    "Light Indigo - Large",
    "Light Indigo - Xlarge",
    "Light Indigo - XXlarge"
@@ -4587,34 +4175,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:35-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10868100694175",
-  "brand": "Dime",
-  "title": "Classic Dalmatians T-Shirt",
-  "kind": "tee",
-  "type": "T-SHIRT",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Vintage Black - Xsmall",
-   "Vintage Black - XXlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa25n-classic-dalmatians-t-shirt-vintage-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_FA25_DALMATEE_VINTAGEBLACK_MODEL_ec777ec4-da77-4713-8b65-1c54a7d1c023.png?v=1760631414",
-  "tags": [
-   "BD26",
-   "BD26-50",
-   "FA25",
-   "HO25",
-   "T-SHIRT",
-   "TOPS",
-   "WOMEN"
-  ],
-  "publishedAt": "2026-12-26T05:45:34-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100661407",
@@ -4626,7 +4187,6 @@
   "compareAt": 54.0,
   "currency": "CAD",
   "sizes": [
-   "Light Yellow - Large",
    "Light Yellow - Xlarge"
   ],
   "url": "https://dimemtl.com/products/fa25n-classic-dalmatians-t-shirt-light-yellow",
@@ -4641,7 +4201,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:33-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100628639",
@@ -4669,7 +4229,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:32-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100595871",
@@ -4695,7 +4255,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:32-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100497567",
@@ -4707,8 +4267,6 @@
   "compareAt": 175.0,
   "currency": "CAD",
   "sizes": [
-   "Light Snow Washed - 28",
-   "Light Snow Washed - 30",
    "Light Snow Washed - 32",
    "Light Snow Washed - 34",
    "Light Snow Washed - 38"
@@ -4725,7 +4283,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:31-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100432031",
@@ -4753,7 +4311,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:30-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100399263",
@@ -4781,7 +4339,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:29-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100366495",
@@ -4796,7 +4354,6 @@
    "Dipped Sandblasted Indigo - 28",
    "Dipped Sandblasted Indigo - 30",
    "Dipped Sandblasted Indigo - 32",
-   "Dipped Sandblasted Indigo - 34",
    "Dipped Sandblasted Indigo - 36",
    "Dipped Sandblasted Indigo - 38"
   ],
@@ -4812,7 +4369,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100333727",
@@ -4842,7 +4399,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:28-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100300959",
@@ -4871,7 +4428,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:27-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100268191",
@@ -4900,7 +4457,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-26T05:45:26-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100169887",
@@ -4912,7 +4469,6 @@
   "compareAt": 142.0,
   "currency": "CAD",
   "sizes": [
-   "Faded Black - 28",
    "Faded Black - 30",
    "Faded Black - 32",
    "Faded Black - 34",
@@ -4929,7 +4485,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:45:25-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100104351",
@@ -4941,8 +4497,6 @@
   "compareAt": 148.0,
   "currency": "CAD",
   "sizes": [
-   "Black Washed - 30",
-   "Black Washed - 32",
    "Black Washed - 34"
   ],
   "url": "https://dimemtl.com/products/fa25n-carpenter-denim-shorts-black-washed",
@@ -4955,7 +4509,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:45:24-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100071583",
@@ -4983,7 +4537,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-12-26T05:45:23-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868099448991",
@@ -5009,7 +4563,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:45:22-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868099416223",
@@ -5035,7 +4589,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:45:22-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868099383455",
@@ -5061,7 +4615,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:45:21-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868099350687",
@@ -5087,7 +4641,7 @@
    "HATS"
   ],
   "publishedAt": "2026-12-26T05:45:20-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10735093153951",
@@ -5115,7 +4669,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:18-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10735093121183",
@@ -5144,7 +4698,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-12-26T05:45:17-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10947448471711",
@@ -5167,7 +4721,7 @@
    "sneeze"
   ],
   "publishedAt": "2026-12-15T16:53:19-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10944833224863",
@@ -5198,7 +4752,7 @@
    "Shoes / Nike"
   ],
   "publishedAt": "2026-12-15T11:59:07-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10947430351007",
@@ -5231,7 +4785,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-12-15T11:34:17-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10947236167839",
@@ -5261,7 +4815,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-12-12T15:19:25-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10944846856351",
@@ -5292,7 +4846,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-12-05T14:54:48-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10868100464799",
@@ -5323,7 +4877,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-12-04T14:24:31-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945955561631",
@@ -5352,7 +4906,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-12-04T11:24:29-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945483669663",
@@ -5383,7 +4937,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-28T14:18:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942354784415",
@@ -5410,7 +4964,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-27T13:16:45-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945064927391",
@@ -5433,7 +4987,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-11-24T12:02:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945064829087",
@@ -5456,7 +5010,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-11-24T12:02:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945064796319",
@@ -5479,7 +5033,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-11-24T12:02:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945064304799",
@@ -5502,7 +5056,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-11-24T12:02:51-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10945057226911",
@@ -5531,7 +5085,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-23T13:13:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768316063",
@@ -5563,7 +5117,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-19T15:21:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10923768381599",
@@ -5595,7 +5149,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-19T15:20:59-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10944526516383",
@@ -5625,7 +5179,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-11-17T17:32:03-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10944525467807",
@@ -5640,7 +5194,6 @@
    "Blackout - 8",
    "Blackout - 8.5",
    "Blackout - 9",
-   "Blackout - 9.5",
    "Blackout - 10.5",
    "Blackout - 11",
    "Blackout - 12"
@@ -5654,7 +5207,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-11-17T17:31:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10944493813919",
@@ -5686,34 +5239,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-17T11:44:26-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
- },
- {
-  "id": "dimemtl.com:10909505454239",
-  "brand": "Dime",
-  "title": "Classic Keychain",
-  "kind": "other",
-  "type": "ACCESSORIES",
-  "price": 9.0,
-  "compareAt": 18.0,
-  "currency": "CAD",
-  "sizes": [
-   "Gold - OS"
-  ],
-  "url": "https://dimemtl.com/products/su26-classic-keychain-gold",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ACCESSORIES_SU26_KEYCHAIN_GOLD_PRODUCT_36f67732-5fc3-4c80-bf4b-4dfed3b8016d.png?v=1787334772",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CARRYOVER",
-   "FA26D1",
-   "Misc.",
-   "SU26"
-  ],
-  "publishedAt": "2026-11-16T11:23:26-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10941607313567",
@@ -5737,7 +5263,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-13T19:08:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051352735",
@@ -5766,7 +5292,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:09-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051418271",
@@ -5780,7 +5306,6 @@
   "sizes": [
    "Navy - Small",
    "Navy - Medium",
-   "Navy - Large",
    "Navy - Xlarge"
   ],
   "url": "https://dimemtl.com/products/ho26-midweight-quilted-puffer-navy",
@@ -5794,7 +5319,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:08-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051385503",
@@ -5820,7 +5345,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:08-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051451039",
@@ -5848,7 +5373,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:07-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051582111",
@@ -5874,7 +5399,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:06-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051516575",
@@ -5901,7 +5426,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:06-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051647647",
@@ -5929,7 +5454,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:05-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051713183",
@@ -5957,7 +5482,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:04-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051680415",
@@ -5984,7 +5509,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:04-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051778719",
@@ -6012,7 +5537,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:03-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051745951",
@@ -6040,7 +5565,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:03-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051844255",
@@ -6067,7 +5592,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:02-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051811487",
@@ -6095,7 +5620,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:02-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051909791",
@@ -6108,8 +5633,7 @@
   "currency": "CAD",
   "sizes": [
    "Olive - Small",
-   "Olive - Medium",
-   "Olive - Large"
+   "Olive - Medium"
   ],
   "url": "https://dimemtl.com/products/ho26-quarter-zip-terry-pullover-olive",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TOPS_HO26_PULLOVER_OLIVE_PRODUCT.png?v=1793733049",
@@ -6122,7 +5646,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:01-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051877023",
@@ -6149,7 +5673,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:01-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051975327",
@@ -6177,7 +5701,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942051942559",
@@ -6205,7 +5729,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:53:00-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052040863",
@@ -6234,7 +5758,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:59-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052008095",
@@ -6262,7 +5786,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:59-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052106399",
@@ -6288,7 +5812,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:58-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052073631",
@@ -6318,7 +5842,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:58-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052171935",
@@ -6346,7 +5870,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:57-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052139167",
@@ -6374,7 +5898,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:57-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052237471",
@@ -6402,7 +5926,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:56-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052204703",
@@ -6432,7 +5956,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:56-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052303007",
@@ -6459,7 +5983,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052270239",
@@ -6484,7 +6008,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:55-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052368543",
@@ -6497,7 +6021,6 @@
   "currency": "CAD",
   "sizes": [
    "White - Small",
-   "White - Medium",
    "White - Large"
   ],
   "url": "https://dimemtl.com/products/ho26-abomination-t-shirt-white",
@@ -6511,7 +6034,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:54-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052335775",
@@ -6537,7 +6060,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:54-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052434079",
@@ -6563,7 +6086,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052401311",
@@ -6590,7 +6113,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:53-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052499615",
@@ -6615,7 +6138,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052466847",
@@ -6644,7 +6167,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:52-05:00",
-  "checkedAt": "2026-12-26T13:03:44Z"
+  "checkedAt": "2026-12-26T21:53:18Z"
  },
  {
   "id": "dimemtl.com:10942052532383",
@@ -6670,7 +6193,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:51-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052630687",
@@ -6697,7 +6220,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:50-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052597919",
@@ -6722,7 +6245,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:50-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052696223",
@@ -6750,7 +6273,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:49-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052663455",
@@ -6775,7 +6298,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:49-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052794527",
@@ -6803,7 +6326,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:48-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052728991",
@@ -6829,7 +6352,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:48-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052991135",
@@ -6841,8 +6364,7 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Bronze Green - Small",
-   "Bronze Green - XXlarge"
+   "Bronze Green - Small"
   ],
   "url": "https://dimemtl.com/products/ho26-barb-t-shirt-bronze-green",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_HO26_BARB_BRONZEGREEN_PRODUCT_151ba88a-73c2-465f-8d51-57184b358e97.png?v=1794597750",
@@ -6855,7 +6377,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:47-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942052892831",
@@ -6883,7 +6405,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:47-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053089439",
@@ -6911,7 +6433,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:46-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053056671",
@@ -6924,7 +6446,6 @@
   "currency": "CAD",
   "sizes": [
    "Ash - Small",
-   "Ash - Xlarge",
    "Ash - XXlarge"
   ],
   "url": "https://dimemtl.com/products/ho26-barb-t-shirt-ash",
@@ -6938,7 +6459,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:46-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053154975",
@@ -6966,7 +6487,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:45-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053122207",
@@ -6991,7 +6512,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:45-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053220511",
@@ -7016,7 +6537,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:44-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053187743",
@@ -7043,7 +6564,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:44-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053286047",
@@ -7072,7 +6593,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:43-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053417119",
@@ -7098,7 +6619,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:42-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053613727",
@@ -7126,7 +6647,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:41-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053548191",
@@ -7151,7 +6672,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:41-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053744799",
@@ -7176,7 +6697,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:40-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053843103",
@@ -7203,7 +6724,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:39-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053941407",
@@ -7230,7 +6751,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:38-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053908639",
@@ -7255,7 +6776,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:38-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054006943",
@@ -7280,7 +6801,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:37-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942053974175",
@@ -7305,7 +6826,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:37-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054072479",
@@ -7330,7 +6851,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:36-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054039711",
@@ -7356,7 +6877,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:36-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054138015",
@@ -7370,8 +6891,7 @@
   "sizes": [
    "Espresso - Small",
    "Espresso - Medium",
-   "Espresso - Large",
-   "Espresso - Xlarge"
+   "Espresso - Large"
   ],
   "url": "https://dimemtl.com/products/ho26-barb-hoodie-espresso",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_HO26_BARB_ESPRESSO_PRODUCT.png?v=1794344227",
@@ -7384,7 +6904,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:35-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054203551",
@@ -7412,7 +6932,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:34-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054269087",
@@ -7440,32 +6960,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:33-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10942054236319",
-  "brand": "Dime",
-  "title": "Spawn Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 128.0,
-  "compareAt": 160.0,
-  "currency": "CAD",
-  "sizes": [
-   "Blossom - Large"
-  ],
-  "url": "https://dimemtl.com/products/ho26-spawn-hoodie-blossom",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HOOD_HO26_SPAWN_BLOSSOM_PRODUCT.png?v=1794345368",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-20",
-   "HO26",
-   "HOODIE",
-   "TOPS"
-  ],
-  "publishedAt": "2026-11-12T12:52:33-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054334623",
@@ -7492,7 +6987,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:32-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054301855",
@@ -7505,7 +7000,6 @@
   "currency": "CAD",
   "sizes": [
    "Bronze Green - Medium",
-   "Bronze Green - Large",
    "Bronze Green - Xlarge"
   ],
   "url": "https://dimemtl.com/products/ho26-spawn-hoodie-bronze-green",
@@ -7519,7 +7013,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:32-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054400159",
@@ -7547,7 +7041,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:31-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054367391",
@@ -7575,7 +7069,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:31-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054465695",
@@ -7602,7 +7096,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:30-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054432927",
@@ -7628,7 +7122,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:30-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054531231",
@@ -7654,7 +7148,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:29-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054498463",
@@ -7680,7 +7174,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:29-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054596767",
@@ -7705,7 +7199,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:28-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054563999",
@@ -7734,7 +7228,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:28-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054662303",
@@ -7760,7 +7254,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:27-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054629535",
@@ -7772,9 +7266,7 @@
   "compareAt": 176.0,
   "currency": "CAD",
   "sizes": [
-   "Cobble Stone - Small",
-   "Cobble Stone - Medium",
-   "Cobble Stone - Xlarge"
+   "Cobble Stone - Medium"
   ],
   "url": "https://dimemtl.com/products/ho26-skull-pile-zip-hoodie-cobble-stone",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_HO26_SKULL_STONE_PRODUCT_d74565c6-5b31-4849-a65b-501acbec1150.png?v=1794601026",
@@ -7787,7 +7279,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:27-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054727839",
@@ -7801,8 +7293,7 @@
   "sizes": [
    "Blossom - Small",
    "Blossom - Medium",
-   "Blossom - Large",
-   "Blossom - Xlarge"
+   "Blossom - Large"
   ],
   "url": "https://dimemtl.com/products/ho26-skull-pile-zip-hoodie-blossom",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_HO26_SKULL_BLOSSOM_PRODUCT.png?v=1794345794",
@@ -7815,7 +7306,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:26-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054695071",
@@ -7843,7 +7334,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:26-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054760607",
@@ -7869,7 +7360,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:25-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054858911",
@@ -7898,7 +7389,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:24-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054826143",
@@ -7928,7 +7419,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:24-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054924447",
@@ -7959,7 +7450,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:23-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054891679",
@@ -7988,7 +7479,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:23-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055022751",
@@ -8016,7 +7507,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:22-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942054957215",
@@ -8045,7 +7536,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:22-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055219359",
@@ -8075,7 +7566,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:21-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055121055",
@@ -8104,7 +7595,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:21-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055317663",
@@ -8133,7 +7624,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:20-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055284895",
@@ -8161,7 +7652,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:20-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055383199",
@@ -8190,7 +7681,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:19-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055350431",
@@ -8218,7 +7709,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:19-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055448735",
@@ -8244,7 +7735,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:18-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055415967",
@@ -8257,7 +7748,6 @@
   "currency": "CAD",
   "sizes": [
    "Black - Medium",
-   "Black - Large",
    "Black - Xlarge"
   ],
   "url": "https://dimemtl.com/products/ho26-classic-logo-zip-hoodie-black",
@@ -8272,7 +7762,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:18-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055514271",
@@ -8301,7 +7791,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:17-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055481503",
@@ -8329,7 +7819,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:17-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055579807",
@@ -8355,7 +7845,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:16-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055547039",
@@ -8384,7 +7874,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:16-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055645343",
@@ -8413,7 +7903,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:15-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055612575",
@@ -8440,7 +7930,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:15-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055776415",
@@ -8466,7 +7956,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-11-12T12:52:14-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055743647",
@@ -8494,7 +7984,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:14-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055710879",
@@ -8522,7 +8012,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:52:14-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055809183",
@@ -8550,7 +8040,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-11-12T12:52:13-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055940255",
@@ -8578,7 +8068,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-11-12T12:52:12-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055874719",
@@ -8607,7 +8097,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-11-12T12:52:12-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056005791",
@@ -8637,7 +8127,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:11-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942055973023",
@@ -8666,7 +8156,7 @@
    "SWEATPANTS"
   ],
   "publishedAt": "2026-11-12T12:52:11-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056038559",
@@ -8697,7 +8187,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:10-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056136863",
@@ -8724,7 +8214,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:09-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056104095",
@@ -8752,7 +8242,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:09-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056202399",
@@ -8765,7 +8255,6 @@
   "currency": "CAD",
   "sizes": [
    "Faded Denim - Xsmall",
-   "Faded Denim - Small",
    "Faded Denim - Medium",
    "Faded Denim - Large",
    "Faded Denim - Xlarge"
@@ -8782,7 +8271,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:08-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056300703",
@@ -8817,7 +8306,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:06-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056267935",
@@ -8843,7 +8332,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:06-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056366239",
@@ -8870,7 +8359,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:05-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056333471",
@@ -8903,7 +8392,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-11-12T12:52:05-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056431775",
@@ -8933,7 +8422,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:04-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056399007",
@@ -8959,7 +8448,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:04-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056497311",
@@ -8987,7 +8476,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:03-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056464543",
@@ -9012,7 +8501,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:03-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056562847",
@@ -9041,7 +8530,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:02-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056530079",
@@ -9068,7 +8557,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:02-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056628383",
@@ -9095,7 +8584,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:01-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056595615",
@@ -9123,7 +8612,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:01-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056693919",
@@ -9150,7 +8639,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:00-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056661151",
@@ -9178,7 +8667,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:52:00-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056759455",
@@ -9206,7 +8695,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:51:59-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056726687",
@@ -9232,7 +8721,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-11-12T12:51:59-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056923295",
@@ -9261,7 +8750,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-11-12T12:51:58-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942056824991",
@@ -9289,7 +8778,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-11-12T12:51:58-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057087135",
@@ -9314,7 +8803,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:57-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057054367",
@@ -9339,7 +8828,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:57-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057021599",
@@ -9364,7 +8853,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:57-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057152671",
@@ -9389,7 +8878,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:56-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057119903",
@@ -9414,7 +8903,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:56-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057218207",
@@ -9439,7 +8928,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:55-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057185439",
@@ -9464,32 +8953,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:55-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10942057250975",
-  "brand": "Dime",
-  "title": "Classic Woven Ball Cap",
-  "kind": "other",
-  "type": "CAP",
-  "price": 43.2,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - OS"
-  ],
-  "url": "https://dimemtl.com/products/ho26-classic-woven-ball-cap-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_HO26_WOVEN_BLACK_PRODUCT_01.png?v=1794253072",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-20",
-   "HATS",
-   "HO26"
-  ],
-  "publishedAt": "2026-11-12T12:51:54-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057349279",
@@ -9514,7 +8978,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:53-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057414815",
@@ -9539,7 +9003,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:52-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057382047",
@@ -9564,7 +9028,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:52-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057480351",
@@ -9589,7 +9053,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:51-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057447583",
@@ -9614,7 +9078,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:51-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057513119",
@@ -9639,7 +9103,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:50-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057545887",
@@ -9664,7 +9128,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:49-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057578655",
@@ -9689,7 +9153,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:48-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057611423",
@@ -9714,7 +9178,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:47-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057644191",
@@ -9739,7 +9203,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:46-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057709727",
@@ -9764,32 +9228,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:45-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10942057775263",
-  "brand": "Dime",
-  "title": "Spork",
-  "kind": "other",
-  "type": "ACCESSORIES",
-  "price": 22.4,
-  "compareAt": 28.0,
-  "currency": "CAD",
-  "sizes": [
-   "Titanium - OS"
-  ],
-  "url": "https://dimemtl.com/products/ho26-spork-titanium",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ACCESSORIES_HO26_SPORK_PRODUCT.png?v=1794335802",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-20",
-   "HO26",
-   "MISC."
-  ],
-  "publishedAt": "2026-11-12T12:51:44-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057742495",
@@ -9814,7 +9253,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:44-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057808031",
@@ -9839,7 +9278,7 @@
    "MISC."
   ],
   "publishedAt": "2026-11-12T12:51:43-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057840799",
@@ -9864,7 +9303,7 @@
    "MISC."
   ],
   "publishedAt": "2026-11-12T12:51:42-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057906335",
@@ -9889,7 +9328,7 @@
    "MISC."
   ],
   "publishedAt": "2026-11-12T12:51:41-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942057971871",
@@ -9914,7 +9353,7 @@
    "MISC."
   ],
   "publishedAt": "2026-11-12T12:51:39-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058037407",
@@ -9939,7 +9378,7 @@
    "MISC."
   ],
   "publishedAt": "2026-11-12T12:51:38-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058004639",
@@ -9964,7 +9403,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:38-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058135711",
@@ -9976,7 +9415,6 @@
   "compareAt": 72.0,
   "currency": "CAD",
   "sizes": [
-   "Espresso Nubuck - S/M",
    "Espresso Nubuck - L/XL"
   ],
   "url": "https://dimemtl.com/products/ho26-leather-belt-espresso-nubuck",
@@ -9990,7 +9428,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:36-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058102943",
@@ -10016,7 +9454,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:36-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058299551",
@@ -10041,7 +9479,7 @@
    "HO26"
   ],
   "publishedAt": "2026-11-12T12:51:34-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058365087",
@@ -10072,7 +9510,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:33-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058463391",
@@ -10099,7 +9537,7 @@
    "SOCKS"
   ],
   "publishedAt": "2026-11-12T12:51:32-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058430623",
@@ -10126,7 +9564,7 @@
    "SOCKS"
   ],
   "publishedAt": "2026-11-12T12:51:32-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058397855",
@@ -10155,7 +9593,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:32-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058528927",
@@ -10181,7 +9619,7 @@
    "SOCKS"
   ],
   "publishedAt": "2026-11-12T12:51:31-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058496159",
@@ -10208,7 +9646,7 @@
    "SOCKS"
   ],
   "publishedAt": "2026-11-12T12:51:31-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058627231",
@@ -10237,7 +9675,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:30-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058561695",
@@ -10266,7 +9704,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:30-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058692767",
@@ -10295,7 +9733,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:29-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942058659999",
@@ -10323,7 +9761,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-11-12T12:51:29-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10943633719455",
@@ -10348,7 +9786,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-11T13:26:24-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10941558325407",
@@ -10377,7 +9815,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-11-06T14:34:02-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10941044457631",
@@ -10408,7 +9846,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-06T12:26:53-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10942602510495",
@@ -10436,7 +9874,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-11-03T17:09:12-05:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10941602824351",
@@ -10463,7 +9901,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-28T12:00:01-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10881496383647",
@@ -10491,7 +9929,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-27T17:27:10-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940873474207",
@@ -10523,7 +9961,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-26T14:12:48-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10890756980895",
@@ -10555,7 +9993,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-10-23T15:08:51-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940876947615",
@@ -10583,7 +10021,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-10-22T17:18:23-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940875309215",
@@ -10612,7 +10050,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-10-22T16:55:55-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940867772575",
@@ -10644,7 +10082,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-10-22T16:06:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:9310532403359",
@@ -10667,7 +10105,7 @@
    "shoes"
   ],
   "publishedAt": "2026-10-22T12:41:34-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940642689183",
@@ -10698,7 +10136,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-20T17:31:51-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429979807",
@@ -10728,7 +10166,7 @@
    "HATS"
   ],
   "publishedAt": "2026-10-19T08:45:49-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429947039",
@@ -10753,7 +10191,7 @@
    "HATS"
   ],
   "publishedAt": "2026-10-19T08:45:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10938405978271",
@@ -10784,7 +10222,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-17T14:27:17-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10940335816863",
@@ -10815,7 +10253,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-16T16:53:22-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10902662676639",
@@ -10844,33 +10282,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-10-09T14:47:27-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932427063455",
-  "brand": "Dime",
-  "title": "Classic Big Logo LS T-Shirt",
-  "kind": "tee",
-  "type": "T-SHIRT",
-  "price": 32.0,
-  "compareAt": 64.0,
-  "currency": "CAD",
-  "sizes": [
-   "White - XXlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-big-logo-ls-t-shirt-white",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/LSTSHIRTS_FA26D2_LOGO_WHITE_PRODUCT.png?v=1790714421",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CLASSICS",
-   "FA26D2",
-   "T-SHIRT",
-   "TOPS"
-  ],
-  "publishedAt": "2026-10-01T12:41:36-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932427128991",
@@ -10882,8 +10294,7 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Americano - Xsmall",
-   "Americano - Medium"
+   "Americano - Xsmall"
   ],
   "url": "https://dimemtl.com/products/fa26d2-classic-logo-t-shirt-americano",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/TSHIRTS_FA26D2_CLASSIC_AMERICANO_PRODUCT.png?v=1790704626",
@@ -10897,33 +10308,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-10-01T12:41:35-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932427096223",
-  "brand": "Dime",
-  "title": "Classic Big Logo LS T-Shirt",
-  "kind": "tee",
-  "type": "T-SHIRT",
-  "price": 32.0,
-  "compareAt": 64.0,
-  "currency": "CAD",
-  "sizes": [
-   "Pirate Black - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-big-logo-ls-t-shirt-pirate-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/LSTSHIRTS_FA26D2_LOGO_BLACK_PRODUCT_9420dd2b-006c-4e96-863c-ccc8095f3c46.png?v=1791473473",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CLASSICS",
-   "FA26D2",
-   "T-SHIRT",
-   "TOPS"
-  ],
-  "publishedAt": "2026-10-01T12:41:35-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932427227295",
@@ -10951,59 +10336,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-10-01T12:41:33-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932428472479",
-  "brand": "Dime",
-  "title": "Classic Logo Zip Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 88.0,
-  "compareAt": 176.0,
-  "currency": "CAD",
-  "sizes": [
-   "Navy - Large"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-logo-zip-hoodie-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_FA26D2_CLASSIC_NAVY_PRODUCT.png?v=1790698277",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CLASSICS",
-   "FA26D2",
-   "HOODIE",
-   "TOPS"
-  ],
-  "publishedAt": "2026-10-01T12:41:13-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932428636319",
-  "brand": "Dime",
-  "title": "Classic Logo Crewneck",
-  "kind": "hoodie",
-  "type": "CREWNECK",
-  "price": 75.0,
-  "compareAt": 150.0,
-  "currency": "CAD",
-  "sizes": [
-   "Navy - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-logo-crewneck-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/CREW_FA26D2_CLASSIC_NAVY_PRODUCT.png?v=1790694596",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CLASSICS",
-   "CREWNECK",
-   "FA26D2",
-   "TOPS"
-  ],
-  "publishedAt": "2026-10-01T12:41:10-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932428898463",
@@ -11015,7 +10348,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Off-White - Xsmall",
    "Off-White - Medium",
    "Off-White - Xlarge"
   ],
@@ -11031,7 +10363,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-10-01T12:41:06-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932428963999",
@@ -11043,7 +10375,6 @@
   "compareAt": 170.0,
   "currency": "CAD",
   "sizes": [
-   "Indigo - 25",
    "Indigo - 30",
    "Indigo - 31",
    "Indigo - 33",
@@ -11062,7 +10393,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-10-01T12:41:05-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932428931231",
@@ -11089,7 +10420,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-10-01T12:41:05-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932428996767",
@@ -11103,7 +10434,6 @@
   "sizes": [
    "Sandblasted Desert - 25",
    "Sandblasted Desert - 26",
-   "Sandblasted Desert - 27",
    "Sandblasted Desert - 29",
    "Sandblasted Desert - 30",
    "Sandblasted Desert - 31",
@@ -11123,7 +10453,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-10-01T12:41:04-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429062303",
@@ -11135,9 +10465,6 @@
   "compareAt": 175.0,
   "currency": "CAD",
   "sizes": [
-   "Premium Blue Washed - 30",
-   "Premium Blue Washed - 32",
-   "Premium Blue Washed - 34",
    "Premium Blue Washed - 36"
   ],
   "url": "https://dimemtl.com/products/fa26d2-baggy-denim-pants-premium-blue-washed",
@@ -11152,7 +10479,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-10-01T12:41:02-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429095071",
@@ -11167,8 +10494,7 @@
    "Overdyed Taupe - 28",
    "Overdyed Taupe - 30",
    "Overdyed Taupe - 32",
-   "Overdyed Taupe - 34",
-   "Overdyed Taupe - 38"
+   "Overdyed Taupe - 34"
   ],
   "url": "https://dimemtl.com/products/fa26d2-baggy-denim-pants-overdyed-taupe",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/BOTTOMS_FA26D2_BAGGYDENIM_OVERDYEDTAUPE_PRODUCT.png?v=1790698951",
@@ -11182,7 +10508,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-10-01T12:41:01-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429127839",
@@ -11212,58 +10538,7 @@
    "PANTS"
   ],
   "publishedAt": "2026-10-01T12:41:00-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932429553823",
-  "brand": "Dime",
-  "title": "Classic Logo Sweatpants",
-  "kind": "pants",
-  "type": "PANTS",
-  "price": 75.0,
-  "compareAt": 150.0,
-  "currency": "CAD",
-  "sizes": [
-   "Americano - Medium"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-classic-logo-sweatpants-americano",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/SWEAT_FA26D2_CLASSIC_AMERICANO_PRODUCT.png?v=1790706945",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "BOTTOMS",
-   "CLASSICS",
-   "FA26D2",
-   "SWEATPANTS"
-  ],
-  "publishedAt": "2026-10-01T12:40:50-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932429750431",
-  "brand": "Dime",
-  "title": "Cursive D Worker Cap",
-  "kind": "other",
-  "type": "CAP",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-cursive-d-worker-cap-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/HEADWEAR_FA26D2_D_BLACK_PRODUCT.png?v=1792414753",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "FA26D2",
-   "HATS"
-  ],
-  "publishedAt": "2026-10-01T12:40:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932429783199",
@@ -11288,33 +10563,7 @@
    "HATS"
   ],
   "publishedAt": "2026-10-01T12:40:46-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10932430307487",
-  "brand": "Dime",
-  "title": "Dress Leather Belt",
-  "kind": "other",
-  "type": "ACCESSORIES",
-  "price": 31.0,
-  "compareAt": 62.0,
-  "currency": "CAD",
-  "sizes": [
-   "Brown - S/M",
-   "Brown - L/XL"
-  ],
-  "url": "https://dimemtl.com/products/fa26d2-dress-leather-belt-brown",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ACCESSORIES_FA26D2_DRESSBELT_BROWN_PRODUCT.png?v=1790693099",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "BELTS",
-   "FA26D2"
-  ],
-  "publishedAt": "2026-10-01T12:40:37-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932430340255",
@@ -11339,7 +10588,7 @@
    "MISC."
   ],
   "publishedAt": "2026-10-01T12:40:36-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10932430864543",
@@ -11351,7 +10600,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Navy - Xsmall",
    "Navy - XXlarge"
   ],
   "url": "https://dimemtl.com/products/ho26-classic-logo-t-shirt-navy",
@@ -11367,7 +10615,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-10-01T12:40:28-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10935790633119",
@@ -11393,7 +10641,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-09-26T13:00:06-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10937416384671",
@@ -11417,7 +10665,7 @@
    "DIMESTORE-ALL"
   ],
   "publishedAt": "2026-09-23T13:40:07-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10937418481823",
@@ -11440,7 +10688,7 @@
    "DIMESTORE-ALL"
   ],
   "publishedAt": "2026-09-23T13:39:51-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10935789977759",
@@ -11464,7 +10712,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-09-19T13:44:40-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10935789879455",
@@ -11488,7 +10736,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-09-19T13:44:39-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10935789748383",
@@ -11511,7 +10759,7 @@
    "Girl"
   ],
   "publishedAt": "2026-09-19T13:44:38-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934709977247",
@@ -11534,7 +10782,7 @@
    "jenny"
   ],
   "publishedAt": "2026-09-15T15:25:43-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934709682335",
@@ -11557,7 +10805,7 @@
    "jacuzzi"
   ],
   "publishedAt": "2026-09-15T15:15:16-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934709354655",
@@ -11580,7 +10828,7 @@
    "jacuzzi"
   ],
   "publishedAt": "2026-09-15T15:15:15-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934708928671",
@@ -11603,7 +10851,7 @@
    "enjoi"
   ],
   "publishedAt": "2026-09-15T15:15:14-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934708764831",
@@ -11626,7 +10874,7 @@
    "enjoi"
   ],
   "publishedAt": "2026-09-15T15:15:13-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934373908639",
@@ -11651,7 +10899,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-09-14T11:01:34-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171435167",
@@ -11675,7 +10923,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171369631",
@@ -11699,7 +10947,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171304095",
@@ -11723,7 +10971,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:46-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171140255",
@@ -11747,7 +10995,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:44-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171107487",
@@ -11771,7 +11019,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:44-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10934171041951",
@@ -11795,7 +11043,7 @@
    "Mehrathon"
   ],
   "publishedAt": "2026-09-11T17:25:43-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10931578765471",
@@ -11823,7 +11071,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-31T14:46:58-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10930577375391",
@@ -11852,7 +11100,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-30T14:33:03-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:9343986204831",
@@ -11886,7 +11134,7 @@
    "SU24"
   ],
   "publishedAt": "2026-08-22T12:32:29-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10628359422111",
@@ -11917,7 +11165,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:32:27-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098395295",
@@ -11949,38 +11197,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:23-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
- },
- {
-  "id": "dimemtl.com:10870098428063",
-  "brand": "Dime",
-  "title": "Cursive Small Logo Zip Hoodie",
-  "kind": "hoodie",
-  "type": "HOODIE",
-  "price": 88.0,
-  "compareAt": 176.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - Large",
-   "Black - Xlarge"
-  ],
-  "url": "https://dimemtl.com/products/ho25-cursive-small-logo-zip-hoodie-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ZIP_HO25_CURSIVESMALL_BLACK_PRODUCT_7b5b4095-cb6e-4692-8b6f-63cc695ab511.png?v=1787339930",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CARRYOVER",
-   "CLASSICS",
-   "FA26D1",
-   "HO25",
-   "HOODIE",
-   "SP26",
-   "SU26",
-   "TOPS"
-  ],
-  "publishedAt": "2026-08-22T12:32:21-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098493599",
@@ -12013,7 +11230,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:19-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098526367",
@@ -12045,7 +11262,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:17-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098559135",
@@ -12077,7 +11294,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:15-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098591903",
@@ -12111,7 +11328,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:13-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098624671",
@@ -12123,7 +11340,6 @@
   "compareAt": 150.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Medium",
    "Black - Large",
    "Black - Xlarge"
   ],
@@ -12143,7 +11359,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:11-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098657439",
@@ -12176,7 +11392,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:09-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098690207",
@@ -12209,7 +11425,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:07-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870098722975",
@@ -12244,7 +11460,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:05-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870101541023",
@@ -12256,7 +11472,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Black - Small",
    "Black - Large",
    "Black - Xlarge"
   ],
@@ -12276,7 +11491,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:03-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870101573791",
@@ -12309,7 +11524,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:32:00-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870101606559",
@@ -12321,7 +11536,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "Gray Lavender - XXsmall",
    "Gray Lavender - Small",
    "Gray Lavender - Medium",
    "Gray Lavender - Large",
@@ -12343,7 +11557,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:31:58-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870101639327",
@@ -12355,7 +11569,6 @@
   "compareAt": 58.0,
   "currency": "CAD",
   "sizes": [
-   "White - Medium",
    "White - Large",
    "White - Xlarge"
   ],
@@ -12375,7 +11588,7 @@
    "TOPS"
   ],
   "publishedAt": "2026-08-22T12:31:56-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870102622367",
@@ -12388,7 +11601,6 @@
   "currency": "CAD",
   "sizes": [
    "Ash - Medium",
-   "Ash - Large",
    "Ash - Xlarge",
    "Ash - XXlarge"
   ],
@@ -12408,7 +11620,7 @@
    "Sweatpants"
   ],
   "publishedAt": "2026-08-22T12:31:54-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870102655135",
@@ -12421,8 +11633,7 @@
   "currency": "CAD",
   "sizes": [
    "Sepia - Medium",
-   "Sepia - Large",
-   "Sepia - Xlarge"
+   "Sepia - Large"
   ],
   "url": "https://dimemtl.com/products/ho25-cursive-small-logo-sweatpants-sepia",
   "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/SWEAT_HO25_CURSIVESMALL_SEPIA_PRODUCT_18fe6fc5-5224-4bb8-8d44-1a45c47f8678.png?v=1787338551",
@@ -12440,7 +11651,7 @@
    "Sweatpants"
   ],
   "publishedAt": "2026-08-22T12:31:51-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870102687903",
@@ -12452,7 +11663,6 @@
   "compareAt": 150.0,
   "currency": "CAD",
   "sizes": [
-   "Gray Lavender - Small",
    "Gray Lavender - Medium",
    "Gray Lavender - Large",
    "Gray Lavender - Xlarge",
@@ -12474,7 +11684,7 @@
    "Sweatpants"
   ],
   "publishedAt": "2026-08-22T12:31:49-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870103081119",
@@ -12505,7 +11715,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:47-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870103113887",
@@ -12536,7 +11746,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:45-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870103146655",
@@ -12567,7 +11777,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:43-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870103179423",
@@ -12598,7 +11808,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:41-04:00",
-  "checkedAt": "2026-12-26T13:03:46Z"
+  "checkedAt": "2026-12-26T21:53:19Z"
  },
  {
   "id": "dimemtl.com:10870103769247",
@@ -12627,7 +11837,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:39-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10909504635039",
@@ -12656,7 +11866,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:23-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10909504667807",
@@ -12669,7 +11879,6 @@
   "currency": "CAD",
   "sizes": [
    "Black - 30",
-   "Black - 34",
    "Black - 36",
    "Black - 38"
   ],
@@ -12686,34 +11895,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:21-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
- },
- {
-  "id": "dimemtl.com:10909505421471",
-  "brand": "Dime",
-  "title": "Classic Nalgene",
-  "kind": "other",
-  "type": "ACCESSORIES",
-  "price": 27.0,
-  "compareAt": 54.0,
-  "currency": "CAD",
-  "sizes": [
-   "Jade Green - OS"
-  ],
-  "url": "https://dimemtl.com/products/su26-classic-nalgene-jade-green",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ACCESSORIES_SP26_NALGENE_PRODUCT_2b11eee4-47d7-4b75-a7e5-880f3aad7599.png?v=1787252245",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CARRYOVER",
-   "FA26D1",
-   "Misc.",
-   "SU26"
-  ],
-  "publishedAt": "2026-08-22T12:31:13-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10909505519775",
@@ -12740,7 +11922,7 @@
    "SU26"
   ],
   "publishedAt": "2026-08-22T12:31:09-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923768086687",
@@ -12772,7 +11954,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-08-20T12:31:15-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923768053919",
@@ -12801,36 +11983,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-08-20T12:31:15-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
- },
- {
-  "id": "dimemtl.com:10923768250527",
-  "brand": "Dime",
-  "title": "Women's Baggy Denim Pants",
-  "kind": "pants",
-  "type": "PANTS",
-  "price": 85.0,
-  "compareAt": 170.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - 32",
-   "Black - 34"
-  ],
-  "url": "https://dimemtl.com/products/fa26d1-womens-baggy-denim-pants-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/WOMENS_FA26D1_DENIM_BLACK_PRODUCT.png?v=1785780701",
-  "tags": [
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "BOTTOMS",
-   "CARRYOVER",
-   "CLASSICS",
-   "FA26D1",
-   "PANTS",
-   "WOMEN"
-  ],
-  "publishedAt": "2026-08-20T12:31:13-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923768283295",
@@ -12845,7 +11998,6 @@
    "Indigo Washed - 27",
    "Indigo Washed - 28",
    "Indigo Washed - 29",
-   "Indigo Washed - 32",
    "Indigo Washed - 33",
    "Indigo Washed - 34"
   ],
@@ -12863,7 +12015,7 @@
    "WOMEN"
   ],
   "publishedAt": "2026-08-20T12:31:12-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923768971423",
@@ -12875,10 +12027,7 @@
   "compareAt": 132.0,
   "currency": "CAD",
   "sizes": [
-   "Light Military - 28",
    "Light Military - 30",
-   "Light Military - 32",
-   "Light Military - 34",
    "Light Military - 36"
   ],
   "url": "https://dimemtl.com/products/fa26d1-baggy-chino-shorts-light-military",
@@ -12893,7 +12042,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-08-20T12:31:03-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923769004191",
@@ -12921,33 +12070,7 @@
    "SHORTS"
   ],
   "publishedAt": "2026-08-20T12:31:02-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
- },
- {
-  "id": "dimemtl.com:10923769561247",
-  "brand": "Dime",
-  "title": "Dime Tray",
-  "kind": "other",
-  "type": "ACCESSORIES",
-  "price": 15.0,
-  "compareAt": 30.0,
-  "currency": "CAD",
-  "sizes": [
-   "Black - OS"
-  ],
-  "url": "https://dimemtl.com/products/fa26d1-dime-tray-black",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/ACCESSORIES_FA26D1_TRAY_BLACK_PRODUCT.png?v=1786393594",
-  "tags": [
-   "ACCESSORIES",
-   "ALL",
-   "BD26",
-   "BD26-50",
-   "CARRYOVER",
-   "FA26D1",
-   "Misc."
-  ],
-  "publishedAt": "2026-08-20T12:30:55-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923769594015",
@@ -12973,7 +12096,7 @@
    "FA26D1"
   ],
   "publishedAt": "2026-08-20T12:30:54-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923769692319",
@@ -12999,7 +12122,7 @@
    "Misc."
   ],
   "publishedAt": "2026-08-20T12:30:53-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923769659551",
@@ -13026,7 +12149,7 @@
    "FA26D1"
   ],
   "publishedAt": "2026-08-20T12:30:53-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10930101911711",
@@ -13050,7 +12173,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-17T14:49:19-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10928622928031",
@@ -13074,7 +12197,7 @@
    "Hardbody"
   ],
   "publishedAt": "2026-08-08T12:03:52-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10928619749535",
@@ -13098,7 +12221,7 @@
    "Hardbody"
   ],
   "publishedAt": "2026-08-08T12:00:13-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10928619651231",
@@ -13121,30 +12244,7 @@
    "Hardbody"
   ],
   "publishedAt": "2026-08-08T11:53:28-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
- },
- {
-  "id": "dimemtl.com:10924766199967",
-  "brand": "Dime",
-  "title": "Limosine Aaron Loreth Stardust Board 8.38",
-  "kind": "other",
-  "type": "Board",
-  "price": 92.0,
-  "compareAt": 115.0,
-  "currency": "CAD",
-  "sizes": [
-   "8.38"
-  ],
-  "url": "https://dimemtl.com/products/limosine-aaron-loreth-stardust-board-8-38",
-  "image": "https://cdn.shopify.com/s/files/1/0296/0845/files/stardust_product.png?v=1784832179",
-  "tags": [
-   "Board",
-   "dime-montreal-store",
-   "DIMESTORE-ALL",
-   "Limosine"
-  ],
-  "publishedAt": "2026-08-03T14:15:01-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10924767445151",
@@ -13167,7 +12267,7 @@
    "Limosine"
   ],
   "publishedAt": "2026-08-03T14:14:49-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10924770656415",
@@ -13190,7 +12290,7 @@
    "Limosine"
   ],
   "publishedAt": "2026-08-03T14:14:23-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10927284322463",
@@ -13221,7 +12321,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-02T15:32:17-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10927152332959",
@@ -13251,7 +12351,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-01T15:08:26-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10927152136351",
@@ -13282,7 +12382,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-08-01T15:00:00-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10927151939743",
@@ -13298,7 +12398,6 @@
    "Obsidian Fern - 7.5",
    "Obsidian Fern - 8.5",
    "Obsidian Fern - 9",
-   "Obsidian Fern - 9.5",
    "Obsidian Fern - 10",
    "Obsidian Fern - 10.5",
    "Obsidian Fern - 11",
@@ -13313,7 +12412,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-08-01T14:43:35-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10927102722207",
@@ -13340,7 +12439,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-07-31T14:28:19-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10925157384351",
@@ -13368,7 +12467,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-07-23T14:31:31-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923176951967",
@@ -13398,7 +12497,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-07-17T15:37:34-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923121803423",
@@ -13430,7 +12529,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-07-16T12:29:14-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923013472415",
@@ -13455,7 +12554,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-07-16T00:00:06-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10923012882591",
@@ -13484,7 +12583,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-07-16T00:00:05-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10914817540255",
@@ -13509,7 +12608,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-07-10T18:00:57-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10920500002975",
@@ -13537,7 +12636,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-07-07T15:07:38-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919996031135",
@@ -13561,7 +12660,7 @@
    "Skate Accessories"
   ],
   "publishedAt": "2026-07-03T17:46:31-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919994654879",
@@ -13585,7 +12684,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-07-03T17:21:47-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919994228895",
@@ -13609,7 +12708,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-07-03T17:00:03-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919990853791",
@@ -13637,7 +12736,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-07-03T15:30:18-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919988101279",
@@ -13666,7 +12765,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-07-03T15:04:17-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919237157023",
@@ -13691,7 +12790,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-26T15:22:35-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919236501663",
@@ -13717,7 +12816,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-26T15:22:35-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919234797727",
@@ -13741,7 +12840,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-26T15:22:34-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919234470047",
@@ -13764,7 +12863,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-26T15:22:34-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919231651999",
@@ -13787,7 +12886,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-06-26T13:19:37-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919230734495",
@@ -13810,7 +12909,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-06-26T13:19:36-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919230701727",
@@ -13833,7 +12932,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-06-26T13:19:35-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10919184138399",
@@ -13856,7 +12955,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-06-26T13:19:33-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917753323679",
@@ -13882,7 +12981,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-16T14:33:53-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917276516511",
@@ -13913,7 +13012,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-06-11T15:49:27-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917268684959",
@@ -13941,7 +13040,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-06-11T15:49:27-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917267767455",
@@ -13972,7 +13071,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-06-11T15:49:26-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917267636383",
@@ -13999,7 +13098,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-06-11T15:49:26-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917266260127",
@@ -14025,7 +13124,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-06-11T15:49:25-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10917173067935",
@@ -14048,7 +13147,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-06-10T12:55:20-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10914881044639",
@@ -14071,7 +13170,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-05-29T13:14:25-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10914880979103",
@@ -14094,7 +13193,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-05-29T13:14:25-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10914880880799",
@@ -14117,7 +13216,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2026-05-29T13:14:25-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863213199519",
@@ -14140,7 +13239,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-05-24T15:04:16-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863213265055",
@@ -14163,7 +13262,7 @@
    "Skate Accessories"
   ],
   "publishedAt": "2026-05-24T15:02:21-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10911221383327",
@@ -14192,7 +13291,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-05-08T13:37:45-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10910512316575",
@@ -14219,7 +13318,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-05-02T11:43:23-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10902668935327",
@@ -14247,7 +13346,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-05-01T14:06:04-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10902669099167",
@@ -14272,7 +13371,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-05-01T13:46:46-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10907768750239",
@@ -14295,7 +13394,7 @@
    "Studio"
   ],
   "publishedAt": "2026-04-23T12:31:34-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10907749843103",
@@ -14318,7 +13417,7 @@
    "Studio"
   ],
   "publishedAt": "2026-04-23T12:30:53-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9567655624863",
@@ -14347,7 +13446,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-04-17T12:10:40-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898886099103",
@@ -14371,7 +13470,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-30T06:00:03-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898887442591",
@@ -14397,7 +13496,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-28T15:08:40-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7173119606943",
@@ -14420,7 +13519,7 @@
    "Wheels"
   ],
   "publishedAt": "2026-03-26T13:13:29-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863207694495",
@@ -14444,7 +13543,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-26T12:24:00-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898590269599",
@@ -14469,7 +13568,7 @@
    "Wheels"
   ],
   "publishedAt": "2026-03-26T12:00:13-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6872160567455",
@@ -14495,7 +13594,7 @@
    "Wheels"
   ],
   "publishedAt": "2026-03-26T11:10:11-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863207334047",
@@ -14527,7 +13626,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-25T14:57:40-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898234867871",
@@ -14550,7 +13649,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-24T15:47:01-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898229166239",
@@ -14573,7 +13672,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-24T15:28:30-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898221007007",
@@ -14596,7 +13695,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-24T15:11:20-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10898205212831",
@@ -14619,7 +13718,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-24T14:38:10-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894995161247",
@@ -14642,7 +13741,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-03-10T12:32:29-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894982840479",
@@ -14665,7 +13764,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-03-10T12:23:31-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894978416799",
@@ -14688,7 +13787,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2026-03-10T12:17:52-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894658437279",
@@ -14714,7 +13813,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-03-08T16:26:48-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894691893407",
@@ -14738,7 +13837,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-08T16:23:37-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894692155551",
@@ -14762,7 +13861,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-08T16:22:54-04:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894660370591",
@@ -14785,7 +13884,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-07T16:11:22-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894660337823",
@@ -14808,7 +13907,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-07T16:10:18-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894657814687",
@@ -14831,7 +13930,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-07T16:07:59-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894273937567",
@@ -14854,7 +13953,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-07T16:06:50-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10894657552543",
@@ -14877,7 +13976,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-03-07T16:04:36-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10893670514847",
@@ -14901,7 +14000,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-01T16:59:36-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10893670088863",
@@ -14932,7 +14031,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-01T16:41:43-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10893669695647",
@@ -14962,7 +14061,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-01T16:23:19-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10893669367967",
@@ -14988,7 +14087,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-03-01T16:11:49-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10892498829471",
@@ -15011,7 +14110,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-21T15:34:08-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10892498632863",
@@ -15036,7 +14135,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-21T15:27:53-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10892498403487",
@@ -15063,7 +14162,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-21T15:21:01-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10892498010271",
@@ -15090,7 +14189,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-21T15:08:52-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890763829407",
@@ -15113,7 +14212,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-10T14:04:28-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890592518303",
@@ -15140,7 +14239,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-09T17:22:14-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890568532127",
@@ -15164,7 +14263,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-09T16:37:56-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890581770399",
@@ -15187,7 +14286,7 @@
    "Girl"
   ],
   "publishedAt": "2026-02-09T16:24:08-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890551230623",
@@ -15210,7 +14309,7 @@
    "Girl"
   ],
   "publishedAt": "2026-02-09T16:22:16-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890458071199",
@@ -15233,7 +14332,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-07T15:48:13-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10890456334495",
@@ -15257,7 +14356,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-07T14:48:28-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7564421136543",
@@ -15281,7 +14380,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-05T12:56:30-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9057881325727",
@@ -15305,7 +14404,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-05T12:56:14-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7465241051295",
@@ -15331,7 +14430,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-05T12:55:23-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7465200353439",
@@ -15355,7 +14454,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-02-05T12:52:59-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10888525676703",
@@ -15382,7 +14481,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-01-28T12:33:02-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10888321171615",
@@ -15406,7 +14505,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2026-01-27T17:07:12-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9157152538783",
@@ -15435,7 +14534,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-01-27T16:01:01-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10887322108063",
@@ -15458,7 +14557,7 @@
    "Shoes"
   ],
   "publishedAt": "2026-01-25T15:08:57-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10886719701151",
@@ -15481,7 +14580,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-01-22T14:37:38-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863193702559",
@@ -15504,7 +14603,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-01-22T14:15:46-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863193768095",
@@ -15527,7 +14626,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-01-22T14:11:33-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863193637023",
@@ -15550,7 +14649,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2026-01-22T14:06:06-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10878599889055",
@@ -15566,7 +14665,6 @@
    "Blue Void-Sail-blue void - 8.5",
    "Blue Void-Sail-blue void - 9",
    "Blue Void-Sail-blue void - 9.5",
-   "Blue Void-Sail-blue void - 10",
    "Blue Void-Sail-blue void - 10.5",
    "Blue Void-Sail-blue void - 11",
    "Blue Void-Sail-blue void - 12"
@@ -15580,7 +14678,7 @@
    "Shoes / Nike"
   ],
   "publishedAt": "2025-11-29T16:09:40-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847274795167",
@@ -15605,7 +14703,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-29T15:12:17-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10845835395231",
@@ -15631,7 +14729,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-29T12:54:45-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10729507717279",
@@ -15654,7 +14752,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-27T16:04:19-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10878380441759",
@@ -15680,7 +14778,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-27T15:49:01-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10878379458719",
@@ -15706,7 +14804,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-27T15:21:48-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10878379098271",
@@ -15729,7 +14827,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-27T15:16:45-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10857690726559",
@@ -15752,7 +14850,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2025-11-25T11:15:23-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10857690562719",
@@ -15775,7 +14873,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2025-11-25T11:15:22-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847242453151",
@@ -15798,7 +14896,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:22-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847242289311",
@@ -15821,7 +14919,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:21-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847242256543",
@@ -15844,7 +14942,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:21-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847242125471",
@@ -15867,7 +14965,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:20-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10845832511647",
@@ -15890,7 +14988,7 @@
    "Studio"
   ],
   "publishedAt": "2025-11-25T11:15:20-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10725138530463",
@@ -15913,7 +15011,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:19-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10716200042655",
@@ -15936,7 +15034,7 @@
    "DIMESTORE-ALL"
   ],
   "publishedAt": "2025-11-25T11:15:16-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10704382263455",
@@ -15959,7 +15057,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2025-11-25T11:15:15-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10620438872223",
@@ -15982,7 +15080,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2025-11-25T11:15:14-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9282724200607",
@@ -16005,7 +15103,7 @@
    "Supra Distribution"
   ],
   "publishedAt": "2025-11-25T11:15:13-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9277239066783",
@@ -16028,7 +15126,7 @@
    "Grand Trading"
   ],
   "publishedAt": "2025-11-25T11:15:12-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9057876476063",
@@ -16051,7 +15149,7 @@
    "Krooked"
   ],
   "publishedAt": "2025-11-25T11:15:12-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863194783903",
@@ -16080,7 +15178,7 @@
    "DIMESTORE-ALL"
   ],
   "publishedAt": "2025-11-25T11:15:11-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863191212191",
@@ -16103,7 +15201,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:14-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863194914975",
@@ -16126,7 +15224,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:38:13-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863194947743",
@@ -16149,7 +15247,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:38:12-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863195078815",
@@ -16172,7 +15270,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:38:11-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863195046047",
@@ -16195,7 +15293,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:38:11-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863203565727",
@@ -16222,7 +15320,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:10-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863203500191",
@@ -16248,7 +15346,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:10-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863203631263",
@@ -16275,7 +15373,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:09-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863207235743",
@@ -16307,7 +15405,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:38:08-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863213363359",
@@ -16330,7 +15428,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:38:07-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863214674079",
@@ -16356,7 +15454,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:38:06-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863214575775",
@@ -16382,7 +15480,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:38:06-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863216771231",
@@ -16409,7 +15507,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:05-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863214739615",
@@ -16438,7 +15536,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:38:05-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863217655967",
@@ -16471,7 +15569,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:04-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863216869535",
@@ -16497,7 +15595,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:04-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863216836767",
@@ -16522,7 +15620,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:38:04-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863217721503",
@@ -16550,7 +15648,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:03-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863218540703",
@@ -16576,7 +15674,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:02-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863218639007",
@@ -16608,7 +15706,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:01-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863219130527",
@@ -16632,7 +15730,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:00-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:6863218901151",
@@ -16666,7 +15764,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:38:00-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7016746778783",
@@ -16692,7 +15790,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:37:58-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7175526645919",
@@ -16715,7 +15813,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:37:57-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7117339066527",
@@ -16739,7 +15837,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:37:57-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:7343051964575",
@@ -16768,7 +15866,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:56-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9043594248351",
@@ -16799,7 +15897,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:54-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9048923078815",
@@ -16825,7 +15923,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:53-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9043601653919",
@@ -16857,7 +15955,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:53-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9055797575839",
@@ -16880,7 +15978,7 @@
    "Ultimate Distribution"
   ],
   "publishedAt": "2025-11-20T14:37:51-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9110413115551",
@@ -16907,7 +16005,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:50-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9171654901919",
@@ -16931,7 +16029,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:49-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9131171807391",
@@ -16955,7 +16053,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:49-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9241247285407",
@@ -16978,7 +16076,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:48-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9241224937631",
@@ -17003,7 +16101,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:48-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9249544863903",
@@ -17027,7 +16125,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:47-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9249544798367",
@@ -17050,7 +16148,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:47-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9369222774943",
@@ -17073,7 +16171,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:43-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9390217134239",
@@ -17098,7 +16196,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:37:42-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9509804277919",
@@ -17123,7 +16221,7 @@
    "Shoes / Nike"
   ],
   "publishedAt": "2025-11-20T14:37:41-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9409442644127",
@@ -17149,7 +16247,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:41-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9390286176415",
@@ -17174,7 +16272,7 @@
    "Trucks"
   ],
   "publishedAt": "2025-11-20T14:37:41-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9510183927967",
@@ -17197,7 +16295,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:40-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9509815779487",
@@ -17222,7 +16320,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:40-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9557510422687",
@@ -17251,7 +16349,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:39-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:9577492512927",
@@ -17274,7 +16372,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:38-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10485173059743",
@@ -17298,7 +16396,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:37-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10567809990815",
@@ -17323,7 +16421,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:36-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10711392059551",
@@ -17355,7 +16453,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:37:32-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10713329205407",
@@ -17385,7 +16483,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:31-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10713334939807",
@@ -17409,7 +16507,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:30-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10716224422047",
@@ -17443,7 +16541,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:37:27-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10729511551135",
@@ -17478,7 +16576,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:37:23-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735800451231",
@@ -17503,7 +16601,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:21-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735744188575",
@@ -17527,7 +16625,7 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:21-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735958294687",
@@ -17550,7 +16648,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:37:20-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735957377183",
@@ -17575,7 +16673,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:20-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735959343263",
@@ -17598,7 +16696,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:37:19-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10735958524063",
@@ -17622,7 +16720,7 @@
    "Wheels"
   ],
   "publishedAt": "2025-11-20T14:37:19-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10771628195999",
@@ -17650,7 +16748,7 @@
    "VF Outdoor"
   ],
   "publishedAt": "2025-11-20T14:37:18-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10845021307039",
@@ -17673,7 +16771,7 @@
    "shoes"
   ],
   "publishedAt": "2025-11-20T14:37:17-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10847801999519",
@@ -17695,7 +16793,7 @@
    "Shoes / Nike"
   ],
   "publishedAt": "2025-11-20T14:37:13-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  },
  {
   "id": "dimemtl.com:10859741937823",
@@ -17718,6 +16816,6 @@
    "Shoes"
   ],
   "publishedAt": "2025-11-20T14:37:08-05:00",
-  "checkedAt": "2026-12-26T13:03:47Z"
+  "checkedAt": "2026-12-26T21:53:21Z"
  }
 ]
