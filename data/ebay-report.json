@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-25T23:16:32Z",
+ "ranAt": "2026-12-26T06:15:23Z",
  "brands": 260,
  "popular": 73,
  "markets": [
@@ -8,8 +8,6 @@
   "EBAY_GB"
  ],
  "calls": 926,
- "listings": 11862,
- "errors": [
-  "Y's for men EBAY_GB: URLError"
- ]
+ "listings": 11806,
+ "errors": []
 }

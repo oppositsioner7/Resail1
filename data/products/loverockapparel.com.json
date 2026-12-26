@@ -17,7 +17,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4798.png?v=1792811197",
   "tags": [],
   "publishedAt": "2026-12-25T10:26:05-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10084895195433",
@@ -35,25 +35,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8678.png?v=1778898818",
   "tags": [],
   "publishedAt": "2026-12-24T22:48:50-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10138234257705",
-  "brand": "Loverock Apparel",
-  "title": "F.L.R shorts*",
-  "kind": "pants",
-  "type": "",
-  "price": 39.99,
-  "compareAt": 55.0,
-  "currency": "USD",
-  "sizes": [
-   "Large"
-  ],
-  "url": "https://loverockapparel.com/products/f-l-r-sweats-1",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1363.png?v=1785397694",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:42:36-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:15416248074537",
@@ -74,7 +56,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4950.png?v=1792917861",
   "tags": [],
   "publishedAt": "2026-12-24T22:40:10-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10138254868777",
@@ -86,15 +68,13 @@
   "compareAt": 70.0,
   "currency": "USD",
   "sizes": [
-   "Small",
-   "Medium",
-   "XXL"
+   "Medium"
   ],
   "url": "https://loverockapparel.com/products/2025-pegasus-polo",
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1406.png?v=1785403960",
   "tags": [],
   "publishedAt": "2026-12-24T22:39:21-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:15416249057577",
@@ -116,7 +96,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4795.png?v=1792810935",
   "tags": [],
   "publishedAt": "2026-12-24T22:38:12-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10043791900969",
@@ -130,14 +110,13 @@
   "sizes": [
    "Medium",
    "Large",
-   "XL",
-   "XXL"
+   "XL"
   ],
   "url": "https://loverockapparel.com/products/perception-piece",
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-6034.png?v=1774074689",
   "tags": [],
   "publishedAt": "2026-12-24T22:36:00-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10138213613865",
@@ -151,15 +130,13 @@
   "sizes": [
    "Small",
    "Medium",
-   "Large",
-   "XL",
-   "XXL"
+   "Large"
   ],
   "url": "https://loverockapparel.com/products/wl4u-polo-reflections-edition",
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/87880267-C75E-4A29-B46D-5B84DE65463D.png?v=1785393542",
   "tags": [],
   "publishedAt": "2026-12-24T22:34:34-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10043797143849",
@@ -171,86 +148,13 @@
   "compareAt": 90.0,
   "currency": "USD",
   "sizes": [
-   "Medium",
    "XL"
   ],
   "url": "https://loverockapparel.com/products/mickii-hoodie",
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-6038.png?v=1774075935",
   "tags": [],
   "publishedAt": "2026-12-24T22:30:22-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10138236223785",
-  "brand": "Loverock Apparel",
-  "title": "look polo*",
-  "kind": "tee",
-  "type": "",
-  "price": 54.99,
-  "compareAt": 75.0,
-  "currency": "USD",
-  "sizes": [
-   "XXL"
-  ],
-  "url": "https://loverockapparel.com/products/look-polo",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1369.png?v=1785399111",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:27:52-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10084896801065",
-  "brand": "Loverock Apparel",
-  "title": "frequencies polo*",
-  "kind": "tee",
-  "type": "All Products",
-  "price": 49.99,
-  "compareAt": 75.0,
-  "currency": "USD",
-  "sizes": [
-   "Large"
-  ],
-  "url": "https://loverockapparel.com/products/frequencies-polo",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8730_fc6c541e-760d-46e8-8f3e-283f48aa6f6c.png?v=1778964558",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:25:42-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:9537362460969",
-  "brand": "Loverock Apparel",
-  "title": "“divine angels” tee black",
-  "kind": "tee",
-  "type": "All Products",
-  "price": 19.99,
-  "compareAt": 39.99,
-  "currency": "USD",
-  "sizes": [
-   "Large"
-  ],
-  "url": "https://loverockapparel.com/products/divine-angels-tee-black",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/7F650EA6-F492-4F46-BC72-073D7E2CD915.png?v=1740558447",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:23:05-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10138231865641",
-  "brand": "Loverock Apparel",
-  "title": "reflections tee*",
-  "kind": "tee",
-  "type": "",
-  "price": 24.99,
-  "compareAt": 37.0,
-  "currency": "USD",
-  "sizes": [
-   "Medium"
-  ],
-  "url": "https://loverockapparel.com/products/reflections-tee",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/B04BDA39-B998-46DF-BEB9-6D5D32413218.png?v=1785396339",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:20:14-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:15412061471017",
@@ -270,7 +174,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4464.png?v=1792442958",
   "tags": [],
   "publishedAt": "2026-12-24T22:19:17-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:15414138994985",
@@ -290,7 +194,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4646.png?v=1792617489",
   "tags": [],
   "publishedAt": "2026-12-24T22:18:20-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10138262241577",
@@ -310,25 +214,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1414.png?v=1785405573",
   "tags": [],
   "publishedAt": "2026-12-24T22:16:46-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10138247954729",
-  "brand": "Loverock Apparel",
-  "title": "7even longsleeve",
-  "kind": "tee",
-  "type": "",
-  "price": 39.99,
-  "compareAt": 64.99,
-  "currency": "USD",
-  "sizes": [
-   "Large"
-  ],
-  "url": "https://loverockapparel.com/products/7even-longsleeve",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1389.png?v=1785401965",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:15:01-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10138260996393",
@@ -348,7 +234,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1409.png?v=1785404849",
   "tags": [],
   "publishedAt": "2026-12-24T22:14:39-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10138240385321",
@@ -360,15 +246,13 @@
   "compareAt": 30.0,
   "currency": "USD",
   "sizes": [
-   "Small",
-   "Medium",
    "Large"
   ],
   "url": "https://loverockapparel.com/products/f-l-r-tee",
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1378.png?v=1785400452",
   "tags": [],
   "publishedAt": "2026-12-24T22:13:19-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10084892934441",
@@ -387,7 +271,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8677.png?v=1778898414",
   "tags": [],
   "publishedAt": "2026-12-24T22:07:13-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  },
  {
   "id": "loverockapparel.com:10084891230505",
@@ -406,24 +290,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8672.png?v=1778897973",
   "tags": [],
   "publishedAt": "2026-12-24T22:05:58-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
- },
- {
-  "id": "loverockapparel.com:10138252116265",
-  "brand": "Loverock Apparel",
-  "title": "R.O.M bag*",
-  "kind": "other",
-  "type": "",
-  "price": 39.99,
-  "compareAt": 55.0,
-  "currency": "USD",
-  "sizes": [
-   "Black"
-  ],
-  "url": "https://loverockapparel.com/products/r-o-m-bag",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1392.png?v=1785402931",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:03:52-08:00",
-  "checkedAt": "2026-12-25T22:49:18Z"
+  "checkedAt": "2026-12-26T05:46:13Z"
  }
 ]
