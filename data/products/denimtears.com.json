@@ -9,6 +9,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
+   "7",
    "10",
    "10.5",
    "11",
@@ -25,7 +26,7 @@
    "header:NewArrivals"
   ],
   "publishedAt": "2026-12-11T10:50:35-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022226006185",
@@ -52,10 +53,12 @@
    "header:Denim",
    "header:DenimJackets",
    "header:NewArrivals",
-   "header:Outerwear"
+   "header:Outerwear",
+   "klaviyo:hype-12-29",
+   "klaviyo:wreath-12-29"
   ],
   "publishedAt": "2026-12-11T10:50:30-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022225940649",
@@ -80,10 +83,11 @@
    "finalsale",
    "FW26",
    "header:Footwear",
-   "header:NewArrivals"
+   "header:NewArrivals",
+   "klaviyo:hype-12-29"
   ],
   "publishedAt": "2026-12-11T10:50:24-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022226104489",
@@ -111,10 +115,12 @@
    "header:Denim",
    "header:DenimPants",
    "header:NewArrivals",
-   "header:Pants"
+   "header:Pants",
+   "klaviyo:hype-12-29",
+   "klaviyo:wreath-12-29"
   ],
   "publishedAt": "2026-12-11T10:50:19-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022225973417",
@@ -143,7 +149,7 @@
    "klaviyo:holidaygift-12-15"
   ],
   "publishedAt": "2026-12-11T10:50:13-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022226071721",
@@ -169,10 +175,11 @@
    "FW26",
    "header:CasualPants",
    "header:NewArrivals",
-   "header:Pants"
+   "header:Pants",
+   "klaviyo:hype-12-29"
   ],
   "publishedAt": "2026-12-11T10:50:07-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022226137257",
@@ -187,7 +194,6 @@
    "10.5",
    "11",
    "11.5",
-   "12",
    "13"
   ],
   "url": "https://denimtears.com/products/timberland-x-denim-tears-6-inch-waterproof-boot-wheat",
@@ -198,10 +204,11 @@
    "FW26",
    "header:Footwear",
    "header:NewArrivals",
-   "klaviyo:holidaygift-12-15"
+   "klaviyo:holidaygift-12-15",
+   "klaviyo:wreath-12-29"
   ],
   "publishedAt": "2026-12-11T10:50:03-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270536361",
@@ -214,7 +221,6 @@
   "currency": "USD",
   "sizes": [
    "XS",
-   "S",
    "M",
    "L",
    "XL"
@@ -228,7 +234,7 @@
    "header:TopsShirts"
   ],
   "publishedAt": "2026-12-04T10:54:44-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270503593",
@@ -255,7 +261,7 @@
    "header:TopsShirts"
   ],
   "publishedAt": "2026-12-04T10:54:41-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270470825",
@@ -282,7 +288,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-12-04T10:54:39-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270438057",
@@ -310,7 +316,7 @@
    "klaviyo:holidaygift-12-15"
   ],
   "publishedAt": "2026-12-04T10:54:36-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270405289",
@@ -333,7 +339,7 @@
    "klaviyo:holidaygift-12-15"
   ],
   "publishedAt": "2026-12-04T10:54:34-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10373270372521",
@@ -356,7 +362,7 @@
    "Header:Bags"
   ],
   "publishedAt": "2026-12-04T10:54:32-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022240227497",
@@ -383,11 +389,12 @@
    "header:Jackets",
    "header:Outerwear",
    "klaviyo:holidaygift-12-15",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Jan8"
   ],
   "publishedAt": "2026-12-04T10:54:29-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022240194729",
@@ -414,11 +421,12 @@
    "header:Coats",
    "header:Outerwear",
    "klaviyo:wreath",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Jan8"
   ],
   "publishedAt": "2026-12-04T10:54:27-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022240161961",
@@ -445,11 +453,12 @@
    "header:Jackets",
    "header:Outerwear",
    "klaviyo:holidaygift-12-15",
+   "klaviyo:hype-12-29",
    "sale:FW26",
    "sale:FW26-Jan8"
   ],
   "publishedAt": "2026-12-04T10:54:22-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022240129193",
@@ -475,12 +484,13 @@
    "FW26",
    "header:Coats",
    "header:Outerwear",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath",
    "sale:FW26",
    "sale:FW26-Jan8"
   ],
   "publishedAt": "2026-12-04T10:54:21-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022240096425",
@@ -506,11 +516,13 @@
    "FW26",
    "header:Jackets",
    "header:Outerwear",
+   "klaviyo:hype-12-29",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Jan8"
   ],
   "publishedAt": "2026-12-04T10:54:16-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205722793",
@@ -539,11 +551,12 @@
    "header:TopsShirts",
    "klaviyo:holidaygift-12-15",
    "klaviyo:wreath",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-11-23T13:40:32-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10337554137257",
@@ -576,7 +589,7 @@
    "klaviyo:hype-11-27"
   ],
   "publishedAt": "2026-11-13T10:48:22-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022224302249",
@@ -608,7 +621,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:48:18-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022222958761",
@@ -637,10 +650,11 @@
    "header:BaggyFit",
    "header:Denim",
    "header:DenimPants",
-   "header:Pants"
+   "header:Pants",
+   "klaviyo:wreath-12-29"
   ],
   "publishedAt": "2026-11-13T10:48:16-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022218567849",
@@ -668,10 +682,11 @@
    "header:Denim",
    "header:DenimPants",
    "header:Pants",
-   "klaviyo:hype-11-27"
+   "klaviyo:hype-11-27",
+   "klaviyo:hype-12-29"
   ],
   "publishedAt": "2026-11-13T10:48:12-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022206312617",
@@ -700,7 +715,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:54-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022206214313",
@@ -727,12 +742,13 @@
    "header:Tops",
    "header:TopsShirts",
    "klaviyo:holidaygift-12-15",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath-11-27",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:52-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022206116009",
@@ -763,7 +779,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:43-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022206050473",
@@ -775,7 +791,6 @@
   "compareAt": 198.0,
   "currency": "USD",
   "sizes": [
-   "XS",
    "S",
    "M",
    "L",
@@ -791,12 +806,13 @@
    "header:Tops",
    "header:TopsShirts",
    "klaviyo:holidaygift-12-15",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath-11-27",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:37-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205984937",
@@ -830,7 +846,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:34-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205755561",
@@ -862,7 +878,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-11-13T10:47:28-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205657257",
@@ -889,7 +905,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-11-13T10:47:20-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205624489",
@@ -916,7 +932,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-11-13T10:47:17-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205591721",
@@ -931,8 +947,7 @@
    "2Y",
    "4Y",
    "6Y",
-   "8Y",
-   "12Y"
+   "8Y"
   ],
   "url": "https://denimtears.com/products/kids-cotton-wreath-zip-hoodie-powder-blue",
   "image": "https://cdn.shopify.com/s/files/1/0258/6102/9962/files/KIDS-CW-ZIP-HOODIE-LIGHT-BLUE_FRONT.jpg?v=1793729455",
@@ -946,7 +961,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-11-13T10:47:15-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205558953",
@@ -974,7 +989,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-11-13T10:47:12-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205493417",
@@ -1003,7 +1018,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-11-13T10:47:09-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205460649",
@@ -1037,7 +1052,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:47:06-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205427881",
@@ -1064,13 +1079,14 @@
    "header:Thermals",
    "header:Tops",
    "header:TopsShirts",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath",
    "klaviyo:wreath-11-27",
    "sale:FW26",
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-11-13T10:47:03-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205362345",
@@ -1099,7 +1115,7 @@
    "header:Outerwear"
   ],
   "publishedAt": "2026-11-13T10:47:00-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205296809",
@@ -1128,7 +1144,7 @@
    "header:Outerwear"
   ],
   "publishedAt": "2026-11-13T10:46:57-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205198505",
@@ -1161,7 +1177,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:54-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205165737",
@@ -1193,7 +1209,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:52-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205132969",
@@ -1222,7 +1238,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:49-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153457833",
@@ -1256,7 +1272,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:43-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153425065",
@@ -1289,7 +1305,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:41-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151065769",
@@ -1318,7 +1334,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-11-13T10:46:39-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10331615953065",
@@ -1341,7 +1357,7 @@
    "instore-exclusive:nyc"
   ],
   "publishedAt": "2026-11-05T11:00:44-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10331615821993",
@@ -1365,7 +1381,7 @@
    "instore-exclusive:nyc"
   ],
   "publishedAt": "2026-11-05T11:00:42-05:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205919401",
@@ -1396,7 +1412,7 @@
    "notify"
   ],
   "publishedAt": "2026-10-29T12:35:51-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205886633",
@@ -1428,7 +1444,7 @@
    "notify"
   ],
   "publishedAt": "2026-10-29T12:35:49-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205821097",
@@ -1458,7 +1474,7 @@
    "notify"
   ],
   "publishedAt": "2026-10-29T12:35:47-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022205788329",
@@ -1489,7 +1505,7 @@
    "notify"
   ],
   "publishedAt": "2026-10-29T12:35:43-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022195335337",
@@ -1517,7 +1533,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-16T10:51:12-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022201528489",
@@ -1544,7 +1560,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-16T10:50:30-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022142349481",
@@ -1575,7 +1591,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:49:31-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151131305",
@@ -1607,7 +1623,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:49:21-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151196841",
@@ -1640,7 +1656,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:49:11-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151229609",
@@ -1667,11 +1683,12 @@
    "FW26",
    "header:Polos",
    "header:TopsShirts",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:49:02-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151262377",
@@ -1706,7 +1723,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:48:57-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151295145",
@@ -1735,13 +1752,14 @@
    "header:TopsShirts",
    "klaviyo:basics-10-30",
    "klaviyo:hype-10-30",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath",
    "klaviyo:wreath-10-30",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:48:52-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151360681",
@@ -1776,7 +1794,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:48:47-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151393449",
@@ -1805,7 +1823,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-10-02T10:48:42-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151458985",
@@ -1832,7 +1850,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-10-02T10:48:27-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151491753",
@@ -1856,7 +1874,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-10-02T10:48:22-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151524521",
@@ -1884,7 +1902,7 @@
    "header:Sweatshorts"
   ],
   "publishedAt": "2026-10-02T10:48:17-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151557289",
@@ -1912,7 +1930,7 @@
    "header:Sweatshorts"
   ],
   "publishedAt": "2026-10-02T10:48:12-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151655593",
@@ -1924,8 +1942,7 @@
   "compareAt": 258.0,
   "currency": "USD",
   "sizes": [
-   "L",
-   "XL"
+   "L"
   ],
   "url": "https://denimtears.com/products/spacebrat-vixen-pile-fleece-zip-up",
   "image": "https://cdn.shopify.com/s/files/1/0258/6102/9962/files/SpacebratDeepPileFleece_Black_Front.jpg?v=1790811647",
@@ -1939,7 +1956,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:47:53-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151688361",
@@ -1966,7 +1983,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:47:48-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151721129",
@@ -1994,11 +2011,12 @@
    "header:Outerwear",
    "klaviyo:holidaygift-12-15",
    "klaviyo:hype-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:47:43-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151753897",
@@ -2026,7 +2044,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:47:34-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151786665",
@@ -2057,7 +2075,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:47:29-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151884969",
@@ -2081,7 +2099,7 @@
    "header:Headwear"
   ],
   "publishedAt": "2026-10-02T10:47:13-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151917737",
@@ -2112,7 +2130,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:47:04-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151950505",
@@ -2144,7 +2162,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:59-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022151983273",
@@ -2158,8 +2176,7 @@
   "sizes": [
    "S",
    "M",
-   "L",
-   "XL"
+   "L"
   ],
   "url": "https://denimtears.com/products/pilled-cotton-wreath-sweater-navy",
   "image": "https://cdn.shopify.com/s/files/1/0258/6102/9962/files/WreathSweater_Navy_Front.jpg?v=1790810301",
@@ -2174,7 +2191,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:54-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152048809",
@@ -2207,7 +2224,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:43-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152507561",
@@ -2234,11 +2251,12 @@
    "header:Knits",
    "header:TopsShirts",
    "klaviyo:basics-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:34-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152540329",
@@ -2267,7 +2285,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:29-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152573097",
@@ -2294,11 +2312,12 @@
    "header:Knits",
    "header:Polos",
    "header:TopsShirts",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:24-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152605865",
@@ -2330,7 +2349,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:46:19-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152704169",
@@ -2358,7 +2377,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:45:58-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152736937",
@@ -2387,7 +2406,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:50-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152769705",
@@ -2415,7 +2434,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:45:44-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152802473",
@@ -2446,7 +2465,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:31-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152835241",
@@ -2474,7 +2493,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:26-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152868009",
@@ -2502,7 +2521,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:21-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152933545",
@@ -2530,7 +2549,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:11-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022152966313",
@@ -2558,7 +2577,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:45:02-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153031849",
@@ -2585,7 +2604,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-10-02T10:44:52-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153064617",
@@ -2612,7 +2631,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-10-02T10:44:47-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153130153",
@@ -2641,7 +2660,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:44:32-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153162921",
@@ -2666,7 +2685,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:44:27-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153195689",
@@ -2693,7 +2712,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-10-02T10:44:22-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153228457",
@@ -2720,7 +2739,7 @@
    "klaviyo:wreath-10-30"
   ],
   "publishedAt": "2026-10-02T10:44:17-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153359529",
@@ -2751,7 +2770,7 @@
    "klaviyo:wreath-10-30"
   ],
   "publishedAt": "2026-10-02T10:43:53-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153392297",
@@ -2763,7 +2782,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "32",
    "34"
   ],
   "url": "https://denimtears.com/products/brick-mason-workwear-carpenter-pant-black",
@@ -2776,10 +2794,11 @@
    "klaviyo:basics-10-30",
    "klaviyo:hype-10-30",
    "klaviyo:wreath-10-30",
-   "klaviyo:wreath-11-27"
+   "klaviyo:wreath-11-27",
+   "klaviyo:wreath-12-29"
   ],
   "publishedAt": "2026-10-02T10:43:48-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153621673",
@@ -2809,7 +2828,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:43:18-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022153654441",
@@ -2839,7 +2858,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:43:13-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10305057128617",
@@ -2862,12 +2881,13 @@
    "header:Accessories",
    "header:AccessoriesNew",
    "header:ScarvesBandanas",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath-10-30",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:43:06-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:10305084358825",
@@ -2895,7 +2915,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-10-02T10:42:51-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:8780042731689",
@@ -2925,7 +2945,7 @@
    "style:keychain"
   ],
   "publishedAt": "2026-09-23T10:33:03-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022148804777",
@@ -2954,7 +2974,7 @@
    "klaviyo:wreath-10-30"
   ],
   "publishedAt": "2026-09-18T10:50:01-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9025805287593",
@@ -2981,7 +3001,7 @@
    "header:Sweats"
   ],
   "publishedAt": "2026-09-04T10:51:41-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022142152873",
@@ -3008,7 +3028,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:51:16-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022142021801",
@@ -3033,11 +3053,12 @@
    "header:Tops",
    "header:TopsShirts",
    "klaviyo:hype-09-24",
+   "klaviyo:hype-12-29",
    "sale:FW26",
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:50:50-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141989033",
@@ -3065,7 +3086,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:50:46-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141825193",
@@ -3089,12 +3110,13 @@
    "header:Undergarments",
    "klaviyo:basics-10-30",
    "klaviyo:hype-10-30",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:59-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141792425",
@@ -3120,11 +3142,12 @@
    "klaviyo:holidaygift-12-15",
    "klaviyo:hype-10-30",
    "klaviyo:wreath",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:53-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141759657",
@@ -3146,11 +3169,12 @@
    "FW26",
    "header:Caps",
    "header:Headwear",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:48-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141726889",
@@ -3177,7 +3201,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:49:43-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141694121",
@@ -3206,11 +3230,12 @@
    "klaviyo:basics-09-24",
    "klaviyo:basics-10-30",
    "klaviyo:wreath",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:35-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141661353",
@@ -3243,7 +3268,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:29-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141464745",
@@ -3270,7 +3295,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:49:00-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141366441",
@@ -3299,7 +3324,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:48:45-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141333673",
@@ -3334,7 +3359,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:48:41-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141300905",
@@ -3361,7 +3386,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:48:31-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141268137",
@@ -3390,7 +3415,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:48:21-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141235369",
@@ -3418,11 +3443,12 @@
    "header:Polos",
    "header:TopsShirts",
    "klaviyo:hype-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:48:16-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141137065",
@@ -3456,7 +3482,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:47:57-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141071529",
@@ -3485,7 +3511,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:47:50-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141038761",
@@ -3512,7 +3538,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-09-04T10:47:45-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022141005993",
@@ -3544,7 +3570,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:47:40-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140940457",
@@ -3575,7 +3601,7 @@
    "klaviyo:wreath-10-30"
   ],
   "publishedAt": "2026-09-04T10:47:27-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140907689",
@@ -3603,7 +3629,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-09-04T10:47:22-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140874921",
@@ -3630,7 +3656,7 @@
    "klaviyo:wreath"
   ],
   "publishedAt": "2026-09-04T10:47:17-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140842153",
@@ -3659,7 +3685,7 @@
    "klaviyo:wreath-09-24"
   ],
   "publishedAt": "2026-09-04T10:47:12-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140809385",
@@ -3685,7 +3711,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-09-04T10:47:04-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9022140776617",
@@ -3712,12 +3738,13 @@
    "header:Hoodies",
    "header:Sweats",
    "klaviyo:hype-09-24",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath-10-30",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-09-04T10:46:50-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011204391081",
@@ -3748,11 +3775,12 @@
    "header:ShopAll",
    "klaviyo:basics-10-30",
    "klaviyo:hype-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T11:00:13-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011204325545",
@@ -3780,11 +3808,12 @@
    "klaviyo:basics-10-30",
    "klaviyo:holidaygift-12-15",
    "klaviyo:hype-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T11:00:04-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011204260009",
@@ -3814,7 +3843,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:59:59-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011204194473",
@@ -3843,7 +3872,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:59:54-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011204096169",
@@ -3870,7 +3899,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-08-14T10:59:43-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011173064873",
@@ -3895,11 +3924,12 @@
    "header:ScarvesBandanas",
    "header:ShopAll",
    "klaviyo:wreath",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:59:30-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011172638889",
@@ -3928,7 +3958,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:58:40-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011172573353",
@@ -3957,7 +3987,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:58:30-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011171983529",
@@ -3987,7 +4017,7 @@
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:58:08-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011171917993",
@@ -4015,7 +4045,7 @@
    "sale:FW26-Jan1"
   ],
   "publishedAt": "2026-08-14T10:57:59-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011171885225",
@@ -4041,11 +4071,12 @@
    "klaviyo:basics-10-30",
    "klaviyo:wreath",
    "klaviyo:wreath-10-30",
+   "klaviyo:wreath-12-29",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:57:54-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  },
  {
   "id": "denimtears.com:9011171819689",
@@ -4069,12 +4100,13 @@
    "header:Headwear",
    "header:ShopAll",
    "klaviyo:basics-10-30",
+   "klaviyo:hype-12-29",
    "klaviyo:wreath",
    "klaviyo:wreath-10-30",
    "sale:FW26",
    "sale:FW26-Dec25"
   ],
   "publishedAt": "2026-08-14T10:57:49-04:00",
-  "checkedAt": "2026-12-28T16:36:21Z"
+  "checkedAt": "2026-12-29T01:50:15Z"
  }
 ]
