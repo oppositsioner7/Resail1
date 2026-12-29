@@ -1,30 +1,748 @@
 [
  {
-  "id": "us.bape.com:15423736512690",
+  "id": "us.bape.com:8515193766066",
   "brand": "A Bathing Ape",
-  "title": "BABY MILO CAMO LISA ON MILO TEE LADIES",
+  "title": "BAPE X 88RISING GLOW IN THE DARK CAMO SHARK FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 549.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/1l23-115-912",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPL231912_RED_A_V2.jpg?v=1798483451",
+  "tags": [
+   "25-06-18",
+   "88rising",
+   "AW25",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "cut-and-sewn",
+   "Final Sale",
+   "fullziphoodie",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "MENS ZIP UP HOODIES",
+   "over-300",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-28T13:45:50-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:8631941267634",
+  "brand": "A Bathing Ape",
+  "title": "COLOR CAMO MOHAIR KNIT CARDIGAN MENS",
+  "kind": "tee",
+  "type": "KNIT",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://us.bape.com/products/1l80-120-302",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001KNL801302_PUR_A_V2.jpg?v=1790778487",
+  "tags": [
+   "25-10-22",
+   "AW25",
+   "brand-a-bathing-ape",
+   "category-clothing-knit",
+   "Color Camo",
+   "FALLESSENTIAL",
+   "gender-men",
+   "knit",
+   "NOW-OFF-PRICE12.21.26",
+   "over-300"
+  ],
+  "publishedAt": "2026-12-27T20:03:37-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15438024540338",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE MONOGRAM RELAXED FIT TEE MENS",
   "kind": "tee",
   "type": "T-SHIRTS",
-  "price": 129.0,
+  "price": 149.0,
   "compareAt": null,
   "currency": "USD",
   "sizes": [
    "S"
   ],
-  "url": "https://us.bape.com/products/2m80-210-012-blk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEM802012_BLK_A.jpg?v=1793818237",
+  "url": "https://us.bape.com/products/1m73-110-905-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEM731905_WHT_A.png?v=1794937402",
   "tags": [
-   "2026BapeGiftGuide",
-   "26-10-15",
+   "26-10-23",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-110-905",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:16-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15438024573106",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE MONOGRAM RELAXED FIT TEE MENS",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 149.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://us.bape.com/products/1m73-110-905-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEM731905_BLK_A.png?v=1794937409",
+  "tags": [
+   "26-10-23",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-110-905",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:15-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15489536131250",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE CAMO EARMUFFS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 119.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "F"
+  ],
+  "url": "https://us.bape.com/products/1m73-182-904-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001GDM731904_GRN_A.png?v=1794942589",
+  "tags": [
+   "26-11-11",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-other-accessories",
+   "COLD WEATHER ESSENTIALS",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-182-904",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:13-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609257296050",
+  "brand": "A Bathing Ape",
+  "title": "APE HEAD ONE POINT SOCKS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/1n30-184-003-sax",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SON301003_SAX_A.jpg?v=1798139658",
+  "tags": [
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-socks",
+   "Final Sale",
+   "gender-men",
+   "Group: 1N30-184-003",
+   "New",
+   "onepointcollection",
+   "Product Stitching",
+   "undergarments"
+  ],
+  "publishedAt": "2026-12-26T11:00:12-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609257263282",
+  "brand": "A Bathing Ape",
+  "title": "APE HEAD ONE POINT SOCKS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/1n30-184-003-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SON301003_BLK_A.jpg?v=1798139701",
+  "tags": [
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-socks",
+   "Final Sale",
+   "gender-men",
+   "Group: 1N30-184-003",
+   "New",
+   "onepointcollection",
+   "Product Stitching",
+   "undergarments"
+  ],
+  "publishedAt": "2026-12-26T11:00:12-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15644158132402",
+  "brand": "A Bathing Ape",
+  "title": "1ST CAMO 2ND SHARK FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "url": "https://us.bape.com/products/1n30-115-010-yel",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPN301010_YEL_A.jpg?v=1798139307",
+  "tags": [
+   "1stcamocollection",
+   "26-12-17",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "Group: 1N30-115-010",
+   "MENS ZIP UP HOODIES",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:11-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609257820338",
+  "brand": "A Bathing Ape",
+  "title": "APE HEAD ONE POINT SOCKS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/1n30-184-003-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SON301003_WHT_A.jpg?v=1798139610",
+  "tags": [
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-socks",
+   "Final Sale",
+   "gender-men",
+   "Group: 1N30-184-003",
+   "New",
+   "onepointcollection",
+   "Product Stitching",
+   "undergarments"
+  ],
+  "publishedAt": "2026-12-26T11:00:11-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609257230514",
+  "brand": "A Bathing Ape",
+  "title": "APE HEAD ONE POINT SOCKS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/1n30-184-003-pur",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SON301003_PUR_A.jpg?v=1798139558",
+  "tags": [
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-socks",
+   "Final Sale",
+   "gender-men",
+   "Group: 1N30-184-003",
+   "New",
+   "onepointcollection",
+   "Product Stitching",
+   "undergarments"
+  ],
+  "publishedAt": "2026-12-26T11:00:11-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15644158165170",
+  "brand": "A Bathing Ape",
+  "title": "1ST CAMO 2ND SHARK FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "url": "https://us.bape.com/products/1n30-115-010-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPN301010_GRN_A.jpg?v=1798139264",
+  "tags": [
+   "1stcamocollection",
+   "26-12-17",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "Group: 1N30-115-010",
+   "MENS ZIP UP HOODIES",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:10-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609257328818",
+  "brand": "A Bathing Ape",
+  "title": "1ST CAMO 2ND SHARK FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 475.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "url": "https://us.bape.com/products/1n30-115-010-gra",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPN301010_GRA_A.jpg?v=1798139226",
+  "tags": [
+   "1stcamocollection",
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "Group: 1N30-115-010",
+   "MENS ZIP UP HOODIES",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:10-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609258344626",
+  "brand": "A Bathing Ape",
+  "title": "MILO COLOR CERAMICS TEE LADIES",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 130.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/2n30-210-026-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEN302026_WHT_A.jpg?v=1798138934",
+  "tags": [
+   "26-12-09",
    "AW26",
    "brand-a-bathing-ape",
    "category-clothing-t-shirt",
    "gender-women",
-   "Group: 2M80-210-012",
+   "Group: 2N30-210-026",
+   "New",
    "Product Stitching"
   ],
-  "publishedAt": "2026-12-24T17:14:36-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "publishedAt": "2026-12-26T11:00:09-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15609258279090",
+  "brand": "A Bathing Ape",
+  "title": "MILO COLOR CERAMICS TEE LADIES",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 130.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://us.bape.com/products/2n30-210-026-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEN302026_BLK_A.jpg?v=1798138917",
+  "tags": [
+   "26-12-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "gender-women",
+   "Group: 2N30-210-026",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:09-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15438024638642",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE RELAXED FIT TEE MENS",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 149.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "XL",
+   "2XL"
+  ],
+  "url": "https://us.bape.com/products/1m73-110-906-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEM731906_WHT_A.png?v=1794937562",
+  "tags": [
+   "26-10-23",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-110-906",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:08-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15438024605874",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE RELAXED FIT TEE MENS",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 149.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://us.bape.com/products/1m73-110-906-sax",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEM731906_SAX_A.png?v=1794937612",
+  "tags": [
+   "26-10-23",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-110-906",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:08-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15438024671410",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE LEATHER DOWN JACKET MENS",
+  "kind": "jacket",
+  "type": "JACKETS",
+  "price": 1999.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://us.bape.com/products/1m73-144-902-brw",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001DNM731902_BRW_A.png?v=1794941625",
+  "tags": [
+   "26-10-23",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-jacket",
+   "Final Sale",
+   "gender-men",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:07-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15444667629746",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE CAMO PULLOVER HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 425.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://us.bape.com/products/1m73-114-903-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001PPM731903_GRN_A.png?v=1794938158",
+  "tags": [
+   "26-10-28",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "Final Sale",
+   "gender-men",
+   "MENS PULLOVER AND CREWNECK",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:05-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15481892536498",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE STA RELAXED FIT DENIM JACKET #1 MENS",
+  "kind": "jacket",
+  "type": "JACKETS",
+  "price": 549.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "url": "https://us.bape.com/products/1m73-140-909-ing",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001LJM731909_ING_A.png?v=1794940709",
+  "tags": [
+   "26-11-09",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-jacket",
+   "Final Sale",
+   "gender-men",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:04-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15489448837298",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE SHARK FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 449.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://us.bape.com/products/1m73-115-910-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM731910_BLK_A.png?v=1794938242",
+  "tags": [
+   "26-11-11",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "Final Sale",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "MENS ZIP UP HOODIES",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:03-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15489536196786",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE CAMO EARMUFFS MENS",
+  "kind": "other",
+  "type": "GOODS",
+  "price": 119.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "F"
+  ],
+  "url": "https://us.bape.com/products/1m73-182-904-mul",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001GDM731904_MUL_A.png?v=1794942600",
+  "tags": [
+   "26-11-11",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-accessories-other-accessories",
+   "COLD WEATHER ESSENTIALS",
+   "Final Sale",
+   "gender-men",
+   "Group: 1M73-182-904",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:02-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15489448870066",
+  "brand": "A Bathing Ape",
+  "title": "BAPE X PALACE CAMO FULL ZIP HOODIE MENS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 549.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://us.bape.com/products/1m73-115-911-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM731911_GRN_A.png?v=1794938339",
+  "tags": [
+   "26-11-11",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "Final Sale",
+   "FULLZIPSHARKHOODIE",
+   "gender-men",
+   "MENS ZIP UP HOODIES",
+   "New",
+   "Product Stitching",
+   "type-collaboration"
+  ],
+  "publishedAt": "2026-12-26T11:00:02-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15536725033138",
+  "brand": "A Bathing Ape",
+  "title": "BABY MILO POPCORN CREWNECK SWEATSHIRT KIDS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 239.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "90 (9-12 month)",
+   "100 (1-2 yr old)",
+   "110 (2-3 yr old)",
+   "120 (4-5 yr old)",
+   "130 (5-6 yr old)",
+   "140 (7-9 yr old)"
+  ],
+  "url": "https://us.bape.com/products/2m80-313-007-yel",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803007_YEL_A.jpg?v=1797886436",
+  "tags": [
+   "26-11-24",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "gender-kids",
+   "gender-kids-and-baby",
+   "Group: 2M80-313-007",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:01-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
+ },
+ {
+  "id": "us.bape.com:15536725000370",
+  "brand": "A Bathing Ape",
+  "title": "BABY MILO POPCORN CREWNECK SWEATSHIRT KIDS",
+  "kind": "hoodie",
+  "type": "CUT AND SEWN",
+  "price": 239.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "90 (9-12 month)",
+   "110 (2-3 yr old)",
+   "120 (4-5 yr old)",
+   "130 (5-6 yr old)",
+   "140 (7-9 yr old)"
+  ],
+  "url": "https://us.bape.com/products/2m80-313-007-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803007_WHT_A.jpg?v=1797886380",
+  "tags": [
+   "26-11-24",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-sweats",
+   "gender-kids",
+   "gender-kids-and-baby",
+   "Group: 2M80-313-007",
+   "Product Stitching"
+  ],
+  "publishedAt": "2026-12-26T11:00:01-05:00",
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8552839250098",
@@ -53,7 +771,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-24T17:13:56-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8749275513010",
@@ -65,7 +783,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "4",
    "5"
   ],
   "url": "https://us.bape.com/products/1m30-291-305",
@@ -82,7 +799,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-23T11:33:38-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15640154013874",
@@ -118,7 +835,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:03-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663806742706",
@@ -147,7 +864,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:02-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663805628594",
@@ -176,7 +893,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:02-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15640141234354",
@@ -212,31 +929,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:01-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8939164369074",
-  "brand": "A Bathing Ape",
-  "title": "ABC CAMO DOUBLE SHARK FULL ZIP HOODIE MENS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 645.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "L"
-  ],
-  "url": "https://us.bape.com/products/1m70-115-007",
-  "image": "",
-  "tags": [
-   "26-07-10",
-   "BAPEHOODIES",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-men"
-  ],
-  "publishedAt": "2026-12-22T18:50:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8658502320306",
@@ -265,7 +958,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T16:58:36-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664044212402",
@@ -298,7 +991,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:23:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664044146866",
@@ -334,7 +1027,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:23:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664041787570",
@@ -371,7 +1064,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:17:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664041263282",
@@ -403,7 +1096,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:17:11-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664035299506",
@@ -437,7 +1130,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:03-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664034906290",
@@ -470,7 +1163,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:02-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15664034349234",
@@ -503,7 +1196,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:01-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663979167922",
@@ -542,7 +1235,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:25-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663975137458",
@@ -579,7 +1272,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:24-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663975006386",
@@ -617,7 +1310,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:23-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663973728434",
@@ -648,7 +1341,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-22T15:03:51-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663963668658",
@@ -687,7 +1380,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T14:39:44-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663963406514",
@@ -726,7 +1419,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T14:39:43-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663944368306",
@@ -757,7 +1450,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T14:06:54-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663944073394",
@@ -788,7 +1481,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T14:06:53-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663939748018",
@@ -826,7 +1519,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T13:58:11-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663938175154",
@@ -861,7 +1554,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T13:58:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663933554866",
@@ -893,7 +1586,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:53:14-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663933325490",
@@ -924,7 +1617,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:53:13-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663926608050",
@@ -961,7 +1654,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:46:07-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663903441074",
@@ -973,8 +1666,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "9.5",
-   "10"
+   "9.5"
   ],
   "url": "https://us.bape.com/products/abc-camo-bape-sta-mens-pink",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM301330_PNK_A_V2.jpg?v=1786551624",
@@ -993,7 +1685,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-22T13:39:46-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546734182578",
@@ -1009,8 +1701,7 @@
    "M",
    "L",
    "XL",
-   "2XL",
-   "3XL"
+   "2XL"
   ],
   "url": "https://us.bape.com/products/1m80-115-013-blu",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM801013_BLU_C.jpg?v=1797963610",
@@ -1020,13 +1711,14 @@
    "AW26",
    "brand-a-bathing-ape",
    "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "Group: 1M80-115-013",
-   "New",
+   "MENS ZIP UP HOODIES",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-22T13:20:33-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663726526642",
@@ -1044,8 +1736,7 @@
    "9",
    "9.5",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "url": "https://us.bape.com/products/sk8-sta-2-mens-copy-3",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM301312_RED_B_V2_64434b61-c742-4e29-b95f-fd5b54382a92.jpg?v=1786597605",
@@ -1063,7 +1754,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-22T11:02:40-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663723675826",
@@ -1098,36 +1789,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-22T11:02:38-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15663707029682",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA #1 MENS PINK",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 325.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "10"
-  ],
-  "url": "https://us.bape.com/products/bape-sta-1-mens-copy-1",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM301301_PNK_B_V2_acd899b7-82bd-481d-a543-2091d3baa607.jpg?v=1786598004",
-  "tags": [
-   "26-03-31",
-   "26-12-22",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-men",
-   "Group: 1M30-191-301",
-   "Product Stitching",
-   "Product Stitching Parent",
-   "SS26"
-  ],
-  "publishedAt": "2026-12-22T10:56:25-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663658991794",
@@ -1141,8 +1803,7 @@
   "sizes": [
    "9",
    "9.5",
-   "10",
-   "11"
+   "10"
   ],
   "url": "https://us.bape.com/products/bape-sta-1-mens-copy",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM301301_GRN_B_V2_422823a3-eae9-4a8b-9a5d-b2e43f843c5d.jpg?v=1786598004",
@@ -1159,7 +1820,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T10:56:24-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663643787442",
@@ -1172,8 +1833,6 @@
   "currency": "USD",
   "sizes": [
    "8",
-   "9",
-   "9.5",
    "10",
    "11"
   ],
@@ -1195,7 +1854,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T10:42:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15663643263154",
@@ -1230,67 +1889,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T10:42:11-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8437515124914",
-  "brand": "A Bathing Ape",
-  "title": "CAMO FAKE PRINT RELAXED FIT SHARK FULL ZIP HOODIE MENS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 449.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "L"
-  ],
-  "url": "https://us.bape.com/products/1l30-115-315",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPL301315_BLK_A_V2.jpg?v=1787147776",
-  "tags": [
-   "25-03-06",
-   "BAPEHOODIES",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "cut-and-sewn",
-   "FATHERSDAY25",
-   "fullziphoodie",
-   "FULLZIPSHARKHOODIE",
-   "gender-men",
-   "MENS ZIP UP HOODIES",
-   "over-300",
-   "Product Stitching Parent",
-   "SS26"
-  ],
-  "publishedAt": "2026-12-21T17:02:22-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8729089900722",
-  "brand": "A Bathing Ape",
-  "title": "ABC CAMO BIG BABY MILO TEE LADIES",
-  "kind": "tee",
-  "type": "T-SHIRTS",
-  "price": 125.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "S"
-  ],
-  "url": "https://us.bape.com/products/2m30-210-013",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEM302013_BKG_A_1500_V2.jpg?v=1793291709",
-  "tags": [
-   "100-200",
-   "26-02-03",
-   "ABC CAMO COLLECTION",
-   "brand-a-bathing-ape",
-   "category-clothing-t-shirt",
-   "gender-women",
-   "Out of stock",
-   "SS26",
-   "t-shirts"
-  ],
-  "publishedAt": "2026-12-21T16:59:22-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8780732104882",
@@ -1316,7 +1915,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:49:41-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8780732629170",
@@ -1341,7 +1940,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:48:52-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8736187449522",
@@ -1369,7 +1968,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:44:51-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8791784784050",
@@ -1382,7 +1981,6 @@
   "currency": "USD",
   "sizes": [
    "L",
-   "XL",
    "2XL"
   ],
   "url": "https://us.bape.com/products/1m30-110-316",
@@ -1396,7 +1994,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:44:00-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8749320175794",
@@ -1425,7 +2023,7 @@
    "under-100"
   ],
   "publishedAt": "2026-12-21T16:42:55-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8780731711666",
@@ -1453,7 +2051,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:40:35-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8781726187698",
@@ -1465,10 +2063,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
+   "130 (5-6 yr old)"
   ],
   "url": "https://us.bape.com/products/2m30-309-007",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002CSM303007_YEL_A_V2.jpg?v=1790088409",
@@ -1482,7 +2077,7 @@
    "New"
   ],
   "publishedAt": "2026-12-21T16:39:44-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8781726023858",
@@ -1511,7 +2106,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-21T16:38:47-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8749329645746",
@@ -1537,7 +2132,7 @@
    "over-300"
   ],
   "publishedAt": "2026-12-21T16:37:17-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8775663222962",
@@ -1564,7 +2159,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:36:05-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8765674422450",
@@ -1590,7 +2185,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:33:53-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8780732563634",
@@ -1604,8 +2199,7 @@
   "sizes": [
    "100 (1-2 yr old)",
    "110 (2-3 yr old)",
-   "130 (5-6 yr old)",
-   "120 (4-5 yr old)"
+   "130 (5-6 yr old)"
   ],
   "url": "https://us.bape.com/products/2m30-310-016",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEM303016_GRN_A_V2_e9d8d6ca-e96f-4609-a758-2f6bf120ef80.jpg?v=1786597975",
@@ -1618,7 +2212,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:32:37-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8749275676850",
@@ -1650,7 +2244,7 @@
    "t-shirts"
   ],
   "publishedAt": "2026-12-21T16:31:41-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8765674225842",
@@ -1664,8 +2258,7 @@
   "sizes": [
    "2XL",
    "XL",
-   "L",
-   "S"
+   "L"
   ],
   "url": "https://us.bape.com/products/2m30-110-003",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002TEM301003_WHG_A_V2_6b8e71ee-117a-4632-8704-1455c9282abb.jpg?v=1786597661",
@@ -1679,7 +2272,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-21T16:29:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8757497528498",
@@ -1707,7 +2300,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:28:26-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8757498380466",
@@ -1735,7 +2328,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:27:45-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8775663190194",
@@ -1747,7 +2340,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "M",
    "L",
    "XL",
@@ -1765,7 +2357,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:26:32-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8780732006578",
@@ -1791,7 +2383,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:25:53-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8757498642610",
@@ -1804,10 +2396,10 @@
   "currency": "USD",
   "sizes": [
    "90 (9-12 month)",
+   "130 (5-6 yr old)",
    "100 (1-2 yr old)",
    "110 (2-3 yr old)",
    "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
    "140 (7-9 yr old)"
   ],
   "url": "https://us.bape.com/products/1m30-310-055",
@@ -1822,7 +2414,7 @@
    "New"
   ],
   "publishedAt": "2026-12-21T16:24:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15659690852530",
@@ -1852,7 +2444,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T12:42:51-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15659626397874",
@@ -1888,7 +2480,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-21T12:24:23-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15659611324594",
@@ -1900,7 +2492,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "10",
    "9"
   ],
   "url": "https://us.bape.com/products/sk8-sta-2-mens-copy",
@@ -1918,7 +2509,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-21T12:24:23-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15609171738802",
@@ -1947,7 +2538,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-19T11:00:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053113522",
@@ -1979,11 +2570,10 @@
    "category-clothing-footwear",
    "gender-men",
    "Group: 1M80-191-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:05-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053080754",
@@ -2009,11 +2599,10 @@
    "category-clothing-footwear",
    "gender-women",
    "Group: 1M80-291-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:05-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053637810",
@@ -2039,11 +2628,10 @@
    "category-clothing-footwear",
    "gender-women",
    "Group: 1M80-291-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053441202",
@@ -2069,11 +2657,10 @@
    "category-clothing-footwear",
    "gender-women",
    "Group: 1M80-291-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053179058",
@@ -2105,11 +2692,10 @@
    "category-clothing-footwear",
    "gender-men",
    "Group: 1M80-191-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15547053047986",
@@ -2141,40 +2727,10 @@
    "category-clothing-footwear",
    "gender-men",
    "Group: 1M80-191-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:03-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8515194126514",
-  "brand": "A Bathing Ape",
-  "title": "TYPE 7 BAPEX SHARK SEIJIN MENS",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 749.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/1l80-187-301",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001WHL801301_BLK_A_1500_V2.jpg?v=1793195084",
-  "tags": [
-   "2026BapeGiftGuide",
-   "25-06-18",
-   "AW25",
-   "brand-a-bathing-ape",
-   "category-accessories-watches",
-   "Final Sale",
-   "gender-men",
-   "goods",
-   "over-300",
-   "Product Stitching Parent"
-  ],
-  "publishedAt": "2026-12-17T15:22:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:10320844325042",
@@ -2202,7 +2758,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-17T14:25:55-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:10320844423346",
@@ -2230,7 +2786,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-17T14:25:28-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8748665897138",
@@ -2258,7 +2814,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-17T12:57:38-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8201828040882",
@@ -2289,7 +2845,7 @@
    "taxed"
   ],
   "publishedAt": "2026-12-17T11:53:39-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8749270073522",
@@ -2319,34 +2875,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-17T11:43:43-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8922834370738",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO SOCKS #1",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 19.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/am70-184-301",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/0MXSOW4566XXRBKX_1_V2.png?v=1797523695",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-06-29",
-   "AW26",
-   "brand-baby-milo-store",
-   "category-accessories-socks",
-   "Final Sale",
-   "gender-unisex",
-   "New"
-  ],
-  "publishedAt": "2026-12-17T11:09:21-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8414964318386",
@@ -2372,7 +2901,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-17T10:40:51-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15640244486322",
@@ -2384,7 +2913,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "4",
    "5"
   ],
   "url": "https://us.bape.com/products/bape-sta-ladies-1-ladies-copy-copy",
@@ -2404,7 +2932,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-16T13:07:33-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8939177607346",
@@ -2434,7 +2962,7 @@
    "New"
   ],
   "publishedAt": "2026-12-16T12:27:35-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15640005378226",
@@ -2473,7 +3001,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-16T11:30:35-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15639605313714",
@@ -2503,7 +3031,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-16T11:24:21-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8736164217010",
@@ -2532,7 +3060,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-15T19:41:46-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15635226067122",
@@ -2565,7 +3093,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-15T16:29:21-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15635206406322",
@@ -2578,7 +3106,6 @@
   "currency": "USD",
   "sizes": [
    "7",
-   "8.5",
    "13"
   ],
   "url": "https://us.bape.com/products/sk8-sta-1-mens-copy-1",
@@ -2596,7 +3123,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-15T16:14:19-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15635137036466",
@@ -2625,7 +3152,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-15T16:14:18-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8918004039858",
@@ -2652,7 +3179,7 @@
    "New"
   ],
   "publishedAt": "2026-12-15T11:40:23-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8611873358002",
@@ -2680,7 +3207,7 @@
    "under-100"
   ],
   "publishedAt": "2026-12-15T11:35:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15536722935986",
@@ -2695,9 +3222,7 @@
    "S",
    "M",
    "L",
-   "XL",
-   "2XL",
-   "3XL"
+   "XL"
   ],
   "url": "https://us.bape.com/products/1m70-114-002-gra",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001PPM701002_GRA_A.jpg?v=1797352241",
@@ -2713,7 +3238,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:31:05-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15536722968754",
@@ -2728,8 +3253,7 @@
    "M",
    "L",
    "XL",
-   "2XL",
-   "3XL"
+   "2XL"
   ],
   "url": "https://us.bape.com/products/1m70-114-002-nvy",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001PPM701002_NVY_A.jpg?v=1797352195",
@@ -2745,7 +3269,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:30:22-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15536723001522",
@@ -2778,35 +3302,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:29:27-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536722903218",
-  "brand": "A Bathing Ape",
-  "title": "CLASSIC COLLEGE PULLOVER HOODIE MENS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 355.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "L"
-  ],
-  "url": "https://us.bape.com/products/1m70-114-002-blk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001PPM701002_BLK_A.jpg?v=1797352058",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-men",
-   "Group: 1M70-114-002",
-   "MENS PULLOVER AND CREWNECK",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-15T11:28:40-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8967779057842",
@@ -2819,7 +3315,6 @@
   "currency": "USD",
   "sizes": [
    "M",
-   "XL",
    "2XL"
   ],
   "url": "https://us.bape.com/products/1m80-113-308",
@@ -2833,33 +3328,7 @@
    "New"
   ],
   "publishedAt": "2026-12-15T11:05:58-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15397046550706",
-  "brand": "A Bathing Ape",
-  "title": "HEAVY WASHED MULTI LOGO RELAXED FIT PULLOVER HOODIE MENS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 439.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "XL"
-  ],
-  "url": "https://us.bape.com/products/1m80-114-303-cha",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001PPM801303_CHA_A.jpg?v=1793129464",
-  "tags": [
-   "26-09-29",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-men",
-   "Group: 1M80-114-303",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-13T19:55:31-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8943952527538",
@@ -2883,12 +3352,14 @@
    "brand-a-bathing-ape",
    "category-clothing-sweats",
    "Final Sale",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "MCT30",
+   "MENS ZIP UP HOODIES",
    "type-collaboration"
   ],
   "publishedAt": "2026-12-13T19:54:36-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546878296242",
@@ -2914,12 +3385,12 @@
    "brand-a-bathing-ape",
    "category-clothing-jacket",
    "Color Camo",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:14-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546877870258",
@@ -2931,7 +3402,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "M",
    "L",
    "XL",
@@ -2945,13 +3415,13 @@
    "brand-a-bathing-ape",
    "category-clothing-sweats",
    "Color Camo",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "MENS ZIP UP HOODIES",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:14-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546734346418",
@@ -2966,8 +3436,7 @@
    "M",
    "L",
    "XL",
-   "2XL",
-   "3XL"
+   "2XL"
   ],
   "url": "https://us.bape.com/products/1m80-115-013-pnk",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM801013_PNK_A.jpg?v=1797963757",
@@ -2977,13 +3446,13 @@
    "AW26",
    "brand-a-bathing-ape",
    "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "Group: 1M80-115-013",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:13-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546734248114",
@@ -3009,13 +3478,14 @@
    "AW26",
    "brand-a-bathing-ape",
    "category-clothing-sweats",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "Group: 1M80-115-013",
-   "New",
+   "MENS ZIP UP HOODIES",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:13-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15444661403826",
@@ -3042,7 +3512,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546878132402",
@@ -3067,11 +3537,10 @@
    "Final Sale",
    "gender-men",
    "Group: 1M70-187-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:11-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546878066866",
@@ -3096,11 +3565,10 @@
    "Final Sale",
    "gender-men",
    "Group: 1M70-187-301",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525247353010",
@@ -3130,7 +3598,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525247320242",
@@ -3158,7 +3626,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546878034098",
@@ -3182,11 +3650,10 @@
    "category-accessories-eyewear",
    "gender-men",
    "Group: 1M70-186-331",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546877837490",
@@ -3210,11 +3677,10 @@
    "category-accessories-eyewear",
    "gender-men",
    "Group: 1M70-186-331",
-   "New",
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525247385778",
@@ -3244,37 +3710,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15525248860338",
-  "brand": "A Bathing Ape",
-  "title": "BAPE X AVENGERS: DOOMSDAY DR.DOOM BABY MILO LS TEE KIDS",
-  "kind": "tee",
-  "type": "T-SHIRTS",
-  "price": 149.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/2m73-311-901-blk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002LTM733901_BLK_A.png?v=1796662249",
-  "tags": [
-   "26-11-20",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-t-shirt",
-   "doomsday",
-   "Final Sale",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M73-311-901",
-   "Product Stitching",
-   "type-collaboration"
-  ],
-  "publishedAt": "2026-12-12T11:00:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525248794802",
@@ -3304,7 +3740,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525248368818",
@@ -3339,7 +3775,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:08-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15525248401586",
@@ -3372,7 +3808,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:07-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15546879017138",
@@ -3397,12 +3833,11 @@
    "doomsday",
    "Final Sale",
    "gender-women",
-   "New",
    "Product Stitching",
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:02-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8758128050354",
@@ -3429,7 +3864,7 @@
    "gender-men"
   ],
   "publishedAt": "2026-12-11T13:01:10-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8716270928050",
@@ -3455,7 +3890,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-11T13:00:26-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8996730732722",
@@ -3479,7 +3914,7 @@
    "gender-men"
   ],
   "publishedAt": "2026-12-11T12:55:12-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8791784947890",
@@ -3503,35 +3938,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-11T12:36:31-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:10320843964594",
-  "brand": "A Bathing Ape",
-  "title": "SUNGLASSES #14 MENS",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 369.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/1l20-186-336-gld",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001GLL201336_GLD_A.jpg?v=1791387498",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-09-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-accessories-eyewear",
-   "gender-men",
-   "Group: 1L20-186-336",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-11T12:35:56-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:9018109034674",
@@ -3561,7 +3968,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-11T12:24:43-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15415598842034",
@@ -3576,7 +3983,6 @@
    "S",
    "M",
    "L",
-   "XL",
    "2XL"
   ],
   "url": "https://us.bape.com/products/1m73-115-902-org",
@@ -3588,6 +3994,7 @@
    "brand-a-bathing-ape",
    "category-clothing-sweats",
    "Final Sale",
+   "FULLZIPSHARKHOODIE",
    "gender-men",
    "MENS ZIP UP HOODIES",
    "New",
@@ -3595,7 +4002,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-11T12:16:24-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8564290060466",
@@ -3624,7 +4031,7 @@
    "over-300"
   ],
   "publishedAt": "2026-12-10T15:15:06-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8564185399474",
@@ -3652,35 +4059,7 @@
    "pants"
   ],
   "publishedAt": "2026-12-10T15:14:37-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8625789698226",
-  "brand": "A Bathing Ape",
-  "title": "BAPE CHECK COLLEGE TEE MENS",
-  "kind": "tee",
-  "type": "T-SHIRTS",
-  "price": 125.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "2XL"
-  ],
-  "url": "https://us.bape.com/products/1l80-110-021",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEL801021_WHB_A.jpg?v=1762461187",
-  "tags": [
-   "100-200",
-   "11.04.dup",
-   "25-10-16",
-   "AW25",
-   "brand-a-bathing-ape",
-   "category-clothing-t-shirt",
-   "COLLEGETEECOLLECTION",
-   "gender-men",
-   "t-shirts"
-  ],
-  "publishedAt": "2026-12-10T15:14:27-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8542560911538",
@@ -3708,7 +4087,7 @@
    "under-100"
   ],
   "publishedAt": "2026-12-10T15:13:47-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8696907104434",
@@ -3736,7 +4115,7 @@
    "t-shirts"
   ],
   "publishedAt": "2026-12-10T15:13:18-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8533888237746",
@@ -3769,7 +4148,7 @@
    "pants"
   ],
   "publishedAt": "2026-12-10T15:12:31-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8313595592882",
@@ -3802,7 +4181,7 @@
    "taxed"
   ],
   "publishedAt": "2026-12-10T15:12:06-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8529364877490",
@@ -3816,8 +4195,8 @@
   "sizes": [
    "90 (9-12 month)",
    "120 (4-5 yr old)",
-   "140 (7-9 yr old)",
-   "110 (2-3 yr old)"
+   "110 (2-3 yr old)",
+   "140 (7-9 yr old)"
   ],
   "url": "https://us.bape.com/products/1l80-353-003",
   "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SPL803003_YEL_A.jpg?v=1759973753",
@@ -3835,7 +4214,7 @@
    "pants"
   ],
   "publishedAt": "2026-12-10T15:11:18-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:8516861755570",
@@ -3862,7 +4241,7 @@
    "goods"
   ],
   "publishedAt": "2026-12-10T15:11:18-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15481894011058",
@@ -3895,7 +4274,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-10T11:00:05-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15481894109362",
@@ -3907,7 +4286,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "M",
    "L",
    "XL",
@@ -3928,7 +4306,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-10T11:00:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15481893716146",
@@ -3940,7 +4318,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "M",
    "L",
    "XL",
@@ -3961,7 +4338,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-10T11:00:04-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15481894207666",
@@ -3992,7 +4369,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-10T11:00:03-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15611782725810",
@@ -4022,7 +4399,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-09T15:55:42-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15611785543858",
@@ -4055,36 +4432,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-09T15:55:26-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15611797176498",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA CLOG #1 MENS GREEN",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 299.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "10"
-  ],
-  "url": "https://us.bape.com/products/bape-sta-clog-1-mens-copy-copy",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM701301_GRN_B.png?v=1790351403",
-  "tags": [
-   "26-08-18",
-   "26-12-09",
-   "AW26",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-men",
-   "Group: 1M70-191-301",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-09T15:55:11-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15611797897394",
@@ -4098,7 +4446,6 @@
   "sizes": [
    "8.5",
    "9",
-   "10",
    "11",
    "13"
   ],
@@ -4117,7 +4464,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-09T15:54:59-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15469649363122",
@@ -4148,7 +4495,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-09T15:36:25-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15611732132018",
@@ -4160,7 +4507,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "7",
    "8",
    "8.5",
    "10",
@@ -4182,7 +4528,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-09T15:07:00-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  },
  {
   "id": "us.bape.com:15611579662514",
@@ -4218,795 +4564,6 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-09T13:42:32-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15611580547250",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA MENS BLACK",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 325.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "7",
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "url": "https://us.bape.com/products/bape-sta-mens-copy-copy",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWK701334_BLK_A_EFE197E5-030D-4D39-9F00-491611CE5918_V2.jpg?v=1787245475",
-  "tags": [
-   "26-08-18",
-   "26-12-09",
-   "AW26",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-men",
-   "Group: 1M70-191-304",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-09T13:42:13-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:8438314631346",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO MINI SHOULDER BAG MENS",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 215.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/2k70-190-002",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SGK701002_BRW_A_1_V2.jpg?v=1796838161",
-  "tags": [
-   "200-300",
-   "2026BapeGiftGuide",
-   "25-03-07",
-   "AW26",
-   "babymilowishlist",
-   "brand-a-bathing-ape",
-   "category-accessories-bags",
-   "gender-men",
-   "goods",
-   "New"
-  ],
-  "publishedAt": "2026-12-09T12:44:50-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:7528709357746",
-  "brand": "A Bathing Ape",
-  "title": "ALL BABY MILO GIFT BOX",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 5.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/2i70-382-003",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002GDI703003_YEL_A_V2.jpg?v=1789419583",
-  "tags": [
-   "2026BapeGiftGuide",
-   "22-11-23",
-   "acc",
-   "babymilowishlist",
-   "brand-a-bathing-ape",
-   "category-accessories-other-accessories",
-   "gender-kids-and-baby",
-   "goods",
-   "taxed",
-   "under-100"
-  ],
-  "publishedAt": "2026-12-09T12:05:38-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15525247484082",
-  "brand": "A Bathing Ape",
-  "title": "MEGA CAMO FAUX FUR JACKET MENS",
-  "kind": "jacket",
-  "type": "JACKETS",
-  "price": 835.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "S",
-   "M",
-   "L"
-  ],
-  "url": "https://us.bape.com/products/1m80-141-304-wht",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001HJM801304_WHT_A.jpg?v=1796663587",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-20",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-jacket",
-   "COLD WEATHER ESSENTIALS",
-   "gender-men",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-07T16:14:30-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725295282",
-  "brand": "A Bathing Ape",
-  "title": "MILO SHARK CREWNECK SWEATSHIRT KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 225.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "110 (2-3 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-313-011-sax",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803011_SAX_A.jpg?v=1796411627",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-313-011",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:42-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725196978",
-  "brand": "A Bathing Ape",
-  "title": "MILO SHARK CREWNECK SWEATSHIRT KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 225.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-313-011-gra",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803011_GRA_A.jpg?v=1796411636",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-313-011",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:41-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725065906",
-  "brand": "A Bathing Ape",
-  "title": "MILO BUSY WORKS CREWNECK SWEATSHIRT KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 225.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-313-010-gra",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803010_GRA_A.jpg?v=1796411468",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:41-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536726212786",
-  "brand": "A Bathing Ape",
-  "title": "COLOR CAMO MILO SHARK ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/2m80-315-009-red",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM803009_RED_A.jpg?v=1796411044",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-cut-and-sewn",
-   "category-clothing-sweats",
-   "Color Camo",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-315-009",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:40-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536726048946",
-  "brand": "A Bathing Ape",
-  "title": "COLOR CAMO MILO SHARK ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/2m80-315-009-nvy",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM803009_NVY_A.jpg?v=1796411019",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-cut-and-sewn",
-   "category-clothing-sweats",
-   "Color Camo",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-315-009",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:40-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536724902066",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO RELAXED FIT HALF ZIP SWEATSHIRT KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 249.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-313-003-sax",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002SWM803003_SAX_A.jpg?v=1796411152",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:40-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725983410",
-  "brand": "A Bathing Ape",
-  "title": "TONAL MILOGRAM BANANA ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "110 (2-3 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-315-005-org",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM803005_ORG_A.jpg?v=1796410804",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-315-005",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:39-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725917874",
-  "brand": "A Bathing Ape",
-  "title": "TONAL MILOGRAM BANANA ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "110 (2-3 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-315-005-nvy",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM803005_NVY_A.jpg?v=1796410813",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-315-005",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:39-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725721266",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO DINOSAUR ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 259.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/2m80-315-002-blk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM803002_BLK_A.jpg?v=1796410631",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-315-002",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:38-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536724705458",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO FRIENDS ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "110 (2-3 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m70-315-002-yel",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM703002_YEL_A.jpg?v=1796410370",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M70-315-002",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:37-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536724508850",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO FRIENDS ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m70-315-002-sax",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM703002_SAX_A.jpg?v=1796410391",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M70-315-002",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:37-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536724377778",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO FRIENDS ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)",
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m70-315-002-grn",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM703002_GRN_A.jpg?v=1796410400",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M70-315-002",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:37-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536724607154",
-  "brand": "A Bathing Ape",
-  "title": "BABY MILO FRIENDS ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m70-315-002-wht",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002ZPM703002_WHT_A.jpg?v=1796410380",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M70-315-002",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:36-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536723984562",
-  "brand": "A Bathing Ape",
-  "title": "ABC CAMO SHARK ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/1m80-315-007-pnk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM803007_PNK_A.jpg?v=1796409269",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "ABC CAMO COLLECTION",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 1M80-315-007",
-   "KIDS ABC CAMO COLLECTION",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:35-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536723755186",
-  "brand": "A Bathing Ape",
-  "title": "ABC CAMO SHARK ZIP HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 285.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)"
-  ],
-  "url": "https://us.bape.com/products/1m80-315-007-grn",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001ZPM803007_GRN_A.jpg?v=1796409287",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-24",
-   "ABC CAMO COLLECTION",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 1M80-315-007",
-   "KIDS ABC CAMO COLLECTION",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:35-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725328050",
-  "brand": "A Bathing Ape",
-  "title": "ABC CAMO APE & MILO ONE POINT PULLOVER HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 249.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "130 (5-6 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-314-004-grn",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002PPM803004_GRN_A.jpg?v=1796408965",
-  "tags": [
-   "26-11-24",
-   "ABC CAMO COLLECTION",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-314-004",
-   "KIDS ABC CAMO COLLECTION",
-   "onepointcollection",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:34-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725590194",
-  "brand": "A Bathing Ape",
-  "title": "A TO Z PULLOVER HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 239.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "110 (2-3 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-314-005-nvy",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002PPM803005_NVY_A.jpg?v=1796408604",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-314-005",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:33-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536725557426",
-  "brand": "A Bathing Ape",
-  "title": "A TO Z PULLOVER HOODIE KIDS",
-  "kind": "hoodie",
-  "type": "CUT AND SEWN",
-  "price": 239.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "90 (9-12 month)",
-   "100 (1-2 yr old)",
-   "110 (2-3 yr old)",
-   "120 (4-5 yr old)",
-   "130 (5-6 yr old)"
-  ],
-  "url": "https://us.bape.com/products/2m80-314-005-gra",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/002PPM803005_GRA_A.jpg?v=1796408613",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-sweats",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 2M80-314-005",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:33-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15536723656882",
-  "brand": "A Bathing Ape",
-  "title": "BAPE FOOTBALL RELAXED FIT LS TEE KIDS",
-  "kind": "tee",
-  "type": "T-SHIRTS",
-  "price": 145.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "140 (7-9 yr old)"
-  ],
-  "url": "https://us.bape.com/products/1m80-311-005-grn",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001LTM803005_GRN_A.jpg?v=1796408154",
-  "tags": [
-   "26-11-24",
-   "AW26",
-   "brand-a-bathing-ape",
-   "category-clothing-t-shirt",
-   "GAMEDAY",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:28-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15444661600434",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA KIDS #1 KIDS",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 189.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "14",
-   "16",
-   "17",
-   "18",
-   "19"
-  ],
-  "url": "https://us.bape.com/products/1m80-391-301-pnk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM803301_PNK_B.png?v=1796407967",
-  "tags": [
-   "26-10-28",
-   "AW26",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 1M80-391-301",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:27-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15444661534898",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA KIDS #1 KIDS",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 189.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "14",
-   "15",
-   "16",
-   "17",
-   "18",
-   "19"
-  ],
-  "url": "https://us.bape.com/products/1m80-391-301-blu",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM803301_BLU_B.png?v=1796407889",
-  "tags": [
-   "26-10-28",
-   "AW26",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-kids",
-   "gender-kids-and-baby",
-   "Group: 1M80-391-301",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:27-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
- },
- {
-  "id": "us.bape.com:15546960117938",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA #7 M2 MENS",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 325.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "8",
-   "8.5",
-   "9",
-   "9.5",
-   "10",
-   "11"
-  ],
-  "url": "https://us.bape.com/products/1m80-191-323-blk",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM801323_BLK_B.png?v=1796405855",
-  "tags": [
-   "2026BapeGiftGuide",
-   "26-11-26",
-   "AW26",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "gender-men",
-   "Group: 1M80-191-323",
-   "New",
-   "Product Stitching"
-  ],
-  "publishedAt": "2026-12-05T11:00:26-05:00",
-  "checkedAt": "2026-12-24T22:50:07Z"
+  "checkedAt": "2026-12-29T14:57:55Z"
  }
 ]

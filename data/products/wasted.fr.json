@@ -1,5 +1,1398 @@
 [
  {
+  "id": "wasted.fr:11317069873489",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Fright",
+  "kind": "tee",
+  "type": "T-Shirt",
+  "price": 45.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XXS",
+   "S",
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/fright-t-shirt-faded-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/LOUP.jpg?v=1793889595",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-30",
+   "BF26-P4-30",
+   "category: SS26",
+   "category: T-Shirts",
+   "EA-BF26-CACHE",
+   "TeeSizing",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:37+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10387589169489",
+  "brand": "Wasted Paris",
+  "title": "Jean Casper Feeler",
+  "kind": "pants",
+  "type": "Bottom",
+  "price": 115.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26"
+  ],
+  "url": "https://wasted.fr/products/jean-casper-feeler-fw23-1",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/products/jean-casper-feeler-610557.jpg?v=1708488779",
+  "tags": [
+   "BF26-P1-65",
+   "BF26-P2-65",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "caspersizing",
+   "EA-BF26-CACHE",
+   "FW23",
+   "SS24",
+   "SS24P1",
+   "Tanguy: FW23",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:36+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:8669437526353",
+  "brand": "Wasted Paris",
+  "title": "Jean Casper Feeler",
+  "kind": "pants",
+  "type": "Bottom",
+  "price": 115.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26",
+   "28",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/jean-casper-feeler-1",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/products/jean-casper-feeler-394828.jpg?v=1708488778",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-40",
+   "BF26-P4-40",
+   "caspersizing",
+   "EA-BF26-CACHE",
+   "SS24",
+   "SS24P1",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:36+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10344913600849",
+  "brand": "Wasted Paris",
+  "title": "Hoodie Zip Boxy Chad",
+  "kind": "hoodie",
+  "type": "ZIP HOODIE",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XXS",
+   "XXL"
+  ],
+  "url": "https://wasted.fr/products/chad-boxy-zip-hoodie-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/hoodie-zip-boxy-chad-4562270.jpg?v=1757376507",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "HoodieSizing",
+   "op: EA_Winter Sale_0126",
+   "SMU10PB2",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:35+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:9046695477585",
+  "brand": "Wasted Paris",
+  "title": "Lunettes De Soleil Liam Kingdom",
+  "kind": "other",
+  "type": "Lunettes",
+  "price": 59.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/lunettes-de-soleil-liam-kingdom",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/lunettes-de-soleil-liam-kingdom-341491.jpg?v=1716409292",
+  "tags": [
+   "BF26-P1-75",
+   "BF26-P2-75",
+   "BF26-P3-75",
+   "BF26-P4-75",
+   "category: Accessoires",
+   "category: Accessoires/Lunettes",
+   "EA-BF26-CACHE",
+   "lunettes",
+   "SS24",
+   "SS24P2",
+   "ws27-archives",
+   "ws27-v1-80"
+  ],
+  "publishedAt": "2026-12-29T13:12:35+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10344914616657",
+  "brand": "Wasted Paris",
+  "title": "Hoodie Boxy Nether",
+  "kind": "hoodie",
+  "type": "HOODIE",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XXS",
+   "XXL"
+  ],
+  "url": "https://wasted.fr/products/nether-boxy-hoodie-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/hoodie-boxy-nether-4266124.jpg?v=1757376497",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "hoodieboxysizing",
+   "op: EA_Winter Sale_0126",
+   "SMU10PB2",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:34+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10344914092369",
+  "brand": "Wasted Paris",
+  "title": "Jogging Chad",
+  "kind": "other",
+  "type": "JOGGING",
+  "price": 85.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XXS",
+   "XS"
+  ],
+  "url": "https://wasted.fr/products/chad-jogging-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jogging-chad-8448314.jpg?v=1757376501",
+  "tags": [
+   "BF26-P1-75",
+   "BF26-P2-75",
+   "BF26-P3-75",
+   "BF26-P4-75",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "op: EA_Winter Sale_0126",
+   "SMU10PB2",
+   "ws27-archives",
+   "ws27-v1-80"
+  ],
+  "publishedAt": "2026-12-29T13:12:33+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10327320691025",
+  "brand": "Wasted Paris",
+  "title": "Pantalon Casper Corduroy Signature",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/corduroy-casper-pant-charcoal",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/pantalon-casper-corduroy-signature-9384476.jpg?v=1757376584",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "caspersizing",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "op: EA_Winter Sale_0126",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:33+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10211256467793",
+  "brand": "Wasted Paris",
+  "title": "Jean Rod Signature",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 125.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26"
+  ],
+  "url": "https://wasted.fr/products/signature-rod-pant-raw-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-rod-signature-2149394.jpg?v=1753724522",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-75",
+   "BF26-P4-75",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P1",
+   "op: EA_FW25P1",
+   "op: EA_Winter Sale_0126",
+   "sizechart: rodpant",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:32+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:9899422974289",
+  "brand": "Wasted Paris",
+  "title": "Jean Grant",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 119.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26"
+  ],
+  "url": "https://wasted.fr/products/jean-grant",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-grant-538541.jpg?v=1745978543",
+  "tags": [
+   "BF26-P1-65",
+   "BF26-P2-65",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P1",
+   "grantsizing",
+   "op: EA_FW25P1",
+   "op: EA_Winter Sale_0126",
+   "SS25",
+   "SS25P2",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:31+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:9899419107665",
+  "brand": "Wasted Paris",
+  "title": "Jean Manc",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/jean-manc",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-manc-896360.jpg?v=1745564417",
+  "tags": [
+   "BF26-P1-65",
+   "BF26-P2-65",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P1",
+   "mancsizing",
+   "op: EA_FW25P1",
+   "op: EA_Winter Sale_0126",
+   "SS25",
+   "SS25P2",
+   "ws27-archives",
+   "ws27-v1-70"
+  ],
+  "publishedAt": "2026-12-29T13:12:31+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10344913043793",
+  "brand": "Wasted Paris",
+  "title": "Face Warmer Authentic",
+  "kind": "other",
+  "type": "HEADWEAR",
+  "price": 35.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/authentic-face-warmer-white",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/face-warmer-authentic-4208203.jpg?v=1757376510",
+  "tags": [
+   "BF26-P1-75",
+   "BF26-P2-75",
+   "BF26-P3-75",
+   "BF26-P4-75",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "op: EA_Winter Sale_0126",
+   "SMU10PB2",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:30+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:11334694142289",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Orbro",
+  "kind": "tee",
+  "type": "T-Shirt",
+  "price": 39.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XXS",
+   "XS",
+   "L",
+   "XXL"
+  ],
+  "url": "https://wasted.fr/products/orbro-t-shirt-white",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/0001s_0000_ORBROT-SHIRT.jpg?v=1793977081",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-30",
+   "BF26-P4-30",
+   "category: T-Shirt",
+   "EA-BF26-CACHE",
+   "SMU11",
+   "SS26",
+   "TeeSizing",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:29+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10907957035345",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Posh Isolation x Terra86 x Wasted",
+  "kind": "tee",
+  "type": "T-SHIRT",
+  "price": 39.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S",
+   "M"
+  ],
+  "url": "https://wasted.fr/products/t-shirt-posh-isolation-x-terra86-x-wasted",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_336cea36-56c5-41c8-9a4a-0ed5c5ab0a6b.jpg?v=1782828885",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-30",
+   "BF26-P4-30",
+   "category: T-Shirt",
+   "EA-BF26-CACHE",
+   "Online_Exclusive",
+   "SS26",
+   "SS26P1",
+   "SS26P2",
+   "TeeSizing",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:29+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10327329407313",
+  "brand": "Wasted Paris",
+  "title": "Skate Tool Signature",
+  "kind": "other",
+  "type": "GOODIES",
+  "price": 25.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/signature-skate-tool-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/skate-tool-signature-6533968.jpg?v=1757376506",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "category: Accessoires/Goodies",
+   "EA-BF26-CACHE",
+   "FW25",
+   "FW25P2",
+   "GiftGuide25",
+   "op: EA_Winter Sale_0126",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:29+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602443112785",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Nevermind",
+  "kind": "tee",
+  "type": "T-SHIRT",
+  "price": 45.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/nevermind-t-shirt-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/t-shirt-nevermind-1687342.jpg?v=1770383559",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "SS26",
+   "SS26P1",
+   "TeeSizing",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:28+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736367567185",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Helheim",
+  "kind": "tee",
+  "type": "T-SHIRT",
+  "price": 39.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XS",
+   "S",
+   "M"
+  ],
+  "url": "https://wasted.fr/products/helheim-t-shirt-old-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/HELHEIM-T-SHIRT-CHARCOL.jpg?v=1775731397",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: T-Shirts",
+   "EA-BF26-CACHE",
+   "SS26",
+   "SS26P2",
+   "TeeSizing",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:27+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736358130001",
+  "brand": "Wasted Paris",
+  "title": "T-Shirt Mesh Boxy Cheetah",
+  "kind": "tee",
+  "type": "T-SHIRT",
+  "price": 55.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://wasted.fr/products/cheetah-mesh-boxy-t-shirt-olive-khaki-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/CHEETAH-MESH-BOXY-T-SHIRT-1.jpg?v=1775729264",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: T-Shirts",
+   "EA-BF26-CACHE",
+   "SS26",
+   "SS26P2",
+   "teeboxysizing",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:27+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736372547921",
+  "brand": "Wasted Paris",
+  "title": "Maillot de Football Sharp",
+  "kind": "tee",
+  "type": "T-SHIRT",
+  "price": 79.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://wasted.fr/products/sharp-football-jersey-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/SHARP-FOOTBALL-JERSEY-1.jpg?v=1775732240",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: T-Shirts",
+   "EA-BF26-CACHE",
+   "sizechart: SS26_FootballJersey",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:26+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736359047505",
+  "brand": "Wasted Paris",
+  "title": "Hoodie Zip Cheetah",
+  "kind": "hoodie",
+  "type": "HOODIE ZIP",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://wasted.fr/products/cheetah-zip-hoodie-old-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/CHEETAH-ZIP-HOODIE-1.jpg?v=1775730235",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "sizechart: SS26_BoxyZip",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:26+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736370876753",
+  "brand": "Wasted Paris",
+  "title": "Hoodie Zip Boxy Script",
+  "kind": "hoodie",
+  "type": "HOODIE ZIP",
+  "price": 99.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/script-boxy-zip-hoodie-ash-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/GREY.jpg?v=1779180028",
+  "tags": [
+   "BF26-P1-45",
+   "BF26-P2-45",
+   "BF26-P3-50",
+   "BF26-P4-50",
+   "category: Sweatshirts",
+   "EA-BF26-CACHE",
+   "hoodiezipbig",
+   "Online_Exclusive",
+   "sizechart: SS26_BoxyZip",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:25+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736365404497",
+  "brand": "Wasted Paris",
+  "title": "Short Hammer Selvedge",
+  "kind": "pants",
+  "type": "SHORT",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/hammer-selvedge-short-selvedge-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_2712984b-7a2c-402e-93b1-128fdd8fdd8a.jpg?v=1775730842",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Shorts",
+   "EA-BF26-CACHE",
+   "shorts",
+   "sizechart: SS26_Hammer",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:24+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10082368880977",
+  "brand": "Wasted Paris",
+  "title": "Short de Bain Trompe L'oeil",
+  "kind": "pants",
+  "type": "Short",
+  "price": 75.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/short-de-bain-trompe-loeil",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/short-de-bain-trompe-loeil-194213.jpg?v=1745564333",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-30",
+   "BF26-P4-30",
+   "category: Shorts",
+   "EA-BF26-CACHE",
+   "shorts",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:24+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736364880209",
+  "brand": "Wasted Paris",
+  "title": "Short Grant",
+  "kind": "pants",
+  "type": "SHORT",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/grant-short-faded-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_e73f82d1-231f-4ee4-b8f3-5318c734f84c.jpg?v=1775730670",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Shorts",
+   "EA-BF26-CACHE",
+   "shorts",
+   "sizechart: SS26_Grant",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:23+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736363536721",
+  "brand": "Wasted Paris",
+  "title": "Short Faded Casper",
+  "kind": "pants",
+  "type": "SHORT",
+  "price": 99.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "28",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/faded-casper-short-faded-brown",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_ad62a765-15c3-40f9-9d4a-a01cf4feb48f.jpg?v=1775730493",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Shorts",
+   "EA-BF26-CACHE",
+   "shorts",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:23+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736364290385",
+  "brand": "Wasted Paris",
+  "title": "Short Faded Casper",
+  "kind": "pants",
+  "type": "SHORT",
+  "price": 99.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/faded-casper-short-vintage-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_23bb7d41-7aae-4e47-b43e-6c30e17b7709.jpg?v=1775730569",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Shorts",
+   "EA-BF26-CACHE",
+   "shorts",
+   "sizechart: SS26_Casper",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:22+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736370319697",
+  "brand": "Wasted Paris",
+  "title": "Hoodie Zip Knit Loose Realm",
+  "kind": "hoodie",
+  "type": "SWEATER",
+  "price": 139.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/realm-full-zip-loose-sweater-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/REALM-FULL-ZIP-LOOSE-SWEATER-1.jpg?v=1775731937",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Pulls",
+   "category: Sweatshirts",
+   "EA-BF26-CACHE",
+   "hoodiezipbig",
+   "sizechart: SS26_BoxyZip",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:21+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602426728785",
+  "brand": "Wasted Paris",
+  "title": "Pull Lodestar",
+  "kind": "tee",
+  "type": "SWEATER",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/lodestar-sweater-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/pull-lodestar-8568716.jpg?v=1770383567",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_Sweater",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:21+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602550362449",
+  "brand": "Wasted Paris",
+  "title": "Track Pant Stronghold",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 109.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://wasted.fr/products/stronghold-track-pant-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/track-pant-stronghold-6442233.jpg?v=1770383491",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_StrongHoldTrac...",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:20+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602496065873",
+  "brand": "Wasted Paris",
+  "title": "Jean Sid Signature",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 89.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "32",
+   "34"
+  ],
+  "url": "https://wasted.fr/products/signature-sid-pant-faded-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-sid-signature-9325030.jpg?v=1770383533",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "jeans",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_Sid",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:19+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602420306257",
+  "brand": "Wasted Paris",
+  "title": "Pantalon Hammer",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 129.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26",
+   "28",
+   "30",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/hammer-pant-vintage-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/pantalon-hammer-1024296.jpg?v=1770383580",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_Hammer",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:19+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602487710033",
+  "brand": "Wasted Paris",
+  "title": "Jean Rod Signature",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 119.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/signature-rod-pant-light-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-rod-signature-4647280.jpg?v=1770383531",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "EA-BF26-CACHE",
+   "jeans",
+   "op: EA_Summer Sale_0626",
+   "sizechart: rodpant",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:18+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602458906961",
+  "brand": "Wasted Paris",
+  "title": "Jean Manc Ripped",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 125.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/ripped-manc-pant-faded-washed-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-manc-ripped-1347209.jpg?v=1770383557",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "mancsizing",
+   "op: EA_Summer Sale_0626",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:17+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602455040337",
+  "brand": "Wasted Paris",
+  "title": "Jean Manc Ripped",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 125.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "30",
+   "32",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/ripped-manc-pant-faded-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-manc-ripped-7647315.jpg?v=1770383561",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "mancsizing",
+   "op: EA_Summer Sale_0626",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:17+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10608223879505",
+  "brand": "Wasted Paris",
+  "title": "Jean Casper Paint Trompe L'oeil",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 129.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "26",
+   "28",
+   "30",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/jean-casper-paint-trompe-loeil",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-casper-paint-trompe-loeil-1818058.jpg?v=1770383432",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "caspersizing",
+   "EA-BF26-CACHE",
+   "jeans",
+   "op: EA_Summer Sale_0626",
+   "SMU11D1",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:16+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602615538001",
+  "brand": "Wasted Paris",
+  "title": "Jean Grant Trompe L'oeil",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 129.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "28",
+   "32",
+   "34",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/trompe-loeil-grant-pant-faded-grey",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-grant-trompe-loeil-9677801.jpg?v=1770383436",
+  "tags": [
+   "BF26-P1-70",
+   "BF26-P2-70",
+   "BF26-P3-70",
+   "BF26-P4-70",
+   "EA-BF26-CACHE",
+   "grantsizing",
+   "jeans",
+   "op: EA_Summer Sale_0626",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-75"
+  ],
+  "publishedAt": "2026-12-29T13:12:16+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:11244354502993",
+  "brand": "Wasted Paris",
+  "title": "Jean Casper Effect Washed Blue",
+  "kind": "pants",
+  "type": "Bottom",
+  "price": 119.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "28",
+   "32",
+   "36"
+  ],
+  "url": "https://wasted.fr/products/jean-casper-effect-washed-blue",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jeancaspereffectwashedblue4.webp?v=1792050734",
+  "tags": [
+   "BF26-P1-30",
+   "BF26-P2-30",
+   "BF26-P3-30",
+   "BF26-P4-30",
+   "caspersizing",
+   "category: Pantalons",
+   "EA-BF26-CACHE",
+   "SMU11",
+   "SS26",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:15+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10749433086289",
+  "brand": "Wasted Paris",
+  "title": "Jacket Peyton",
+  "kind": "jacket",
+  "type": "JACKET",
+  "price": 249.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "url": "https://wasted.fr/products/jacket-peyton-wasted",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/STRONGHOLD-TRACK-JACKET-1.jpg?v=1776871495",
+  "tags": [
+   "BF26-P1-50",
+   "BF26-P2-50",
+   "BF26-P3-60",
+   "BF26-P4-60",
+   "EA-BF26-CACHE",
+   "Online_Exclusive",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_Peyton_Jacket",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-60"
+  ],
+  "publishedAt": "2026-12-29T13:12:14+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602472898897",
+  "brand": "Wasted Paris",
+  "title": "Jean Barrett Signature",
+  "kind": "pants",
+  "type": "PANTS",
+  "price": 99.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "24",
+   "26"
+  ],
+  "url": "https://wasted.fr/products/signature-barrett-pant-vintage-black",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/jean-barrett-signature-5622840.jpg?v=1770383531",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "sizechart: SS26_Barrett",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:14+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10602560258385",
+  "brand": "Wasted Paris",
+  "title": "Casquette Track Swarm",
+  "kind": "other",
+  "type": "HAT",
+  "price": 39.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/swarm-track-cap-black-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/casquette-track-swarm-5851076.jpg?v=1770383466",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "op: EA_Summer Sale_0626",
+   "SS26",
+   "SS26P1",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:13+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736356589905",
+  "brand": "Wasted Paris",
+  "title": "Casquette Cheetah",
+  "kind": "other",
+  "type": "HAT",
+  "price": 45.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/cheetah-cap-olive-khaki-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_719ec6dd-648f-42b3-9b70-53cccaf61551.jpg?v=1775728961",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "EA-BF26-CACHE",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:12+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736376316241",
+  "brand": "Wasted Paris",
+  "title": "Collier Splinter",
+  "kind": "other",
+  "type": "JEWELRY",
+  "price": 59.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/splinter-necklace-silver",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/FRONT_525f66ff-25af-4a6d-8295-aea46e06d91f.jpg?v=1776073159",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Accessoires",
+   "category: Accessoires/Bijoux",
+   "EA-BF26-CACHE",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:12:11+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
+  "id": "wasted.fr:10736376119633",
+  "brand": "Wasted Paris",
+  "title": "Bracelet Splinter",
+  "kind": "other",
+  "type": "JEWELRY",
+  "price": 49.0,
+  "compareAt": null,
+  "currency": "EUR",
+  "sizes": [
+   "O/S"
+  ],
+  "url": "https://wasted.fr/products/splinter-bracelet-silver",
+  "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/SPLINTER_BRACELET_NEW.jpg?v=1777988340",
+  "tags": [
+   "BF26-P1-60",
+   "BF26-P2-60",
+   "BF26-P3-65",
+   "BF26-P4-65",
+   "category: Accessoires",
+   "category: Accessoires/Bijoux",
+   "EA-BF26-CACHE",
+   "SS26",
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
+  ],
+  "publishedAt": "2026-12-29T13:11:20+01:00",
+  "checkedAt": "2026-12-29T15:05:26Z"
+ },
+ {
   "id": "wasted.fr:10627485172049",
   "brand": "Wasted Paris",
   "title": "Trucker Jacket Nifty",
@@ -26,15 +1419,15 @@
    "cadeau-bd-400",
    "category: Archive",
    "category: Archive/Outerwear",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "op: EA_Summer Sale_0626",
    "sizechart: SS26_Trucker Jacket",
    "SS26",
-   "SS26P1"
+   "SS26P1",
+   "ws27-archives"
   ],
   "publishedAt": "2026-12-24T22:22:06+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736353804625",
@@ -62,14 +1455,15 @@
    "cadeau-bd-400",
    "category: Archive",
    "category: Archive/Outerwear",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "sizechart: SS26_Trucker Jacket",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-60"
   ],
   "publishedAt": "2026-12-24T22:22:04+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736375529809",
@@ -98,14 +1492,14 @@
    "category: Archive",
    "category: Archive/T-shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:22:03+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736374972753",
@@ -133,14 +1527,14 @@
    "category: Archive",
    "category: Archive/T-shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:22:01+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736372187473",
@@ -169,14 +1563,14 @@
    "category: Archive",
    "category: Archive/T-Shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:22:00+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736371630417",
@@ -205,14 +1599,14 @@
    "category: Archive",
    "category: Archive/T-Shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:21:58+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736363110737",
@@ -242,14 +1636,14 @@
    "category: Archive",
    "category: Archive/T-Shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:21:57+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736362651985",
@@ -279,14 +1673,14 @@
    "category: Archive",
    "category: Archive/T-Shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:21:55+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736360915281",
@@ -316,14 +1710,14 @@
    "category: Archive",
    "category: Archive/T-shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:21:54+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736360456529",
@@ -353,14 +1747,14 @@
    "category: Archive",
    "category: Archive/T-shirts",
    "category: T-Shirts",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "Online_Exclusive",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "TeeSizing"
   ],
   "publishedAt": "2026-12-24T22:21:52+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11244336152913",
@@ -391,7 +1785,7 @@
    "EA-BF26-CACHE"
   ],
   "publishedAt": "2026-12-24T22:21:51+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11244286083409",
@@ -424,7 +1818,7 @@
    "SMU10PB1"
   ],
   "publishedAt": "2026-12-24T22:21:49+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10736370745681",
@@ -451,13 +1845,14 @@
    "category: Archive",
    "category: Archive/Accessoires",
    "category: Archive/Accessoires/Headwear",
-   "discount: 60off",
    "EA-BF26-CACHE",
    "SS26",
-   "SS26P2"
+   "SS26P2",
+   "ws27-archives",
+   "ws27-v1-65"
   ],
   "publishedAt": "2026-12-24T22:21:47+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:8903311032657",
@@ -486,12 +1881,12 @@
    "category: Archive",
    "category: Archive/Accessoires",
    "category: Archive/Accessoires/Headwear",
-   "discount: 60off",
    "EA-BF26-CACHE",
-   "headpub"
+   "headpub",
+   "homme"
   ],
   "publishedAt": "2026-12-24T22:21:47+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:8903980187985",
@@ -519,13 +1914,13 @@
    "category: Archive",
    "category: Archive/Accessoires",
    "category: Archive/Accessoires/Bijoux",
-   "discount: 70off",
    "EA-BF26-CACHE",
    "op: EA_Summer Sale_0625",
-   "op: Summer Sale_0625"
+   "op: Summer Sale_0625",
+   "SS25"
   ],
   "publishedAt": "2026-12-24T22:21:46+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998102884689",
@@ -563,7 +1958,7 @@
    "SS27P1"
   ],
   "publishedAt": "2026-12-23T17:03:45+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998102032721",
@@ -601,7 +1996,7 @@
    "SS27P1"
   ],
   "publishedAt": "2026-12-23T17:03:41+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998110978385",
@@ -638,7 +2033,7 @@
    "SS27"
   ],
   "publishedAt": "2026-12-23T17:01:05+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:9262686470481",
@@ -667,12 +2062,12 @@
    "category: Archive",
    "category: Archive/Accessoires",
    "category: Archive/Accessoires/Bijoux",
-   "Channable",
-   "discount: 60off",
-   "EA-BF26-CACHE"
+   "EA-BF26-CACHE",
+   "FW24",
+   "FW24P1"
   ],
   "publishedAt": "2026-12-23T12:35:44+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998095642961",
@@ -696,10 +2091,11 @@
    "FW26",
    "FW26P1",
    "FW26P2",
-   "ws27-fc-20"
+   "ws27-fc-20",
+   "ws27-v1-10"
   ],
   "publishedAt": "2026-12-22T10:47:41+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998087876945",
@@ -723,10 +2119,11 @@
    "FW26",
    "FW26P1",
    "FW26P2",
-   "ws27-fc-20"
+   "ws27-fc-20",
+   "ws27-v1-10"
   ],
   "publishedAt": "2026-12-22T10:47:23+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264926974289",
@@ -750,7 +2147,7 @@
    "FW26P2"
   ],
   "publishedAt": "2026-12-21T12:45:52+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:9849086673233",
@@ -776,7 +2173,7 @@
    "Gift Guide 2026"
   ],
   "publishedAt": "2026-12-16T16:12:43+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:8876384551249",
@@ -800,7 +2197,7 @@
    "Gift Guide 2026"
   ],
   "publishedAt": "2026-12-04T17:54:42+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264920322385",
@@ -827,10 +2224,11 @@
    "discount: 50off",
    "FW26",
    "FW26P2",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-12-03T18:15:23+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998108520785",
@@ -857,10 +2255,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-12-03T13:19:52+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10602583163217",
@@ -894,7 +2293,7 @@
    "SS26P1"
   ],
   "publishedAt": "2026-11-13T10:19:28+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334697353553",
@@ -928,7 +2327,7 @@
    "FW26P2"
   ],
   "publishedAt": "2026-11-10T16:01:30+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334695518545",
@@ -962,7 +2361,7 @@
    "FW26P2"
   ],
   "publishedAt": "2026-11-10T16:01:29+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334693028177",
@@ -1000,7 +2399,7 @@
    "SMU12"
   ],
   "publishedAt": "2026-11-10T16:01:28+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334691946833",
@@ -1035,7 +2434,7 @@
    "FW26P2"
   ],
   "publishedAt": "2026-11-10T16:01:28+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334690013521",
@@ -1069,7 +2468,7 @@
    "SMU12"
   ],
   "publishedAt": "2026-11-10T16:01:27+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11334685000017",
@@ -1104,7 +2503,7 @@
    "sizechart: SS26_Sweater"
   ],
   "publishedAt": "2026-11-10T16:01:24+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264927269201",
@@ -1133,10 +2532,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-30T21:02:01+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264908624209",
@@ -1166,7 +2566,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-30T17:16:38+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264914162001",
@@ -1199,7 +2599,7 @@
    "ws27-fc-40"
   ],
   "publishedAt": "2026-10-29T15:00:01+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264927859025",
@@ -1228,10 +2628,11 @@
    "discount: 50off",
    "FW26",
    "FW26P2",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-28T19:28:33+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264929104209",
@@ -1266,7 +2667,7 @@
    "ws27-fc-40"
   ],
   "publishedAt": "2026-10-22T13:24:44+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264928743761",
@@ -1298,10 +2699,11 @@
    "discount: 50off",
    "FW26",
    "FW26P2",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:43+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264928317777",
@@ -1331,10 +2733,11 @@
    "discount: 50off",
    "FW26",
    "FW26P2",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:43+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264926384465",
@@ -1368,7 +2771,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:42+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264925892945",
@@ -1398,10 +2801,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:42+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264925499729",
@@ -1429,10 +2833,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_Bombers",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:41+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264924680529",
@@ -1462,10 +2867,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "TeeSizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:41+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264924352849",
@@ -1495,7 +2901,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:40+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264923959633",
@@ -1524,10 +2930,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "puffer25sizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:40+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264923599185",
@@ -1555,10 +2962,11 @@
    "FW26",
    "FW26P2",
    "Gift Guide 2026",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:39+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264923304273",
@@ -1584,10 +2992,11 @@
    "FW26",
    "FW26P2",
    "Gift Guide 2026",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:38+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264923042129",
@@ -1613,10 +3022,11 @@
    "FW26",
    "FW26P2",
    "Gift Guide 2026",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:37+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264922747217",
@@ -1646,7 +3056,7 @@
    "ws27-fc-40"
   ],
   "publishedAt": "2026-10-22T13:24:37+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264922059089",
@@ -1675,10 +3085,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:36+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264921600337",
@@ -1707,10 +3118,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:35+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264921141585",
@@ -1741,7 +3153,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:35+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264920584529",
@@ -1768,7 +3180,7 @@
    "sizechart: T-ShirtLS_26"
   ],
   "publishedAt": "2026-10-22T13:24:34+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264919863633",
@@ -1800,7 +3212,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:34+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264919470417",
@@ -1827,7 +3239,7 @@
    "sizechart: T-ShirtLS_26"
   ],
   "publishedAt": "2026-10-22T13:24:33+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264918815057",
@@ -1859,7 +3271,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:32+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264918389073",
@@ -1889,10 +3301,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "trackjacketsizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:32+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264917471569",
@@ -1921,10 +3334,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:31+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264917078353",
@@ -1952,10 +3366,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:30+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264916685137",
@@ -1984,10 +3399,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "sizechart: ShelterJacket_26",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:30+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264916259153",
@@ -2018,10 +3434,11 @@
    "FW26",
    "FW26P2",
    "hoodieboxysizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:29+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264915800401",
@@ -2050,7 +3467,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:28+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264915439953",
@@ -2080,7 +3497,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:28+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264914850129",
@@ -2111,7 +3528,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:27+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264913408337",
@@ -2126,8 +3543,7 @@
    "24",
    "26",
    "32",
-   "34",
-   "36"
+   "34"
   ],
   "url": "https://wasted.fr/products/corduroy-rod-pant-faded-black",
   "image": "https://cdn.shopify.com/s/files/1/0257/4952/0477/files/1_623b556a-4993-4f57-aa2c-5f876d8ff529.jpg?v=1792594753",
@@ -2143,7 +3559,7 @@
    "sizechart: rodpant"
   ],
   "publishedAt": "2026-10-22T13:24:27+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264912654673",
@@ -2175,7 +3591,7 @@
    "ws27-fc-20"
   ],
   "publishedAt": "2026-10-22T13:24:26+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264911933777",
@@ -2207,7 +3623,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:25+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264911343953",
@@ -2235,10 +3651,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_Sweater",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-10-22T13:24:25+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264910688593",
@@ -2268,7 +3685,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:24+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264909672785",
@@ -2296,10 +3713,11 @@
    "FW26",
    "FW26P2",
    "mancsizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:24+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264909246801",
@@ -2326,10 +3744,11 @@
    "FW26",
    "FW26P2",
    "Gift Guide 2026",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:23+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264907903313",
@@ -2360,10 +3779,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "hoodieboxysizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:23+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264907116881",
@@ -2392,10 +3812,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:22+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264906428753",
@@ -2426,10 +3847,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-10-22T13:24:21+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264905675089",
@@ -2458,10 +3880,11 @@
    "discount: 50off",
    "FW26",
    "FW26P2",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:21+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264904855889",
@@ -2493,7 +3916,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:20+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264904298833",
@@ -2524,7 +3947,7 @@
    "ws27-fc-30"
   ],
   "publishedAt": "2026-10-22T13:24:20+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264903512401",
@@ -2552,10 +3975,11 @@
    "FW26",
    "FW26P2",
    "sizechart: T-ShirtLS_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:19+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264903119185",
@@ -2585,10 +4009,11 @@
    "FW26P2",
    "Gift Guide 2026",
    "sizechart: jogging_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-10-22T13:24:19+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264902693201",
@@ -2617,10 +4042,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-10-22T13:24:18+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264902365521",
@@ -2650,10 +4076,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-10-22T13:24:17+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264902005073",
@@ -2681,10 +4108,11 @@
    "FW26",
    "FW26P2",
    "sizechart: SS26_Bombers",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-10-22T13:24:17+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11264901513553",
@@ -2713,10 +4141,11 @@
    "FW26",
    "FW26P2",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-10-22T13:24:16+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998113010001",
@@ -2754,7 +4183,7 @@
    "ws27-fc-50"
   ],
   "publishedAt": "2026-09-29T16:32:12+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998090006865",
@@ -2792,7 +4221,7 @@
    "ws27-fc-70"
   ],
   "publishedAt": "2026-09-29T16:30:28+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11118838186321",
@@ -2829,7 +4258,7 @@
    "TeeSizing"
   ],
   "publishedAt": "2026-09-18T10:47:55+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:11118852899153",
@@ -2860,7 +4289,7 @@
    "SMU12D1"
   ],
   "publishedAt": "2026-09-18T10:46:01+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998091448657",
@@ -2890,10 +4319,11 @@
    "FW26P1",
    "nouveautes",
    "sizechart: T-ShirtLS_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-14T10:36:02+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998085845329",
@@ -2931,7 +4361,7 @@
    "ws27-fc-60"
   ],
   "publishedAt": "2026-09-14T10:35:18+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998106095953",
@@ -2960,10 +4390,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-70"
+   "ws27-fc-70",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-09-14T10:34:17+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998106784081",
@@ -2992,10 +4423,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-14T10:33:51+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998109110609",
@@ -3024,10 +4456,11 @@
    "FW26",
    "FW26P1",
    "sizechart: jogging_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-10T16:42:15+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998088663377",
@@ -3054,7 +4487,7 @@
    "sizechart: T-ShirtLS_26"
   ],
   "publishedAt": "2026-09-10T16:41:27+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998117466449",
@@ -3083,10 +4516,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-10T16:40:44+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998116647249",
@@ -3120,10 +4554,11 @@
    "FW26P1",
    "hoodieboxysizing",
    "nouveautes",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-09-10T16:38:44+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998116122961",
@@ -3156,10 +4591,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-30"
+   "ws27-fc-30",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-09-10T16:37:41+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998115008849",
@@ -3186,10 +4622,11 @@
    "FW26",
    "FW26P1",
    "teeagesizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-10T16:36:58+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998115598673",
@@ -3223,10 +4660,11 @@
    "FW26P1",
    "Gift Guide 2026",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-10T16:33:02+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998090924369",
@@ -3253,10 +4691,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-09-08T17:38:22+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998084862289",
@@ -3283,10 +4722,11 @@
    "FW26P1",
    "Online_Exclusive",
    "sizechart: SS26_Varsity Jacket",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-09-08T17:38:18+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998085583185",
@@ -3315,10 +4755,11 @@
    "FW26",
    "FW26P1",
    "teeboxysizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-28T12:38:25+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998139421009",
@@ -3347,10 +4788,11 @@
    "FW26P1",
    "Gift Guide 2026",
    "sizechart: ShelterJacket_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-28T12:22:36+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998138765649",
@@ -3381,10 +4823,11 @@
    "nouveautes",
    "Online_Exclusive",
    "sizechart: ShelterJacket_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-28T12:22:32+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998109798737",
@@ -3410,10 +4853,11 @@
    "FW26",
    "FW26P1",
    "Gift Guide 2026",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-28T12:19:15+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998128116049",
@@ -3442,10 +4886,11 @@
    "FW26P1",
    "Online_Exclusive",
    "sizechart: TrenchCoatSwarm_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-28T11:25:44+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998130999633",
@@ -3476,10 +4921,11 @@
    "FW26",
    "FW26P1",
    "grantsizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:51:28+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998132048209",
@@ -3510,10 +4956,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:51:15+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998128607569",
@@ -3546,10 +4993,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-30"
+   "ws27-fc-30",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-08-25T10:35:12+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998099149137",
@@ -3578,10 +5026,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:34:40+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998127460689",
@@ -3611,10 +5060,11 @@
    "FW26P1",
    "nouveautes",
    "TeeSizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:34:22+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998130442577",
@@ -3643,10 +5093,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:33:58+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998096691537",
@@ -3675,10 +5126,11 @@
    "FW26",
    "FW26P1",
    "ringerteesizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-25T10:30:16+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998112387409",
@@ -3708,10 +5160,11 @@
    "FW26P1",
    "nouveautes",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:29:03+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998129754449",
@@ -3742,7 +5195,7 @@
    "TeeSizing"
   ],
   "publishedAt": "2026-08-25T10:28:01+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998141583697",
@@ -3775,10 +5228,11 @@
    "FW26",
    "FW26P1",
    "sizechart: hoodiezipstraight_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-25T10:22:54+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998140469585",
@@ -3807,10 +5261,11 @@
    "FW26",
    "FW26P1",
    "sizechart: tshirtWMN_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-25T10:22:20+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998098329937",
@@ -3839,10 +5294,11 @@
    "FW26",
    "FW26P1",
    "teeboxysizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-25T10:21:15+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998105178449",
@@ -3871,10 +5327,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-21T11:42:20+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998111535441",
@@ -3903,10 +5360,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-21T11:34:48+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998094037329",
@@ -3935,10 +5393,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-21T11:34:31+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998094856529",
@@ -3967,10 +5426,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-21T11:33:29+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998104326481",
@@ -3999,10 +5459,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-21T11:32:57+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998088204625",
@@ -4031,10 +5492,11 @@
    "FW26",
    "FW26P1",
    "TeeSizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-21T11:32:20+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998110257489",
@@ -4060,10 +5522,11 @@
    "FW26",
    "FW26P1",
    "Gift Guide 2026",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-19T11:13:32+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998131687761",
@@ -4096,10 +5559,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_Trucker Jacket",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-19T11:12:50+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998114287953",
@@ -4129,10 +5593,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-18T17:46:36+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998117990737",
@@ -4167,10 +5632,11 @@
    "FW26P1",
    "nouveautes",
    "sizechart: SS26_Barrett",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-18T17:23:18+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998118613329",
@@ -4204,10 +5670,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_Barrett",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-18T17:22:10+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998090563921",
@@ -4244,7 +5711,7 @@
    "ws27-fc-60"
   ],
   "publishedAt": "2026-08-18T17:08:02+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998126870865",
@@ -4277,7 +5744,7 @@
    "mancsizing"
   ],
   "publishedAt": "2026-08-18T16:39:46+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998087319889",
@@ -4305,10 +5772,11 @@
    "FW26",
    "FW26P1",
    "trackpantsizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-17T16:30:12+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998120841553",
@@ -4340,10 +5808,11 @@
    "FW26",
    "FW26P1",
    "Gift Guide 2026",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-17T16:29:52+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998087024977",
@@ -4372,10 +5841,11 @@
    "FW26",
    "FW26P1",
    "trackjacketsizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-17T16:28:35+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998086304081",
@@ -4412,7 +5882,7 @@
    "ws27-fc-50"
   ],
   "publishedAt": "2026-08-17T16:27:22+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998140961105",
@@ -4439,10 +5909,11 @@
    "FW26",
    "FW26P1",
    "sizechart: T-ShirtLS_26",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-17T16:25:09+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998113665361",
@@ -4471,7 +5942,7 @@
    "sizechart: poloscript_LS_26"
   ],
   "publishedAt": "2026-08-17T16:24:31+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998089744721",
@@ -4496,10 +5967,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-17T16:23:29+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998103736657",
@@ -4527,10 +5999,11 @@
    "FW26P1",
    "Online_Exclusive",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-17T16:23:02+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998122053969",
@@ -4563,10 +6036,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_Windbreaker",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-17T16:21:44+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998086631761",
@@ -4594,10 +6068,11 @@
    "FW26",
    "FW26P1",
    "sizechart: shirt_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-17T16:21:08+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998085288273",
@@ -4625,10 +6100,11 @@
    "FW26P1",
    "Online_Exclusive",
    "teeagesizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-17T16:20:29+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998136144209",
@@ -4658,10 +6134,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_Hammer",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-13T19:17:33+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998092398929",
@@ -4699,7 +6176,7 @@
    "nouveautes"
   ],
   "publishedAt": "2026-08-13T19:15:25+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998089187665",
@@ -4728,10 +6205,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_BoxyZip",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-13T19:14:21+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998125723985",
@@ -4760,7 +6238,7 @@
    "teeagesizing"
   ],
   "publishedAt": "2026-08-13T19:12:08+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998119694673",
@@ -4789,10 +6267,11 @@
    "FW26",
    "FW26P1",
    "sizechart: SS26_CheetahCardigan",
-   "ws27-fc-30"
+   "ws27-fc-30",
+   "ws27-v1-20"
   ],
   "publishedAt": "2026-08-13T19:11:58+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998119399761",
@@ -4818,10 +6297,11 @@
    "FW26",
    "FW26P1",
    "Gift Guide 2026",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-13T19:11:55+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998097379665",
@@ -4849,10 +6329,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-13T19:11:49+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998134440273",
@@ -4883,10 +6364,11 @@
    "Gift Guide 2026",
    "hoodieboxysizing",
    "nouveautes",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:46:19+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998119072081",
@@ -4911,10 +6393,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-12T16:31:55+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998107537745",
@@ -4939,10 +6422,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:31:51+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998138274129",
@@ -4971,10 +6455,11 @@
    "FW26",
    "FW26P1",
    "sizechart: jogging_26",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:29:48+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998137520465",
@@ -5003,10 +6488,11 @@
    "FW26",
    "FW26P1",
    "sizechart: jogging_26",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-12T16:29:43+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998136865105",
@@ -5035,10 +6521,11 @@
    "FW26",
    "FW26P1",
    "sizechart: jogging_26",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:29:40+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998135750993",
@@ -5067,10 +6554,11 @@
    "FW26",
    "FW26P1",
    "teeboxysizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-12T16:29:36+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998135062865",
@@ -5099,10 +6587,11 @@
    "FW26",
    "FW26P1",
    "teeboxysizing",
-   "ws27-fc-50"
+   "ws27-fc-50",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:29:34+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998133621073",
@@ -5130,10 +6619,11 @@
    "FW26P1",
    "Gift Guide 2026",
    "hoodieboxysizing",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-12T16:29:30+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998133096785",
@@ -5163,10 +6653,11 @@
    "FW26P1",
    "Gift Guide 2026",
    "hoodieboxysizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-40"
   ],
   "publishedAt": "2026-08-12T16:29:27+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998132605265",
@@ -5195,10 +6686,11 @@
    "discount: 50off",
    "FW26",
    "FW26P1",
-   "ws27-fc-40"
+   "ws27-fc-40",
+   "ws27-v1-30"
   ],
   "publishedAt": "2026-08-12T16:29:23+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998126346577",
@@ -5228,10 +6720,11 @@
    "FW26P1",
    "nouveautes",
    "TeeSizing",
-   "ws27-fc-60"
+   "ws27-fc-60",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-12T16:29:19+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998121464145",
@@ -5259,7 +6752,7 @@
    "Gift Guide 2026"
   ],
   "publishedAt": "2026-08-12T16:29:16+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998121234769",
@@ -5287,7 +6780,7 @@
    "Gift Guide 2026"
   ],
   "publishedAt": "2026-08-12T16:29:13+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998101016913",
@@ -5321,7 +6814,7 @@
    "mancsizing"
   ],
   "publishedAt": "2026-08-12T16:29:02+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10211253354833",
@@ -5355,7 +6848,7 @@
    "Gift Guide 2026"
   ],
   "publishedAt": "2026-08-12T16:28:54+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10017373487441",
@@ -5391,7 +6884,7 @@
    "SS25P2"
   ],
   "publishedAt": "2026-08-12T16:02:16+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10998125232465",
@@ -5422,10 +6915,11 @@
    "FW26P1",
    "hoodieboxysizing",
    "nouveautes",
-   "ws27-fc-70"
+   "ws27-fc-70",
+   "ws27-v1-50"
   ],
   "publishedAt": "2026-08-12T13:04:25+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10211262988625",
@@ -5459,7 +6953,7 @@
    "FW25P1"
   ],
   "publishedAt": "2026-08-04T12:59:55+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10757332205905",
@@ -5482,7 +6976,7 @@
    "SS26P1"
   ],
   "publishedAt": "2026-04-23T10:48:48+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10211251421521",
@@ -5516,7 +7010,7 @@
    "FW26P1"
   ],
   "publishedAt": "2026-02-06T12:28:10+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10602410213713",
@@ -5552,7 +7046,7 @@
    "SS26P1"
   ],
   "publishedAt": "2026-02-06T12:27:34+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:10602442162513",
@@ -5583,7 +7077,7 @@
    "SS26P1"
   ],
   "publishedAt": "2026-02-06T12:27:12+01:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:9251255484753",
@@ -5622,7 +7116,7 @@
    "SS25P1"
   ],
   "publishedAt": "2025-07-25T15:29:11+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:9251252699473",
@@ -5660,7 +7154,7 @@
    "SS25P1"
   ],
   "publishedAt": "2024-07-18T13:01:16+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  },
  {
   "id": "wasted.fr:9251242344785",
@@ -5692,6 +7186,6 @@
    "SS25P1"
   ],
   "publishedAt": "2024-07-18T13:01:15+02:00",
-  "checkedAt": "2026-12-24T22:58:27Z"
+  "checkedAt": "2026-12-29T15:05:26Z"
  }
 ]

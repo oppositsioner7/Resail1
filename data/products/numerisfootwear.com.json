@@ -1,24 +1,29 @@
 [
  {
-  "id": "numerisfootwear.com:15701486436736",
+  "id": "numerisfootwear.com:15824259580288",
   "brand": "NUMERIŚ",
-  "title": "Eclipse - Paint Drip White",
+  "title": "Atelier - 5th Anniversary",
   "kind": "sneaker",
   "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
+  "price": 195.0,
+  "compareAt": null,
   "currency": "GBP",
   "sizes": [
-   "11"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
   ],
-  "url": "https://numerisfootwear.com/products/eclipse-paint-drip-white",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/paintside_4da149cc-9747-4b25-9793-13eb2aa78d5e.jpg?v=1783350598",
+  "url": "https://numerisfootwear.com/products/atelier-5th-anniversary",
+  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/smaller5th.jpg?v=1790152252",
   "tags": [
-   "50off",
-   "Summer_Collection"
+   "_alt_atelier"
   ],
-  "publishedAt": "2026-12-21T15:00:30+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "publishedAt": "2026-12-25T09:14:11+00:00",
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15213752025472",
@@ -37,7 +42,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/BEIGESIDEREDONE2.jpg?v=1761903786",
   "tags": [],
   "publishedAt": "2026-12-21T15:00:28+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15769421709696",
@@ -62,29 +67,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T15:00:26+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:14671450472832",
-  "brand": "NUMERIŚ",
-  "title": "Signet - Candy Floss",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-candy-floss",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/CANDY.jpg?v=1761903776",
-  "tags": [
-   "50off",
-   "_alt_signet",
-   "EU_Huboo_NL"
-  ],
-  "publishedAt": "2026-12-21T15:00:06+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:14611560071552",
@@ -105,28 +88,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T15:00:04+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15206826541440",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Acrylic Black High",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "6"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-acrylic-black-high",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/hiside_7735ee47-dfcf-47f3-8c5e-60cc6514cdfe.jpg?v=1761903782",
-  "tags": [
-   "50off",
-   "_outlet_50"
-  ],
-  "publishedAt": "2026-12-21T15:00:01+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15508134986112",
@@ -146,7 +108,7 @@
    "50off"
   ],
   "publishedAt": "2026-12-21T15:00:00+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15107936321920",
@@ -168,7 +130,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:59:54+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513329467776",
@@ -189,28 +151,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:52+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:14671458599296",
-  "brand": "NUMERIŚ",
-  "title": "Chateau - Noir",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 68.0,
-  "compareAt": 170.0,
-  "currency": "GBP",
-  "sizes": [
-   "9"
-  ],
-  "url": "https://numerisfootwear.com/products/chateau-noir",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/BLACKSIDE.jpg?v=1761903775",
-  "tags": [
-   "50off",
-   "_outlet_50"
-  ],
-  "publishedAt": "2026-12-21T14:59:49+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:14671450669440",
@@ -232,49 +173,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:59:48+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:14860339708288",
-  "brand": "NUMERIŚ",
-  "title": "Signet - Almond",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/signet-almond",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/almond.jpg?v=1761903771",
-  "tags": [
-   "50off",
-   "_outlet_35"
-  ],
-  "publishedAt": "2026-12-21T14:59:46+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15206829818240",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Thrashed Denim High",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-thrashed-denim-high",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/thrashedhiside.jpg?v=1761903782",
-  "tags": [
-   "50off",
-   "_outlet_50"
-  ],
-  "publishedAt": "2026-12-21T14:59:43+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15716234527104",
@@ -295,7 +194,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:41+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15773941727616",
@@ -315,7 +214,7 @@
    "50off"
   ],
   "publishedAt": "2026-12-21T14:59:39+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15107934421376",
@@ -339,7 +238,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:59:38+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15247957557632",
@@ -360,7 +259,7 @@
    "_alt_athena"
   ],
   "publishedAt": "2026-12-21T14:59:37+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15107929178496",
@@ -372,7 +271,6 @@
   "compareAt": 170.0,
   "currency": "GBP",
   "sizes": [
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/arena-cherry",
@@ -382,7 +280,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:59:36+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:8010880221376",
@@ -394,7 +292,6 @@
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/signet-blush",
@@ -405,27 +302,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:59:36+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15718262473088",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Powder Mix",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "10"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-powder-mix",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/POWDERSIDE_8c0b5001-d291-4eb8-8f6c-89216f86727a.jpg?v=1777031346",
-  "tags": [
-   "50off"
-  ],
-  "publishedAt": "2026-12-21T14:59:34+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513327337856",
@@ -437,7 +314,6 @@
   "compareAt": 200.0,
   "currency": "GBP",
   "sizes": [
-   "8",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/atelier-pearl-denim",
@@ -447,27 +323,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:59:34+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15508135018880",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Camo Horizon Blue",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "9"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-camo-blue-grey",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/bluecamo_5034a088-82b2-41a1-a6f6-bb0c972d040b.jpg?v=1773223202",
-  "tags": [
-   "50off"
-  ],
-  "publishedAt": "2026-12-21T14:59:33+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:14780262646144",
@@ -491,30 +347,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:59:32+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15701470511488",
-  "brand": "NUMERIŚ",
-  "title": "Eclipse - Indigo Denim",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "9",
-   "10",
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/eclipse-indigo-denim",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/indigoside.jpg?v=1780650533",
-  "tags": [
-   "50off",
-   "Summer_Collection"
-  ],
-  "publishedAt": "2026-12-21T14:59:31+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7761928945856",
@@ -535,7 +368,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:59:30+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15583308185984",
@@ -556,7 +389,7 @@
    "50off"
   ],
   "publishedAt": "2026-12-21T14:59:28+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15725060686208",
@@ -579,29 +412,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:26+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15141097832832",
-  "brand": "NUMERIŚ",
-  "title": "Eclipse - Nova",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/eclipse-nova",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeirs-eclipse-nova-side-profile-british-luxury-sneakers_7d117ae8-c725-479a-8526-4ef3cf154c67.jpg?v=1773317011",
-  "tags": [
-   "50off",
-   "_alt_eclipse",
-   "EU_Huboo_NL"
-  ],
-  "publishedAt": "2026-12-21T14:59:23+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15716201202048",
@@ -623,7 +434,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:21+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15664624894336",
@@ -646,28 +457,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:20+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15703881449856",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Blue Denim",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "6"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-blue-denim",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-blue-denim-side-profile-britsh-luxury-sneakers.jpg?v=1781257110",
-  "tags": [
-   "50off",
-   "_outlet_35"
-  ],
-  "publishedAt": "2026-12-21T14:59:18+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15071997067648",
@@ -689,7 +479,7 @@
    "_alt_arena"
   ],
   "publishedAt": "2026-12-21T14:59:16+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15664625549696",
@@ -712,7 +502,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:14+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15583236424064",
@@ -724,7 +514,6 @@
   "compareAt": 190.0,
   "currency": "GBP",
   "sizes": [
-   "6",
    "8",
    "9",
    "10",
@@ -736,7 +525,7 @@
    "50off"
   ],
   "publishedAt": "2026-12-21T14:59:12+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15769409094016",
@@ -749,7 +538,6 @@
   "currency": "GBP",
   "sizes": [
    "6",
-   "7",
    "8",
    "9",
    "11",
@@ -762,7 +550,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:59:10+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513329664384",
@@ -786,7 +574,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:08+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15773945921920",
@@ -794,7 +582,7 @@
   "title": "Atelier - Python Brown",
   "kind": "sneaker",
   "type": "Trainers",
-  "price": 57.0,
+  "price": 95.0,
   "compareAt": 190.0,
   "currency": "GBP",
   "sizes": [
@@ -812,7 +600,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:59:07+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15701430206848",
@@ -838,7 +626,7 @@
    "Summer_Collection"
   ],
   "publishedAt": "2026-12-21T14:59:06+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:14780263661952",
@@ -846,7 +634,7 @@
   "title": "Signet - Pistachio",
   "kind": "sneaker",
   "type": "Trainers",
-  "price": 74.0,
+  "price": 95.0,
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
@@ -859,7 +647,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:06+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15769464504704",
@@ -885,7 +673,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:59:04+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513332908416",
@@ -906,7 +694,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-eclipse-brush-grey-side-profile-british-luxury-sneakers_a2b74df6-729b-471c-b773-89cfd23816ea.jpg?v=1774945587",
   "tags": [],
   "publishedAt": "2026-12-21T14:59:04+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15368498053504",
@@ -918,8 +706,6 @@
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
-   "6",
-   "8",
    "9",
    "10",
    "11"
@@ -930,7 +716,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:59:03+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826100486528",
@@ -943,8 +729,6 @@
   "currency": "GBP",
   "sizes": [
    "6",
-   "7",
-   "8",
    "9",
    "10",
    "11",
@@ -956,7 +740,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:59:02+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15508134822272",
@@ -981,7 +765,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:59:01+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15773950935424",
@@ -1007,7 +791,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:59:00+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15206819955072",
@@ -1030,7 +814,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:59:00+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15060670775680",
@@ -1042,8 +826,6 @@
   "compareAt": 190.0,
   "currency": "GBP",
   "sizes": [
-   "9",
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/atelier-thrashed-denim",
@@ -1053,7 +835,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:58:58+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513325896064",
@@ -1078,7 +860,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:58:56+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15214165819776",
@@ -1098,7 +880,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/brownside2.jpg?v=1761903755",
   "tags": [],
   "publishedAt": "2026-12-21T14:58:53+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513331401088",
@@ -1110,18 +892,14 @@
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
-   "7",
-   "8",
    "9",
-   "10",
-   "11",
    "12"
   ],
   "url": "https://numerisfootwear.com/products/eclipse-brush-black",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-eclipse-brush-black-side-profile-british-luxury-sneakers.jpg?v=1774870452",
   "tags": [],
   "publishedAt": "2026-12-21T14:58:50+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15508134723968",
@@ -1134,7 +912,6 @@
   "currency": "GBP",
   "sizes": [
    "7",
-   "8",
    "9",
    "10",
    "11"
@@ -1145,27 +922,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-12-21T14:58:48+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15247931736448",
-  "brand": "NUMERIŚ",
-  "title": "Eclipse - Axinite",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 92.5,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "12"
-  ],
-  "url": "https://numerisfootwear.com/products/eclipse-axinite",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/AXESIDE_a44a590a-f1df-408e-a2cd-baf2a66ddd9b.jpg?v=1773159443",
-  "tags": [
-   "_alt_eclipse"
-  ],
-  "publishedAt": "2026-12-21T14:58:46+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141080695168",
@@ -1177,10 +934,8 @@
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
-   "6",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "url": "https://numerisfootwear.com/products/eclipse-drift",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/drift.jpg?v=1773159742",
@@ -1189,7 +944,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:58:45+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15696566944128",
@@ -1205,7 +960,6 @@
    "7",
    "8",
    "9",
-   "10",
    "11",
    "12"
   ],
@@ -1215,30 +969,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:58:44+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15247938191744",
-  "brand": "NUMERIŚ",
-  "title": "Eclipse - Vanta Black",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 92.5,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "7",
-   "9",
-   "10",
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/eclipse-vanta-black",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/vanta.jpg?v=1773156221",
-  "tags": [
-   "_alt_eclipse"
-  ],
-  "publishedAt": "2026-12-21T14:58:40+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7526539788480",
@@ -1260,7 +991,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:58:40+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141083611520",
@@ -1281,7 +1012,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:58:39+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15247949332864",
@@ -1294,7 +1025,6 @@
   "currency": "GBP",
   "sizes": [
    "7",
-   "8",
    "9",
    "10",
    "11"
@@ -1305,7 +1035,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:58:38+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826132828544",
@@ -1317,8 +1047,7 @@
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
-   "11",
-   "12"
+   "11"
   ],
   "url": "https://numerisfootwear.com/products/eclipse-rattlesnake-brown",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-eclipse-rattle-snake-brown-side-profile-british-luxury-footwear.jpg?v=1791458180",
@@ -1326,7 +1055,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:58:37+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7943359234240",
@@ -1334,7 +1063,7 @@
   "title": "Atelier - Olive",
   "kind": "sneaker",
   "type": "Trainers",
-  "price": 76.0,
+  "price": 95.0,
   "compareAt": 190.0,
   "currency": "GBP",
   "sizes": [
@@ -1347,7 +1076,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:37+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141101470080",
@@ -1369,7 +1098,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:58:36+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15664628171136",
@@ -1388,7 +1117,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/side_07bd131a-3ef4-449a-9db6-187bae01de1a.jpg?v=1780414095",
   "tags": [],
   "publishedAt": "2026-12-21T14:58:35+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141073191296",
@@ -1396,7 +1125,7 @@
   "title": "Eclipse - Aqua",
   "kind": "sneaker",
   "type": "Trainers",
-  "price": 74.0,
+  "price": 95.0,
   "compareAt": 185.0,
   "currency": "GBP",
   "sizes": [
@@ -1410,7 +1139,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:33+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15081954247040",
@@ -1432,7 +1161,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:33+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826083905920",
@@ -1445,7 +1174,6 @@
   "currency": "GBP",
   "sizes": [
    "6",
-   "7",
    "9",
    "10",
    "11"
@@ -1456,7 +1184,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-12-21T14:58:32+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513327567232",
@@ -1474,7 +1202,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/SIDEAGAIN_b744fe06-0702-4c72-aea1-7784fea0fe04.jpg?v=1773158342",
   "tags": [],
   "publishedAt": "2026-12-21T14:58:31+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:8083646972096",
@@ -1494,7 +1222,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:58:30+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513327829376",
@@ -1514,7 +1242,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-powder-pink-side_profile-british-luxury-sneakers.jpg?v=1776781882",
   "tags": [],
   "publishedAt": "2026-12-21T14:58:29+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15213745111424",
@@ -1535,7 +1263,7 @@
    "_outlet_35"
   ],
   "publishedAt": "2026-12-21T14:58:27+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15583205130624",
@@ -1547,7 +1275,6 @@
   "compareAt": 190.0,
   "currency": "GBP",
   "sizes": [
-   "6",
    "9"
   ],
   "url": "https://numerisfootwear.com/products/atelier-perla-white",
@@ -1557,28 +1284,7 @@
    "Summer_Collection"
   ],
   "publishedAt": "2026-12-21T14:58:25+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15513327862144",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Powder Blue",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 76.0,
-  "compareAt": 190.0,
-  "currency": "GBP",
-  "sizes": [
-   "9",
-   "12"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-powder-blue",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-powder-blue-side-profile-british-luxury-sneakers_214f7995-90dd-4531-8165-fed0f674ceda.jpg?v=1776781837",
-  "tags": [
-   "50off"
-  ],
-  "publishedAt": "2026-12-21T14:58:23+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15081998057856",
@@ -1590,7 +1296,6 @@
   "compareAt": 180.0,
   "currency": "GBP",
   "sizes": [
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/athena-moon-rock",
@@ -1600,7 +1305,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:21+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15206803538304",
@@ -1612,7 +1317,6 @@
   "compareAt": 180.0,
   "currency": "GBP",
   "sizes": [
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/athena-twilight",
@@ -1622,7 +1326,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:19+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141095670144",
@@ -1643,28 +1347,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2026-12-21T14:58:17+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15368497070464",
-  "brand": "NUMERIŚ",
-  "title": "Signet - Navy",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/signet-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/SIDE65COLw_toeedit.jpg?v=1768920772",
-  "tags": [
-   "50off",
-   "_outlet_50"
-  ],
-  "publishedAt": "2026-12-21T14:58:15+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15081956671872",
@@ -1685,27 +1368,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:11+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15513327239552",
-  "brand": "NUMERIŚ",
-  "title": "Atelier - Pearl Leather",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 80.0,
-  "compareAt": 200.0,
-  "currency": "GBP",
-  "sizes": [
-   "6"
-  ],
-  "url": "https://numerisfootwear.com/products/atelier-pearl-leather",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-pearl-leather-british-luxury-sneakers.jpg?v=1773762436",
-  "tags": [
-   "50off"
-  ],
-  "publishedAt": "2026-12-21T14:58:09+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:8083645857984",
@@ -1725,28 +1388,7 @@
    "_outlet_50"
   ],
   "publishedAt": "2026-12-21T14:58:07+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:7769922633920",
-  "brand": "NUMERIŚ",
-  "title": "Signet - Shadow",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 74.0,
-  "compareAt": 185.0,
-  "currency": "GBP",
-  "sizes": [
-   "11"
-  ],
-  "url": "https://numerisfootwear.com/products/signet-shadow",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/shadow.jpg?v=1761903755",
-  "tags": [
-   "50off",
-   "_outlet_35"
-  ],
-  "publishedAt": "2026-12-21T14:58:02+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15701528248704",
@@ -1765,7 +1407,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-eclipse-smoke-side-profileprofile-british-luxury-footwear.jpg?v=1787136210",
   "tags": [],
   "publishedAt": "2026-12-11T10:24:20+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15917142409600",
@@ -1778,7 +1420,6 @@
   "currency": "GBP",
   "sizes": [
    "6",
-   "7",
    "9",
    "10"
   ],
@@ -1786,25 +1427,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-gallery-wolf-grey-side-profile-british-luxury-sneakers.jpg?v=1795174411",
   "tags": [],
   "publishedAt": "2026-12-09T16:00:17+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
- },
- {
-  "id": "numerisfootwear.com:15917111574912",
-  "brand": "NUMERIŚ",
-  "title": "Gallery - Cocoa",
-  "kind": "sneaker",
-  "type": "Trainers",
-  "price": 185.0,
-  "compareAt": null,
-  "currency": "GBP",
-  "sizes": [
-   "9"
-  ],
-  "url": "https://numerisfootwear.com/products/gallery-cocoa",
-  "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-gallery-cocoa-side-profile-british-luxury-sneakers.jpg?v=1795174268",
-  "tags": [],
-  "publishedAt": "2026-12-09T16:00:08+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15513581715840",
@@ -1827,7 +1450,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/waxedside.jpg?v=1774455955",
   "tags": [],
   "publishedAt": "2026-11-26T16:46:19+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15773925572992",
@@ -1841,7 +1464,6 @@
   "sizes": [
    "6",
    "7",
-   "8",
    "9",
    "10",
    "11",
@@ -1853,7 +1475,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-11-26T16:40:39+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826173067648",
@@ -1877,7 +1499,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-low-fossil-grey-side-profile-british-luxury-sneakers.jpg?v=1788445970",
   "tags": [],
   "publishedAt": "2026-11-24T09:53:58+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826159239552",
@@ -1892,14 +1514,13 @@
    "6",
    "9",
    "10",
-   "11",
    "12"
   ],
   "url": "https://numerisfootwear.com/products/low-ice-white",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-low-ice-white-side-profile-british-luxury-sneakers_ca6c4b17-0a7d-4275-827c-5c54202c0bc2.jpg?v=1792052188",
   "tags": [],
   "publishedAt": "2026-11-24T09:53:52+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15826145935744",
@@ -1921,7 +1542,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-low-cinder-black-side-profile-british-luxury-sneakers.jpg?v=1788445799",
   "tags": [],
   "publishedAt": "2026-11-24T09:53:50+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15797065580928",
@@ -1934,8 +1555,6 @@
   "currency": "GBP",
   "sizes": [
    "6",
-   "7",
-   "9",
    "10",
    "11",
    "12"
@@ -1946,7 +1565,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-11-20T10:33:04+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15797063090560",
@@ -1971,7 +1590,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2026-11-20T10:33:02+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15769466962304",
@@ -1997,7 +1616,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-10-20T16:30:30+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15797056700800",
@@ -2015,7 +1634,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-low-frozen-white-side-profile-british-luxury-sneakers.jpg?v=1786707112",
   "tags": [],
   "publishedAt": "2026-10-14T18:59:11+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15773922623872",
@@ -2035,7 +1654,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-08-26T13:51:59+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15741717381504",
@@ -2059,7 +1678,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/low-tonugemovegrey.jpg?v=1786522262",
   "tags": [],
   "publishedAt": "2026-08-12T14:48:57+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15741662232960",
@@ -2073,7 +1692,6 @@
   "sizes": [
    "6",
    "7",
-   "8",
    "9",
    "11"
   ],
@@ -2081,7 +1699,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/low-tonguemoveblack_b02fec15-67a7-4df4-9486-55ad63291c1c.jpg?v=1786522319",
   "tags": [],
   "publishedAt": "2026-08-12T14:48:54+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15701525332352",
@@ -2101,7 +1719,7 @@
    "Summer_Collection"
   ],
   "publishedAt": "2026-07-07T11:46:10+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15701490958720",
@@ -2124,7 +1742,7 @@
    "Summer_Collection"
   ],
   "publishedAt": "2026-07-07T11:46:07+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15664629809536",
@@ -2148,7 +1766,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/master_8f98a85e-2f0c-4364-b2f7-faf27d87f0e8.jpg?v=1782116619",
   "tags": [],
   "publishedAt": "2026-06-02T16:31:37+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15664627188096",
@@ -2172,7 +1790,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-chalk-black-side-profile-british-luxury-sneakers.jpg?v=1780389504",
   "tags": [],
   "publishedAt": "2026-06-02T16:31:32+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15583259984256",
@@ -2186,14 +1804,13 @@
   "sizes": [
    "6",
    "7",
-   "10",
    "11"
   ],
   "url": "https://numerisfootwear.com/products/atelier-frayed-canvas-black",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/numeris-atelier-frayed-canvas-black-side-profile-british-luxury-sneakers_761a7b63-5e7f-4c50-9894-1af2379a795a.jpg?v=1779453646",
   "tags": [],
   "publishedAt": "2026-05-18T16:56:53+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15508132921728",
@@ -2207,10 +1824,8 @@
   "sizes": [
    "6",
    "7",
-   "8",
    "9",
-   "11",
-   "12"
+   "11"
   ],
   "url": "https://numerisfootwear.com/products/atelier-platinum",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/plat.jpg?v=1773219843",
@@ -2218,7 +1833,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2026-02-18T16:03:47+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15368499200384",
@@ -2244,7 +1859,7 @@
    "_alt_eclipse"
   ],
   "publishedAt": "2025-12-19T12:18:48+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15365178425728",
@@ -2267,7 +1882,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/lunar.jpg?v=1773222639",
   "tags": [],
   "publishedAt": "2025-12-08T16:43:54+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15353900990848",
@@ -2290,7 +1905,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2025-12-02T11:49:59+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15213742358912",
@@ -2316,7 +1931,7 @@
    "_alt_atelier"
   ],
   "publishedAt": "2025-11-21T09:51:31+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:15141093048704",
@@ -2340,7 +1955,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2025-06-19T09:48:23+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:14671450210688",
@@ -2367,7 +1982,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-12-04T09:17:15+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:8037175853248",
@@ -2394,7 +2009,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-09-26T16:37:00+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7943327940800",
@@ -2421,7 +2036,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-07-01T12:16:04+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7892210516160",
@@ -2448,7 +2063,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-06-17T10:39:40+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7892210745536",
@@ -2475,7 +2090,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-05-29T17:03:49+01:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7633645732032",
@@ -2499,7 +2114,7 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2024-01-23T19:59:14+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  },
  {
   "id": "numerisfootwear.com:7537191813312",
@@ -2516,8 +2131,7 @@
    "8",
    "9",
    "10",
-   "11",
-   "12"
+   "11"
   ],
   "url": "https://numerisfootwear.com/products/atelier-black",
   "image": "https://cdn.shopify.com/s/files/1/0578/7405/5360/files/ab.jpg?v=1773223105",
@@ -2526,6 +2140,6 @@
    "EU_Huboo_NL"
   ],
   "publishedAt": "2023-11-07T18:59:35+00:00",
-  "checkedAt": "2026-12-24T22:58:06Z"
+  "checkedAt": "2026-12-29T15:05:08Z"
  }
 ]
