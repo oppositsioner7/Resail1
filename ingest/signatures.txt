@@ -361,3 +361,4 @@ Anteater|anteater;запорожец;запорожец heritage|
 Krakatau|krakatau|
 Riot Division|riot division|
 Ksenia Schnaider|ksenia schnaider;ksenia schnaider reworked|Adidas;DressX
+American Brat|american brat;american brat nyc;americanbrat|

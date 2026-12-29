@@ -98,6 +98,14 @@ class Keys(unittest.TestCase):
         names = [b["name"] for p in parts for b in p]
         self.assertEqual(sorted(names), sorted(b["name"] for b in db[5:50]))
 
+    def test_hints_name_real_brands_and_themselves(self):
+        import json
+        known = {b["name"]: b for b in json.loads((ebay.ROOT / "research" / "brands.json").read_text())}
+        for name, q in ebay.HINTS.items():
+            self.assertIn(name, known)
+            self.assertTrue(ebay.matches_brand(q, name, known[name].get("aliases") or []), name)
+        self.assertIn("Starter", [b["name"] for s in range(ebay.ROUNDS) for b in ebay.pick_rotating([{"name": "Starter"}], [], set(), s)])
+
     def test_whole_name(self):
         self.assertTrue(ebay.whole_name("NEW Arne hoodie", "Arne"))
         self.assertTrue(ebay.whole_name("satoshi-nakamoto tee", "Satoshi Nakamoto"))

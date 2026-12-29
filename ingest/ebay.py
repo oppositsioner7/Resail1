@@ -174,6 +174,7 @@ POPULAR = [
     ("Maison Margiela", "Margiela Tabi"), ("Rick Owens", "Rick Owens Geobasket"), ("Yeezy", "Yeezy 350"),
     ("Juicy Couture", "Juicy Couture tracksuit"), ("Von Dutch", "Von Dutch cap"),
     # asked for by the owner (resale of small brands and collabs)
+    ("New Era", "New Era 59fifty fitted"), ("New Era", "New Era jacket"), ("American Brat", "American Brat hoodie"),
     ("Satoshi Nakamoto", "Satoshi Nakamoto Vans"), ("Satoshi Nakamoto", "Satoshi Nakamoto"),
     ("Racer Worldwide", "Racer Worldwide jeans"), ("Racer Worldwide", "Racer Worldwide"),
     ("Vans", "Vans OTW Era 95"), ("Satoshi Nakamoto", "Vans Old Skool 36 Satoshi Nakamoto"), ("Fyredwrld", "Fyredwrld"), ("Jaded London", "Jaded London jeans"),
@@ -227,10 +228,27 @@ def telling_names():
     return {k for k, i, w in lex["words"] if w >= .8 and len(k) >= 5 and own.get(k) == i}
 
 
+# American brands whose name is an everyday word or very short: searched with a word that makes it clear
+HINTS = dict(x.split("|") for x in """10.Deep|10 Deep streetwear hoodie;Ben Davis|Ben Davis workwear;DGK|DGK skate hoodie;DKNY|DKNY vintage;
+Drew House|Drew House hoodie;ERL|ERL hoodie;FTP|FTP streetwear hoodie;FUBU|FUBU vintage jersey;Guess|Guess jeans vintage;HUF|HUF hoodie;
+Ice Cream|Ice Cream BBC hoodie;JNCO|JNCO jeans;Kith|Kith hoodie;Lee|Lee jeans vintage;LRG|LRG hoodie;Miss Me|Miss Me jeans;Obey|Obey hoodie;
+Only NY|Only NY hoodie;Praying|Praying brand top;Sean John|Sean John vintage;The Hundreds|The Hundreds hoodie;UNIF|UNIF clothing;
+Vans|Vans hoodie jacket;DC Shoes|DC Shoes skate;K-Swiss|K-Swiss sneakers;And1|And1 basketball shorts;Starter|Starter jacket vintage;
+Pro Player|Pro Player jacket vintage;'47|47 Brand hoodie cap;Fox Racing|Fox Racing hoodie;G-Unit|G-Unit clothing jeans;BKE|BKE Buckle jeans;
+Element|Element skate hoodie;No Fear|No Fear shirt vintage;Roxy|Roxy hoodie y2k;Paul Frank|Paul Frank hoodie;L.A.M.B.|LAMB Gwen Stefani;
+House of Deréon|House of Dereon jeans;Free People|Free People top;Aéropostale|Aeropostale hoodie;Gap|Gap hoodie vintage;J.Crew|J.Crew sweater;
+Forever 21|Forever 21 y2k;Liquid Blue|Liquid Blue shirt;The Mountain|The Mountain shirt;Giant|Giant band shirt;Just Don|Just Don shorts;
+Keds|Keds sneakers;LA Gear|LA Gear sneakers;Pony|Pony sneakers;DVS|DVS skate shoes;RVCA|RVCA hoodie;Kr3w|KR3W jeans;Hang Ten|Hang Ten vintage;
+Big Dogs|Big Dogs shirt vintage;Bad Boy|Bad Boy shirt vintage;Pro Standard|Pro Standard hoodie;Lee Sport|Lee Sport sweatshirt vintage;
+G-III Sports|G-III leather jacket;Wet Seal|Wet Seal y2k top;Lucky Brand|Lucky Brand jeans;Members Only|Members Only jacket;
+L.E.I.|LEI jeans y2k;XOXO|XOXO y2k top;Boys Lie|Boys Lie hoodie;Paris Blues|Paris Blues jeans;Hot Topic|Hot Topic hoodie;
+Big Johnson|Big Johnson shirt vintage;Triple 5 Soul|Triple 5 Soul hoodie""".replace("\n", "").split(";"))
+
+
 def pick_rotating(db, main, telling, slot):
-    """Every brand outside the main list with a telling name, split into ROUNDS parts."""
+    """Every brand outside the main list with a telling name or a hint, split into ROUNDS parts."""
     taken = {b["name"] for b in main}
-    rest = [b for b in db if b["name"] not in taken and norm(b["name"]) in telling]
+    rest = [b for b in db if b["name"] not in taken and (norm(b["name"]) in telling or b["name"] in HINTS)]
     return rest[slot::ROUNDS]
 
 
@@ -293,7 +311,7 @@ def main(argv):
     old_file = ROOT / "data" / "resale" / "ebay.json"
     old = json.loads(old_file.read_text()) if old_file.exists() and rot else []
     jobs = ([(b, b["name"], m) for b in brands for m in every] + [(b, q, m) for b, q in popular for m in POPULAR_MARKETS]
-            + [(b, b["name"], markets[0]) for b in rot])
+            + [(b, HINTS.get(b["name"], b["name"]), markets[0]) for b in rot])
     for b, q, m in jobs:
         if True:
             try:
@@ -312,7 +330,7 @@ def main(argv):
             for it in items:
                 x = normalise(it, b["name"], b.get("aliases") or [], m, checked)
                 if b["name"] in rotating:
-                    if not x or kept >= ROT_KEEP or not whole_name(x["title"], b["name"]):
+                    if not x or kept >= ROT_KEEP or not any(whole_name(x["title"], n) for n in [b["name"], *(b.get("aliases") or [])]):
                         continue
                     x["rot"] = True
                     kept += 1
@@ -320,7 +338,8 @@ def main(argv):
                     seen.add(x["id"])
                     out.append(x)
             time.sleep(0.2)
-    failed = {e.split(" EBAY_")[0] for e in errors}     # a failed request must not empty a brand
+    asked_as = {q: b["name"] for b, q, _ in jobs}
+    failed = {asked_as.get(e.split(" EBAY_")[0]) for e in errors}     # a failed request must not empty a brand
     out += [x for x in carry_over(old, rotating - failed, now) if x["id"] not in seen]
     (ROOT / "data" / "resale").mkdir(parents=True, exist_ok=True)
     (ROOT / "data" / "resale" / "ebay.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))

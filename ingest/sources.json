@@ -448,6 +448,34 @@
     {
       "brand": "Neuw Denim",
       "host": "neuwdenim.com"
+    },
+    {
+      "brand": "American Brat",
+      "host": "americanbrat.us"
+    },
+    {
+      "brand": "New Era",
+      "host": "www.neweracap.com",
+      "max": 500
+    },
+    {
+      "brand": "Mitchell & Ness",
+      "host": "www.mitchellandness.com",
+      "max": 400
+    },
+    {
+      "brand": "'47",
+      "host": "www.47brand.com",
+      "max": 300
+    },
+    {
+      "brand": "Hype and Vice",
+      "host": "hypeandvice.com",
+      "max": 300
+    },
+    {
+      "brand": "Cross Colours",
+      "host": "crosscolours.com"
     }
   ],
   "_comment_retailers": "Multi-brand stores (public Shopify feeds). Only brands that fit Lurk's taste are kept (ingest/vibe.py).",

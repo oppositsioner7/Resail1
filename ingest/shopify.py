@@ -172,8 +172,9 @@ def pull(source, catalog=None):
             batch = data.get("products") or []
             checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             out += [x for x in (normalise(p, brand, host, cur, checked, store) for p in batch) if x]
-            if len(batch) < 250:
+            if len(batch) < 250 or len(out) >= source.get("max", 10 ** 6):
                 break
+        out = out[:source.get("max")]
         rep.update(ok=True, products=len(out), currency=cur)
         return out, rep
     except urllib.error.HTTPError as e:

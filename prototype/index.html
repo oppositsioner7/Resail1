@@ -1054,16 +1054,19 @@ function swAct(a){const x=SW;if(!x)return;S.swiped++;if(a==='yes'){learn(x,3);if
 /* home: segments, then shelves (a category in a 2x2 grid), brand spotlights and what you looked at */
 let HS='for',HK='',HM=null;const kO=o=>(o.rs?'s:':'r:')+o.x.id;
 /* at most n things of one kind in a shelf, so that a search for jeans does not turn the feed into jeans */
-const mixK=(L,n,by)=>{const c={},a=[],w=[],T=S.tw.k,top=Object.keys(T).sort((p,q)=>T[q]-T[p])[0],kf=T[top]>=1.4?top:'';for(const o of L)((c[o.x.k]=(c[o.x.k]||0)+1)<=(o.x.k===kf?by+1:by)?a:w).push(o);return a.concat(w).slice(0,n)};
+const topK=()=>{const T=S.tw.k,t=Object.keys(T).sort((p,q)=>T[q]-T[p])[0];return T[t]>=1.4?t:''};
+const mixK=(L,n,by,few)=>{const c={},a=[],w=[],kf=topK();for(const o of L)((c[o.x.k]=(c[o.x.k]||0)+1)<=(o.x.k===kf?0:by)?a:w).push(o);
+ if(!kf)return a.concat(w).slice(0,n);
+ const K=w.filter(o=>o.x.k===kf),R=a.concat(w.filter(o=>o.x.k!==kf)),out=[];while(out.length<n&&(K.length||R.length))out.push(((out.length%(few?2:4)===1||!R.length)&&K.length?K:R.length?R:K).shift());return out};   /* the searched kind: one card in four of a shelf, two while there are few of them, never all */
 const KG=[['sneaker','Кроссовки','Обувь'],['tee','Футболки и топы','Верх'],['pants','Джинсы и штаны','Низ'],['hoodie','Худи и свитшоты','Верх'],['jacket','Куртки','Верхняя одежда'],['boot','Ботинки','Обувь'],['other','Сумки и аксессуары','Мелочи, которые делают образ']];
 const offOf=o=>!o.rs&&o.x.w>o.x.p*1.05?Math.round((1-o.x.p/o.x.w)*100):0;
 const pc=o=>o.rs?rscard(o.x):rcard(o.x);
 function hmod(){const F=feed();if(HM&&HM.F===F)return HM;
  /* brands ranked by their four best pieces for this person; a designer brand at most once in 6 cards */
- const byB=new Map();for(const o of FEEDL){if(o.rs)continue;const a=byB.get(o.x.b);if(a){if(a.length<24)a.push(o)}else byB.set(o.x.b,[o])}
+ const byB=new Map(),kf=topK();for(const o of FEEDL){if(o.rs)continue;const a=byB.get(o.x.b);if(a){if(a.length<24||a.length<30&&o.x.k===kf)a.push(o)}else byB.set(o.x.b,[o])}
  const day=new Date().toDateString(),ts=o=>o.tv*4+(o.u||0)*2.4;
  const B=[...byB].filter(([b,L])=>L.length>=4).map(([b,L])=>{const t=L.map(ts).sort((a,c)=>c-a).slice(0,4),br=findBR(b);return {b,L,s:t.reduce((a,c)=>a+c,0)/4+(S.liked.includes(b)?1.5:0)+(br&&br.s==='indie-insta'?.5:0)+(hsh(b+day)%100)/200}}).sort((a,b)=>b.s-a.s);
- const rsL=FEEDL.filter(o=>o.rs);const old=HM;return HM={F,B:old?B.filter(e=>!old.shown.has(e.b)):B,rsL,bi:0,ri:0,n:0,used:old?old.used:new Set(),shown:old?old.shown:new Set(),lastLux:-9}}
+ const rsL=FEEDL.filter(o=>o.rs);const old=HM;return HM={F,B:old?B.filter(e=>!old.shown.has(e.b)):B,rsL,bi:0,ri:0,n:0,used:old?old.used:new Set(),shown:old?old.shown:new Set(),lastLux:-9,kn:0,kt:0}}
 const BV=['','a','bd','one'];
 function brandMeta(b,n){const x=findBR(b);return [x?SEG[x.s]:'',x&&x.ci?x.ci:x&&x.c&&x.c!=='unverified'?x.c:'',n+' '+plural(n,'вещь','вещи','вещей')].filter(Boolean).join(' · ')}
 function storeH(b,L,v){const cnt=RP.filter(x=>x.b===b&&x.i).length,off=Math.max(0,...L.map(offOf)),fol=S.liked.includes(b);
@@ -1080,8 +1083,8 @@ function nextMod(){const H=hmod();
  for(let tries=0;tries<30;tries++){const i=H.n++;
   if(i%5===4&&H.ri<H.rsL.length){const L=[];while(H.ri<H.rsL.length&&L.length<4){const o=H.rsL[H.ri++];if(!H.used.has(kO(o))&&!L.some(y=>y.x.b===o.x.b)&&L.filter(y=>y.x.k===o.x.k).length<2){L.push(o);H.used.add(kO(o))}}
    if(L.length===4)return `<section class="shelf store"><div class="sh"><div><h3>На ресейле</h3><div class="sb">б/у и архив, дешевле магазина</div></div></div><div class="grid">${L.map(pc).join('')}</div><button class="go" data-hs="deals">Ещё находки<i>→</i></button></section>`;continue}
-  while(H.bi<H.B.length){const e=H.B[H.bi++],lx=lux(e.b)&&!S.liked.includes(e.b);if(lx&&i-H.lastLux<6)continue;const L=mixK(e.L.filter(o=>!H.used.has(kO(o))),12,2);if(L.length<4)continue;H.shown.add(e.b);
-   if(lx)H.lastLux=i;const v=BV[i%BV.length];L.slice(0,v==='bd'?6:v==='one'?1:4).forEach(o=>H.used.add(kO(o)));return storeH(e.b,L,v)}
+  while(H.bi<H.B.length){const e=H.B[H.bi++],lx=lux(e.b)&&!S.liked.includes(e.b);if(lx&&i-H.lastLux<6)continue;const L=mixK(e.L.filter(o=>!H.used.has(kO(o))),12,2,H.kn<H.kt*.38);if(L.length<4)continue;H.shown.add(e.b);
+   if(lx)H.lastLux=i;const v=BV[i%BV.length];const kf=topK();L.slice(0,v==='bd'?6:v==='one'?1:4).forEach(o=>{H.used.add(kO(o));H.kt++;if(o.x.k===kf)H.kn++});return storeH(e.b,L,v)}
   break}
  return ''}
 /* first visit: ask, so the feed can follow them from the first search or photo */

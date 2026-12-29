@@ -42792,7 +42792,7 @@
   "instagram": "",
   "fakeStoreWarning": false,
   "confidence": "medium",
-  "notes": "",
+  "notes": "user reference: caps and clothing",
   "_src": [
    "world-gaps.json"
   ]
@@ -56628,6 +56628,8977 @@
   "notes": "",
   "_src": [
    "world-gaps.json"
+  ]
+ },
+ {
+  "name": "Geox",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Baldinini",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Fratelli Soldini",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Casadei",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bontoni",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Gravati",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ciesse Piumini",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Invicta",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "MCS",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Insolia",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Luigi Voltan",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Legea",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Erreà",
+  "aliases": [
+   "Errea"
+  ],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Givova",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Castelli",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ecco",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Designers Remix",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Saint Tropez",
+  "aliases": [],
+  "parent": "",
+  "country": "Denmark",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Allbirds",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Allen Edmonds",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Cole Haan",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Johnston & Murphy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Rockport",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hush Puppies",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Thom McAn",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Florsheim",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bearpaw",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Avia",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Rykä",
+  "aliases": [
+   "Ryka"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Oofos",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Chaco",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Altra",
+  "aliases": [
+   "Altra Running"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Xero Shoes",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Samuel Hubbard",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Toms",
+  "aliases": [
+   "Toms Shoes"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Vessi",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Feit",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sebago",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Tecovas",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Nocona Boots",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Everlast",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Original Penguin",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mossimo",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mudd Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "London Fog",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Jantzen",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Body Glove",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Fabletics",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Halara",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Faherty",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Psycho Bunny",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Athleta",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Beyond Yoga",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bellroy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "John Weitz",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Rafaella",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Callaway",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ashworth",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ethika",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Indochino",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Nixon",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Maui Jim",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Aldo",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Aritzia",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Le Château",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Roots Canada",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kit and Ace",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mondetta",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Joe Fresh",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Silver Jeans",
+  "aliases": [
+   "Silver Jeans Co."
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bluenotes",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sentaler",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "CCM",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bauer",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "EMU Australia",
+  "aliases": [
+   "EMU"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "R.M. Williams",
+  "aliases": [
+   "RM Williams",
+   "R. M. Williams"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Akubra",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Driza-Bone",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Gorman",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Camilla and Marc",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sass & Bide",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Witchery",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Country Road",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Cotton On",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "M.J. Bale",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "P. Johnson",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Oroton",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Seafolly",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Lorna Jane",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ryderwear",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "White Fox",
+  "aliases": [
+   "White Fox Boutique"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Dunlop Volley",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Supré",
+  "aliases": [
+   "Supre"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Dune London",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Russell & Bromley",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Loake",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Edward Green",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sanders & Sanders",
+  "aliases": [
+   "Sanders"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hunter Boots",
+  "aliases": [
+   "Hunter Boot"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Irregular Choice",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Vivobarefoot",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "White Stuff",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Merc",
+  "aliases": [
+   "Merc London"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Duchamp",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Joseph",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Orlebar Brown",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Castore",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Canterbury",
+  "aliases": [
+   "Canterbury of New Zealand"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Admiral",
+  "aliases": [
+   "Admiral Sportswear"
+  ],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mitre",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Finisterre",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Saltrock",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Speedo",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "The Oodie",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Maison Kitsuné",
+  "aliases": [
+   "Maison Kitsune",
+   "Kitsuné"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Officine Générale",
+  "aliases": [
+   "Officine Generale"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Comptoir des Cotonniers",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Celio",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Pimkie",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "La Redoute",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bensimon",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Palladium",
+  "aliases": [
+   "Palladium Boots"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Pataugas",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Paule Ka",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Le Mont Saint Michel",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Le Slip Français",
+  "aliases": [
+   "Le Slip Francais"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Anne Fontaine",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Alain Figaret",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Charvet",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Aubercy",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Vilebrequin",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Eider",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Oxbow",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kickers",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Anne T. Hill",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Scotch & Soda",
+  "aliases": [],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Van Lier",
+  "aliases": [],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Claudia Sträter",
+  "aliases": [
+   "Claudia Strater"
+  ],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "United Nude",
+  "aliases": [],
+  "parent": "",
+  "country": "Netherlands",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Tiger of Sweden",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Craft Sportswear",
+  "aliases": [],
+  "parent": "",
+  "country": "Sweden",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Moods of Norway",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Dale of Norway",
+  "aliases": [],
+  "parent": "",
+  "country": "Norway",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Jako",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hanwag",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kempa",
+  "aliases": [],
+  "parent": "",
+  "country": "Germany",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Cropp",
+  "aliases": [],
+  "parent": "",
+  "country": "Poland",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "4F",
+  "aliases": [],
+  "parent": "",
+  "country": "Poland",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Naot",
+  "aliases": [],
+  "parent": "",
+  "country": "Israel",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Gottex",
+  "aliases": [],
+  "parent": "",
+  "country": "Israel",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Havaianas",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Colcci",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Olympikus",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Melissa",
+  "aliases": [],
+  "parent": "",
+  "country": "Brazil",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Fabindia",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mufti",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Louis Philippe",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Wolford",
+  "aliases": [],
+  "parent": "",
+  "country": "Austria",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bellerose",
+  "aliases": [],
+  "parent": "",
+  "country": "Belgium",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Pedro del Hierro",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kelme",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Keds",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "PF Flyers",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "KangaRoos",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "LA Gear",
+  "aliases": [
+   "L.A. Gear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Pony",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Starbury",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Big Baller Brand",
+  "aliases": [
+   "BBB"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Macbeth",
+  "aliases": [
+   "Macbeth Footwear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "DVS",
+  "aliases": [
+   "DVS Shoes"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "C1RCA",
+  "aliases": [
+   "Circa",
+   "C1rca Footwear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "IPath",
+  "aliases": [
+   "IPath Footwear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Savier",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Soap Shoes",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Lugz",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Vision Street Wear",
+  "aliases": [
+   "Vision Streetwear"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Dekline",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Curry Brand",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Troop",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "John Fluevog",
+  "aliases": [
+   "Fluevog"
+  ],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Cariuma",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sorel",
+  "aliases": [],
+  "parent": "",
+  "country": "Canada",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Gola",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hi-Tec",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kustom",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Erke",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "SBENU",
+  "aliases": [],
+  "parent": "",
+  "country": "South Korea",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Tisza Cipő",
+  "aliases": [
+   "Tisza"
+  ],
+  "parent": "",
+  "country": "Hungary",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Botas",
+  "aliases": [
+   "Botas 66"
+  ],
+  "parent": "",
+  "country": "Czech Republic",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "La Sportiva",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Northwave",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "sneakers-footwear",
+  "tags": [
+   "footwear"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "RVCA",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kr3w",
+  "aliases": [
+   "Krew"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Enjoi",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Almost Skateboards",
+  "aliases": [
+   "Almost"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Plan B",
+  "aliases": [
+   "Plan B Skateboards"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Real Skateboards",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "H-Street",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Illegal Civilization",
+  "aliases": [
+   "Illegal Civ"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Carpet Company",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Birdwell",
+  "aliases": [
+   "Birdwell Beach Britches"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hang Ten",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Ocean Pacific",
+  "aliases": [
+   "OP"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Maui and Sons",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Jimmy'Z",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Jams World",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Le Tigre",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Big Dogs",
+  "aliases": [
+   "Big Dog"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bad Boy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hypercolor",
+  "aliases": [
+   "Generra Hypercolor"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Star in the Hood",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Culture Kings",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sector 9",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "UNKL347",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Tribute Brand",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Cliché Skateboards",
+  "aliases": [
+   "Cliche Skateboards"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Kulte",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Blueprint Skateboards",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Fenchurch",
+  "aliases": [],
+  "parent": "",
+  "country": "United Kingdom",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Dunkelvolk",
+  "aliases": [],
+  "parent": "",
+  "country": "Spain",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-street",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mambo",
+  "aliases": [
+   "Mambo Graphics",
+   "100% Mambo"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mooks",
+  "aliases": [
+   "Mooks Clothing"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Rusty Surfboards",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Hot Tuna",
+  "aliases": [],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Deus Ex Machina",
+  "aliases": [
+   "Deus"
+  ],
+  "parent": "",
+  "country": "Australia",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "skate"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Gunne Sax",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Herbert Levine",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Haus Alkire",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-designer",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sergio Rossi",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Stefano Bemer",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Paris Texas",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bonia",
+  "aliases": [],
+  "parent": "",
+  "country": "Italy",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Vionnet",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Grès",
+  "aliases": [
+   "Madame Grès",
+   "Gres"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Mainbocher",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "J. Mendel",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Boué Soeurs",
+  "aliases": [
+   "Boue Soeurs"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-luxury",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Xuly Bët",
+  "aliases": [
+   "Xuly Bet"
+  ],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Romain Kremer",
+  "aliases": [],
+  "parent": "",
+  "country": "France",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Shang Xia",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "eu-avant",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Sabyasachi",
+  "aliases": [
+   "Sabyasachi Mukherjee"
+  ],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Manish Malhotra",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Tarun Tahiliani",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "JJ Valaya",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Falguni Shane Peacock",
+  "aliases": [],
+  "parent": "",
+  "country": "India",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Shiatzy Chen",
+  "aliases": [],
+  "parent": "",
+  "country": "Taiwan",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Bosideng",
+  "aliases": [],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "Meters/bonwe",
+  "aliases": [
+   "Metersbonwe"
+  ],
+  "parent": "",
+  "country": "China",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "asia-contemporary",
+  "tags": [],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "from Wikipedia brand categories",
+  "_src": [
+   "wiki-gaps.json"
+  ]
+ },
+ {
+  "name": "American Brat",
+  "aliases": [
+   "American Brat NYC"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "New York",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "$$",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "americanbrat.us",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "high",
+  "notes": "user reference: purple American Brat N.Y.C. hoodie",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Fanatics",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Pro Standard",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Antigua",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Salem Sportswear",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lee Sport",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Zephyr Headwear",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "American Needle",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Sports Specialties",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Flexfit",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Top of the World",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Hat Club",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "The Game Headwear",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "G-III Sports",
+  "aliases": [
+   "G-III",
+   "GIII"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Apex One",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Chalk Line",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Magic Johnson T's",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Swingster",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Garment Graphics",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "sport"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Pacsun",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Wet Seal",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lucky Brand",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lands' End",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Members Only",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Princess Polly",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lovers Lane",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Comfort Colors",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Bass Pro Shops",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Djerf Avenue",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Life Is Good",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Gloria Vanderbilt",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Rampage",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "L.E.I.",
+  "aliases": [
+   "LEI Jeans"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Unionbay",
+  "aliases": [
+   "Union Bay"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Bongo Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Candie's",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Joe's Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Jou Jou",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "XOXO",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Yitty",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Oneita",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Jerzees",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Bella+Canvas",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Alstyle",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lee Riders",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Rustler",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Cherokee",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Arizona Jean Co.",
+  "aliases": [
+   "Arizona Jeans"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Faded Glory",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Express",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Charlotte Russe",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Rue 21",
+  "aliases": [
+   "Rue21"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Garage Clothing",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Set Active",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Southern Tide",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Lilly Pulitzer",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Simply Southern",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Cinch",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Roper",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Justin Boots",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Tony Lama",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Rocky Boots",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Round House",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Liberty Overalls",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "contemporary",
+  "tags": [
+   "basics"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Dairy Boy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Parke",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Boys Lie",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "OGBFF",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Hype and Vice",
+  "aliases": [
+   "Hype & Vice"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "The Mayfair Group",
+  "aliases": [
+   "Mayfair Group"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Local Boy Outfitters",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Tunnel Vision",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Delia's",
+  "aliases": [
+   "dELiA*s"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Seven7",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Laguna Beach Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Zana Di",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Paris Blues",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Vanilla Star",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Dollhouse",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Angels Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Hydraulic Jeans",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Almost Famous",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Dereon",
+  "aliases": [
+   "Deréon"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Z. Cavaricci",
+  "aliases": [
+   "Cavaricci"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Chams de Baron",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "indie-insta",
+  "tags": [
+   "y2k",
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Hot Topic",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Playboy",
+  "aliases": [
+   "Playboy Bunny"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Pink Victoria's Secret",
+  "aliases": [
+   "Victoria's Secret Pink",
+   "VS Pink",
+   "Love Pink"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Realtree",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Mossy Oak",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Big Johnson",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Coed Naked",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Johnny Cupcakes",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Glamour Kills",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Honor The Gift",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Joyrich",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Mighty Healthy",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Triple 5 Soul",
+  "aliases": [
+   "Triple Five Soul"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "American Rag",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "State Property",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Nelly's Vokal",
+  "aliases": [
+   "Vokal"
+  ],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Snoop Dogg Clothing",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Blac Label",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Blue Marlin",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Winston Racing",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "Chase Authentics",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
+  ]
+ },
+ {
+  "name": "JH Design",
+  "aliases": [],
+  "parent": "",
+  "country": "USA",
+  "city": "",
+  "founded": "",
+  "designer": "",
+  "segment": "us-street",
+  "tags": [
+   "graphic"
+  ],
+  "priceTier": "",
+  "status": "unknown",
+  "archiveValue": "low",
+  "whereSold": "mixed",
+  "website": "",
+  "instagram": "",
+  "fakeStoreWarning": false,
+  "confidence": "medium",
+  "notes": "American brands asked for by the owner",
+  "_src": [
+   "usa-gaps.json"
   ]
  }
 ]
