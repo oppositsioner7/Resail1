@@ -31,7 +31,7 @@
    "SP27"
   ],
   "publishedAt": "2026-12-01T09:41:28+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -64,7 +64,7 @@
    "SP27"
   ],
   "publishedAt": "2026-12-01T09:41:27+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -102,7 +102,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2026-11-27T10:41:35+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -140,7 +140,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2026-11-27T10:41:33+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -177,7 +177,7 @@
    "New Footwear"
   ],
   "publishedAt": "2026-11-27T10:41:32+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -206,7 +206,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:27:33+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -237,7 +237,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:26:41+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -251,6 +251,7 @@
   "compareAt": null,
   "currency": "EUR",
   "sizes": [
+   "1",
    "2",
    "3"
   ],
@@ -267,7 +268,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:25:44+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -293,11 +294,12 @@
    "Full Price",
    "In Stock",
    "New Clothing",
+   "sold-in-last-30-days",
    "Souvenir",
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:24:51+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -325,7 +327,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:24:50+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -355,7 +357,7 @@
    "Sale"
   ],
   "publishedAt": "2026-11-18T11:54:19+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -385,7 +387,7 @@
    "Sale"
   ],
   "publishedAt": "2026-11-18T11:53:34+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -417,7 +419,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-09T08:57:58+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -447,7 +449,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:30:06+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -477,7 +479,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:05+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -508,7 +510,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:03+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -540,7 +542,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:02+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -570,7 +572,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:29:59+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -607,7 +609,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:29:57+01:00",
-  "checkedAt": "2026-12-29T02:04:39Z",
+  "checkedAt": "2026-12-29T15:11:50Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -641,7 +643,7 @@
    "SU26"
   ],
   "publishedAt": "2026-05-13T10:07:27+02:00",
-  "checkedAt": "2026-12-29T02:04:40Z",
+  "checkedAt": "2026-12-29T15:11:51Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -672,7 +674,7 @@
    "SU26"
   ],
   "publishedAt": "2026-05-13T10:07:23+02:00",
-  "checkedAt": "2026-12-29T02:04:40Z",
+  "checkedAt": "2026-12-29T15:11:51Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -705,7 +707,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-03-27T14:09:55+01:00",
-  "checkedAt": "2026-12-29T02:04:42Z",
+  "checkedAt": "2026-12-29T15:11:53Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -738,7 +740,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-03-27T14:09:51+01:00",
-  "checkedAt": "2026-12-29T02:04:42Z",
+  "checkedAt": "2026-12-29T15:11:53Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -771,7 +773,7 @@
    "Summer Sale 2026"
   ],
   "publishedAt": "2026-03-27T14:06:13+01:00",
-  "checkedAt": "2026-12-29T02:04:42Z",
+  "checkedAt": "2026-12-29T15:11:53Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -805,7 +807,7 @@
    "Summer Sale 2026"
   ],
   "publishedAt": "2026-03-17T10:30:53+01:00",
-  "checkedAt": "2026-12-29T02:04:42Z",
+  "checkedAt": "2026-12-29T15:11:53Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -836,7 +838,7 @@
    "SU25"
   ],
   "publishedAt": "2026-01-21T09:55:57+01:00",
-  "checkedAt": "2026-12-29T02:04:43Z",
+  "checkedAt": "2026-12-29T15:11:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -869,7 +871,7 @@
    "WI25"
   ],
   "publishedAt": "2025-12-01T11:53:40+01:00",
-  "checkedAt": "2026-12-29T02:04:43Z",
+  "checkedAt": "2026-12-29T15:11:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -899,7 +901,7 @@
    "SU25"
   ],
   "publishedAt": "2025-03-05T13:25:34+01:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -929,7 +931,7 @@
    "Sale"
   ],
   "publishedAt": "2025-01-16T11:29:18+01:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -958,7 +960,7 @@
    "Sale"
   ],
   "publishedAt": "2025-01-16T11:28:30+01:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -986,7 +988,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-24T13:12:26+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1017,7 +1019,7 @@
    "Sale"
   ],
   "publishedAt": "2024-06-10T19:04:32+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1048,7 +1050,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:31+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1080,7 +1082,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:31+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1107,7 +1109,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:11+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1135,7 +1137,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:10+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1162,7 +1164,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:10+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1191,7 +1193,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:09+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1219,7 +1221,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:08+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1247,7 +1249,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:08+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1275,7 +1277,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:07+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1303,7 +1305,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:07+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1330,7 +1332,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:06+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1358,7 +1360,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1386,7 +1388,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1414,7 +1416,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1442,7 +1444,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:03+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1471,7 +1473,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:02+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1500,7 +1502,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:02+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1527,7 +1529,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:02+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1554,7 +1556,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:01+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1581,7 +1583,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:01+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1608,7 +1610,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:00+02:00",
-  "checkedAt": "2026-12-29T02:04:47Z",
+  "checkedAt": "2026-12-29T15:11:58Z",
   "store": "Très Bien",
   "region": "EU"
  }

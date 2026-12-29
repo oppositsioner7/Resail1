@@ -1,41 +1,5 @@
 [
  {
-  "id": "loverockapparel.com:15416249614633",
-  "brand": "Loverock Apparel",
-  "title": "T H E denim*",
-  "kind": "pants",
-  "type": "",
-  "price": 80.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "28"
-  ],
-  "url": "https://loverockapparel.com/products/t-h-e-denim",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4798.png?v=1792811197",
-  "tags": [],
-  "publishedAt": "2026-12-25T10:26:05-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
- },
- {
-  "id": "loverockapparel.com:10084895195433",
-  "brand": "Loverock Apparel",
-  "title": "4ever chain*",
-  "kind": "other",
-  "type": "All Products",
-  "price": 34.99,
-  "compareAt": 65.0,
-  "currency": "USD",
-  "sizes": [
-   "Default Title"
-  ],
-  "url": "https://loverockapparel.com/products/4ever-chain",
-  "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8678.png?v=1778898818",
-  "tags": [],
-  "publishedAt": "2026-12-24T22:48:50-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
- },
- {
   "id": "loverockapparel.com:15416248074537",
   "brand": "Loverock Apparel",
   "title": "OVE polo*",
@@ -52,7 +16,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4950.png?v=1792917861",
   "tags": [],
   "publishedAt": "2026-12-24T22:40:10-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10138254868777",
@@ -70,7 +34,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1406.png?v=1785403960",
   "tags": [],
   "publishedAt": "2026-12-24T22:39:21-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:15416249057577",
@@ -92,7 +56,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4795.png?v=1792810935",
   "tags": [],
   "publishedAt": "2026-12-24T22:38:12-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10138213613865",
@@ -111,7 +75,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/87880267-C75E-4A29-B46D-5B84DE65463D.png?v=1785393542",
   "tags": [],
   "publishedAt": "2026-12-24T22:34:34-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:15412061471017",
@@ -130,7 +94,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4464.png?v=1792442958",
   "tags": [],
   "publishedAt": "2026-12-24T22:19:17-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:15414138994985",
@@ -150,7 +114,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-4646.png?v=1792617489",
   "tags": [],
   "publishedAt": "2026-12-24T22:18:20-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10138262241577",
@@ -169,7 +133,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1414.png?v=1785405573",
   "tags": [],
   "publishedAt": "2026-12-24T22:16:46-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10138260996393",
@@ -187,7 +151,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1409.png?v=1785404849",
   "tags": [],
   "publishedAt": "2026-12-24T22:14:39-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10138240385321",
@@ -205,7 +169,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-1378.png?v=1785400452",
   "tags": [],
   "publishedAt": "2026-12-24T22:13:19-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  },
  {
   "id": "loverockapparel.com:10084891230505",
@@ -223,6 +187,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0727/7412/3817/files/IMG-8672.png?v=1778897973",
   "tags": [],
   "publishedAt": "2026-12-24T22:05:58-08:00",
-  "checkedAt": "2026-12-29T01:48:44Z"
+  "checkedAt": "2026-12-29T14:56:22Z"
  }
 ]
