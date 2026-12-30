@@ -10,12 +10,14 @@
   "currency": "SEK",
   "sizes": [
    "28/32",
+   "29/32",
    "30/32",
    "31/30",
    "31/32",
    "32/32",
    "33/32",
    "33/34",
+   "34/32",
    "34/34",
    "36/32"
   ],
@@ -35,7 +37,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-12-29T13:15:21+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681828716917",
@@ -59,7 +61,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-18T17:16:04+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681824194933",
@@ -71,6 +73,7 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
+   "24",
    "25",
    "26",
    "27",
@@ -89,35 +92,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-18T17:15:58+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
- },
- {
-  "id": "drdenim.com:15911170998645",
-  "brand": "Dr. Denim",
-  "title": "DRDENIMRHUE Low Wide - Washed Blue Shade Cord",
-  "kind": "pants",
-  "type": "Jeans",
-  "price": 899.0,
-  "compareAt": null,
-  "currency": "SEK",
-  "sizes": [
-   "27/32"
-  ],
-  "url": "https://drdenim.com/products/rhue-low-wide-washed-blue-shade-cord",
-  "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/2510101BM7_DrDenim_RhueLowWide_WashedBlueShadeCord_main_W1_2_abe5729c-c4b0-4f51-923b-08c8bb9f6324.webp?v=1786013535",
-  "tags": [
-   "263",
-   "Galeria",
-   "Jeans",
-   "Low waist",
-   "Regular fit",
-   "Rhue Low Wide",
-   "Slouchy flared leg",
-   "Wide",
-   "Women"
-  ],
-  "publishedAt": "2026-12-16T12:31:09+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053532164469",
@@ -147,7 +122,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-16T08:02:59+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053144322421",
@@ -175,7 +150,7 @@
    "Tees & Longsleeves"
   ],
   "publishedAt": "2026-12-16T07:07:19+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053139898741",
@@ -205,7 +180,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:06:26+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053138096501",
@@ -236,7 +211,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:05:43+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053136097653",
@@ -272,7 +247,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:05:06+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053135147381",
@@ -308,7 +283,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-16T07:04:43+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053134000501",
@@ -338,7 +313,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-16T07:04:15+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053132493173",
@@ -367,7 +342,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-16T07:03:49+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053131018613",
@@ -395,7 +370,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-16T07:03:15+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053129675125",
@@ -430,7 +405,7 @@
    "xms"
   ],
   "publishedAt": "2026-12-16T07:02:48+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053128495477",
@@ -465,7 +440,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:02:18+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053126758773",
@@ -496,7 +471,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:01:40+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053125120373",
@@ -526,7 +501,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:01:09+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053123940725",
@@ -560,7 +535,7 @@
    "Sale"
   ],
   "publishedAt": "2026-12-16T07:00:47+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16053123252597",
@@ -587,7 +562,7 @@
    "xsale"
   ],
   "publishedAt": "2026-12-16T07:00:34+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681827733877",
@@ -615,7 +590,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-10T11:01:27+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16049565008245",
@@ -640,7 +615,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-09T12:01:34+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681843134837",
@@ -666,7 +641,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-08T14:31:47+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681841889653",
@@ -689,7 +664,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-08T14:31:38+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681760854389",
@@ -713,7 +688,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-08T14:31:27+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681734345077",
@@ -738,7 +713,7 @@
    "Tees & Longsleeves"
   ],
   "publishedAt": "2026-12-08T14:31:17+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833826394485",
@@ -768,7 +743,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-12-08T14:31:11+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833824395637",
@@ -799,7 +774,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-12-08T14:30:39+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681733558645",
@@ -833,7 +808,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-02T12:16:09+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981801865589",
@@ -849,12 +824,14 @@
    "26/32",
    "27/32",
    "27/34",
+   "28/30",
    "28/32",
    "29/32",
    "30/32",
    "31/32",
    "31/34",
-   "32/32"
+   "32/32",
+   "32/34"
   ],
   "url": "https://drdenim.com/products/hill-low-relaxed-stream-light-fade",
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/2310103L03_DrDenim_HillLowRelaxed_StreamLightFade_Main_W1_3.webp?v=1794384136",
@@ -873,7 +850,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-02T12:15:49+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16043351146869",
@@ -906,7 +883,7 @@
    "Women"
   ],
   "publishedAt": "2026-12-01T15:03:33+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681720418677",
@@ -943,7 +920,7 @@
    "Women"
   ],
   "publishedAt": "2026-11-30T15:45:38+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15705880527221",
@@ -978,7 +955,7 @@
    "Zila"
   ],
   "publishedAt": "2026-11-30T14:31:34+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681826029941",
@@ -1005,7 +982,7 @@
    "Women"
   ],
   "publishedAt": "2026-11-30T14:31:18+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681827176821",
@@ -1043,7 +1020,7 @@
    "Zila"
   ],
   "publishedAt": "2026-11-30T13:46:08+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:14973822435701",
@@ -1081,7 +1058,7 @@
    "xsale"
   ],
   "publishedAt": "2026-11-24T09:31:20+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681827471733",
@@ -1121,7 +1098,7 @@
    "Zila"
   ],
   "publishedAt": "2026-11-19T11:46:04+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981818970485",
@@ -1154,7 +1131,7 @@
    "xsale"
   ],
   "publishedAt": "2026-11-16T15:15:48+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:14973825614197",
@@ -1180,7 +1157,7 @@
    "xsale"
   ],
   "publishedAt": "2026-11-06T15:01:29+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833824067957",
@@ -1213,7 +1190,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-11-06T15:00:27+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681719894389",
@@ -1251,7 +1228,7 @@
    "Women"
   ],
   "publishedAt": "2026-11-05T10:45:28+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16009511207285",
@@ -1298,7 +1275,7 @@
    "Women"
   ],
   "publishedAt": "2026-11-02T14:06:56+01:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:16004203151733",
@@ -1337,7 +1314,7 @@
    "SS%"
   ],
   "publishedAt": "2026-10-16T11:01:13+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981795082613",
@@ -1364,7 +1341,7 @@
    "xsale"
   ],
   "publishedAt": "2026-10-15T12:15:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918556184949",
@@ -1412,7 +1389,7 @@
    "Women"
   ],
   "publishedAt": "2026-10-12T15:15:47+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:14973819814261",
@@ -1439,7 +1416,7 @@
    "xsale"
   ],
   "publishedAt": "2026-10-09T15:31:13+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911171785077",
@@ -1474,7 +1451,7 @@
    "Women"
   ],
   "publishedAt": "2026-10-07T16:31:19+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911171457397",
@@ -1509,7 +1486,7 @@
    "Women"
   ],
   "publishedAt": "2026-10-07T16:31:10+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15705880625525",
@@ -1544,7 +1521,7 @@
    "Zila"
   ],
   "publishedAt": "2026-10-07T11:31:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918555234677",
@@ -1592,7 +1569,7 @@
    "Women"
   ],
   "publishedAt": "2026-10-01T16:15:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:14973822075253",
@@ -1624,7 +1601,7 @@
    "Mid waist"
   ],
   "publishedAt": "2026-09-25T15:16:20+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981803209077",
@@ -1655,7 +1632,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-25T15:15:58+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981789675893",
@@ -1685,7 +1662,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-25T15:15:58+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911174504821",
@@ -1718,7 +1695,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-23T16:16:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911171719541",
@@ -1750,7 +1727,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-23T12:01:24+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15985472110965",
@@ -1779,7 +1756,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-15T14:01:40+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911172931957",
@@ -1821,7 +1798,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-11T05:49:31+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911176274293",
@@ -1853,7 +1830,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-11T05:49:27+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982776910197",
@@ -1882,7 +1859,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-10T16:00:23+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982751318389",
@@ -1912,7 +1889,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T15:01:20+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981689766261",
@@ -1937,7 +1914,7 @@
    "women"
   ],
   "publishedAt": "2026-09-10T12:45:34+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982624276853",
@@ -1971,7 +1948,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T10:02:07+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982624244085",
@@ -2007,7 +1984,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T10:01:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982624211317",
@@ -2044,7 +2021,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T10:01:13+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982623752565",
@@ -2073,7 +2050,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T10:00:47+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982613234037",
@@ -2110,7 +2087,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T09:01:36+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982613168501",
@@ -2122,12 +2099,21 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
+   "24/32",
    "25/32",
    "26/32",
+   "26/34",
    "27/32",
+   "27/34",
    "28/32",
+   "28/34",
    "29/32",
-   "30/32"
+   "29/34",
+   "30/32",
+   "30/34",
+   "31/32",
+   "32/32",
+   "32/34"
   ],
   "url": "https://drdenim.com/products/rhue-low-wide-stream-rinse",
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/2510101K62_DrDenim_RhueLowWide_StreamRinse_Main_W1_1.webp?v=1789023684",
@@ -2141,7 +2127,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-10T09:01:23+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982322647413",
@@ -2174,7 +2160,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-09T14:01:40+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15982322188661",
@@ -2207,7 +2193,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-09T14:01:09+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981856096629",
@@ -2238,7 +2224,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:27:24+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981850526069",
@@ -2279,7 +2265,7 @@
    "SS%"
   ],
   "publishedAt": "2026-09-08T18:22:35+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981849870709",
@@ -2326,7 +2312,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:22:11+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981848985973",
@@ -2354,7 +2340,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:21:12+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981848297845",
@@ -2381,7 +2367,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:20:23+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981847675253",
@@ -2412,7 +2398,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:19:45+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981845119349",
@@ -2446,7 +2432,7 @@
    "xms"
   ],
   "publishedAt": "2026-09-08T18:17:48+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981844889973",
@@ -2475,7 +2461,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:17:32+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981844332917",
@@ -2505,7 +2491,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:16:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981843644789",
@@ -2537,7 +2523,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:15:44+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981842006389",
@@ -2569,7 +2555,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:14:45+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981833191797",
@@ -2599,7 +2585,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:12:40+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981832339829",
@@ -2629,7 +2615,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:12:03+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981828637045",
@@ -2657,7 +2643,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:06:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981828079989",
@@ -2692,7 +2678,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:06:04+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981827817845",
@@ -2732,7 +2718,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:05:39+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981827490165",
@@ -2783,7 +2769,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:05:04+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981826638197",
@@ -2834,7 +2820,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:04:15+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981825982837",
@@ -2859,7 +2845,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:03:43+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981825261941",
@@ -2892,7 +2878,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T18:03:18+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981823590773",
@@ -2924,7 +2910,7 @@
    "xms"
   ],
   "publishedAt": "2026-09-08T18:02:18+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981822706037",
@@ -2953,7 +2939,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:02:00+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981820969333",
@@ -2982,7 +2968,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T18:01:21+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981819462005",
@@ -3012,7 +2998,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:59:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981818478965",
@@ -3045,7 +3031,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:58:32+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981817069941",
@@ -3078,7 +3064,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:56:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981812154741",
@@ -3107,7 +3093,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:51:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981809533301",
@@ -3136,7 +3122,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:48:36+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981806027125",
@@ -3149,13 +3135,16 @@
   "currency": "SEK",
   "sizes": [
    "27/32",
+   "28/30",
    "28/32",
    "29/30",
    "29/32",
    "29/34",
    "30/32",
    "30/34",
-   "32/32"
+   "31/34",
+   "32/32",
+   "32/34"
   ],
   "url": "https://drdenim.com/products/hill-low-relaxed-aged-black",
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/2310103V60_DrDenim_DRDENIMHILLLowRelaxed_AgedBlack_Main_W1_1.webp?v=1794330068",
@@ -3169,7 +3158,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:45:01+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981805863285",
@@ -3204,7 +3193,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:44:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981804913013",
@@ -3251,7 +3240,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:43:23+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981801439605",
@@ -3289,7 +3278,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:41:08+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981792756085",
@@ -3326,7 +3315,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:30:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981790134645",
@@ -3355,7 +3344,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:29:08+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981788529013",
@@ -3382,7 +3371,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:28:04+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981788365173",
@@ -3411,7 +3400,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:27:46+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981784433013",
@@ -3440,7 +3429,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:24:12+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981783449973",
@@ -3487,7 +3476,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:23:31+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981782630773",
@@ -3532,7 +3521,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:23:04+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981774864757",
@@ -3562,7 +3551,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:17:41+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981773717877",
@@ -3588,7 +3577,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:16:45+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981771915637",
@@ -3620,7 +3609,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:15:35+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981771391349",
@@ -3650,7 +3639,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:15:20+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981768606069",
@@ -3681,7 +3670,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:13:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981767688565",
@@ -3713,7 +3702,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:13:19+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981761036661",
@@ -3742,7 +3731,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:08:36+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981760020853",
@@ -3772,7 +3761,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T17:07:58+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981757596021",
@@ -3820,7 +3809,7 @@
    "noos263"
   ],
   "publishedAt": "2026-09-08T17:06:07+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981756842357",
@@ -3834,6 +3823,7 @@
   "sizes": [
    "XS/30",
    "XS/32",
+   "S/30",
    "S/32",
    "S/34",
    "M/30",
@@ -3864,7 +3854,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:05:18+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981756252533",
@@ -3908,7 +3898,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:04:57+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981755564405",
@@ -3943,7 +3933,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:04:22+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981754777973",
@@ -3991,7 +3981,7 @@
    "SS%"
   ],
   "publishedAt": "2026-09-08T17:03:36+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981753532789",
@@ -4018,7 +4008,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:01:46+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981753008501",
@@ -4045,7 +4035,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T17:01:21+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981751009653",
@@ -4079,7 +4069,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:59:55+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981750485365",
@@ -4114,7 +4104,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:59:25+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981749961077",
@@ -4142,7 +4132,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:59:03+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981748322677",
@@ -4175,7 +4165,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:56:26+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981748027765",
@@ -4203,7 +4193,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:55:55+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981747700085",
@@ -4239,7 +4229,7 @@
    "SS%"
   ],
   "publishedAt": "2026-09-08T16:55:25+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981747339637",
@@ -4266,7 +4256,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:55:00+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981746684277",
@@ -4313,7 +4303,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-09-08T16:54:18+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981742162293",
@@ -4358,7 +4348,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-09-08T16:50:01+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981740228981",
@@ -4393,7 +4383,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:48:10+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981738918261",
@@ -4432,7 +4422,7 @@
    "Relaxed"
   ],
   "publishedAt": "2026-09-08T16:46:55+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981737345397",
@@ -4462,7 +4452,7 @@
    "xms"
   ],
   "publishedAt": "2026-09-08T16:45:07+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981736329589",
@@ -4503,7 +4493,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:43:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981735903605",
@@ -4550,7 +4540,7 @@
    "NOOS"
   ],
   "publishedAt": "2026-09-08T16:42:47+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981735739765",
@@ -4587,7 +4577,7 @@
    "High waist"
   ],
   "publishedAt": "2026-09-08T16:42:28+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981731971445",
@@ -4616,7 +4606,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:38:30+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981731021173",
@@ -4648,7 +4638,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:36:59+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981730791797",
@@ -4676,7 +4666,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:36:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981730398581",
@@ -4720,7 +4710,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:36:17+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981730070901",
@@ -4758,7 +4748,7 @@
    "Straight"
   ],
   "publishedAt": "2026-09-08T16:35:50+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981727383925",
@@ -4800,7 +4790,7 @@
    "Straight Leg"
   ],
   "publishedAt": "2026-09-08T16:32:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981726466421",
@@ -4847,7 +4837,7 @@
    "SS%"
   ],
   "publishedAt": "2026-09-08T16:32:09+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981723025781",
@@ -4897,7 +4887,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:30:34+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981721518453",
@@ -4931,7 +4921,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:29:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981716341109",
@@ -4984,7 +4974,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-09-08T16:26:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981715620213",
@@ -5033,7 +5023,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:26:22+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981714243957",
@@ -5086,7 +5076,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:25:57+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981712572789",
@@ -5139,7 +5129,7 @@
    "Straight"
   ],
   "publishedAt": "2026-09-08T16:25:08+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981711819125",
@@ -5178,7 +5168,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:24:39+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981706346869",
@@ -5227,7 +5217,7 @@
    "Rigid"
   ],
   "publishedAt": "2026-09-08T16:21:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981705560437",
@@ -5278,7 +5268,7 @@
    "Regular fit"
   ],
   "publishedAt": "2026-09-08T16:21:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981703233909",
@@ -5331,7 +5321,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:19:54+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981702119797",
@@ -5368,7 +5358,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:19:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981701136757",
@@ -5412,7 +5402,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:19:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981700350325",
@@ -5465,7 +5455,7 @@
    "Straight"
   ],
   "publishedAt": "2026-09-08T16:18:42+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981697925493",
@@ -5497,7 +5487,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:17:36+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981695795573",
@@ -5531,7 +5521,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:16:26+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981695467893",
@@ -5564,7 +5554,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:16:15+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981690814837",
@@ -5596,7 +5586,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:10:27+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981690356085",
@@ -5628,7 +5618,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:09:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981690225013",
@@ -5659,7 +5649,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:09:11+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981690028405",
@@ -5699,7 +5689,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:08:47+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981689012597",
@@ -5737,7 +5727,7 @@
    "Super skinny"
   ],
   "publishedAt": "2026-09-08T16:07:10+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981688160629",
@@ -5769,7 +5759,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:05:55+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981687800181",
@@ -5798,7 +5788,7 @@
    "Tall & Petite"
   ],
   "publishedAt": "2026-09-08T16:05:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981687406965",
@@ -5823,7 +5813,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:05:08+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981687341429",
@@ -5855,7 +5845,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-08T16:05:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981686980981",
@@ -5886,7 +5876,7 @@
    "Tall & Petite"
   ],
   "publishedAt": "2026-09-08T16:04:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981686784373",
@@ -5915,7 +5905,7 @@
    "Tall & Petite"
   ],
   "publishedAt": "2026-09-08T16:04:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981686620533",
@@ -5944,7 +5934,7 @@
    "Tall & petite"
   ],
   "publishedAt": "2026-09-08T16:04:18+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981686325621",
@@ -5979,7 +5969,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-08T16:04:04+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981684719989",
@@ -6017,7 +6007,7 @@
    "Second skin leg"
   ],
   "publishedAt": "2026-09-08T16:02:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981684326773",
@@ -6053,7 +6043,7 @@
    "xsale"
   ],
   "publishedAt": "2026-09-08T16:02:27+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981683999093",
@@ -6091,7 +6081,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-08T16:02:08+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981683573109",
@@ -6142,7 +6132,7 @@
    "Rigid"
   ],
   "publishedAt": "2026-09-08T16:01:45+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981682950517",
@@ -6191,7 +6181,7 @@
    "Slightly cropped"
   ],
   "publishedAt": "2026-09-08T16:01:17+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981682458997",
@@ -6229,7 +6219,7 @@
    "Super skinny"
   ],
   "publishedAt": "2026-09-08T16:00:54+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15981681738101",
@@ -6267,7 +6257,7 @@
    "SS%"
   ],
   "publishedAt": "2026-09-08T16:00:34+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833828131189",
@@ -6295,7 +6285,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-09-04T01:31:39+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15977623945589",
@@ -6324,7 +6314,7 @@
    "Women"
   ],
   "publishedAt": "2026-09-02T09:00:34+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918605566325",
@@ -6343,6 +6333,7 @@
    "30/30",
    "30/32",
    "31/30",
+   "31/32",
    "32/30",
    "32/32",
    "33/30",
@@ -6365,7 +6356,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-08-31T19:00:41+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15973508743541",
@@ -6394,7 +6385,7 @@
    "Zila"
   ],
   "publishedAt": "2026-08-27T14:02:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:14973800120693",
@@ -6426,7 +6417,7 @@
    "Relaxed"
   ],
   "publishedAt": "2026-08-26T16:30:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911170474357",
@@ -6461,7 +6452,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-21T06:48:11+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15968418333045",
@@ -6490,7 +6481,7 @@
    "women"
   ],
   "publishedAt": "2026-08-20T10:00:40+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911170048373",
@@ -6537,7 +6528,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-19T09:01:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15960818811253",
@@ -6566,7 +6557,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-13T10:00:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911171817845",
@@ -6598,7 +6589,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-13T08:31:34+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833826689397",
@@ -6626,7 +6617,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-08-12T08:08:30+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15957929820533",
@@ -6659,7 +6650,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-11T11:01:05+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15957928804725",
@@ -6697,7 +6688,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-08-11T11:00:29+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911171490165",
@@ -6735,7 +6726,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-10T08:46:24+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911176536437",
@@ -6758,7 +6749,7 @@
    "Kiwa Beanie"
   ],
   "publishedAt": "2026-08-07T10:59:59+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918627225973",
@@ -6782,7 +6773,7 @@
    "Kiwa Beanie"
   ],
   "publishedAt": "2026-08-07T10:54:23+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911170146677",
@@ -6818,7 +6809,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-07T10:54:05+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911170081141",
@@ -6855,7 +6846,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-07T09:26:24+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15911174242677",
@@ -6889,7 +6880,7 @@
    "Women"
   ],
   "publishedAt": "2026-08-06T11:46:50+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918628536693",
@@ -6919,7 +6910,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:22:02+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918627586421",
@@ -6947,7 +6938,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:20:06+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918626767221",
@@ -6978,7 +6969,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:17:44+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918626177397",
@@ -7006,7 +6997,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:16:30+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918624375157",
@@ -7043,7 +7034,7 @@
    "Zila Mid Wide"
   ],
   "publishedAt": "2026-06-30T14:13:26+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918623162741",
@@ -7075,7 +7066,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:12:15+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918620770677",
@@ -7112,7 +7103,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-30T14:10:58+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918616117621",
@@ -7147,7 +7138,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:08:11+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918613660021",
@@ -7192,7 +7183,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T14:06:11+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918608089461",
@@ -7232,7 +7223,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-30T14:03:07+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918605795701",
@@ -7276,7 +7267,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-06-30T14:01:41+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918595768693",
@@ -7310,7 +7301,7 @@
    "women"
   ],
   "publishedAt": "2026-06-30T13:30:56+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918595408245",
@@ -7322,6 +7313,7 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
+   "24/32",
    "25/32",
    "26/32",
    "27/32",
@@ -7351,7 +7343,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T13:28:25+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918595015029",
@@ -7390,7 +7382,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T13:25:37+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918568767861",
@@ -7433,7 +7425,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T12:05:13+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918557430133",
@@ -7479,7 +7471,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-30T11:31:12+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15918553006453",
@@ -7526,7 +7518,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-30T11:11:43+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833828688245",
@@ -7557,7 +7549,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-23T13:32:13+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833830719861",
@@ -7586,7 +7578,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:57+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833830621557",
@@ -7619,7 +7611,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:51+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833830195573",
@@ -7648,7 +7640,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681841070453",
@@ -7675,7 +7667,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681840808309",
@@ -7703,7 +7695,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:49+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833831080309",
@@ -7734,7 +7726,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:48+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833830392181",
@@ -7763,7 +7755,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:48+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833829769589",
@@ -7793,7 +7785,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:44+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681840513397",
@@ -7819,7 +7811,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:44+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15681840120181",
@@ -7846,7 +7838,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:43+02:00",
-  "checkedAt": "2026-12-29T15:04:44Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833829638517",
@@ -7875,7 +7867,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:38+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:55Z"
  },
  {
   "id": "drdenim.com:15833829409141",
@@ -7908,7 +7900,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:03:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833829146997",
@@ -7954,7 +7946,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:03:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681830584693",
@@ -8003,7 +7995,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:03:24+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833828753781",
@@ -8032,7 +8024,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833828917621",
@@ -8046,16 +8038,22 @@
   "sizes": [
    "24/30",
    "25/30",
+   "25/32",
    "26/30",
    "27/30",
    "27/32",
+   "27/34",
+   "28/30",
    "28/32",
+   "28/34",
    "29/30",
    "29/32",
    "29/34",
    "30/30",
    "30/32",
    "30/34",
+   "31/32",
+   "32/32",
    "32/34"
   ],
   "url": "https://drdenim.com/products/echo-high-straight-bay-dark-used-vintage",
@@ -8074,7 +8072,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:03:18+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681828192629",
@@ -8112,7 +8110,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:18+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681761608053",
@@ -8141,7 +8139,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-17T00:03:09+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973825450357",
@@ -8168,7 +8166,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:03:08+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833827803509",
@@ -8195,7 +8193,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:03:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973822370165",
@@ -8229,7 +8227,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:03:00+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9925102534996",
@@ -8260,7 +8258,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:59+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674412663157",
@@ -8290,7 +8288,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:58+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9925102960980",
@@ -8321,7 +8319,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:58+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810956288340",
@@ -8351,7 +8349,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:52+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810954977620",
@@ -8380,7 +8378,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:49+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973818765685",
@@ -8415,7 +8413,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:47+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810929844564",
@@ -8444,7 +8442,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:45+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833827246453",
@@ -8482,7 +8480,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:02:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588550173012",
@@ -8512,7 +8510,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833826918773",
@@ -8540,7 +8538,7 @@
    "Tees"
   ],
   "publishedAt": "2026-06-17T00:02:37+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810912674132",
@@ -8571,7 +8569,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:34+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588542112084",
@@ -8604,7 +8602,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:34+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588557283668",
@@ -8635,7 +8633,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674410205557",
@@ -8664,7 +8662,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588533231956",
@@ -8695,7 +8693,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810908381524",
@@ -8732,7 +8730,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:28+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810875416916",
@@ -8761,7 +8759,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588272234836",
@@ -8794,7 +8792,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833826099573",
@@ -8825,7 +8823,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:02:20+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681723892085",
@@ -8854,7 +8852,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:02:20+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674410664309",
@@ -8885,7 +8883,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810856542548",
@@ -8916,7 +8914,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810857296212",
@@ -8945,7 +8943,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:02:05+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810861130068",
@@ -8975,7 +8973,7 @@
    "Wide leg; hem below knee"
   ],
   "publishedAt": "2026-06-17T00:02:01+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588884767060",
@@ -9008,7 +9006,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:01:59+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588894531924",
@@ -9042,7 +9040,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:01:55+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833825837429",
@@ -9089,7 +9087,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:01:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833825673589",
@@ -9135,7 +9133,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:01:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833825509749",
@@ -9182,7 +9180,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:01:30+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973801300341",
@@ -9209,7 +9207,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:01:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681719697781",
@@ -9242,7 +9240,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-17T00:01:05+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833824559477",
@@ -9276,7 +9274,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:01:04+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833824264565",
@@ -9315,7 +9313,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:00:59+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9810819023188",
@@ -9358,7 +9356,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-17T00:00:46+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8846042366292",
@@ -9395,7 +9393,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:00:20+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833823740277",
@@ -9424,7 +9422,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-17T00:00:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8846045872468",
@@ -9459,7 +9457,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:00:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:6688476201095",
@@ -9494,7 +9492,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-17T00:00:18+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681831108981",
@@ -9527,7 +9525,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T15:47:58+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833824690549",
@@ -9556,7 +9554,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T15:46:30+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833825378677",
@@ -9587,7 +9585,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T15:46:26+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681836024181",
@@ -9619,7 +9617,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T14:32:33+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674414989685",
@@ -9648,7 +9646,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:32:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973825384821",
@@ -9677,7 +9675,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:32:12+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973825745269",
@@ -9706,7 +9704,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:32:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833827180917",
@@ -9736,7 +9734,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T14:32:03+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674413351285",
@@ -9763,7 +9761,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:32:00+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8984856330580",
@@ -9798,7 +9796,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:31:58+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674406666613",
@@ -9829,7 +9827,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-16T14:31:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833825968501",
@@ -9877,7 +9875,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T14:31:34+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674365149557",
@@ -9913,7 +9911,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T14:30:52+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:5266566676615",
@@ -9947,7 +9945,7 @@
    "Top"
   ],
   "publishedAt": "2026-06-16T14:30:48+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:5265174233223",
@@ -9981,7 +9979,7 @@
    "Tops"
   ],
   "publishedAt": "2026-06-16T14:30:48+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681715437941",
@@ -10013,7 +10011,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T14:30:23+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681830879605",
@@ -10057,7 +10055,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:32:16+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681830289781",
@@ -10104,7 +10102,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:32:12+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833829048693",
@@ -10150,7 +10148,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:32:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681829929333",
@@ -10188,7 +10186,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:32:04+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833828491637",
@@ -10216,7 +10214,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:31:58+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15833828229493",
@@ -10249,7 +10247,7 @@
    "Zip fly"
   ],
   "publishedAt": "2026-06-16T10:31:56+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176667509",
@@ -10280,7 +10278,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176438133",
@@ -10303,7 +10301,7 @@
    "Kiwa Beanie"
   ],
   "publishedAt": "2026-06-16T10:11:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176405365",
@@ -10329,7 +10327,7 @@
    "Wesley Longsleeve"
   ],
   "publishedAt": "2026-06-16T10:11:26+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176339829",
@@ -10362,7 +10360,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:11:23+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176241525",
@@ -10393,7 +10391,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:17+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176208757",
@@ -10424,7 +10422,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176175989",
@@ -10455,7 +10453,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:11+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176143221",
@@ -10485,7 +10483,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:08+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176077685",
@@ -10515,7 +10513,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:11:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176044917",
@@ -10545,7 +10543,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:11:03+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911176012149",
@@ -10574,7 +10572,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:11:00+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175979381",
@@ -10604,7 +10602,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:10:57+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175946613",
@@ -10635,7 +10633,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:10:54+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175881077",
@@ -10668,7 +10666,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:10:49+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175782773",
@@ -10701,7 +10699,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:10:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175750005",
@@ -10732,7 +10730,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:10:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175684469",
@@ -10762,7 +10760,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:10:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175553397",
@@ -10792,7 +10790,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:10:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911175487861",
@@ -10825,7 +10823,7 @@
    "Zadie Top"
   ],
   "publishedAt": "2026-06-16T10:10:13+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174799733",
@@ -10869,7 +10867,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174766965",
@@ -10907,7 +10905,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174701429",
@@ -10940,7 +10938,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174668661",
@@ -10976,7 +10974,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:08:33+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174635893",
@@ -11016,7 +11014,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:30+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174603125",
@@ -11057,7 +11055,7 @@
    "Relaxed fit"
   ],
   "publishedAt": "2026-06-16T10:08:26+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174570357",
@@ -11099,7 +11097,7 @@
    "Relaxed fit"
   ],
   "publishedAt": "2026-06-16T10:08:23+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174439285",
@@ -11139,7 +11137,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:16+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174406517",
@@ -11151,6 +11149,14 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
+   "24/32",
+   "25/32",
+   "27/32",
+   "28/32",
+   "29/32",
+   "30/32",
+   "31/32",
+   "32/32",
    "32/34"
   ],
   "url": "https://drdenim.com/products/rhue-high-wide-aged-black",
@@ -11167,7 +11173,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:13+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174373749",
@@ -11209,7 +11215,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174340981",
@@ -11245,7 +11251,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:07+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174275445",
@@ -11285,7 +11291,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:08:03+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911174177141",
@@ -11316,7 +11322,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:07:51+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173947765",
@@ -11342,7 +11348,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:07:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173882229",
@@ -11373,7 +11379,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:07:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173816693",
@@ -11402,7 +11408,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:07:26+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173783925",
@@ -11435,7 +11441,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:07:23+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173652853",
@@ -11469,7 +11475,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:07:13+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173521781",
@@ -11502,7 +11508,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:06:23+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911173128565",
@@ -11542,7 +11548,7 @@
    "Slim leg"
   ],
   "publishedAt": "2026-06-16T10:06:17+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172997493",
@@ -11577,7 +11583,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:06:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172964725",
@@ -11625,7 +11631,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:06:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172899189",
@@ -11673,7 +11679,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:59+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172833653",
@@ -11704,7 +11710,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:55+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172800885",
@@ -11743,7 +11749,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:51+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172735349",
@@ -11779,7 +11785,7 @@
    "Zila Mid Wide"
   ],
   "publishedAt": "2026-06-16T10:05:45+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172571509",
@@ -11813,7 +11819,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:25+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172538741",
@@ -11850,7 +11856,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172505973",
@@ -11881,7 +11887,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172178293",
@@ -11922,7 +11928,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:16+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172145525",
@@ -11952,7 +11958,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:11+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172047221",
@@ -11981,7 +11987,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:05:09+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911172014453",
@@ -12009,7 +12015,7 @@
    "women"
   ],
   "publishedAt": "2026-06-16T10:05:02+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171981685",
@@ -12041,7 +12047,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:57+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171948917",
@@ -12070,7 +12076,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:54+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171850613",
@@ -12102,7 +12108,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:51+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171654005",
@@ -12137,7 +12143,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:04:37+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171621237",
@@ -12174,7 +12180,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:04:34+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171555701",
@@ -12211,7 +12217,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171522933",
@@ -12250,7 +12256,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:26+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911171391861",
@@ -12268,6 +12274,7 @@
    "27/32",
    "28/32",
    "29/32",
+   "30/32",
    "31/32",
    "32/32"
   ],
@@ -12285,7 +12292,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:04:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170965877",
@@ -12314,7 +12321,7 @@
    "Wide bootcut leg"
   ],
   "publishedAt": "2026-06-16T10:03:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170933109",
@@ -12345,7 +12352,7 @@
    "Wide bootcut leg"
   ],
   "publishedAt": "2026-06-16T10:03:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170867573",
@@ -12380,7 +12387,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:27+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170802037",
@@ -12414,7 +12421,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:24+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170769269",
@@ -12448,7 +12455,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170736501",
@@ -12482,7 +12489,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:18+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170670965",
@@ -12517,7 +12524,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:15+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170638197",
@@ -12551,7 +12558,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:12+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170539893",
@@ -12599,7 +12606,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:03:02+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170376053",
@@ -12635,7 +12642,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:45+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170244981",
@@ -12677,7 +12684,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:36+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911170179445",
@@ -12724,7 +12731,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:30+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169687925",
@@ -12763,7 +12770,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169589621",
@@ -12802,7 +12809,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:06+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169556853",
@@ -12843,7 +12850,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:02:02+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169425781",
@@ -12890,7 +12897,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:49+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169393013",
@@ -12933,7 +12940,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:45+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169360245",
@@ -12980,7 +12987,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169294709",
@@ -13022,7 +13029,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:37+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169261941",
@@ -13063,7 +13070,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:31+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169229173",
@@ -13105,7 +13112,7 @@
    "Wide straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:27+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911169098101",
@@ -13149,7 +13156,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-06-16T10:01:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911168639349",
@@ -13194,7 +13201,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-06-16T10:00:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911168606581",
@@ -13238,7 +13245,7 @@
    "Straight leg"
   ],
   "publishedAt": "2026-06-16T10:00:38+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15911168508277",
@@ -13271,7 +13278,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-16T10:00:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653177262453",
@@ -13300,7 +13307,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:35+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973826367861",
@@ -13333,7 +13340,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:35+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15373359677813",
@@ -13361,7 +13368,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:34+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653176476021",
@@ -13392,7 +13399,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:31+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681753940341",
@@ -13420,7 +13427,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674413941109",
@@ -13448,7 +13455,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653177655669",
@@ -13473,7 +13480,7 @@
    "Womens"
   ],
   "publishedAt": "2026-06-05T00:02:29+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973826695541",
@@ -13507,7 +13514,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:28+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681752334709",
@@ -13538,7 +13545,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:25+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681748238709",
@@ -13568,7 +13575,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973822632309",
@@ -13595,7 +13602,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:22+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681745420661",
@@ -13640,7 +13647,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681744339317",
@@ -13670,7 +13677,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973825286517",
@@ -13699,7 +13706,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973823517045",
@@ -13727,7 +13734,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:20+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681747288437",
@@ -13755,7 +13762,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:19+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973821190517",
@@ -13784,7 +13791,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:02:13+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681740538229",
@@ -13827,7 +13834,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:02:01+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681736245621",
@@ -13859,7 +13866,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:01:51+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681729986933",
@@ -13900,7 +13907,7 @@
    "Rift"
   ],
   "publishedAt": "2026-06-05T00:01:49+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15459579593077",
@@ -13921,7 +13928,7 @@
    "Collabs"
   ],
   "publishedAt": "2026-06-05T00:01:48+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681731887477",
@@ -13957,7 +13964,7 @@
    "Rift"
   ],
   "publishedAt": "2026-06-05T00:01:45+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681726153077",
@@ -13991,7 +13998,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:01:43+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15542190276981",
@@ -14011,7 +14018,7 @@
    "Collabs"
   ],
   "publishedAt": "2026-06-05T00:01:43+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15459598369141",
@@ -14031,7 +14038,7 @@
    "Collabs"
   ],
   "publishedAt": "2026-06-05T00:01:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681729167733",
@@ -14062,7 +14069,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:01:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681727070581",
@@ -14090,7 +14097,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-05T00:01:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15542190342517",
@@ -14110,7 +14117,7 @@
    "Collabs"
   ],
   "publishedAt": "2026-06-05T00:01:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653171954037",
@@ -14148,7 +14155,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-05T00:00:59+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973798744437",
@@ -14187,7 +14194,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-05T00:00:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681716486517",
@@ -14218,7 +14225,7 @@
    "Straight"
   ],
   "publishedAt": "2026-06-05T00:00:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653171659125",
@@ -14251,7 +14258,7 @@
    "Straight"
   ],
   "publishedAt": "2026-06-05T00:00:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681741980021",
@@ -14283,7 +14290,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-04T15:31:33+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681743028597",
@@ -14312,7 +14319,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-04T15:31:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681725759861",
@@ -14341,7 +14348,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T15:31:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681733296501",
@@ -14372,7 +14379,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T15:16:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681722909045",
@@ -14397,7 +14404,7 @@
    "Shorts"
   ],
   "publishedAt": "2026-06-04T15:15:54+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681829142901",
@@ -14426,7 +14433,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:31:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681826619765",
@@ -14453,7 +14460,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:31:44+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681761247605",
@@ -14481,7 +14488,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:31:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973827023221",
@@ -14511,7 +14518,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-04T14:31:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15653177459061",
@@ -14544,7 +14551,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-04T14:31:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681757610357",
@@ -14575,7 +14582,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:31:33+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:14973826302325",
@@ -14605,7 +14612,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-04T14:31:33+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681760723317",
@@ -14635,7 +14642,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:31:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8748970443092",
@@ -14664,7 +14671,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-04T14:30:20+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8874755555668",
@@ -14691,7 +14698,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:16:14+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15674411155829",
@@ -14722,7 +14729,7 @@
    "xsale"
   ],
   "publishedAt": "2026-06-04T14:16:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8874755162452",
@@ -14749,7 +14756,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-04T14:16:10+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681717076341",
@@ -14793,7 +14800,7 @@
    "Straight"
   ],
   "publishedAt": "2026-06-04T09:15:42+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681825571189",
@@ -14822,7 +14829,7 @@
    "Vali Shorts"
   ],
   "publishedAt": "2026-06-03T14:46:25+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681822622069",
@@ -14848,7 +14855,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T14:46:21+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681823474037",
@@ -14874,7 +14881,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T14:46:18+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681733951861",
@@ -14908,7 +14915,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T14:46:03+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15459568746869",
@@ -14927,7 +14934,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/StudioTorn-RenoLS-Black-2141107BS9-1.webp?v=1786009811",
   "tags": [],
   "publishedAt": "2026-06-03T13:45:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588822344020",
@@ -14956,7 +14963,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T13:45:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:8770405138772",
@@ -14982,7 +14989,7 @@
    "Unisex"
   ],
   "publishedAt": "2026-06-03T13:45:39+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:9588824080724",
@@ -15009,7 +15016,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T13:45:35+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681842479477",
@@ -15035,7 +15042,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681833107829",
@@ -15066,7 +15073,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:47+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681841332597",
@@ -15090,7 +15097,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:46+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681834484085",
@@ -15122,7 +15129,7 @@
    "Ryke Worker"
   ],
   "publishedAt": "2026-06-03T11:31:44+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681836515701",
@@ -15155,7 +15162,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681831436661",
@@ -15190,7 +15197,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681832780149",
@@ -15224,7 +15231,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:38+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681829437813",
@@ -15251,7 +15258,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-03T11:31:32+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681845330293",
@@ -15276,7 +15283,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:53+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681845035381",
@@ -15301,7 +15308,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:53+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681843528053",
@@ -15326,7 +15333,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:51+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681843822965",
@@ -15350,7 +15357,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681838711157",
@@ -15378,7 +15385,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681837990261",
@@ -15406,7 +15413,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681837269365",
@@ -15436,7 +15443,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:43+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681835762037",
@@ -15467,7 +15474,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:43+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681836908917",
@@ -15501,7 +15508,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T15:46:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681834090869",
@@ -15513,7 +15520,13 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
-   "32/32"
+   "28/32",
+   "29/32",
+   "30/32",
+   "32/32",
+   "33/32",
+   "34/32",
+   "36/32"
   ],
   "url": "https://drdenim.com/products/pype-tar-aged-black",
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/2610117L62_DrDenim_PypeSlim_TarAgedBlack_Main_M1_1_fb7012b0-c84b-4ef3-83fe-26ef27a6e07b.webp?v=1786017618",
@@ -15528,7 +15541,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-02T15:46:37+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681719009653",
@@ -15572,7 +15585,7 @@
    "Relaxed"
   ],
   "publishedAt": "2026-06-02T15:45:50+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681717797237",
@@ -15612,7 +15625,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-02T15:45:41+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681719304565",
@@ -15643,7 +15656,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-02T14:15:40+02:00",
-  "checkedAt": "2026-12-29T15:04:46Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681714946421",
@@ -15659,7 +15672,10 @@
    "25",
    "26",
    "27",
-   "29"
+   "28",
+   "29",
+   "30",
+   "31"
   ],
   "url": "https://drdenim.com/products/nora-shorts-bay-light-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/1923/8791/files/1930128L39_DrDenim_NoraShorts_BayLightUsed_b2b_W1_1_28b82af7-9525-4b5c-b7ac-4e9bf35dde4e.webp?v=1786007203",
@@ -15672,7 +15688,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T14:15:22+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:56Z"
  },
  {
   "id": "drdenim.com:15681715929461",
@@ -15701,7 +15717,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-02T14:15:21+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681718452597",
@@ -15736,7 +15752,7 @@
    "SS%"
   ],
   "publishedAt": "2026-06-02T14:00:46+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681721205109",
@@ -15783,7 +15799,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-01T15:15:51+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15666626167157",
@@ -15795,7 +15811,9 @@
   "compareAt": null,
   "currency": "SEK",
   "sizes": [
+   "XS/30",
    "XS/32",
+   "XS/34",
    "S/30",
    "S/32",
    "S/34",
@@ -15826,7 +15844,7 @@
    "Women"
   ],
   "publishedAt": "2026-06-01T13:51:49+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15653176410485",
@@ -15863,7 +15881,7 @@
    "SS%"
   ],
   "publishedAt": "2026-05-28T15:01:33+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681824784757",
@@ -15891,7 +15909,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-28T08:31:40+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681739293045",
@@ -15924,7 +15942,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-28T08:31:25+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:8748978569556",
@@ -15960,7 +15978,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-26T11:45:23+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:8748978307412",
@@ -15996,7 +16014,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-26T11:45:22+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:14973826793845",
@@ -16026,7 +16044,7 @@
    "xsale"
   ],
   "publishedAt": "2026-05-22T11:47:45+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15378437603701",
@@ -16054,7 +16072,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-22T11:47:43+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:14973826761077",
@@ -16081,7 +16099,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-22T11:47:43+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15378437472629",
@@ -16109,7 +16127,7 @@
    "Women"
   ],
   "publishedAt": "2026-05-22T11:47:40+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15660016075125",
@@ -16147,7 +16165,7 @@
    "White"
   ],
   "publishedAt": "2026-05-22T11:46:55+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15660015583605",
@@ -16184,7 +16202,7 @@
    "White"
   ],
   "publishedAt": "2026-05-22T11:46:52+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:9697833779540",
@@ -16214,7 +16232,7 @@
    "Tops"
   ],
   "publishedAt": "2026-05-22T11:46:31+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:9697834336596",
@@ -16244,7 +16262,7 @@
    "White"
   ],
   "publishedAt": "2026-05-22T11:46:23+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15739698086261",
@@ -16278,7 +16296,7 @@
    "Zila Mid Wide"
   ],
   "publishedAt": "2026-02-27T09:00:20+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681722057077",
@@ -16306,7 +16324,7 @@
    "Women"
   ],
   "publishedAt": "2026-02-09T14:00:17+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15706815299957",
@@ -16333,7 +16351,7 @@
    "Women"
   ],
   "publishedAt": "2026-01-29T09:00:54+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681832386933",
@@ -16366,7 +16384,7 @@
    "Women"
   ],
   "publishedAt": "2025-12-30T14:05:56+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681831960949",
@@ -16403,7 +16421,7 @@
    "Women"
   ],
   "publishedAt": "2025-12-30T14:05:22+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681831698805",
@@ -16446,7 +16464,7 @@
    "Women"
   ],
   "publishedAt": "2025-12-30T14:04:50+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681825145205",
@@ -16471,7 +16489,7 @@
    "Vali Shorts"
   ],
   "publishedAt": "2025-12-30T13:54:29+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:15681721565557",
@@ -16516,7 +16534,7 @@
    "Women"
   ],
   "publishedAt": "2025-12-30T12:08:20+01:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  },
  {
   "id": "drdenim.com:8984860787028",
@@ -16550,6 +16568,6 @@
    "xsale"
   ],
   "publishedAt": "2024-09-06T14:00:13+02:00",
-  "checkedAt": "2026-12-29T15:04:47Z"
+  "checkedAt": "2026-12-29T23:39:57Z"
  }
 ]

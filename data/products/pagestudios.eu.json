@@ -5,8 +5,8 @@
   "title": "Rewind Hoodie",
   "kind": "hoodie",
   "type": "",
-  "price": 51.99,
-  "compareAt": 64.99,
+  "price": 64.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "S",
@@ -21,7 +21,7 @@
    "hoodie"
   ],
   "publishedAt": "2026-11-28T20:59:48+01:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:16271277916490",
@@ -29,8 +29,8 @@
   "title": "Origin Hoodie",
   "kind": "hoodie",
   "type": "",
-  "price": 51.99,
-  "compareAt": 64.99,
+  "price": 64.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "S",
@@ -43,7 +43,7 @@
   "image": "https://cdn.shopify.com/s/files/1/1013/3520/4170/files/library-AC3780C1-FC5C-4934-8A12-15060F7BD365-L0-001.png?v=1795900239",
   "tags": [],
   "publishedAt": "2026-11-28T20:59:43+01:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:16271282078026",
@@ -51,8 +51,8 @@
   "title": "Worldwide Hoodie",
   "kind": "hoodie",
   "type": "",
-  "price": 51.99,
-  "compareAt": 64.99,
+  "price": 64.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "S",
@@ -67,7 +67,7 @@
    "hoodie"
   ],
   "publishedAt": "2026-11-28T20:59:37+01:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:16271455486282",
@@ -75,8 +75,8 @@
   "title": "Baggy Sandstone Denim",
   "kind": "pants",
   "type": "",
-  "price": 59.99,
-  "compareAt": 74.99,
+  "price": 74.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "44",
@@ -91,7 +91,7 @@
    "jeans"
   ],
   "publishedAt": "2026-11-28T20:59:31+01:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:16145035886922",
@@ -99,8 +99,8 @@
   "title": "Baggy Shadow denim",
   "kind": "pants",
   "type": "",
-  "price": 59.99,
-  "compareAt": 74.99,
+  "price": 74.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "44",
@@ -114,7 +114,7 @@
    "jeans"
   ],
   "publishedAt": "2026-10-28T10:21:55+01:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15593984328010",
@@ -122,8 +122,8 @@
   "title": "T-shirt “Epilogo” oversize",
   "kind": "tee",
   "type": "",
-  "price": 32.99,
-  "compareAt": 39.99,
+  "price": 39.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [],
   "url": "https://pagestudios.eu/products/shirt-long-sleeve-copia",
@@ -133,7 +133,7 @@
    "shirt"
   ],
   "publishedAt": "2026-04-08T13:06:16+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15588516331850",
@@ -141,8 +141,8 @@
   "title": "Archive Denim “Page studios”",
   "kind": "pants",
   "type": "",
-  "price": 51.99,
-  "compareAt": 64.99,
+  "price": 64.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "44",
@@ -157,7 +157,7 @@
    "jeans"
   ],
   "publishedAt": "2026-04-03T10:48:17+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15580976021834",
@@ -165,8 +165,8 @@
   "title": "Snapback \"PAGE STUDIOS\"",
   "kind": "other",
   "type": "",
-  "price": 19.99,
-  "compareAt": 24.99,
+  "price": 29.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [
    "Bianco",
@@ -179,7 +179,7 @@
    "Epilogo"
   ],
   "publishedAt": "2026-04-01T10:57:03+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15580960391498",
@@ -187,8 +187,8 @@
   "title": "Void Suit “Page Studios”",
   "kind": "other",
   "type": "",
-  "price": 89.99,
-  "compareAt": 109.99,
+  "price": 109.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [],
   "url": "https://pagestudios.eu/products/giacca-short-sleeve",
@@ -198,7 +198,7 @@
    "Epilogo"
   ],
   "publishedAt": "2026-04-01T10:51:25+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15580952101194",
@@ -206,8 +206,8 @@
   "title": "T-shirt “Epilogo” long sleeve",
   "kind": "tee",
   "type": "",
-  "price": 36.99,
-  "compareAt": 44.99,
+  "price": 44.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [],
   "url": "https://pagestudios.eu/products/t-shirt-long-sleeve",
@@ -217,7 +217,7 @@
    "shirt"
   ],
   "publishedAt": "2026-04-01T10:46:21+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15580930015562",
@@ -225,8 +225,8 @@
   "title": "T-shirt crop \"Page Studios\"",
   "kind": "tee",
   "type": "",
-  "price": 32.99,
-  "compareAt": 39.99,
+  "price": 39.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [],
   "url": "https://pagestudios.eu/products/t-shirt-crop",
@@ -236,7 +236,7 @@
    "shirt"
   ],
   "publishedAt": "2026-04-01T10:34:56+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  },
  {
   "id": "pagestudios.eu:15580915138890",
@@ -244,8 +244,8 @@
   "title": "T-shirt Basic “Page Studios”",
   "kind": "tee",
   "type": "",
-  "price": 32.99,
-  "compareAt": 39.99,
+  "price": 39.99,
+  "compareAt": null,
   "currency": "EUR",
   "sizes": [],
   "url": "https://pagestudios.eu/products/t-shirt",
@@ -255,6 +255,6 @@
    "shirt"
   ],
   "publishedAt": "2026-04-01T10:26:34+02:00",
-  "checkedAt": "2026-12-29T14:58:23Z"
+  "checkedAt": "2026-12-29T23:32:55Z"
  }
 ]
