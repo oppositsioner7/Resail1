@@ -1,11 +1,64 @@
 [
  {
+  "id": "dragonunionclo.com:15609189466282",
+  "brand": "Dragon Union",
+  "title": "\"Twist\" Cable-Knit V-Neck Sweater - Heather Gray / Cream",
+  "kind": "tee",
+  "type": "Sweaters",
+  "price": 255.59,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://dragonunionclo.com/products/twist-cable-knit-v-neck-sweater-heather-gray-cream",
+  "image": "https://cdn.shopify.com/s/files/1/0701/0631/6970/files/3_a45d99af-39cd-45db-a873-42d0846d6a6a.png?v=1798710148",
+  "tags": [
+   "boxy fit",
+   "knit",
+   "long sleeve",
+   "sweater",
+   "v-neck"
+  ],
+  "publishedAt": "2026-12-31T14:24:41+08:00",
+  "checkedAt": "2026-12-31T14:26:43Z"
+ },
+ {
+  "id": "dragonunionclo.com:15609054560426",
+  "brand": "Dragon Union",
+  "title": "\"Ember\" Fur-Trimmed Zip Hoodie - Charcoal",
+  "kind": "hoodie",
+  "type": "Hoodies",
+  "price": 416.2,
+  "compareAt": null,
+  "currency": "GBP",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://dragonunionclo.com/products/ember-fur-trimmed-zip-hoodie-charcoal",
+  "image": "https://cdn.shopify.com/s/files/1/0701/0631/6970/files/84db1477bafe70b8b32ccce654b449bc_90658ec9-e2ab-480d-a414-99003be3d0b6.webp?v=1798696441",
+  "tags": [
+   "hoodie",
+   "long sleeve",
+   "vintage",
+   "washed",
+   "zip-up"
+  ],
+  "publishedAt": "2026-12-31T14:11:49+08:00",
+  "checkedAt": "2026-12-31T14:26:43Z"
+ },
+ {
   "id": "dragonunionclo.com:15603862667434",
   "brand": "Dragon Union",
   "title": "\"Underlay\" Plaid-Lined Hoodie - Brown",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 274.68,
+  "price": 274.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -23,7 +76,7 @@
    "plaid"
   ],
   "publishedAt": "2026-12-30T15:06:02+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15603786842282",
@@ -31,7 +84,7 @@
   "title": "\"Underlay\" Plaid-Lined Hoodie - Blue",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 274.68,
+  "price": 274.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -49,7 +102,7 @@
    "plaid"
   ],
   "publishedAt": "2026-12-30T15:01:05+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15603559891114",
@@ -57,7 +110,7 @@
   "title": "\"Cinch\" Down Bomber - Brown",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 734.21,
+  "price": 733.96,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -74,7 +127,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-30T14:13:13+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15603499270314",
@@ -82,7 +135,7 @@
   "title": "\"Camo\" Raglan Long Sleeve - Cream / Blue",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -101,7 +154,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-30T13:47:45+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15589621039274",
@@ -109,7 +162,7 @@
   "title": "\"Camo\" Raglan Long Sleeve - Cream / Pink",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -128,7 +181,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-28T16:30:39+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15582178967722",
@@ -136,7 +189,7 @@
   "title": "\"Notch\" Waffle Long Sleeve - Chocolate Brown",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 175.35,
+  "price": 175.29,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -154,7 +207,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-25T18:57:22+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15582164910250",
@@ -162,7 +215,7 @@
   "title": "\"Notch\" Waffle Long Sleeve - Heather Gray",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 175.35,
+  "price": 175.29,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -180,7 +233,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-25T18:51:42+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15582069227690",
@@ -188,7 +241,7 @@
   "title": "\"Margin\" Striped Polo Sweater - Brown / Cream",
   "kind": "tee",
   "type": "Sweaters",
-  "price": 219.4,
+  "price": 219.33,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -206,7 +259,7 @@
    "striped"
   ],
   "publishedAt": "2026-12-25T18:27:15+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581920559274",
@@ -214,7 +267,7 @@
   "title": "\"Alter Ego\" Henley Tee - Brown",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 274.68,
+  "price": 274.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -231,7 +284,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-25T18:10:17+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581711728810",
@@ -239,7 +292,7 @@
   "title": "\"Exposed\" Button-Fly Jeans - White",
   "kind": "pants",
   "type": "Jeans",
-  "price": 383.52,
+  "price": 383.39,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -257,7 +310,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-25T18:04:05+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581598318762",
@@ -265,7 +318,7 @@
   "title": "\"Exposed\" Button-Fly Jeans - Black",
   "kind": "pants",
   "type": "Jeans",
-  "price": 398.2,
+  "price": 398.07,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -283,7 +336,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-25T17:36:56+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581556441258",
@@ -291,7 +344,7 @@
   "title": "\"Pinned\" Baggy Jeans - Dark Indigo",
   "kind": "pants",
   "type": "Jeans",
-  "price": 264.32,
+  "price": 264.23,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -308,7 +361,7 @@
    "jeans"
   ],
   "publishedAt": "2026-12-25T17:23:56+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581530030250",
@@ -316,7 +369,7 @@
   "title": "\"Pure Fade\" Wide-Leg Jeans - Light Blue",
   "kind": "pants",
   "type": "Jeans",
-  "price": 253.95,
+  "price": 253.87,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -334,7 +387,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-25T17:11:55+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581493952682",
@@ -342,7 +395,7 @@
   "title": "\"Pure Trace\" Distressed Wide-Leg Jeans - White",
   "kind": "pants",
   "type": "Jeans",
-  "price": 311.83,
+  "price": 311.72,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -360,7 +413,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-25T17:01:24+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15581291774122",
@@ -368,7 +421,7 @@
   "title": "\"Pure Line\" Plaid-Panel Wide-Leg Jeans - White",
   "kind": "pants",
   "type": "Jeans",
-  "price": 431.89,
+  "price": 431.74,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -386,7 +439,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-25T16:49:49+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15572949270698",
@@ -394,7 +447,7 @@
   "title": "\"Reshape\" Reversible Beanie - White / Camo",
   "kind": "other",
   "type": "",
-  "price": 108.84,
+  "price": 108.8,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -410,7 +463,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-23T17:35:56+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15572888387754",
@@ -418,7 +471,7 @@
   "title": "\"Reshape\" Reversible Beanie - Black / Pink",
   "kind": "other",
   "type": "",
-  "price": 108.84,
+  "price": 108.8,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -434,7 +487,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-23T17:34:55+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15566391902378",
@@ -442,7 +495,7 @@
   "title": "\"Flip Side\" Reversible Zip Hoodie - Heather Gray / Stripe",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 411.16,
+  "price": 411.02,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -462,7 +515,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-22T13:24:28+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15566093287594",
@@ -470,7 +523,7 @@
   "title": "\"Alter Ego\" Henley Tee - Dark Gray",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 274.68,
+  "price": 274.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -487,7 +540,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-21T18:19:40+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15565799882922",
@@ -495,7 +548,7 @@
   "title": "\"Camo\" Raglan Long Sleeve - Black / Woodland",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -514,7 +567,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-21T17:36:13+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15565674217642",
@@ -522,7 +575,7 @@
   "title": "\"Weft\" Striped Long Sleeve -Grey",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 153.75,
+  "price": 153.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -542,7 +595,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-21T16:38:39+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15565665403050",
@@ -550,7 +603,7 @@
   "title": "\"Weft\" Striped Long Sleeve -Red",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 153.75,
+  "price": 153.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -570,7 +623,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-21T16:35:38+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15565662191786",
@@ -578,7 +631,7 @@
   "title": "\"Weft\" Striped Long Sleeve - Navy",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 153.75,
+  "price": 153.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -598,7 +651,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-12-21T16:31:20+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15402417291434",
@@ -606,7 +659,7 @@
   "title": "Rose Script Waffle V-Neck - Navy",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 191.76,
+  "price": 191.69,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -625,7 +678,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-18T13:38:50+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15545007702186",
@@ -633,7 +686,7 @@
   "title": "\"Drape\" Wide-Leg Jeans - Blue",
   "kind": "pants",
   "type": "Jeans",
-  "price": 293.69,
+  "price": 293.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -652,7 +705,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-17T16:16:36+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15544916574378",
@@ -660,7 +713,7 @@
   "title": "\"Undercover\" Waffle Long Sleeve - White/Camo",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 233.22,
+  "price": 233.14,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -681,7 +734,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-17T15:01:58+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15544811684010",
@@ -689,7 +742,7 @@
   "title": "Fine-Stripe Crewneck Sweater - Grey",
   "kind": "hoodie",
   "type": "Sweaters",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -707,7 +760,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-17T14:09:03+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15544807850154",
@@ -715,7 +768,7 @@
   "title": "Fine-Stripe Crewneck Sweater - Navy",
   "kind": "hoodie",
   "type": "Sweaters",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -733,7 +786,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-17T14:07:00+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15544800346282",
@@ -741,7 +794,7 @@
   "title": "Fine-Stripe Crewneck Sweater - Apricot",
   "kind": "hoodie",
   "type": "Sweaters",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -759,7 +812,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-17T14:04:56+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15534671069354",
@@ -767,7 +820,7 @@
   "title": "Pure Intent\" Green Selvedge Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 409.43,
+  "price": 409.29,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -785,7 +838,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-16T10:14:35+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15528240316586",
@@ -793,7 +846,7 @@
   "title": "\"Current\" Washed Sweatpants - Washed Black",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 257.41,
+  "price": 257.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -812,7 +865,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-15T16:26:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15523463659690",
@@ -820,7 +873,7 @@
   "title": "\"Faded Tide\" Wide-Leg Jeans - Dark Blue",
   "kind": "pants",
   "type": "Jeans",
-  "price": 261.73,
+  "price": 261.64,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -839,7 +892,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-12-14T16:07:01+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15521858453674",
@@ -847,7 +900,7 @@
   "title": "\"Cover Story\" Waffle Long Sleeve - White/Camo",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 233.22,
+  "price": 233.14,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -868,7 +921,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-14T10:51:56+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15513110479018",
@@ -876,7 +929,7 @@
   "title": "\"Fingerprint\" Washed Zip Hoodie - Slate Blue",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 405.98,
+  "price": 405.84,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -896,7 +949,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-11T14:50:13+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15513105531050",
@@ -904,7 +957,7 @@
   "title": "\"Fingerprint\" Washed Zip Hoodie - Wine Red",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 405.98,
+  "price": 405.84,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -924,7 +977,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-11T14:47:22+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15506833277098",
@@ -932,7 +985,7 @@
   "title": "\"Watermark\" Waffle Long Sleeve - Grey",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 267.77,
+  "price": 267.68,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -951,7 +1004,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-09T18:52:55+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15506823282858",
@@ -959,7 +1012,7 @@
   "title": "\"Watermark\" Waffle Long Sleeve - White",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 267.77,
+  "price": 267.68,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -978,7 +1031,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-12-09T18:43:23+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15505843159210",
@@ -986,7 +1039,7 @@
   "title": "\"Heather\" Striped Crewneck Sweater - Wine red",
   "kind": "hoodie",
   "type": "Sweaters",
-  "price": 252.22,
+  "price": 252.14,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1004,7 +1057,7 @@
    "sweater"
   ],
   "publishedAt": "2026-12-09T11:03:34+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15500590907562",
@@ -1012,7 +1065,7 @@
   "title": "“Dark Matter” Zip Up Hoodie - Navy",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1028,7 +1081,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-07T16:48:53+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15500575244458",
@@ -1036,7 +1089,7 @@
   "title": "“Afterimage” Zip Up Hoodie - Wine Red",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1052,7 +1105,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-07T16:45:37+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15500551258282",
@@ -1060,7 +1113,7 @@
   "title": "“Blue Hour” Zip Up Hoodie - Blue",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1076,7 +1129,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-07T16:41:13+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15499557994666",
@@ -1084,7 +1137,7 @@
   "title": "“Soft Focus” Zip Up Hoodie - Pink",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1100,7 +1153,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-07T16:33:14+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15487856017578",
@@ -1108,7 +1161,7 @@
   "title": "\"Plush\" Wide-Leg Jeans - Black",
   "kind": "pants",
   "type": "Jeans",
-  "price": 246.18,
+  "price": 246.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1124,7 +1177,7 @@
    "raw denim"
   ],
   "publishedAt": "2026-12-02T11:57:10+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15487818825898",
@@ -1132,7 +1185,7 @@
   "title": "\"Groundcover\" Reversible Camo Hoodie - Grey/Camo",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 518.27,
+  "price": 518.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1152,7 +1205,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-02T11:43:59+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15486021632170",
@@ -1160,7 +1213,7 @@
   "title": "\"Janus\" Reversible Hooded Jacket - Brown/Grey",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 469.03,
+  "price": 468.87,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1179,7 +1232,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-12-01T14:12:33+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15479970201770",
@@ -1187,7 +1240,7 @@
   "title": "\"Aerosol\" Distressed Paint Splatter Crewneck Sweatshirt - Black",
   "kind": "hoodie",
   "type": "Sweatshirts",
-  "price": 345.51,
+  "price": 345.4,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1207,7 +1260,7 @@
    "washed"
   ],
   "publishedAt": "2026-11-27T18:00:00+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15479959486634",
@@ -1215,7 +1268,7 @@
   "title": "\"Interference\" Slim Striped Cotton Zip-Up Hoodie",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 254.82,
+  "price": 254.73,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1233,7 +1286,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-27T17:41:35+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15479915741354",
@@ -1241,7 +1294,7 @@
   "title": "\"Atelier Destroy\" Hand-drawing Washed Zip Hoodie - Navy",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 431.89,
+  "price": 431.74,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1259,7 +1312,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-27T14:29:27+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15479891427498",
@@ -1267,7 +1320,7 @@
   "title": "\"Atelier Destroy\" Hand-drawing Washed Zip Hoodie - Red",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 405.98,
+  "price": 405.84,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1286,7 +1339,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-27T14:22:45+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15479862526122",
@@ -1294,7 +1347,7 @@
   "title": "\"Afterglow\" Fur-Trim Zip Hoodie - Black",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 405.98,
+  "price": 405.84,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1314,7 +1367,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-27T13:24:46+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15478657056938",
@@ -1322,7 +1375,7 @@
   "title": "\"Static\" Ribbed Crewneck Sweater - Lavender",
   "kind": "hoodie",
   "type": "knit",
-  "price": 215.95,
+  "price": 215.87,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1340,7 +1393,7 @@
    "vintage"
   ],
   "publishedAt": "2026-11-26T16:35:23+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15478612557994",
@@ -1348,7 +1401,7 @@
   "title": "\"Static\" Ribbed Crewneck Sweater - Black",
   "kind": "hoodie",
   "type": "knit",
-  "price": 215.95,
+  "price": 215.87,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1366,7 +1419,7 @@
    "vintage"
   ],
   "publishedAt": "2026-11-26T16:19:59+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15475862372522",
@@ -1374,7 +1427,7 @@
   "title": "\"Reshape\" Reversible Beanie - White / Plaid",
   "kind": "other",
   "type": "",
-  "price": 108.84,
+  "price": 108.8,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1390,7 +1443,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-11-26T14:02:46+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15475929972906",
@@ -1398,7 +1451,7 @@
   "title": "\"Reshape\" Reversible Beanie - Black / Plaid",
   "kind": "other",
   "type": "",
-  "price": 108.84,
+  "price": 108.8,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1414,7 +1467,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-11-26T14:02:30+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15478342516906",
@@ -1422,7 +1475,7 @@
   "title": "\"Frayed\" Zip-Up Knit Cardigan - Wine Red",
   "kind": "hoodie",
   "type": "knit",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1440,7 +1493,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-11-26T13:57:46+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15478089810090",
@@ -1448,7 +1501,7 @@
   "title": "\"Ridge\" Zip-Up Knit Cardigan - Black",
   "kind": "hoodie",
   "type": "knit",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1466,7 +1519,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-11-26T12:24:36+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15472892706986",
@@ -1474,7 +1527,7 @@
   "title": "\"Thorns\" Waffle Long Sleeve - Black",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 188.3,
+  "price": 188.24,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1492,7 +1545,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-11-25T14:37:50+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15471049081002",
@@ -1500,7 +1553,7 @@
   "title": "\"Fuzzy Bloom\" Sweater - Black",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 267.77,
+  "price": 267.68,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1518,7 +1571,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-11-24T17:33:52+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15470227030186",
@@ -1526,7 +1579,7 @@
   "title": "\"Vintage Fade\" Wide-Leg Jeans - Blue",
   "kind": "pants",
   "type": "Jeans",
-  "price": 306.64,
+  "price": 306.54,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1544,7 +1597,7 @@
    "selvedge"
   ],
   "publishedAt": "2026-11-23T10:50:59+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15469425721514",
@@ -1552,7 +1605,7 @@
   "title": "\"Onyx\" Hooded Puffer - Black",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 842.19,
+  "price": 841.9,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1572,7 +1625,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-22T01:55:47+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15469421199530",
@@ -1580,7 +1633,7 @@
   "title": "\"Fever\" Hooded Puffer - Burnt Orange",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 842.19,
+  "price": 841.9,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1600,7 +1653,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-22T01:55:38+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15469418741930",
@@ -1608,7 +1661,7 @@
   "title": "\"Panel\" Hooded Down Jacket - Light Grey",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 729.9,
+  "price": 729.65,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1628,7 +1681,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-22T01:55:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15469385875626",
@@ -1636,7 +1689,7 @@
   "title": "\"Panel\" Hooded Down Jacket - Purple",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 729.9,
+  "price": 729.65,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1656,7 +1709,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-22T01:55:22+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15468123521194",
@@ -1664,7 +1717,7 @@
   "title": "Dragon Soaring Shoulder Span LS Tee - Black",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 142.52,
+  "price": 142.48,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1680,7 +1733,7 @@
    "unisex"
   ],
   "publishedAt": "2026-11-20T23:48:07+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15468091703466",
@@ -1688,7 +1741,7 @@
   "title": "Fine-Stripe Crewneck Sweater - Dark Grey",
   "kind": "hoodie",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1706,7 +1759,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-11-20T23:28:18+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15467965546666",
@@ -1714,7 +1767,7 @@
   "title": "Fine-Stripe Crewneck Sweater - Wine Red",
   "kind": "hoodie",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1732,7 +1785,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-11-20T23:19:27+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15467017666730",
@@ -1740,7 +1793,7 @@
   "title": "\"Stealth\" Camo Hooded Bomber - Snow Camo",
   "kind": "jacket",
   "type": "Hoodies",
-  "price": 306.64,
+  "price": 306.54,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1760,7 +1813,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-20T18:25:16+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15466849108138",
@@ -1768,7 +1821,7 @@
   "title": "\"Script\" Zip-Up Hoodie - Black",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 237.54,
+  "price": 237.46,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1785,7 +1838,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-20T18:25:05+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15466819944618",
@@ -1793,7 +1846,7 @@
   "title": "\"Camo\" Raglan Long Sleeve - White / Woodland",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 198.67,
+  "price": 198.6,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1812,7 +1865,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-11-20T18:24:51+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15466806018218",
@@ -1820,7 +1873,7 @@
   "title": "\"Script\" Raglan Long Sleeve Tee - White / Black",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 194.35,
+  "price": 194.28,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1839,7 +1892,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-11-20T18:24:42+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15461461360810",
@@ -1847,7 +1900,7 @@
   "title": "Thorn Rose Baggy Pants - Pink",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 221.99,
+  "price": 221.92,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1865,7 +1918,7 @@
    "sweatpants"
   ],
   "publishedAt": "2026-11-15T23:27:20+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15461452021930",
@@ -1873,7 +1926,7 @@
   "title": "Thorn Rose Baggy Pants - Navy",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 221.99,
+  "price": 221.92,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1891,7 +1944,7 @@
    "sweatpants"
   ],
   "publishedAt": "2026-11-15T23:21:46+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15421096689834",
@@ -1899,7 +1952,7 @@
   "title": "”Nocturne“Raw Selvedge Bootcut - Indigo",
   "kind": "pants",
   "type": "Jeans",
-  "price": 336.87,
+  "price": 336.76,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1918,7 +1971,7 @@
    "selvedge"
   ],
   "publishedAt": "2026-11-15T14:54:11+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15461281398954",
@@ -1926,7 +1979,7 @@
   "title": "\"Two-Face\" Reversible Zip-Up Hoodie - Heather Grey / Camo",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 518.27,
+  "price": 518.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1946,7 +1999,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-11-15T14:51:08+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15450794033322",
@@ -1954,7 +2007,7 @@
   "title": "“Opposite” Raglan Long Sleeve",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 194.35,
+  "price": 194.28,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -1973,7 +2026,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-11-10T17:36:47+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15435946361002",
@@ -1981,7 +2034,7 @@
   "title": "Baggy Sweatpants",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 214.22,
+  "price": 214.15,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2000,7 +2053,7 @@
    "unisex"
   ],
   "publishedAt": "2026-11-03T12:44:01+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15434672079018",
@@ -2008,7 +2061,7 @@
   "title": "\"Blue Print\" Selvedge Bootcut Jeans - Blue",
   "kind": "pants",
   "type": "Jeans",
-  "price": 323.92,
+  "price": 323.81,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2026,7 +2079,7 @@
    "selvedge"
   ],
   "publishedAt": "2026-11-02T18:24:01+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15432789459114",
@@ -2034,7 +2087,7 @@
   "title": "\"Blank Page\" Selvedge Bootcut Jeans - White",
   "kind": "pants",
   "type": "Jeans",
-  "price": 323.92,
+  "price": 323.81,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2053,7 +2106,7 @@
    "white jeans"
   ],
   "publishedAt": "2026-11-02T18:23:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15430141411498",
@@ -2061,7 +2114,7 @@
   "title": "\"Midnight\" Plaid-Pocket Jeans - Navy",
   "kind": "pants",
   "type": "Jeans",
-  "price": 336.87,
+  "price": 336.76,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2079,7 +2132,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-11-02T18:23:01+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424841547946",
@@ -2087,7 +2140,7 @@
   "title": "\"Thaw\" Frayed Baggy Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 265.18,
+  "price": 265.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2105,7 +2158,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-10-29T11:31:02+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424796197034",
@@ -2113,7 +2166,7 @@
   "title": "\"Glacier\" Snow-Washed Baggy Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 265.18,
+  "price": 265.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2132,7 +2185,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-29T11:29:09+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424754483370",
@@ -2140,7 +2193,7 @@
   "title": "\"Vanta\" Raw Selvedge Baggy Jeans - Black",
   "kind": "pants",
   "type": "Jeans",
-  "price": 323.92,
+  "price": 323.81,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2159,7 +2212,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-10-29T11:26:53+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424167968938",
@@ -2167,7 +2220,7 @@
   "title": "“Carbon” Washed Baggy Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 263.45,
+  "price": 263.36,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2186,7 +2239,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-29T11:21:23+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424658571434",
@@ -2194,7 +2247,7 @@
   "title": "“Matcha” Washed Baggy Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 265.18,
+  "price": 265.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2213,7 +2266,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-29T11:18:15+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15424723615914",
@@ -2221,7 +2274,7 @@
   "title": "\"Cocoa\" Washed Baggy Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 265.18,
+  "price": 265.09,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2240,7 +2293,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-29T11:16:23+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15421118611626",
@@ -2248,7 +2301,7 @@
   "title": "”Nocturne“Raw Selvedge Bootcut - Black",
   "kind": "pants",
   "type": "Jeans",
-  "price": 336.87,
+  "price": 336.76,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2267,7 +2320,7 @@
    "selvedge"
   ],
   "publishedAt": "2026-10-28T16:13:14+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15421066281130",
@@ -2275,7 +2328,7 @@
   "title": "“Pure Form” Black Selvedge Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 345.51,
+  "price": 345.4,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2293,7 +2346,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-28T16:09:14+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15421036658858",
@@ -2301,7 +2354,7 @@
   "title": "“Pure Form” White Selvedge Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 345.51,
+  "price": 345.4,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2319,7 +2372,7 @@
    "wide-leg"
   ],
   "publishedAt": "2026-10-28T16:05:16+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15415861280938",
@@ -2327,7 +2380,7 @@
   "title": "Vintage Script Knit Sweater",
   "kind": "tee",
   "type": "Sweaters",
-  "price": 215.95,
+  "price": 215.87,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2344,7 +2397,7 @@
    "vintage"
   ],
   "publishedAt": "2026-10-25T14:41:43+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15410685870250",
@@ -2352,7 +2405,7 @@
   "title": "Rose Script Flare Selvedge Bootcut Jeans",
   "kind": "pants",
   "type": "Jeans",
-  "price": 354.15,
+  "price": 354.03,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2368,7 +2421,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-10-22T14:57:41+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15409627365546",
@@ -2376,7 +2429,7 @@
   "title": "Bloom Through Thorns Zip Hoodie - Grey",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 237.54,
+  "price": 237.46,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2395,7 +2448,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-10-21T13:16:11+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15402814111914",
@@ -2403,7 +2456,7 @@
   "title": "Frame Heavyweight Baggy Sweatpants-Black",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 259.13,
+  "price": 259.05,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2419,7 +2472,7 @@
    "tracksuit"
   ],
   "publishedAt": "2026-10-16T19:50:06+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15402808115370",
@@ -2427,7 +2480,7 @@
   "title": "Frame Heavyweight Crewneck-Black",
   "kind": "hoodie",
   "type": "Sweatshirts",
-  "price": 237.54,
+  "price": 237.46,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2445,7 +2498,7 @@
    "tracksuit"
   ],
   "publishedAt": "2026-10-16T19:39:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15402721378474",
@@ -2453,7 +2506,7 @@
   "title": "Rose Script Waffle V-Neck - Black",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 191.76,
+  "price": 191.69,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2472,7 +2525,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-10-16T17:35:02+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15402185261226",
@@ -2480,7 +2533,7 @@
   "title": "Violet Panther Pure Cotton Zip Up Hoodie - Purple",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 293.69,
+  "price": 293.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2499,7 +2552,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-10-16T01:56:14+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15401107816618",
@@ -2507,7 +2560,7 @@
   "title": "Paddock Rugby Hoodie",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 373.15,
+  "price": 373.03,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2525,7 +2578,7 @@
    "vintage"
   ],
   "publishedAt": "2026-10-14T23:11:33+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15390879514794",
@@ -2533,7 +2586,7 @@
   "title": "Frame Heavyweight Crewneck",
   "kind": "hoodie",
   "type": "Sweatshirts",
-  "price": 237.54,
+  "price": 237.46,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2551,7 +2604,7 @@
    "tracksuit"
   ],
   "publishedAt": "2026-10-09T14:26:26+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15390879744170",
@@ -2559,7 +2612,7 @@
   "title": "Frame Heavyweight Baggy Sweatpants",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 259.13,
+  "price": 259.05,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2577,7 +2630,7 @@
    "tracksuit"
   ],
   "publishedAt": "2026-10-09T14:26:16+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15390741889194",
@@ -2585,7 +2638,7 @@
   "title": "Rose Script Waffle V-Neck - White",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 191.76,
+  "price": 191.69,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2604,7 +2657,7 @@
    "waffle knit"
   ],
   "publishedAt": "2026-10-09T12:52:35+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15377375723690",
@@ -2612,7 +2665,7 @@
   "title": "Crest Zip Hoodie - England Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 240.13,
+  "price": 240.05,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2632,7 +2685,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-09-29T15:00:55+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15377373495466",
@@ -2640,7 +2693,7 @@
   "title": "Crest Zip Hoodie - Brazil Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 240.13,
+  "price": 240.05,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2660,7 +2713,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-09-29T15:00:28+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:15377332535466",
@@ -2668,7 +2721,7 @@
   "title": "Crest Zip Hoodie - Japan Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 240.13,
+  "price": 240.05,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2688,7 +2741,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-09-29T13:34:21+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8607928713386",
@@ -2696,7 +2749,7 @@
   "title": "Slim Fit Trigger Monogram Tee - Navy",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 129.57,
+  "price": 129.52,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2714,7 +2767,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-08-27T11:27:20+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8607933137066",
@@ -2722,7 +2775,7 @@
   "title": "Trigger Monogram Long Sleeve - Navy",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 142.52,
+  "price": 142.48,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2741,7 +2794,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-08-27T11:24:10+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8600945754282",
@@ -2749,7 +2802,7 @@
   "title": "Thorn Rose Baggy Pants - Grey",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 221.99,
+  "price": 221.92,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2767,7 +2820,7 @@
    "sweatpants"
   ],
   "publishedAt": "2026-08-19T16:36:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8600880119978",
@@ -2775,7 +2828,7 @@
   "title": "Thorn Rose Baggy Pants - Black",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 221.99,
+  "price": 221.92,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2793,7 +2846,7 @@
    "sweatpants"
   ],
   "publishedAt": "2026-08-19T15:31:23+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8591928197290",
@@ -2801,7 +2854,7 @@
   "title": "Trigger Monogram Long Sleeve",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 138.21,
+  "price": 138.16,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2820,7 +2873,7 @@
    "t-shirt"
   ],
   "publishedAt": "2026-08-06T16:28:19+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8586857676970",
@@ -2828,11 +2881,10 @@
   "title": "\"Hanami\" Heavy Embroidery Satin Jersey",
   "kind": "tee",
   "type": "Jerseys",
-  "price": 293.69,
+  "price": 293.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
-   "S",
    "M",
    "L"
   ],
@@ -2845,7 +2897,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-07-31T15:12:03+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8586732765354",
@@ -2853,7 +2905,7 @@
   "title": "\"Night Garden\" Heavy Embroidery Satin Jersey",
   "kind": "tee",
   "type": "Jerseys",
-  "price": 293.69,
+  "price": 293.59,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2870,7 +2922,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-07-31T13:52:22+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8485349294250",
@@ -2878,7 +2930,7 @@
   "title": "Thorn Rose Baggy Shorts - Grey",
   "kind": "pants",
   "type": "Shorts",
-  "price": 146.84,
+  "price": 146.79,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2896,7 +2948,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-07-15T16:01:39+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8485328126122",
@@ -2904,7 +2956,7 @@
   "title": "Thorn Rose Baggy Shorts - Black",
   "kind": "pants",
   "type": "Shorts",
-  "price": 146.84,
+  "price": 146.79,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2922,7 +2974,7 @@
    "streetwear"
   ],
   "publishedAt": "2026-07-15T15:44:08+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8484422320298",
@@ -2930,7 +2982,7 @@
   "title": "Crest Hoodie - England Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 190.03,
+  "price": 189.97,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2949,7 +3001,7 @@
    "unisex"
   ],
   "publishedAt": "2026-07-14T15:30:58+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8484408426666",
@@ -2957,7 +3009,7 @@
   "title": "Crest Pants - England Exclusive",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 172.76,
+  "price": 172.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2976,7 +3028,7 @@
    "unisex"
   ],
   "publishedAt": "2026-07-14T15:04:32+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8482347024554",
@@ -2984,7 +3036,7 @@
   "title": "Vintage Terrace Polo Shirt - Coffee Brown",
   "kind": "tee",
   "type": "Polos",
-  "price": 224.58,
+  "price": 224.51,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -2999,7 +3051,7 @@
    "vintage"
   ],
   "publishedAt": "2026-07-11T19:11:19+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8482341519530",
@@ -3007,7 +3059,7 @@
   "title": "Vintage Terrace Polo Shirt - Ivory White",
   "kind": "tee",
   "type": "Polos",
-  "price": 224.58,
+  "price": 224.51,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3022,7 +3074,7 @@
    "vintage"
   ],
   "publishedAt": "2026-07-11T19:00:07+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8482339520682",
@@ -3030,7 +3082,7 @@
   "title": "Vintage Terrace Polo Shirt - Navy Blue",
   "kind": "tee",
   "type": "Polos",
-  "price": 224.58,
+  "price": 224.51,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3046,7 +3098,7 @@
    "vintage"
   ],
   "publishedAt": "2026-07-11T18:55:49+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8479541625002",
@@ -3054,7 +3106,7 @@
   "title": "Slim Fit 3R Tee",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 116.61,
+  "price": 116.57,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3073,7 +3125,7 @@
    "unisex"
   ],
   "publishedAt": "2026-07-09T17:56:33+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8479538544810",
@@ -3081,7 +3133,7 @@
   "title": "Boxy Fit 3R Tee",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 116.61,
+  "price": 116.57,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3100,7 +3152,7 @@
    "unisex"
   ],
   "publishedAt": "2026-07-09T17:45:17+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8476073787562",
@@ -3108,7 +3160,7 @@
   "title": "Vintage Stripe Color Blocking Polo",
   "kind": "tee",
   "type": "Polos",
-  "price": 276.41,
+  "price": 276.32,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3124,7 +3176,7 @@
    "vintage"
   ],
   "publishedAt": "2026-07-06T11:04:19+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8465134715050",
@@ -3132,7 +3184,7 @@
   "title": "Creast Shorts - Brazil Exclusive",
   "kind": "pants",
   "type": "Shorts",
-  "price": 138.21,
+  "price": 138.16,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3151,7 +3203,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-21T01:48:01+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8465133076650",
@@ -3159,7 +3211,7 @@
   "title": "Creast Shorts - England Exclusive",
   "kind": "pants",
   "type": "Shorts",
-  "price": 138.21,
+  "price": 138.16,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3178,7 +3230,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-21T01:36:51+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8465124753578",
@@ -3186,7 +3238,7 @@
   "title": "Creast Shorts - Japan Exclusive",
   "kind": "pants",
   "type": "Shorts",
-  "price": 138.21,
+  "price": 138.16,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3204,7 +3256,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-21T01:09:46+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8450330984618",
@@ -3212,7 +3264,7 @@
   "title": "Crest Pants - France Exclusive",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 172.76,
+  "price": 172.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3230,7 +3282,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-03T12:59:04+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8450331508906",
@@ -3238,7 +3290,7 @@
   "title": "Crest Pants - Italy Exclusive",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 172.76,
+  "price": 172.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3257,7 +3309,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-03T12:49:44+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8450332131498",
@@ -3265,7 +3317,7 @@
   "title": "Crest Pants - Japan Exclusive",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 172.76,
+  "price": 172.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3284,7 +3336,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-03T12:42:13+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8450337734826",
@@ -3292,7 +3344,7 @@
   "title": "Crest Pants - Brazil Exclusive",
   "kind": "pants",
   "type": "Sweatpants",
-  "price": 172.76,
+  "price": 172.7,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3311,7 +3363,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-03T12:34:03+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8448705396906",
@@ -3319,7 +3371,7 @@
   "title": "Crest Hoodie - France Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 190.03,
+  "price": 189.97,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3338,7 +3390,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-01T19:14:31+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8448691044522",
@@ -3346,7 +3398,7 @@
   "title": "Crest Hoodie - Italy Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 190.03,
+  "price": 189.97,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3365,7 +3417,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-01T18:58:58+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8448673841322",
@@ -3373,7 +3425,7 @@
   "title": "Crest Hoodie - Japan Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 190.03,
+  "price": 189.97,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3392,7 +3444,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-01T18:01:24+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8448627310762",
@@ -3400,7 +3452,7 @@
   "title": "Crest Hoodie - Brazil Exclusive",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 190.03,
+  "price": 189.97,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3419,7 +3471,7 @@
    "unisex"
   ],
   "publishedAt": "2026-06-01T16:57:19+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8446203855018",
@@ -3427,7 +3479,7 @@
   "title": "Slim Fit Trigger Monogram Tee",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 125.25,
+  "price": 125.21,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3446,7 +3498,7 @@
    "unisex"
   ],
   "publishedAt": "2026-05-27T16:01:36+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8441242943658",
@@ -3454,7 +3506,7 @@
   "title": "Boxy Fit Trigger Monogram Tee",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 125.25,
+  "price": 125.21,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3473,7 +3525,7 @@
    "unisex"
   ],
   "publishedAt": "2026-05-19T13:07:07+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8434578194602",
@@ -3481,7 +3533,7 @@
   "title": "Dragon Soaring Shoulder Span LS Tee- WhIte",
   "kind": "tee",
   "type": "T-Shirts",
-  "price": 142.52,
+  "price": 142.48,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3497,7 +3549,7 @@
    "unisex"
   ],
   "publishedAt": "2026-05-07T11:52:40+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8421198659754",
@@ -3505,7 +3557,7 @@
   "title": "Dragon Reversible Zip Hoodie",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 345.51,
+  "price": 345.4,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3525,7 +3577,7 @@
    "zip-up"
   ],
   "publishedAt": "2026-04-14T19:20:42+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  },
  {
   "id": "dragonunionclo.com:8411998093482",
@@ -3533,7 +3585,7 @@
   "title": "Dragon Dirty Fit Zip Hoodie Black",
   "kind": "hoodie",
   "type": "Hoodies",
-  "price": 345.51,
+  "price": 345.4,
   "compareAt": null,
   "currency": "GBP",
   "sizes": [
@@ -3552,6 +3604,6 @@
    "zip-up"
   ],
   "publishedAt": "2026-04-02T12:40:07+08:00",
-  "checkedAt": "2026-12-31T06:11:45Z"
+  "checkedAt": "2026-12-31T14:26:43Z"
  }
 ]
