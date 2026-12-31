@@ -26,7 +26,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-18T11:59:00-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15437528236066",
@@ -54,7 +54,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:16-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15477979054114",
@@ -82,7 +82,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:15-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469913473058",
@@ -110,7 +110,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:13-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469893681186",
@@ -137,7 +137,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:11-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469881688098",
@@ -165,7 +165,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:10-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469866090530",
@@ -193,7 +193,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:09-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15464220590114",
@@ -205,7 +205,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "L",
    "XL",
    "XXL"
@@ -223,7 +222,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:08-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331842519074",
@@ -256,34 +255,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:07-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
- },
- {
-  "id": "elwoodclothing.com:15464017395746",
-  "brand": "Elwood",
-  "title": "STRAWBERRY ZIP RECTANGLE HOODIE",
-  "kind": "hoodie",
-  "type": "Hoodies / Sweatshirts",
-  "price": 120.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "XS",
-   "L"
-  ],
-  "url": "https://elwoodclothing.com/products/strawberry-zip-rectangle-hoodie-copy",
-  "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/EH00026-ASH_1_d914c608-fc6c-4f67-8961-8aae7b76e6f5.jpg?v=1796691117",
-  "tags": [
-   "202612_archive_drop",
-   "active_products",
-   "MALE",
-   "new_arrival",
-   "not_elwood_vintage",
-   "smarttag_not_final_sale",
-   "UNISEX"
-  ],
-  "publishedAt": "2026-12-11T11:59:06-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8194120384546",
@@ -317,7 +289,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:03-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7796060323874",
@@ -348,7 +320,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:02-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7977812983842",
@@ -378,7 +350,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-11T11:59:00-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469842071586",
@@ -409,7 +381,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:28-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469642973218",
@@ -443,7 +415,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:27-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469633011746",
@@ -473,7 +445,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:26-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15469374570530",
@@ -506,7 +478,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:25-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7355983298594",
@@ -534,7 +506,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:23-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7355980185634",
@@ -547,8 +519,7 @@
   "currency": "USD",
   "sizes": [
    "XS",
-   "S",
-   "M"
+   "S"
   ],
   "url": "https://elwoodclothing.com/products/heavyweight-polo-crewneck-trademark-pearl",
   "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/CC00002V2T_PRL_1.jpg?v=1796161011",
@@ -564,7 +535,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:22-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7355979104290",
@@ -596,7 +567,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:25:21-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15446892871714",
@@ -624,7 +595,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:24:56-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8282200801314",
@@ -653,7 +624,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:24:55-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8282198114338",
@@ -682,7 +653,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-03T11:24:53-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7183639674914",
@@ -716,7 +687,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-02T09:07:13-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7175037976610",
@@ -750,7 +721,7 @@
    "TRADEMARK"
   ],
   "publishedAt": "2026-12-02T09:07:12-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7175037878306",
@@ -784,7 +755,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-12-02T09:07:11-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7150876983330",
@@ -818,7 +789,7 @@
    "TRADEMARK"
   ],
   "publishedAt": "2026-12-02T09:07:10-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7026933694498",
@@ -848,7 +819,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-12-02T09:07:08-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:10227982663714",
@@ -882,7 +853,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-30T08:59:00-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648573354018",
@@ -909,7 +880,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-27T08:59:04-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648552415266",
@@ -942,7 +913,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-27T08:59:03-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648571715618",
@@ -970,7 +941,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-27T08:59:02-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648576106530",
@@ -1001,7 +972,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-27T08:59:01-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623022374946",
@@ -1034,7 +1005,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-27T08:59:00-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623149613090",
@@ -1066,7 +1037,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-20T08:29:22-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15615771803682",
@@ -1096,7 +1067,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-19T20:50:51-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15397121097762",
@@ -1128,7 +1099,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:38-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15397119688738",
@@ -1160,7 +1131,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:37-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15397117984802",
@@ -1192,7 +1163,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:36-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:10241389854754",
@@ -1224,7 +1195,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:35-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:10233778470946",
@@ -1255,7 +1226,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:34-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:10241403486242",
@@ -1282,7 +1253,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-12T11:14:09-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8637084729378",
@@ -1314,7 +1285,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:17-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623065071650",
@@ -1345,7 +1316,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:15-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623064186914",
@@ -1377,7 +1348,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:14-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623063334946",
@@ -1411,7 +1382,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:14-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623062646818",
@@ -1445,7 +1416,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:13-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623061401634",
@@ -1476,7 +1447,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:10-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623059861538",
@@ -1489,9 +1460,7 @@
   "currency": "USD",
   "sizes": [
    "30",
-   "32",
-   "36",
-   "38"
+   "36"
   ],
   "url": "https://elwoodclothing.com/products/perfect-denim-pant",
   "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/EP00135-VIND_1.jpg?v=1793743459",
@@ -1508,7 +1477,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:08-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623033942050",
@@ -1520,7 +1489,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "M",
    "XXL"
   ],
   "url": "https://elwoodclothing.com/products/lucky-tee",
@@ -1536,7 +1504,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:06-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623023521826",
@@ -1570,33 +1538,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:05-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
- },
- {
-  "id": "elwoodclothing.com:8623020834850",
-  "brand": "Elwood",
-  "title": "CONTRAST RAGLAN HOODIE",
-  "kind": "hoodie",
-  "type": "Hoodies / Sweatshirts",
-  "price": 95.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "L"
-  ],
-  "url": "https://elwoodclothing.com/products/contrast-raglan-hoodie",
-  "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/EH00056-NVY_1_50d53004-44b7-47bf-9d8d-91792bc835e3.jpg?v=1795034924",
-  "tags": [
-   "202611_november_fashion",
-   "active_products",
-   "MALE",
-   "new_arrival",
-   "not_elwood_vintage",
-   "smarttag_not_final_sale",
-   "UNISEX"
-  ],
-  "publishedAt": "2026-11-06T11:59:03-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623017132066",
@@ -1630,7 +1572,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:01-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8623009333282",
@@ -1662,7 +1604,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-06T11:59:01-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15478020046882",
@@ -1693,7 +1635,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-11-02T14:15:41-08:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15399088193570",
@@ -1724,7 +1666,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-29T10:04:23-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15399087046690",
@@ -1753,7 +1695,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-29T10:04:22-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15399085244450",
@@ -1784,7 +1726,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-29T10:04:20-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:15399081934882",
@@ -1815,7 +1757,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-29T10:04:19-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670124605474",
@@ -1846,7 +1788,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:47-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670120476706",
@@ -1877,7 +1819,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:46-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535502882",
@@ -1908,7 +1850,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:44-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535437346",
@@ -1938,7 +1880,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:43-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535339042",
@@ -1951,7 +1893,6 @@
   "currency": "USD",
   "sizes": [
    "S",
-   "M",
    "XL"
   ],
   "url": "https://elwoodclothing.com/products/petrol-jacket-dark-ash-grey",
@@ -1967,7 +1908,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:42-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535306274",
@@ -1979,7 +1920,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "XL"
   ],
   "url": "https://elwoodclothing.com/products/petrol-jacket-maroon",
@@ -1995,7 +1935,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:41-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535142434",
@@ -2025,7 +1965,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:40-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624535011362",
@@ -2055,7 +1995,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:39-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670148395042",
@@ -2081,7 +2021,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:38-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670146986018",
@@ -2111,7 +2051,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:37-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670155702306",
@@ -2139,7 +2079,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:35-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670153474082",
@@ -2170,7 +2110,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:34-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624534388770",
@@ -2198,7 +2138,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:33-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624534290466",
@@ -2227,7 +2167,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:30-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624533176354",
@@ -2255,7 +2195,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:29-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624533143586",
@@ -2282,7 +2222,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:28-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624533078050",
@@ -2310,7 +2250,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:27-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624533045282",
@@ -2337,7 +2277,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:26-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624533012514",
@@ -2350,8 +2290,7 @@
   "currency": "USD",
   "sizes": [
    "XS/2-3",
-   "S/4-5",
-   "XL/12"
+   "S/4-5"
   ],
   "url": "https://elwoodclothing.com/products/kids-core-sweatpant-dark-ash-grey",
   "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/KCP00004-DASG_1.jpg?v=1791940545",
@@ -2364,7 +2303,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:25-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624532946978",
@@ -2376,8 +2315,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "XS/2-3",
-   "XL/12"
+   "XS/2-3"
   ],
   "url": "https://elwoodclothing.com/products/kids-core-sweatpant-maroon",
   "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/KCP00004-MAR_1.jpg?v=1791940541",
@@ -2390,7 +2328,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:24-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624532881442",
@@ -2416,7 +2354,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:22-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624532783138",
@@ -2428,8 +2366,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "XS/2-3",
-   "XL/12"
+   "XS/2-3"
   ],
   "url": "https://elwoodclothing.com/products/kids-core-hoodie-maroon",
   "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/KCH00006-MAR_1.jpg?v=1791940530",
@@ -2442,7 +2379,7 @@
    "smarttag_not_final_sale"
   ],
   "publishedAt": "2026-10-23T11:59:21-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624531701794",
@@ -2473,7 +2410,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:20-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624531537954",
@@ -2503,7 +2440,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:19-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670163337250",
@@ -2534,7 +2471,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:18-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670161469474",
@@ -2564,7 +2501,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:17-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670136139810",
@@ -2597,7 +2534,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:16-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670130864162",
@@ -2630,34 +2567,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:15-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
- },
- {
-  "id": "elwoodclothing.com:8670101635106",
-  "brand": "Elwood",
-  "title": "CORE SWEATPANT",
-  "kind": "pants",
-  "type": "SWEATPANTS",
-  "price": 80.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "S",
-   "M"
-  ],
-  "url": "https://elwoodclothing.com/products/core-sweatpant-copy-2",
-  "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/CP00012-MAR_1.jpg?v=1792776744",
-  "tags": [
-   "202610_october_seasonal_core",
-   "active_products",
-   "MALE",
-   "new_arrival",
-   "not_elwood_vintage",
-   "smarttag_not_final_sale",
-   "UNISEX"
-  ],
-  "publishedAt": "2026-10-23T11:59:13-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670087381026",
@@ -2685,7 +2595,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670115758114",
@@ -2716,7 +2626,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:11-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670111334434",
@@ -2747,7 +2657,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:10-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624529440802",
@@ -2779,7 +2689,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:09-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624529342498",
@@ -2811,7 +2721,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648503394338",
@@ -2825,7 +2735,6 @@
   "sizes": [
    "M",
    "L",
-   "XL",
    "XXL"
   ],
   "url": "https://elwoodclothing.com/products/core-hoodie-maroon",
@@ -2841,7 +2750,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8648503361570",
@@ -2873,7 +2782,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8670169268258",
@@ -2905,7 +2814,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624527015970",
@@ -2937,7 +2846,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624526426146",
@@ -2972,7 +2881,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624526360610",
@@ -3006,7 +2915,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-23T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8620680478754",
@@ -3034,7 +2943,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-22T14:00:48-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8620680380450",
@@ -3064,7 +2973,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-22T14:00:46-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624542613538",
@@ -3077,7 +2986,6 @@
   "currency": "USD",
   "sizes": [
    "S",
-   "L",
    "XL"
   ],
   "url": "https://elwoodclothing.com/products/hooded-petrol-jacket-black",
@@ -3093,7 +3001,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-14T18:33:19-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8624542711842",
@@ -3124,7 +3032,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-14T18:33:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554629890082",
@@ -3156,7 +3064,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:25-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554651942946",
@@ -3188,7 +3096,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:24-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554649747490",
@@ -3225,7 +3133,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:23-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554663411746",
@@ -3237,7 +3145,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "M",
    "L",
    "XL",
    "XXL"
@@ -3255,7 +3162,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:22-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554662920226",
@@ -3287,7 +3194,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:16-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554654433314",
@@ -3319,7 +3226,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:15-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554652565538",
@@ -3351,7 +3258,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:14-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554650173474",
@@ -3383,7 +3290,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:13-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554646143010",
@@ -3419,7 +3326,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554663936034",
@@ -3451,7 +3358,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:11-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554663772194",
@@ -3483,7 +3390,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:10-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554633101346",
@@ -3509,7 +3416,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:09-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554727047202",
@@ -3542,7 +3449,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554651353122",
@@ -3574,7 +3481,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554623074338",
@@ -3606,7 +3513,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:04-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8554627006498",
@@ -3640,7 +3547,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-10-09T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8483116122146",
@@ -3667,7 +3574,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-18T08:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8504062345250",
@@ -3700,7 +3607,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-09T08:10:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205817806882",
@@ -3734,7 +3641,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-09T08:00:32-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8622887698466",
@@ -3764,7 +3671,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-08T10:12:20-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8622887403554",
@@ -3794,7 +3701,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-08T10:12:18-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8622887206946",
@@ -3821,7 +3728,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-09-08T10:12:16-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8566849142818",
@@ -3855,7 +3762,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-31T09:57:25-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8566846062626",
@@ -3869,7 +3776,6 @@
   "sizes": [
    "28",
    "30",
-   "32",
    "34",
    "36",
    "38"
@@ -3889,7 +3795,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-31T09:57:23-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8566814801954",
@@ -3924,7 +3830,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-31T09:57:21-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8574177214498",
@@ -3956,7 +3862,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-27T16:44:00-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8450164752418",
@@ -3989,7 +3895,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-26T13:30:23-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403108986914",
@@ -4020,7 +3926,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-26T13:16:44-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331929452578",
@@ -4053,7 +3959,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-24T10:46:55-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8453650087970",
@@ -4083,7 +3989,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-21T11:11:26-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8453645991970",
@@ -4113,7 +4019,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-21T11:11:24-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447986073634",
@@ -4146,7 +4052,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447984631842",
@@ -4179,7 +4085,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447978897442",
@@ -4211,7 +4117,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447977488418",
@@ -4245,7 +4151,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447971590178",
@@ -4279,7 +4185,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447983321122",
@@ -4312,7 +4218,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8447981944866",
@@ -4347,7 +4253,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-14T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205817774114",
@@ -4382,7 +4288,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-11T13:35:25-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205817741346",
@@ -4417,7 +4323,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-11T13:35:24-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205817708578",
@@ -4452,7 +4358,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-08-11T13:35:22-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403126222882",
@@ -4483,7 +4389,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-27T13:45:31-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8329968582690",
@@ -4512,7 +4418,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-20T20:27:51-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419857137698",
@@ -4540,7 +4446,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8411475542050",
@@ -4568,7 +4474,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419855958050",
@@ -4594,7 +4500,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419856285730",
@@ -4625,7 +4531,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419856744482",
@@ -4653,7 +4559,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419855368226",
@@ -4679,7 +4585,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419856187426",
@@ -4711,7 +4617,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-16T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419849699362",
@@ -4738,7 +4644,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-09T11:59:09-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419837444130",
@@ -4764,7 +4670,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-09T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419846389794",
@@ -4796,7 +4702,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-09T11:59:04-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419848421410",
@@ -4824,7 +4730,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-09T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8419837673506",
@@ -4856,7 +4762,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-07-09T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8411391819810",
@@ -4884,7 +4790,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-25T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8411393785890",
@@ -4911,7 +4817,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-25T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8332098338850",
@@ -4938,7 +4844,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T18:31:44-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403131269154",
@@ -4970,7 +4876,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:41-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403129892898",
@@ -5002,7 +4908,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:39-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403129761826",
@@ -5031,7 +4937,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:37-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403129696290",
@@ -5061,7 +4967,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:35-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403129532450",
@@ -5093,7 +4999,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:33-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8399250948130",
@@ -5124,7 +5030,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-17T11:35:23-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8395447074850",
@@ -5151,7 +5057,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T13:24:17-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8395441242146",
@@ -5177,7 +5083,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T13:24:15-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403111968802",
@@ -5211,7 +5117,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403101483042",
@@ -5238,7 +5144,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403123601442",
@@ -5267,7 +5173,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403122585634",
@@ -5302,7 +5208,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8403120750626",
@@ -5335,7 +5241,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8399251243042",
@@ -5366,7 +5272,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-06-11T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8341150859298",
@@ -5397,7 +5303,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-29T11:59:13-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331866112034",
@@ -5428,7 +5334,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-29T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8341174485026",
@@ -5459,7 +5365,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-29T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8341175074850",
@@ -5487,7 +5393,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-29T11:59:04-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8341176549410",
@@ -5519,7 +5425,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-29T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8332102828066",
@@ -5551,7 +5457,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-08T11:59:14-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8332099747874",
@@ -5582,7 +5488,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-08T11:59:10-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8250902577186",
@@ -5609,31 +5515,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-05-08T11:59:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
- },
- {
-  "id": "elwoodclothing.com:8332096995362",
-  "brand": "Elwood",
-  "title": "CORE ZIP HOODIE",
-  "kind": "hoodie",
-  "type": "Hoodies / Sweatshirts",
-  "price": 95.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "XXL"
-  ],
-  "url": "https://elwoodclothing.com/products/core-zip-hoodie-ash-grey",
-  "image": "https://cdn.shopify.com/s/files/1/0251/8439/files/CH00012-ASHG_1.jpg?v=1778080072",
-  "tags": [
-   "active_products",
-   "fashion_202604_presummer",
-   "not_elwood_vintage",
-   "smarttag_not_final_sale",
-   "UNISEX"
-  ],
-  "publishedAt": "2026-05-08T11:59:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7995478409250",
@@ -5666,7 +5548,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-30T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:7754792828962",
@@ -5698,7 +5580,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-30T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8332113575970",
@@ -5728,7 +5610,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-30T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8377287049250",
@@ -5756,7 +5638,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-22T12:54:32-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205809811490",
@@ -5791,7 +5673,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:15-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205809713186",
@@ -5825,7 +5707,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:14-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205838712866",
@@ -5858,7 +5740,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:13-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205838647330",
@@ -5891,7 +5773,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:12-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8334173012002",
@@ -5921,7 +5803,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:11-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205814595618",
@@ -5955,7 +5837,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:10-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205814530082",
@@ -5989,7 +5871,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:09-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205814497314",
@@ -6025,7 +5907,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:08-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205814464546",
@@ -6057,7 +5939,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:07-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205801881634",
@@ -6095,7 +5977,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:06-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205801455650",
@@ -6130,7 +6012,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205799620642",
@@ -6168,7 +6050,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:04-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205755416610",
@@ -6206,7 +6088,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:03-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205755252770",
@@ -6241,7 +6123,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205754597410",
@@ -6279,7 +6161,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-21T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331930042402",
@@ -6312,7 +6194,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-20T09:27:19-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331927388194",
@@ -6345,7 +6227,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-20T09:27:16-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8194117435426",
@@ -6372,7 +6254,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-04-07T11:58:02-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331931189282",
@@ -6406,7 +6288,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-21T11:06:34-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331934859298",
@@ -6440,7 +6322,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T14:56:16-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331939151906",
@@ -6475,7 +6357,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T13:40:49-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331938398242",
@@ -6510,7 +6392,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T12:26:25-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331937349666",
@@ -6544,7 +6426,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:35-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331936464930",
@@ -6578,7 +6460,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:35-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331935809570",
@@ -6612,7 +6494,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:35-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8331925782562",
@@ -6647,7 +6529,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:34-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8329218195490",
@@ -6680,7 +6562,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:33-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205839040546",
@@ -6714,7 +6596,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:33-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205839007778",
@@ -6749,7 +6631,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:33-07:00",
-  "checkedAt": "2026-12-30T23:44:16Z"
+  "checkedAt": "2026-12-31T06:19:38Z"
  },
  {
   "id": "elwoodclothing.com:8205838975010",
@@ -6784,7 +6666,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:32-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205838909474",
@@ -6818,7 +6700,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:32-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205838745634",
@@ -6852,7 +6734,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:32-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832749090",
@@ -6887,7 +6769,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:31-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832716322",
@@ -6923,7 +6805,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:31-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832683554",
@@ -6958,7 +6840,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:31-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832650786",
@@ -6993,7 +6875,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:30-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832585250",
@@ -7028,7 +6910,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:30-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205832552482",
@@ -7064,7 +6946,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:30-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205824131106",
@@ -7098,7 +6980,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:29-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205824065570",
@@ -7132,7 +7014,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:29-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205824032802",
@@ -7166,7 +7048,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:29-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205824000034",
@@ -7200,7 +7082,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:28-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205823967266",
@@ -7234,7 +7116,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:28-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205823901730",
@@ -7268,7 +7150,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:28-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205823868962",
@@ -7302,7 +7184,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:27-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205823836194",
@@ -7338,7 +7220,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:27-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205820362786",
@@ -7372,7 +7254,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:27-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205820330018",
@@ -7405,7 +7287,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:26-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205820297250",
@@ -7439,7 +7321,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:26-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205820264482",
@@ -7472,7 +7354,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:26-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205806108706",
@@ -7507,7 +7389,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:25-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205803028514",
@@ -7543,7 +7425,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:25-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205802438690",
@@ -7578,7 +7460,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:25-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205752926242",
@@ -7608,7 +7490,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-20T09:39:24-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205838876706",
@@ -7642,7 +7524,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-19T11:54:31-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205838811170",
@@ -7676,7 +7558,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-19T11:54:31-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8205838778402",
@@ -7710,7 +7592,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-19T11:53:12-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8193811939362",
@@ -7737,7 +7619,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-03-13T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8156401106978",
@@ -7771,7 +7653,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-02-27T11:59:02-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8156394946594",
@@ -7804,7 +7686,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-02-27T11:59:00-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7821883179042",
@@ -7816,7 +7698,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "26",
    "28",
    "30",
    "32",
@@ -7843,7 +7724,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-02-15T13:26:29-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7799223287842",
@@ -7872,7 +7753,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-02-11T13:31:01-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7010422194210",
@@ -7903,7 +7784,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-02-10T14:01:46-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7796054589474",
@@ -7942,7 +7823,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:06-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7796054360098",
@@ -7957,7 +7838,6 @@
    "26",
    "28",
    "30",
-   "32",
    "34",
    "36",
    "38"
@@ -7981,7 +7861,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:05-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8156370698274",
@@ -8010,7 +7890,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:04-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8125903077410",
@@ -8044,7 +7924,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:03-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7908600119330",
@@ -8077,7 +7957,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:02-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7908599758882",
@@ -8113,7 +7993,7 @@
    "UNISEX"
   ],
   "publishedAt": "2026-01-16T11:59:01-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8118638542882",
@@ -8144,7 +8024,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-12T11:59:13-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8118644211746",
@@ -8175,7 +8055,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-12T11:59:11-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8118614949922",
@@ -8205,7 +8085,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-12T11:59:04-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8118627434530",
@@ -8235,7 +8115,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-12T11:59:03-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8118612459554",
@@ -8266,7 +8146,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-12T11:59:02-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8083317489698",
@@ -8278,7 +8158,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "L",
    "XXL"
   ],
   "url": "https://elwoodclothing.com/products/camo-zip-hoodie",
@@ -8297,7 +8176,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-12-02T11:51:42-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8085019295778",
@@ -8330,7 +8209,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-10-29T11:59:05-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:8084930887714",
@@ -8361,7 +8240,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-10-29T11:59:04-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7258620559394",
@@ -8393,7 +8272,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-10-29T11:59:00-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7861305901090",
@@ -8428,7 +8307,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-09-12T11:59:02-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7295597641762",
@@ -8463,7 +8342,7 @@
    "UNISEX"
   ],
   "publishedAt": "2025-09-12T11:59:01-07:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7124868661282",
@@ -8492,7 +8371,7 @@
    "UNISEX"
   ],
   "publishedAt": "2024-02-09T12:01:05-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  },
  {
   "id": "elwoodclothing.com:7009233633314",
@@ -8522,6 +8401,6 @@
    "UNISEX"
   ],
   "publishedAt": "2024-02-09T12:01:01-08:00",
-  "checkedAt": "2026-12-30T23:44:17Z"
+  "checkedAt": "2026-12-31T06:19:40Z"
  }
 ]
