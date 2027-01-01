@@ -37,7 +37,7 @@
    "Short Collection"
   ],
   "publishedAt": "2026-12-23T09:44:16-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507423816",
@@ -81,7 +81,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-12-23T09:44:13-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507358280",
@@ -121,7 +121,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-12-23T09:44:11-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507325512",
@@ -133,7 +133,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "M",
    "XL"
   ],
   "url": "https://mnml.la/products/mnml-outerwear-racer-canvas-jacket-m2026-z979-wrd",
@@ -156,7 +155,7 @@
    "new"
   ],
   "publishedAt": "2026-12-23T09:44:09-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427661384",
@@ -190,7 +189,7 @@
    "new"
   ],
   "publishedAt": "2026-12-17T17:51:03-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427694152",
@@ -224,7 +223,7 @@
    "new"
   ],
   "publishedAt": "2026-12-17T17:50:52-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507587656",
@@ -262,7 +261,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-12-17T16:56:07-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7150310228040",
@@ -302,7 +301,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-12-15T13:35:06-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140428316744",
@@ -342,7 +341,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-12-15T13:35:04-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140428283976",
@@ -382,7 +381,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-12-15T13:35:03-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140428251208",
@@ -422,42 +421,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-12-15T13:35:01-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
- },
- {
-  "id": "mnml.la:7138507718728",
-  "brand": "Mnml",
-  "title": "Distressed Mule Pocket Kick Flare Denim - Washed Blue",
-  "kind": "pants",
-  "type": "Denim",
-  "price": 88.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "32",
-   "34"
-  ],
-  "url": "https://mnml.la/products/mnml-denim-distressed-mule-pocket-kick-flare-denim-m2026-d990-wbl",
-  "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Distressed-Mule-Pocket-Kick-Flare-Denim-Washed-Blue_679383c5.jpg?v=1797325797",
-  "tags": [
-   "12/18/26 Launch",
-   "category:denim",
-   "color_BLUE",
-   "color_NATURAL",
-   "December 2026",
-   "Denim",
-   "Denim Features_NON-STRETCH DENIM",
-   "Denim Features_NON-ZIPPER DENIM",
-   "Denim Fit_Baggy Denim",
-   "Flare Denim",
-   "group:distressed-mule-pocket-kick-flare-denim-group",
-   "Hidden On Site",
-   "Holiday 2026 Collection",
-   "Just Restocked",
-   "Low Stock"
-  ],
-  "publishedAt": "2026-12-15T13:34:59-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507685960",
@@ -501,7 +465,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-12-15T13:34:57-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507653192",
@@ -542,7 +506,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-12-15T13:34:56-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507620424",
@@ -586,7 +550,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-12-15T13:34:54-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507554888",
@@ -626,7 +590,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-12-15T13:34:52-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277509192",
@@ -670,7 +634,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-12-15T13:34:50-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277443656",
@@ -710,7 +674,7 @@
    "new"
   ],
   "publishedAt": "2026-12-15T13:34:49-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086469021768",
@@ -750,7 +714,7 @@
    "new"
   ],
   "publishedAt": "2026-12-15T13:34:47-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140428087368",
@@ -790,7 +754,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-12-15T10:01:56-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140428054600",
@@ -830,7 +794,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-12-15T10:01:55-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507522120",
@@ -864,7 +828,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-12-15T10:01:51-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507489352",
@@ -907,7 +871,7 @@
    "Size_29"
   ],
   "publishedAt": "2026-12-15T10:01:50-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507456584",
@@ -949,7 +913,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-12-15T10:01:48-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507391048",
@@ -993,7 +957,7 @@
    "Size_28"
   ],
   "publishedAt": "2026-12-15T10:01:46-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507292744",
@@ -1027,7 +991,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-12-15T10:01:44-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126159982664",
@@ -1067,7 +1031,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-12-15T10:01:43-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126159786056",
@@ -1107,7 +1071,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-12-15T10:01:41-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7136853295176",
@@ -1151,7 +1115,7 @@
    "LWH"
   ],
   "publishedAt": "2026-12-15T10:00:59-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7136853262408",
@@ -1195,7 +1159,7 @@
    "LWH"
   ],
   "publishedAt": "2026-12-15T10:00:57-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7136853229640",
@@ -1232,7 +1196,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-12-15T10:00:55-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7136853196872",
@@ -1272,7 +1236,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-12-15T10:00:52-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427956296",
@@ -1312,7 +1276,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-12-10T15:57:26-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427759688",
@@ -1352,7 +1316,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-12-10T15:57:24-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:6979109421128",
@@ -1392,7 +1356,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-12-08T12:58:45-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:6979109716040",
@@ -1436,7 +1400,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-12-08T12:58:13-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7148404408392",
@@ -1475,7 +1439,7 @@
    "Shorts Collection"
   ],
   "publishedAt": "2026-12-01T09:42:14-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142799081544",
@@ -1515,7 +1479,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-12-01T09:42:12-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142799048776",
@@ -1549,7 +1513,7 @@
    "Shorts Collection"
   ],
   "publishedAt": "2026-12-01T09:42:08-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142798622792",
@@ -1586,7 +1550,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-12-01T09:42:06-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142798557256",
@@ -1626,7 +1590,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-12-01T09:42:04-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142798262344",
@@ -1665,7 +1629,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-12-01T09:42:01-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142798229576",
@@ -1704,7 +1668,7 @@
    "Size_XXL"
   ],
   "publishedAt": "2026-12-01T09:41:59-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142797934664",
@@ -1744,7 +1708,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-12-01T09:41:57-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7142797639752",
@@ -1784,7 +1748,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-12-01T09:41:54-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160212040",
@@ -1820,7 +1784,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-11-24T12:59:24-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427923528",
@@ -1860,7 +1824,7 @@
    "print shop"
   ],
   "publishedAt": "2026-11-18T12:20:24-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427890760",
@@ -1900,7 +1864,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-11-18T12:20:23-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427857992",
@@ -1940,7 +1904,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-11-18T12:20:23-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427825224",
@@ -1980,7 +1944,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-11-18T12:20:22-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427792456",
@@ -2020,7 +1984,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-11-18T12:20:21-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7138507259976",
@@ -2064,7 +2028,7 @@
    "Size_28"
   ],
   "publishedAt": "2026-11-17T10:17:53-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161948744",
@@ -2101,7 +2065,7 @@
    "Size_XXL"
   ],
   "publishedAt": "2026-11-17T10:17:47-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160900168",
@@ -2134,7 +2098,7 @@
    "Size_XL"
   ],
   "publishedAt": "2026-11-17T10:17:46-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723256392",
@@ -2174,7 +2138,7 @@
    "ProjectLVJuly26"
   ],
   "publishedAt": "2026-11-17T10:17:43-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7128921964616",
@@ -2214,7 +2178,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-11-17T10:10:38-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7128937136200",
@@ -2258,7 +2222,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-11-16T12:33:39-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7128937103432",
@@ -2294,7 +2258,7 @@
    "Size_XXL"
   ],
   "publishedAt": "2026-11-16T12:33:39-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161817672",
@@ -2329,7 +2293,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-11-16T12:33:38-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161719368",
@@ -2369,7 +2333,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-11-16T12:33:37-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160670792",
@@ -2409,7 +2373,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-11-16T12:33:37-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160572488",
@@ -2448,7 +2412,7 @@
    "print shop"
   ],
   "publishedAt": "2026-11-16T12:33:36-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7140427726920",
@@ -2488,7 +2452,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-11-16T12:32:44-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7130483490888",
@@ -2522,7 +2486,7 @@
    "new"
   ],
   "publishedAt": "2026-11-16T12:32:43-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7130483359816",
@@ -2556,7 +2520,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-11-16T12:32:43-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161588296",
@@ -2600,7 +2564,7 @@
    "new"
   ],
   "publishedAt": "2026-11-16T12:32:42-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161489992",
@@ -2644,7 +2608,7 @@
    "new"
   ],
   "publishedAt": "2026-11-16T12:32:41-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161358920",
@@ -2688,7 +2652,7 @@
    "Size_28"
   ],
   "publishedAt": "2026-11-16T12:32:40-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160048200",
@@ -2728,7 +2692,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-11-16T12:32:38-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277574728",
@@ -2768,7 +2732,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-11-16T12:32:37-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7128921866312",
@@ -2808,7 +2772,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-11-16T12:28:48-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160441416",
@@ -2845,7 +2809,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-11-16T12:28:46-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160343112",
@@ -2885,7 +2849,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-11-16T12:28:46-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126160113736",
@@ -2925,7 +2889,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-11-16T12:28:44-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7130483687496",
@@ -2959,7 +2923,7 @@
    "VOID Collection"
   ],
   "publishedAt": "2026-11-09T09:59:42-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161227848",
@@ -3003,7 +2967,7 @@
    "new"
   ],
   "publishedAt": "2026-11-09T09:59:41-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7126161129544",
@@ -3047,7 +3011,7 @@
    "new"
   ],
   "publishedAt": "2026-11-09T09:59:40-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073760837704",
@@ -3085,7 +3049,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-11-09T09:59:40-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7088516628552",
@@ -3125,7 +3089,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-11-09T07:17:22-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7088516333640",
@@ -3165,7 +3129,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-11-09T07:17:21-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7044622778440",
@@ -3209,7 +3173,7 @@
    "distressed jeans men"
   ],
   "publishedAt": "2026-11-04T14:15:10-08:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277541960",
@@ -3244,7 +3208,7 @@
    "new"
   ],
   "publishedAt": "2026-10-27T15:52:43-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073765163080",
@@ -3257,8 +3221,7 @@
   "currency": "USD",
   "sizes": [
    "28",
-   "29",
-   "30"
+   "29"
   ],
   "url": "https://mnml.la/products/mnml-bottoms-flocked-oversized-work-pants-m2026-p546-olv",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Flocked-Oversized-Work-Pants-Olive_3984c515.jpg?v=1793106053",
@@ -3280,7 +3243,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-27T15:52:42-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929453640",
@@ -3314,7 +3277,7 @@
    "under75"
   ],
   "publishedAt": "2026-10-22T11:28:09-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7012548640840",
@@ -3354,7 +3317,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-21T10:54:28-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277640264",
@@ -3394,7 +3357,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-10-19T12:27:20-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7118277607496",
@@ -3429,7 +3392,7 @@
    "Size_XXL"
   ],
   "publishedAt": "2026-10-19T12:23:44-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467907656",
@@ -3464,7 +3427,7 @@
    "Tops"
   ],
   "publishedAt": "2026-10-19T09:43:54-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078951682120",
@@ -3503,7 +3466,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-19T09:43:54-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076093001800",
@@ -3540,7 +3503,7 @@
    "Size_XL"
   ],
   "publishedAt": "2026-10-19T09:43:52-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073764343880",
@@ -3574,7 +3537,7 @@
    "under75"
   ],
   "publishedAt": "2026-10-19T09:43:51-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073764245576",
@@ -3618,7 +3581,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-10-19T09:43:50-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073764048968",
@@ -3658,7 +3621,7 @@
    "new"
   ],
   "publishedAt": "2026-10-19T09:43:48-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073763917896",
@@ -3696,7 +3659,7 @@
    "new"
   ],
   "publishedAt": "2026-10-19T09:43:48-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073763754056",
@@ -3734,7 +3697,7 @@
    "new"
   ],
   "publishedAt": "2026-10-19T09:43:47-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073763491912",
@@ -3778,7 +3741,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-10-19T09:43:46-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073763229768",
@@ -3812,7 +3775,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-10-19T09:43:46-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073763098696",
@@ -3846,7 +3809,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-10-19T09:43:45-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7031380672584",
@@ -3890,7 +3853,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-10-19T09:43:08-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7026498928712",
@@ -3934,7 +3897,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-10-19T09:43:06-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7026489196616",
@@ -3978,7 +3941,7 @@
    "new"
   ],
   "publishedAt": "2026-10-19T09:43:03-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467645512",
@@ -4017,7 +3980,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-15T15:20:03-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089940398152",
@@ -4056,7 +4019,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-10-12T11:06:42-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089940332616",
@@ -4091,7 +4054,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-12T11:06:40-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089940299848",
@@ -4131,7 +4094,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-10-12T11:06:38-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467678280",
@@ -4171,7 +4134,7 @@
    "late fall 2026"
   ],
   "publishedAt": "2026-10-12T11:06:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073758806088",
@@ -4212,7 +4175,7 @@
    "group:b243-flare-denim"
   ],
   "publishedAt": "2026-10-12T11:06:33-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073758576712",
@@ -4251,7 +4214,7 @@
    "group:b243-flare-denim"
   ],
   "publishedAt": "2026-10-12T11:06:31-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073759690824",
@@ -4295,7 +4258,7 @@
    "late fall 2026"
   ],
   "publishedAt": "2026-10-12T11:06:26-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073759494216",
@@ -4329,7 +4292,7 @@
    "late fall 2026"
   ],
   "publishedAt": "2026-10-12T11:06:25-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073759133768",
@@ -4371,7 +4334,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-12T11:06:23-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073758969928",
@@ -4384,8 +4347,7 @@
   "currency": "USD",
   "sizes": [
    "31",
-   "34",
-   "42"
+   "34"
   ],
   "url": "https://mnml.la/products/mnml-bottoms-kick-flare-cargo-pants-m2026-p868-cam",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Kick-Flare-Cargo-Pants-Camo_b87f29b6.jpg?v=1791278562",
@@ -4407,7 +4369,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-12T11:06:21-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467809352",
@@ -4441,7 +4403,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-10-08T14:35:46-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467776584",
@@ -4477,7 +4439,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-10-07T10:19:38-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073765032008",
@@ -4511,7 +4473,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-07T10:19:37-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073764671560",
@@ -4549,7 +4511,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-10-07T10:19:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219898952",
@@ -4589,7 +4551,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-10-05T16:26:37-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219866184",
@@ -4629,7 +4591,7 @@
    "Shorts"
   ],
   "publishedAt": "2026-10-05T16:26:35-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219833416",
@@ -4669,7 +4631,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:26:33-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219800648",
@@ -4709,7 +4671,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-10-05T16:26:31-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219767880",
@@ -4749,7 +4711,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:26:29-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219735112",
@@ -4786,7 +4748,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-10-05T16:26:28-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219702344",
@@ -4826,7 +4788,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-10-05T16:26:26-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219669576",
@@ -4866,7 +4828,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-10-05T16:26:24-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094219636808",
@@ -4906,7 +4868,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-10-05T16:26:22-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773446728",
@@ -4946,7 +4908,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:26:18-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773315656",
@@ -4986,7 +4948,7 @@
    "new"
   ],
   "publishedAt": "2026-10-05T16:26:15-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773282888",
@@ -5026,7 +4988,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-10-05T16:26:13-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773250120",
@@ -5066,7 +5028,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:26:11-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773119048",
@@ -5105,7 +5067,7 @@
    "new"
   ],
   "publishedAt": "2026-10-05T16:26:09-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082773020744",
@@ -5144,7 +5106,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:26:08-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772889672",
@@ -5183,7 +5145,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:26:06-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772693064",
@@ -5223,7 +5185,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-10-05T16:26:04-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772561992",
@@ -5263,7 +5225,7 @@
    "new"
   ],
   "publishedAt": "2026-10-05T16:26:02-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772463688",
@@ -5303,7 +5265,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-10-05T16:26:00-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772234312",
@@ -5342,7 +5304,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-10-05T16:25:58-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082772136008",
@@ -5382,7 +5344,7 @@
    "new"
   ],
   "publishedAt": "2026-10-05T16:25:57-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771972168",
@@ -5419,7 +5381,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-10-05T16:25:55-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771742792",
@@ -5459,7 +5421,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:53-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771611720",
@@ -5499,7 +5461,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-10-05T16:25:51-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771480648",
@@ -5539,7 +5501,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:49-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771349576",
@@ -5579,7 +5541,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-10-05T16:25:47-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082771120200",
@@ -5619,7 +5581,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:25:45-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770989128",
@@ -5659,7 +5621,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-10-05T16:25:43-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770890824",
@@ -5699,7 +5661,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-05T16:25:41-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770759752",
@@ -5738,7 +5700,7 @@
    "new"
   ],
   "publishedAt": "2026-10-05T16:25:40-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770563144",
@@ -5778,7 +5740,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:38-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770432072",
@@ -5818,7 +5780,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-10-05T16:25:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770333768",
@@ -5858,7 +5820,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:34-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770268232",
@@ -5898,7 +5860,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-10-05T16:25:32-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770104392",
@@ -5938,7 +5900,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:31-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082770006088",
@@ -5978,7 +5940,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-10-05T16:25:29-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082769907784",
@@ -6018,7 +5980,7 @@
    "Pop Up Styles"
   ],
   "publishedAt": "2026-10-05T16:25:27-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7082769776712",
@@ -6058,7 +6020,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-10-05T16:25:25-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762476104",
@@ -6094,7 +6056,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-10-01T19:34:44-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929551944",
@@ -6128,7 +6090,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-10-01T19:34:24-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929584712",
@@ -6162,7 +6124,7 @@
    "new"
   ],
   "publishedAt": "2026-10-01T19:34:13-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762279496",
@@ -6202,7 +6164,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-10-01T12:59:56-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7094453272648",
@@ -6245,7 +6207,7 @@
    "Size_29"
   ],
   "publishedAt": "2026-09-28T14:30:43-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467973192",
@@ -6285,7 +6247,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-09-28T14:30:42-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467940424",
@@ -6324,7 +6286,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-28T14:30:40-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467842120",
@@ -6364,7 +6326,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-09-28T14:30:39-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092936264",
@@ -6399,7 +6361,7 @@
    "under50"
   ],
   "publishedAt": "2026-09-28T14:30:37-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092903496",
@@ -6433,7 +6395,7 @@
    "under50"
   ],
   "publishedAt": "2026-09-28T14:30:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762967624",
@@ -6448,7 +6410,6 @@
    "28",
    "29",
    "31",
-   "32",
    "34"
   ],
   "url": "https://mnml.la/products/mnml-bottoms-twill-barrel-trouser-m2026-q659-blk",
@@ -6471,7 +6432,7 @@
    "Size_29"
   ],
   "publishedAt": "2026-09-28T14:30:34-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762836552",
@@ -6515,7 +6476,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-09-28T14:30:33-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762639944",
@@ -6551,7 +6512,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-09-28T14:30:31-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:6997732720712",
@@ -6588,7 +6549,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-09-28T12:18:06-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7026949947464",
@@ -6622,17 +6583,17 @@
    "category:bottoms:shorts",
    "color_BLACK",
    "Fall 2026 Collection",
-   "grin-influencer-product",
    "group:ultra-baggy-distressed-carpenter-shorts-group",
    "Hidden On Site",
    "late fall 2026",
    "Low Stock",
    "new",
    "Nordstrom",
-   "NSJunJuly26"
+   "NSJunJuly26",
+   "NSMay26"
   ],
   "publishedAt": "2026-09-24T13:35:49-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761919048",
@@ -6672,7 +6633,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-24T13:35:37-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073762115656",
@@ -6716,7 +6677,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-24T13:35:27-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929715784",
@@ -6756,7 +6717,7 @@
    "late fall 2026"
   ],
   "publishedAt": "2026-09-24T13:35:15-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929748552",
@@ -6796,7 +6757,7 @@
    "late fall 2026"
   ],
   "publishedAt": "2026-09-24T13:35:05-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929781320",
@@ -6840,7 +6801,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-24T13:34:54-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7089929814088",
@@ -6884,7 +6845,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-24T13:34:42-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467743816",
@@ -6928,7 +6889,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-09-18T10:48:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7086467711048",
@@ -6967,7 +6928,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-18T10:48:36-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076286464072",
@@ -7002,7 +6963,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-18T10:48:35-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076286431304",
@@ -7037,7 +6998,7 @@
    "Size_M/L"
   ],
   "publishedAt": "2026-09-18T10:48:34-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076286398536",
@@ -7072,7 +7033,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-18T10:48:33-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761656904",
@@ -7112,7 +7073,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-09-18T10:48:32-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761460296",
@@ -7151,7 +7112,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-09-18T10:48:32-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761329224",
@@ -7191,7 +7152,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-09-18T10:48:31-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092837960",
@@ -7225,7 +7186,7 @@
    "Tops"
   ],
   "publishedAt": "2026-09-11T10:15:38-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092805192",
@@ -7265,7 +7226,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-09-11T10:15:37-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078951518280",
@@ -7304,7 +7265,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-04T10:35:08-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078951583816",
@@ -7338,7 +7299,7 @@
    "VOID Collection"
   ],
   "publishedAt": "2026-09-02T09:35:58-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092870728",
@@ -7373,7 +7334,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-09-02T09:35:57-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761132616",
@@ -7417,7 +7378,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-09-02T09:35:55-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073761001544",
@@ -7459,7 +7420,7 @@
    "Pants"
   ],
   "publishedAt": "2026-09-02T09:35:54-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073760706632",
@@ -7499,7 +7460,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-09-02T09:35:53-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7053099499592",
@@ -7533,7 +7494,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-02T09:35:51-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092772424",
@@ -7573,7 +7534,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-09-02T09:35:04-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073759952968",
@@ -7611,7 +7572,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-09-02T09:35:01-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078951649352",
@@ -7651,7 +7612,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-09-02T09:34:04-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078951616584",
@@ -7691,7 +7652,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-09-02T09:34:03-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092706888",
@@ -7731,7 +7692,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-09-02T09:34:03-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092575816",
@@ -7765,7 +7726,7 @@
    "Size_OS"
   ],
   "publishedAt": "2026-09-02T09:34:02-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073760477256",
@@ -7801,7 +7762,7 @@
    "group:cowboy-distressed-kick-flare-denim-group"
   ],
   "publishedAt": "2026-09-02T09:34:01-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073760215112",
@@ -7845,7 +7806,7 @@
    "new"
   ],
   "publishedAt": "2026-09-02T09:34:00-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7073759821896",
@@ -7885,7 +7846,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-09-02T09:33:59-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7050856529992",
@@ -7920,7 +7881,7 @@
    "September 2026"
   ],
   "publishedAt": "2026-09-02T09:33:58-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7047628619848",
@@ -7964,7 +7925,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-09-02T09:33:57-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723485768",
@@ -8004,7 +7965,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-08-25T10:53:11-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723420232",
@@ -8044,7 +8005,7 @@
    "print shop"
   ],
   "publishedAt": "2026-08-25T10:53:10-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723354696",
@@ -8083,7 +8044,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-08-25T10:53:08-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723289160",
@@ -8122,7 +8083,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-08-25T10:53:07-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092510280",
@@ -8162,7 +8123,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-08-25T10:53:04-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092477512",
@@ -8202,7 +8163,7 @@
    "ProjectLVJuly26"
   ],
   "publishedAt": "2026-08-25T10:53:02-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723321928",
@@ -8242,7 +8203,7 @@
    "ProjectLVJuly26"
   ],
   "publishedAt": "2026-08-25T10:52:55-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723518536",
@@ -8277,7 +8238,7 @@
    "Tee"
   ],
   "publishedAt": "2026-08-17T12:42:58-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723387464",
@@ -8316,7 +8277,7 @@
    "ProjectLVJuly26"
   ],
   "publishedAt": "2026-08-17T12:42:58-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7078723223624",
@@ -8354,7 +8315,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-08-17T12:42:56-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7076092543048",
@@ -8394,7 +8355,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-08-17T12:42:53-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:7087006908488",
@@ -8438,7 +8399,7 @@
    "numbersizing"
   ],
   "publishedAt": "2026-08-17T09:56:18-07:00",
-  "checkedAt": "2026-12-31T23:31:21Z"
+  "checkedAt": "2027-01-01T06:45:15Z"
  },
  {
   "id": "mnml.la:6776950521928",
@@ -8472,7 +8433,7 @@
    "under75"
   ],
   "publishedAt": "2026-08-14T12:13:45-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6764943343688",
@@ -8504,7 +8465,7 @@
    "BB ALL ADD 6"
   ],
   "publishedAt": "2026-08-14T12:13:42-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6755793698888",
@@ -8538,7 +8499,7 @@
    "INC."
   ],
   "publishedAt": "2026-08-14T12:13:41-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6623059869768",
@@ -8578,7 +8539,7 @@
    "730 TT 8/8/26"
   ],
   "publishedAt": "2026-08-14T12:13:36-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6595842179144",
@@ -8617,7 +8578,7 @@
    "badge:Sale"
   ],
   "publishedAt": "2026-08-14T12:13:35-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6541384089672",
@@ -8651,7 +8612,7 @@
    "badge:Sale"
   ],
   "publishedAt": "2026-08-14T12:13:34-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6541384056904",
@@ -8685,7 +8646,7 @@
    "blackout"
   ],
   "publishedAt": "2026-08-14T12:13:34-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:5853453353032",
@@ -8723,7 +8684,7 @@
    "6/23/23 Launch"
   ],
   "publishedAt": "2026-08-14T12:13:32-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:4636732686408",
@@ -8755,7 +8716,7 @@
    "4/1/22 Launch"
   ],
   "publishedAt": "2026-08-14T12:13:31-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:4524410601544",
@@ -8789,7 +8750,7 @@
    "9/24/21 Launch"
   ],
   "publishedAt": "2026-08-14T12:13:30-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:4524410536008",
@@ -8823,7 +8784,7 @@
    "back in"
   ],
   "publishedAt": "2026-08-14T12:13:30-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:4477326295112",
@@ -8857,7 +8818,7 @@
    "5/1/25 Update"
   ],
   "publishedAt": "2026-08-14T12:13:29-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:3828933165128",
@@ -8891,7 +8852,7 @@
    "8/5 Launch"
   ],
   "publishedAt": "2026-08-14T12:13:27-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720733256",
@@ -8930,7 +8891,7 @@
    "new"
   ],
   "publishedAt": "2026-08-10T13:38:10-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720700488",
@@ -8967,7 +8928,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-08-10T13:38:09-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720667720",
@@ -9007,7 +8968,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-08-10T13:38:08-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720634952",
@@ -9047,7 +9008,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-08-10T13:38:07-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720602184",
@@ -9087,7 +9048,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-08-10T13:38:06-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7078720569416",
@@ -9127,7 +9088,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-08-10T13:38:05-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628750920",
@@ -9162,7 +9123,7 @@
    "NS Aug 26"
   ],
   "publishedAt": "2026-08-07T10:52:05-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628652616",
@@ -9196,7 +9157,7 @@
    "print shop"
   ],
   "publishedAt": "2026-08-07T10:52:05-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628587080",
@@ -9235,7 +9196,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-08-07T10:52:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628554312",
@@ -9271,7 +9232,7 @@
    "Denim Fit_Flare Denim"
   ],
   "publishedAt": "2026-08-07T10:52:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831772744",
@@ -9305,7 +9266,7 @@
    "under50"
   ],
   "publishedAt": "2026-08-07T10:47:19-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047731249224",
@@ -9349,7 +9310,7 @@
    "distressed jeans men"
   ],
   "publishedAt": "2026-08-04T14:52:25-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628456008",
@@ -9392,7 +9353,7 @@
    "distressed"
   ],
   "publishedAt": "2026-08-04T14:52:24-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628292168",
@@ -9436,7 +9397,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-08-04T14:52:22-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628259400",
@@ -9479,7 +9440,7 @@
    "Flare Denim"
   ],
   "publishedAt": "2026-08-04T14:52:21-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628390472",
@@ -9523,7 +9484,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-08-04T14:49:29-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6965749547080",
@@ -9557,7 +9518,7 @@
    "group:washed-dart-tee-group"
   ],
   "publishedAt": "2026-07-29T16:16:54-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6758640615496",
@@ -9592,7 +9553,7 @@
    "Back To School 24"
   ],
   "publishedAt": "2026-07-29T16:16:50-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7022847197256",
@@ -9628,7 +9589,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-07-29T15:26:03-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6979109453896",
@@ -9662,7 +9623,7 @@
    "Jacket"
   ],
   "publishedAt": "2026-07-29T15:25:51-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6917813141576",
@@ -9697,7 +9658,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2026-07-29T15:25:38-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6910514724936",
@@ -9731,7 +9692,7 @@
    "Baggy Sweatpants"
   ],
   "publishedAt": "2026-07-29T15:25:36-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6901146058824",
@@ -9765,7 +9726,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2026-07-29T15:25:33-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6635480088648",
@@ -9799,7 +9760,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-07-29T15:25:16-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6620502818888",
@@ -9833,7 +9794,7 @@
    "6/3/25 MDs"
   ],
   "publishedAt": "2026-07-29T15:25:14-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6981353603144",
@@ -9867,7 +9828,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-07-29T15:23:44-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6980183654472",
@@ -9902,7 +9863,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2026-07-29T15:23:43-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6953998417992",
@@ -9940,7 +9901,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-07-29T15:23:36-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6948428120136",
@@ -9975,7 +9936,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2026-07-29T15:23:34-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6940976218184",
@@ -10009,7 +9970,7 @@
    "Short Collection"
   ],
   "publishedAt": "2026-07-29T15:23:33-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6912200605768",
@@ -10047,7 +10008,7 @@
    "badge:Sale"
   ],
   "publishedAt": "2026-07-29T15:23:32-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6901145206856",
@@ -10084,7 +10045,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2026-07-29T15:23:30-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6901145141320",
@@ -10118,7 +10079,7 @@
    "BR-MD-26"
   ],
   "publishedAt": "2026-07-29T15:23:29-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6901144584264",
@@ -10155,7 +10116,7 @@
    "9/29 MDs"
   ],
   "publishedAt": "2026-07-29T15:23:28-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6898415468616",
@@ -10192,7 +10153,7 @@
    "baggy cargo trousers men"
   ],
   "publishedAt": "2026-07-29T15:23:27-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6897787109448",
@@ -10231,7 +10192,7 @@
    "Bottom Decile"
   ],
   "publishedAt": "2026-07-29T15:23:25-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6883048194120",
@@ -10271,7 +10232,7 @@
    "Baggy Denim"
   ],
   "publishedAt": "2026-07-29T15:23:25-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6858608574536",
@@ -10306,7 +10267,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2026-07-29T15:23:24-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6832737288264",
@@ -10340,7 +10301,7 @@
    "BR-MD-26"
   ],
   "publishedAt": "2026-07-29T15:23:22-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6826757750856",
@@ -10374,7 +10335,7 @@
    "BTS 2025 Sale - ALL"
   ],
   "publishedAt": "2026-07-29T15:23:22-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6812662497352",
@@ -10410,7 +10371,7 @@
    "BFCM26-EOS"
   ],
   "publishedAt": "2026-07-29T15:23:21-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6801601200200",
@@ -10444,7 +10405,7 @@
    "baggy work pants"
   ],
   "publishedAt": "2026-07-29T15:23:19-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6717177725000",
@@ -10480,7 +10441,7 @@
    "badge:Sale"
   ],
   "publishedAt": "2026-07-29T15:23:15-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6646737764424",
@@ -10514,7 +10475,7 @@
    "DEAD"
   ],
   "publishedAt": "2026-07-29T15:23:14-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6620506357832",
@@ -10549,7 +10510,7 @@
    "male"
   ],
   "publishedAt": "2026-07-29T15:23:12-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6620506292296",
@@ -10582,7 +10543,7 @@
    "Vendor: Zhongshan Silk"
   ],
   "publishedAt": "2026-07-29T15:23:11-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6617538461768",
@@ -10616,7 +10577,7 @@
    "9/29 MDs"
   ],
   "publishedAt": "2026-07-29T15:23:10-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6614383755336",
@@ -10648,7 +10609,7 @@
    "48Flares48Hours"
   ],
   "publishedAt": "2026-07-29T15:23:09-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6541382975560",
@@ -10682,7 +10643,7 @@
    "3/10/23 Launch"
   ],
   "publishedAt": "2026-07-29T15:23:06-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:4164319215688",
@@ -10716,7 +10677,7 @@
    "20off"
   ],
   "publishedAt": "2026-07-29T15:23:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7027706921032",
@@ -10750,7 +10711,7 @@
    "category:denim:ultra-baggy-denim"
   ],
   "publishedAt": "2026-07-29T15:17:40-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7026488770632",
@@ -10784,7 +10745,7 @@
    "Every Day Collection"
   ],
   "publishedAt": "2026-07-29T15:17:38-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7026488737864",
@@ -10819,7 +10780,7 @@
    "festival layering men"
   ],
   "publishedAt": "2026-07-29T15:17:37-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7026488705096",
@@ -10855,7 +10816,7 @@
    "group:heavy-basic-crewneck-sweater-group"
   ],
   "publishedAt": "2026-07-29T15:17:36-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7014013108296",
@@ -10894,7 +10855,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-07-29T15:17:35-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7012551000136",
@@ -10928,7 +10889,7 @@
    "category:bottoms:cargo-pants:oversized-wide-leg"
   ],
   "publishedAt": "2026-07-29T15:17:35-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6980185784392",
@@ -10962,7 +10923,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2026-07-29T15:17:33-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6980056350792",
@@ -11001,7 +10962,7 @@
    "going out top men"
   ],
   "publishedAt": "2026-07-29T15:17:31-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6979012264008",
@@ -11045,7 +11006,7 @@
    "MAR 26 SALE"
   ],
   "publishedAt": "2026-07-29T15:17:29-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6975030722632",
@@ -11079,7 +11040,7 @@
    "festival top men"
   ],
   "publishedAt": "2026-07-29T15:17:26-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6970076397640",
@@ -11114,7 +11075,7 @@
    "color_YELLOW"
   ],
   "publishedAt": "2026-07-29T15:17:23-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6959027257416",
@@ -11151,7 +11112,7 @@
    "No Returns"
   ],
   "publishedAt": "2026-07-29T15:17:22-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6953999499336",
@@ -11187,7 +11148,7 @@
    "category:bottoms:denim:baggy-relaxed"
   ],
   "publishedAt": "2026-07-29T15:17:22-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6953999138888",
@@ -11221,7 +11182,7 @@
    "denim features_DISTRESSED DENIM"
   ],
   "publishedAt": "2026-07-29T15:17:21-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6953999106120",
@@ -11265,7 +11226,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2026-07-29T15:17:20-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6948425236552",
@@ -11300,7 +11261,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2026-07-29T15:17:18-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6929474224200",
@@ -11340,7 +11301,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-07-29T15:17:18-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6922651795528",
@@ -11374,7 +11335,7 @@
    "BFEARLY25"
   ],
   "publishedAt": "2026-07-29T15:17:17-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6914534604872",
@@ -11409,7 +11370,7 @@
    "BFEARLY2025"
   ],
   "publishedAt": "2026-07-29T15:17:16-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6903033528392",
@@ -11443,7 +11404,7 @@
    "Live On Site"
   ],
   "publishedAt": "2026-07-29T15:17:15-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6902796681288",
@@ -11485,7 +11446,7 @@
    "BR-MD-26"
   ],
   "publishedAt": "2026-07-29T15:17:14-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6902796648520",
@@ -11525,7 +11486,7 @@
    "black streetwear"
   ],
   "publishedAt": "2026-07-29T15:17:14-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6900020052040",
@@ -11563,7 +11524,7 @@
    "baggy jeans men"
   ],
   "publishedAt": "2026-07-29T15:17:13-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6837662679112",
@@ -11601,7 +11562,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-07-29T15:17:12-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6836600963144",
@@ -11645,7 +11606,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-07-29T15:17:11-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6803299369032",
@@ -11680,7 +11641,7 @@
    "casual streetwear men"
   ],
   "publishedAt": "2026-07-29T15:17:11-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6717147152456",
@@ -11715,7 +11676,7 @@
    "Back To School 24"
   ],
   "publishedAt": "2026-07-29T15:17:08-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6674820628552",
@@ -11749,7 +11710,7 @@
    "7/14/23 Launch"
   ],
   "publishedAt": "2026-07-29T15:17:07-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6883048259656",
@@ -11784,7 +11745,7 @@
    "category:bottoms:sweatpants"
   ],
   "publishedAt": "2026-07-29T15:16:37-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628226632",
@@ -11826,7 +11787,7 @@
    "Denim Features_NON-STRETCH DENIM"
   ],
   "publishedAt": "2026-07-22T16:58:36-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628718152",
@@ -11866,7 +11827,7 @@
    "print shop"
   ],
   "publishedAt": "2026-07-22T16:57:56-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628685384",
@@ -11900,7 +11861,7 @@
    "print shop"
   ],
   "publishedAt": "2026-07-22T16:57:54-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628521544",
@@ -11936,7 +11897,7 @@
    "Flare Fit"
   ],
   "publishedAt": "2026-07-22T16:57:52-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047628488776",
@@ -11971,7 +11932,7 @@
    "new"
   ],
   "publishedAt": "2026-07-22T16:57:50-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6997734031432",
@@ -12011,7 +11972,7 @@
    "jacket men streetwear"
   ],
   "publishedAt": "2026-07-22T09:50:31-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047018971208",
@@ -12051,7 +12012,7 @@
    "new"
   ],
   "publishedAt": "2026-07-09T12:41:44-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:6993222795336",
@@ -12095,7 +12056,7 @@
    "group:extra-long-cargo-shorts-group"
   ],
   "publishedAt": "2026-07-06T13:11:45-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7053246267464",
@@ -12135,7 +12096,7 @@
    "group:super-flare-denim-group"
   ],
   "publishedAt": "2026-07-01T10:44:44-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7050854924360",
@@ -12175,7 +12136,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-07-01T10:44:43-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7050854891592",
@@ -12215,7 +12176,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-07-01T10:44:41-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047019003976",
@@ -12250,7 +12211,7 @@
    "Tops"
   ],
   "publishedAt": "2026-07-01T10:44:40-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7046748471368",
@@ -12290,7 +12251,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-07-01T10:44:39-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7045818122312",
@@ -12330,7 +12291,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-07-01T10:44:38-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831576136",
@@ -12366,7 +12327,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-07-01T10:44:37-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831477832",
@@ -12410,7 +12371,7 @@
    "distressed"
   ],
   "publishedAt": "2026-07-01T10:44:35-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831445064",
@@ -12454,7 +12415,7 @@
    "distressed jeans men"
   ],
   "publishedAt": "2026-07-01T10:44:34-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044622909512",
@@ -12490,7 +12451,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-07-01T10:44:33-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044622876744",
@@ -12534,7 +12495,7 @@
    "group:patch-mark-rave-denim-group"
   ],
   "publishedAt": "2026-07-01T10:44:32-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044622811208",
@@ -12573,7 +12534,7 @@
    "distressed jeans men"
   ],
   "publishedAt": "2026-07-01T10:44:31-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044622745672",
@@ -12613,7 +12574,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-07-01T10:44:29-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7050854858824",
@@ -12653,7 +12614,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-07-01T10:44:10-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047019135048",
@@ -12692,7 +12653,7 @@
    "print shop"
   ],
   "publishedAt": "2026-07-01T10:44:08-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047019102280",
@@ -12732,7 +12693,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-07-01T10:44:07-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047019069512",
@@ -12772,7 +12733,7 @@
    "new"
   ],
   "publishedAt": "2026-07-01T10:44:05-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7046477054024",
@@ -12816,7 +12777,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-07-01T10:44:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831739976",
@@ -12855,7 +12816,7 @@
    "Jackets"
   ],
   "publishedAt": "2026-07-01T10:44:02-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831707208",
@@ -12895,7 +12856,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-07-01T10:44:01-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271586376",
@@ -12930,7 +12891,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-07-01T10:43:55-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271553608",
@@ -12970,7 +12931,7 @@
    "group:cargo-mud-shorts-group"
   ],
   "publishedAt": "2026-07-01T10:43:53-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036661563464",
@@ -13005,7 +12966,7 @@
    "group:rave-cargo-denim-shorts-group"
   ],
   "publishedAt": "2026-07-01T10:43:52-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036661530696",
@@ -13019,7 +12980,6 @@
   "sizes": [
    "XS",
    "S",
-   "M",
    "L",
    "XL",
    "XXL"
@@ -13044,7 +13004,7 @@
    "group:rave-cargo-denim-shorts-group"
   ],
   "publishedAt": "2026-07-01T10:43:50-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036407119944",
@@ -13080,7 +13040,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-07-01T10:43:49-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396372040",
@@ -13092,7 +13052,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "28",
    "29",
    "30",
    "34",
@@ -13121,7 +13080,7 @@
    "group:waxed-super-flare-denim-group"
   ],
   "publishedAt": "2026-07-01T10:43:48-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396339272",
@@ -13136,7 +13095,6 @@
    "28",
    "30",
    "34",
-   "36",
    "42"
   ],
   "url": "https://mnml.la/products/mnml-denim-super-flare-denim-m2026-d503-blu",
@@ -13159,7 +13117,7 @@
    "Flare Denim"
   ],
   "publishedAt": "2026-07-01T10:43:46-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396208200",
@@ -13202,7 +13160,7 @@
    "new"
   ],
   "publishedAt": "2026-07-01T10:43:44-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7045818155080",
@@ -13237,7 +13195,7 @@
    "Size_M/L"
   ],
   "publishedAt": "2026-06-30T11:26:43-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038268309576",
@@ -13271,7 +13229,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-06-30T11:26:40-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396765256",
@@ -13312,7 +13270,7 @@
    "group:ultra-baggy-offset-button-denim-shorts-group"
   ],
   "publishedAt": "2026-06-29T12:26:37-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396732488",
@@ -13324,8 +13282,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "29",
-   "40"
+   "29"
   ],
   "url": "https://mnml.la/products/mnml-denim-ultra-baggy-offset-button-denim-shorts-m2026-e705-lbl",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Ultra-Baggy-Offset-Button-Denim-Shorts-Light-Blue_a4948cd2.jpg?v=1796462569",
@@ -13347,7 +13304,7 @@
    "Denim Short Collection"
   ],
   "publishedAt": "2026-06-29T12:26:35-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7045818220616",
@@ -13382,7 +13339,7 @@
    "Size_S/M"
   ],
   "publishedAt": "2026-06-29T12:13:57-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7045818187848",
@@ -13417,7 +13374,7 @@
    "Size_S/M"
   ],
   "publishedAt": "2026-06-29T12:13:56-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831805512",
@@ -13450,7 +13407,7 @@
    "Size_OS"
   ],
   "publishedAt": "2026-06-24T15:41:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047019036744",
@@ -13490,7 +13447,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-06-17T09:59:18-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7047018872904",
@@ -13530,7 +13487,7 @@
    "new"
   ],
   "publishedAt": "2026-06-17T09:59:16-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7046390349896",
@@ -13570,7 +13527,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-06-17T09:59:15-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044831641672",
@@ -13607,7 +13564,7 @@
    "Denim Fit_Skinny Denim"
   ],
   "publishedAt": "2026-06-17T09:59:12-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7044622843976",
@@ -13645,7 +13602,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-06-17T09:59:11-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271520840",
@@ -13685,7 +13642,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-06-17T09:59:10-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271488072",
@@ -13725,7 +13682,7 @@
    "print shop"
   ],
   "publishedAt": "2026-06-17T09:59:08-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271422536",
@@ -13763,7 +13720,7 @@
    "new"
   ],
   "publishedAt": "2026-06-17T09:59:07-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271389768",
@@ -13803,7 +13760,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-06-17T09:59:06-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271357000",
@@ -13843,7 +13800,7 @@
    "print shop"
   ],
   "publishedAt": "2026-06-17T09:59:04-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271324232",
@@ -13878,7 +13835,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-06-17T09:59:03-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038271258696",
@@ -13912,7 +13869,7 @@
    "No Returns"
   ],
   "publishedAt": "2026-06-17T09:59:02-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038268276808",
@@ -13952,7 +13909,7 @@
    "midsummer 2026"
   ],
   "publishedAt": "2026-06-17T09:59:01-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7038268244040",
@@ -13990,7 +13947,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-06-17T09:58:59-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036407087176",
@@ -14025,7 +13982,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-06-17T09:58:58-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036407054408",
@@ -14062,7 +14019,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-06-17T09:58:56-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036407021640",
@@ -14100,7 +14057,7 @@
    "Labor-Day-2026"
   ],
   "publishedAt": "2026-06-17T09:58:55-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036406988872",
@@ -14134,7 +14091,7 @@
    "Shorts"
   ],
   "publishedAt": "2026-06-17T09:58:53-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396601416",
@@ -14174,7 +14131,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-06-17T09:58:52-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396175432",
@@ -14218,7 +14175,7 @@
    "Denim Features_NON-STRETCH DENIM"
   ],
   "publishedAt": "2026-06-17T09:58:50-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396142664",
@@ -14262,7 +14219,7 @@
    "Denim Fit_Skinny Denim"
   ],
   "publishedAt": "2026-06-17T09:58:49-07:00",
-  "checkedAt": "2026-12-31T23:31:22Z"
+  "checkedAt": "2027-01-01T06:45:17Z"
  },
  {
   "id": "mnml.la:7036396109896",
@@ -14302,7 +14259,7 @@
    "group:rave-chain-printed-denim-group"
   ],
   "publishedAt": "2026-06-17T09:58:48-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6981352095816",
@@ -14346,7 +14303,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-06-17T09:58:46-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7047018938440",
@@ -14386,7 +14343,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-06-10T11:16:15-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7047018905672",
@@ -14426,7 +14383,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-06-10T11:16:14-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7038271160392",
@@ -14466,7 +14423,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-06-10T11:16:13-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7036396470344",
@@ -14505,7 +14462,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-06-10T11:16:11-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7013212684360",
@@ -14549,7 +14506,7 @@
    "category:bottoms:denim:barrel"
   ],
   "publishedAt": "2026-06-08T11:43:09-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7044638146632",
@@ -14593,7 +14550,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-06-05T10:39:02-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7044638113864",
@@ -14633,7 +14590,7 @@
    "Flare Denim"
   ],
   "publishedAt": "2026-06-05T10:39:01-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7044638081096",
@@ -14648,9 +14605,7 @@
    "28",
    "29",
    "31",
-   "32",
-   "33",
-   "36"
+   "33"
   ],
   "url": "https://mnml.la/products/mnml-denim-mule-pocket-kick-flare-denim-m2026-d817-wbk",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Mule-Pocket-Kick-Flare-Denim-Washed-Black_3224b414.jpg?v=1780391631",
@@ -14672,7 +14627,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-06-05T10:39:00-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7044638048328",
@@ -14716,7 +14671,7 @@
    "group:mule-pocket-kick-flare-denim-group"
   ],
   "publishedAt": "2026-06-05T10:38:59-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:7038269063240",
@@ -14756,7 +14711,7 @@
    "S/S Shirt"
   ],
   "publishedAt": "2026-06-05T10:38:57-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6773280112712",
@@ -14790,7 +14745,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-06-04T14:09:47-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6752365150280",
@@ -14824,7 +14779,7 @@
    "Feb 23 Wholesale ATO"
   ],
   "publishedAt": "2026-06-04T14:09:45-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6763877498952",
@@ -14858,7 +14813,7 @@
    "Dec 24 Final Sale"
   ],
   "publishedAt": "2026-06-04T14:09:44-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6791739244616",
@@ -14892,7 +14847,7 @@
    "category:denim"
   ],
   "publishedAt": "2026-06-04T14:09:35-07:00",
-  "checkedAt": "2026-12-31T23:31:24Z"
+  "checkedAt": "2027-01-01T06:45:18Z"
  },
  {
   "id": "mnml.la:6795623432264",
@@ -14926,7 +14881,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2026-06-04T14:09:32-07:00",
-  "checkedAt": "2026-12-31T23:31:25Z"
+  "checkedAt": "2027-01-01T06:45:19Z"
  },
  {
   "id": "mnml.la:6764787531848",
@@ -14960,7 +14915,7 @@
    "Denim Fit_Baggy Denim"
   ],
   "publishedAt": "2026-06-04T14:09:21-07:00",
-  "checkedAt": "2026-12-31T23:31:25Z"
+  "checkedAt": "2027-01-01T06:45:19Z"
  },
  {
   "id": "mnml.la:6795623465032",
@@ -14995,7 +14950,7 @@
    "BFCM24 Best Of Flash"
   ],
   "publishedAt": "2026-06-04T14:09:20-07:00",
-  "checkedAt": "2026-12-31T23:31:25Z"
+  "checkedAt": "2027-01-01T06:45:19Z"
  },
  {
   "id": "mnml.la:6997734686792",
@@ -15034,7 +14989,7 @@
    "Vault"
   ],
   "publishedAt": "2026-06-04T09:38:28-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:6953998942280",
@@ -15060,7 +15015,7 @@
    "Vault"
   ],
   "publishedAt": "2026-06-04T09:38:26-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7044629987400",
@@ -15101,7 +15056,7 @@
    "denim features_DISTRESSED DENIM"
   ],
   "publishedAt": "2026-06-03T09:56:51-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396666952",
@@ -15143,7 +15098,7 @@
    "Flare Denim"
   ],
   "publishedAt": "2026-06-03T09:56:50-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396634184",
@@ -15185,7 +15140,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-06-03T09:56:49-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7008442744904",
@@ -15225,7 +15180,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-06-01T16:34:26-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268866632",
@@ -15264,7 +15219,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2026-05-29T11:09:00-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268833864",
@@ -15300,7 +15255,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-05-29T11:08:58-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268801096",
@@ -15335,7 +15290,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-05-29T11:08:56-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268735560",
@@ -15375,7 +15330,7 @@
    "Labor-Day-2026-2"
   ],
   "publishedAt": "2026-05-29T11:08:54-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268702792",
@@ -15409,7 +15364,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-05-29T11:08:52-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268670024",
@@ -15421,8 +15376,7 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
-   "L"
+   "S"
   ],
   "url": "https://mnml.la/products/mnml-bottoms-extra-long-sweatshorts-m2026-y796-vbk",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Extra-Long-Sweatshorts-Vintage-Black_68ac0fa5.jpg?v=1794575170",
@@ -15444,7 +15398,7 @@
    "Loungewear"
   ],
   "publishedAt": "2026-05-29T11:08:51-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268637256",
@@ -15478,7 +15432,7 @@
    "L/S Tees"
   ],
   "publishedAt": "2026-05-29T11:08:49-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268571720",
@@ -15515,7 +15469,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-05-29T11:08:47-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268538952",
@@ -15551,7 +15505,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-05-29T11:08:45-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268506184",
@@ -15591,7 +15545,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-29T11:08:44-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268473416",
@@ -15631,7 +15585,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-29T11:08:40-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268440648",
@@ -15670,7 +15624,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-05-29T11:08:37-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268407880",
@@ -15708,7 +15662,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-05-29T11:08:34-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271651912",
@@ -15747,7 +15701,7 @@
    "print shop"
   ],
   "publishedAt": "2026-05-28T15:50:40-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271455304",
@@ -15785,7 +15739,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-28T15:49:25-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7044831543368",
@@ -15829,7 +15783,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-28T14:35:28-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7044831510600",
@@ -15864,7 +15818,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-05-28T14:35:27-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038269030472",
@@ -15903,7 +15857,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-05-28T14:35:26-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268997704",
@@ -15943,7 +15897,7 @@
    "Size_M"
   ],
   "publishedAt": "2026-05-28T14:35:25-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268964936",
@@ -15983,7 +15937,7 @@
    "Size_S"
   ],
   "publishedAt": "2026-05-28T14:35:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268932168",
@@ -16021,7 +15975,7 @@
    "Size_XXXL"
   ],
   "publishedAt": "2026-05-28T14:35:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271225928",
@@ -16057,7 +16011,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-05-28T14:33:12-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271193160",
@@ -16097,7 +16051,7 @@
    "print shop"
   ],
   "publishedAt": "2026-05-28T14:33:11-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271127624",
@@ -16136,7 +16090,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-28T14:33:10-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268375112",
@@ -16176,7 +16130,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-28T14:33:10-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396404808",
@@ -16213,7 +16167,7 @@
    "Size_XS"
   ],
   "publishedAt": "2026-05-28T14:33:08-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7044638015560",
@@ -16249,7 +16203,7 @@
    "denim features_DISTRESSED DENIM"
   ],
   "publishedAt": "2026-05-26T10:27:36-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7044637982792",
@@ -16269,8 +16223,7 @@
    "34",
    "36",
    "38",
-   "40",
-   "42"
+   "40"
   ],
   "url": "https://mnml.la/products/mnml-denim-washed-kick-flare-denim-m2026-d815-kha",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Washed-Kick-Flare-Denim-Khaki_18f3b65a.jpg?v=1779527603",
@@ -16292,7 +16245,7 @@
    "Denim Fit_Flare Denim"
   ],
   "publishedAt": "2026-05-26T10:27:34-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268178504",
@@ -16332,7 +16285,7 @@
    "Size_L"
   ],
   "publishedAt": "2026-05-26T10:27:33-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268145736",
@@ -16372,7 +16325,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-05-26T10:27:31-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038271684680",
@@ -16409,7 +16362,7 @@
    "Over150Stock"
   ],
   "publishedAt": "2026-05-26T10:26:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038241931336",
@@ -16446,7 +16399,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-26T10:26:23-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396568648",
@@ -16484,7 +16437,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-05-26T10:26:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396437576",
@@ -16518,7 +16471,7 @@
    "NSMay26"
   ],
   "publishedAt": "2026-05-26T10:26:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027707019336",
@@ -16561,7 +16514,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-26T10:26:20-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026499059784",
@@ -16602,7 +16555,7 @@
    "Denim"
   ],
   "publishedAt": "2026-05-26T10:26:19-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026498895944",
@@ -16637,7 +16590,7 @@
    "Short Collection"
   ],
   "publishedAt": "2026-05-26T10:26:18-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038268342344",
@@ -16677,7 +16630,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-05-15T10:58:56-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396699720",
@@ -16718,7 +16671,7 @@
    "group:ultra-wide-stained-denim-group"
   ],
   "publishedAt": "2026-05-15T10:58:55-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7038241898568",
@@ -16758,7 +16711,7 @@
    "NSMay26"
   ],
   "publishedAt": "2026-05-15T10:57:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396535880",
@@ -16796,7 +16749,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-05-15T10:57:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7036396503112",
@@ -16831,7 +16784,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-15T10:57:21-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7029931737160",
@@ -16875,7 +16828,7 @@
    "NSJunJuly26"
   ],
   "publishedAt": "2026-05-15T10:57:20-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026949980232",
@@ -16913,7 +16866,7 @@
    "group:waxed-skinny-denim-group"
   ],
   "publishedAt": "2026-05-15T10:57:18-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488967240",
@@ -16950,7 +16903,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-05-15T10:57:16-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014844923976",
@@ -16985,7 +16938,7 @@
    "Denim Fit_Baggy Denim"
   ],
   "publishedAt": "2026-05-15T10:57:14-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026499092552",
@@ -17025,7 +16978,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-05-12T16:44:16-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026498994248",
@@ -17063,7 +17016,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-12T16:44:15-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026498961480",
@@ -17102,7 +17055,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-12T16:44:14-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489163848",
@@ -17142,7 +17095,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-05-04T14:45:13-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489131080",
@@ -17177,7 +17130,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-04T14:45:09-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489098312",
@@ -17217,7 +17170,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-05-04T14:45:08-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489065544",
@@ -17256,7 +17209,7 @@
    "Labor-Day-2026-2"
   ],
   "publishedAt": "2026-05-04T14:45:04-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489032776",
@@ -17295,7 +17248,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-05-04T14:44:59-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014013272136",
@@ -17334,7 +17287,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-05-04T14:44:54-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026489000008",
@@ -17374,7 +17327,7 @@
    "S/S Shirt"
   ],
   "publishedAt": "2026-04-28T11:51:05-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014306578504",
@@ -17414,7 +17367,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-04-28T11:51:04-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014013239368",
@@ -17454,7 +17407,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-04-28T11:51:03-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014013173832",
@@ -17491,7 +17444,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-04-28T11:51:02-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213601864",
@@ -17525,7 +17478,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-28T11:50:59-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488934472",
@@ -17559,7 +17512,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-04-15T09:47:34-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488901704",
@@ -17595,7 +17548,7 @@
    "group:flame-skull-tee-group"
   ],
   "publishedAt": "2026-04-15T09:47:32-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488574024",
@@ -17629,7 +17582,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-04-15T09:47:31-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488541256",
@@ -17669,7 +17622,7 @@
    "Outerwear"
   ],
   "publishedAt": "2026-04-15T09:47:29-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014306611272",
@@ -17707,7 +17660,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-04-15T09:47:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213143112",
@@ -17751,7 +17704,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-04-15T09:47:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012558602312",
@@ -17794,7 +17747,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-04-15T09:47:20-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548771912",
@@ -17831,7 +17784,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-04-15T09:47:19-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548706376",
@@ -17869,7 +17822,7 @@
    "Pants"
   ],
   "publishedAt": "2026-04-15T09:47:18-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706953800",
@@ -17912,7 +17865,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-15T09:47:15-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7020747063368",
@@ -17946,7 +17899,7 @@
    "group:mega-baggy-sketch-denim-group"
   ],
   "publishedAt": "2026-04-15T09:47:13-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014306906184",
@@ -17986,7 +17939,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-04-15T09:47:07-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014013075528",
@@ -18023,7 +17976,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-04-15T09:47:02-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014012977224",
@@ -18063,7 +18016,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-04-15T09:47:01-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014012911688",
@@ -18101,7 +18054,7 @@
    "Nordstrom"
   ],
   "publishedAt": "2026-04-15T09:46:58-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213241416",
@@ -18142,7 +18095,7 @@
    "distressed"
   ],
   "publishedAt": "2026-04-15T09:46:56-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213208648",
@@ -18185,7 +18138,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-04-15T09:46:55-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213175880",
@@ -18229,7 +18182,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-04-15T09:46:54-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013212880968",
@@ -18265,7 +18218,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-04-15T09:46:52-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013212782664",
@@ -18309,7 +18262,7 @@
    "group:baggy-washed-rave-denim-group"
   ],
   "publishedAt": "2026-04-15T09:46:51-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548870216",
@@ -18353,7 +18306,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-04-15T09:46:49-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548804680",
@@ -18389,7 +18342,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-04-15T09:46:46-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548739144",
@@ -18430,7 +18383,7 @@
    "Labor-Day-2026-2"
   ],
   "publishedAt": "2026-04-15T09:46:43-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706789960",
@@ -18474,7 +18427,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-04-10T10:08:30-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706888264",
@@ -18508,7 +18461,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-07T14:36:28-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706855496",
@@ -18552,7 +18505,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-07T14:36:27-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706757192",
@@ -18593,7 +18546,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-07T14:36:25-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706724424",
@@ -18628,7 +18581,7 @@
    "festival outfit men"
   ],
   "publishedAt": "2026-04-07T14:36:24-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7027706626120",
@@ -18662,7 +18615,7 @@
    "everyday jeans streetwear"
   ],
   "publishedAt": "2026-04-07T14:36:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213110344",
@@ -18697,7 +18650,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2026-04-07T14:36:21-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213077576",
@@ -18741,7 +18694,7 @@
    "Denim Features_STRETCH DENIM"
   ],
   "publishedAt": "2026-04-07T14:36:19-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013213044808",
@@ -18782,7 +18735,7 @@
    "category:bottoms:denim:flare-wide-leg"
   ],
   "publishedAt": "2026-04-07T14:36:18-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013212946504",
@@ -18795,7 +18748,6 @@
   "currency": "USD",
   "sizes": [
    "29",
-   "30",
    "31",
    "33",
    "36",
@@ -18823,7 +18775,7 @@
    "Denim Fit_Skinny Denim"
   ],
   "publishedAt": "2026-04-07T14:36:16-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7013212913736",
@@ -18867,7 +18819,7 @@
    "Denim"
   ],
   "publishedAt": "2026-04-07T14:36:15-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:6930296176712",
@@ -18903,7 +18855,7 @@
    "flannel shirt streetwear"
   ],
   "publishedAt": "2026-04-03T10:42:40-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7022847000648",
@@ -18937,7 +18889,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-04-02T09:22:19-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7020675563592",
@@ -18981,7 +18933,7 @@
    "Labor-Day-2026-2"
   ],
   "publishedAt": "2026-04-01T12:20:17-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014012846152",
@@ -19021,7 +18973,7 @@
    "namedsizing"
   ],
   "publishedAt": "2026-04-01T12:20:16-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7014012813384",
@@ -19061,7 +19013,7 @@
    "edgy graphic tee men"
   ],
   "publishedAt": "2026-04-01T12:20:14-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548608072",
@@ -19096,7 +19048,7 @@
    "NSMar26"
   ],
   "publishedAt": "2026-04-01T12:20:11-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548575304",
@@ -19140,7 +19092,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-04-01T12:20:09-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7012548542536",
@@ -19184,7 +19136,7 @@
    "edgy shorts streetwear"
   ],
   "publishedAt": "2026-04-01T12:20:08-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7022847295560",
@@ -19225,7 +19177,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-03-30T12:39:22-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7022847033416",
@@ -19269,7 +19221,7 @@
    "Denim"
   ],
   "publishedAt": "2026-03-30T12:39:13-07:00",
-  "checkedAt": "2026-12-31T23:31:27Z"
+  "checkedAt": "2027-01-01T06:45:21Z"
  },
  {
   "id": "mnml.la:7026488672328",
@@ -19305,7 +19257,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-03-26T11:17:01-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7026488606792",
@@ -19339,7 +19291,7 @@
    "group:basic-thermal-l/s-tee-group"
   ],
   "publishedAt": "2026-03-26T11:16:59-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014012780616",
@@ -19378,7 +19330,7 @@
    "going out top men"
   ],
   "publishedAt": "2026-03-26T11:16:58-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014012747848",
@@ -19418,7 +19370,7 @@
    "Every Day Collection"
   ],
   "publishedAt": "2026-03-26T11:16:56-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7013212717128",
@@ -19461,7 +19413,7 @@
    "BFCM26-TT30"
   ],
   "publishedAt": "2026-03-20T10:01:57-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6940976414792",
@@ -19496,7 +19448,7 @@
    "LaborDay25SunFlash"
   ],
   "publishedAt": "2026-03-17T12:36:57-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6906274676808",
@@ -19530,7 +19482,7 @@
    "multi color streetwear"
   ],
   "publishedAt": "2026-03-13T10:17:35-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014844825672",
@@ -19564,7 +19516,7 @@
    "edgy accessories men"
   ],
   "publishedAt": "2026-03-11T10:44:40-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014844792904",
@@ -19599,7 +19551,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-03-11T10:44:38-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014013042760",
@@ -19639,7 +19591,7 @@
    "category:tops:tees"
   ],
   "publishedAt": "2026-03-11T10:44:36-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014013009992",
@@ -19675,7 +19627,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2026-03-11T10:44:34-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014012682312",
@@ -19712,7 +19664,7 @@
    "flannel shirt streetwear"
   ],
   "publishedAt": "2026-03-11T10:44:33-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014012649544",
@@ -19751,7 +19703,7 @@
    "concert shirt men"
   ],
   "publishedAt": "2026-03-11T10:44:31-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014012616776",
@@ -19791,7 +19743,7 @@
    "festival top men"
   ],
   "publishedAt": "2026-03-11T10:44:30-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7013212848200",
@@ -19835,7 +19787,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-03-11T10:44:27-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7013212815432",
@@ -19872,7 +19824,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-03-11T10:44:26-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548837448",
@@ -19906,7 +19858,7 @@
    "category:outerwear:jackets"
   ],
   "publishedAt": "2026-03-11T10:44:20-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087615560",
@@ -19944,7 +19896,7 @@
    "going out top men"
   ],
   "publishedAt": "2026-03-11T10:44:19-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548477000",
@@ -19979,7 +19931,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2026-03-03T14:31:11-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548444232",
@@ -20020,7 +19972,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2026-03-03T14:31:10-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290992712",
@@ -20059,7 +20011,7 @@
    "category:bottoms:shorts:cargo-shorts"
   ],
   "publishedAt": "2026-03-03T13:11:02-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290959944",
@@ -20095,7 +20047,7 @@
    "category:bottoms:shorts"
   ],
   "publishedAt": "2026-03-03T13:11:00-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014860783688",
@@ -20129,7 +20081,7 @@
    "men's jewelry"
   ],
   "publishedAt": "2026-02-27T10:32:40-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290632264",
@@ -20168,7 +20120,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-02-24T18:06:56-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290599496",
@@ -20212,7 +20164,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2026-02-24T18:06:55-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290566728",
@@ -20254,7 +20206,7 @@
    "edgy shorts streetwear"
   ],
   "publishedAt": "2026-02-24T18:06:54-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290468424",
@@ -20288,7 +20240,7 @@
    "Denim Features_NON-STRETCH DENIM"
   ],
   "publishedAt": "2026-02-24T18:06:51-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290435656",
@@ -20327,7 +20279,7 @@
    "BTS25-2026"
   ],
   "publishedAt": "2026-02-24T18:06:50-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004088139848",
@@ -20367,7 +20319,7 @@
    "layering piece men"
   ],
   "publishedAt": "2026-02-24T18:03:21-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290501192",
@@ -20403,7 +20355,7 @@
    "group:crystal-hoodie-group"
   ],
   "publishedAt": "2026-02-24T18:03:18-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733179464",
@@ -20438,7 +20390,7 @@
    "Labor-Day-2026-2"
   ],
   "publishedAt": "2026-02-24T18:03:17-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087844936",
@@ -20477,7 +20429,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-02-24T18:01:30-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087812168",
@@ -20513,7 +20465,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-02-24T18:01:28-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6953998057544",
@@ -20553,7 +20505,7 @@
    "category:bottoms"
   ],
   "publishedAt": "2026-02-24T13:54:50-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6774724657224",
@@ -20596,7 +20548,7 @@
    "B Denim"
   ],
   "publishedAt": "2026-02-24T13:05:57-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6629513592904",
@@ -20640,7 +20592,7 @@
    "48Flares48Hours"
   ],
   "publishedAt": "2026-02-24T12:55:29-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014844760136",
@@ -20675,7 +20627,7 @@
    "group:western-hook-belt-group"
   ],
   "publishedAt": "2026-02-18T16:16:51-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7026488508488",
@@ -20715,7 +20667,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2026-02-18T12:28:03-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014306775112",
@@ -20749,7 +20701,7 @@
    "NSFeb26"
   ],
   "publishedAt": "2026-02-18T12:28:02-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7014306545736",
@@ -20789,7 +20741,7 @@
    "FP-Dec-3"
   ],
   "publishedAt": "2026-02-18T12:28:01-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7013212651592",
@@ -20833,7 +20785,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2026-02-18T12:27:59-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7013212618824",
@@ -20871,7 +20823,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-02-18T12:27:58-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548345928",
@@ -20915,7 +20867,7 @@
    "category:bottoms:statement-pants"
   ],
   "publishedAt": "2026-02-18T12:27:57-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548313160",
@@ -20951,7 +20903,7 @@
    "color_WHITE"
   ],
   "publishedAt": "2026-02-18T12:27:56-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548280392",
@@ -20985,7 +20937,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-02-18T12:27:55-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7012548247624",
@@ -21020,7 +20972,7 @@
    "Low Stock"
   ],
   "publishedAt": "2026-02-18T12:27:54-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290927176",
@@ -21055,7 +21007,7 @@
    "denim shorts summer men"
   ],
   "publishedAt": "2026-02-12T11:25:13-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290861640",
@@ -21090,7 +21042,7 @@
    "denim shorts men"
   ],
   "publishedAt": "2026-02-12T11:25:11-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290796104",
@@ -21134,7 +21086,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2026-02-12T11:25:09-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290763336",
@@ -21170,7 +21122,7 @@
    "denim shorts summer men"
   ],
   "publishedAt": "2026-02-12T11:25:08-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290730568",
@@ -21214,7 +21166,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-02-12T11:25:06-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290697800",
@@ -21251,7 +21203,7 @@
    "Denim Short Collection"
   ],
   "publishedAt": "2026-02-12T11:25:04-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290665032",
@@ -21292,7 +21244,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-02-12T11:25:03-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004088074312",
@@ -21304,7 +21256,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "L",
    "XXL"
   ],
@@ -21328,7 +21279,7 @@
    "Hoodie"
   ],
   "publishedAt": "2026-02-04T12:21:17-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004088008776",
@@ -21367,7 +21318,7 @@
    "Gradient Collection"
   ],
   "publishedAt": "2026-02-04T12:19:12-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087976008",
@@ -21401,7 +21352,7 @@
    "Hoodies"
   ],
   "publishedAt": "2026-02-04T12:09:08-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087943240",
@@ -21413,7 +21364,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "S",
    "M",
    "XXXL"
   ],
@@ -21437,7 +21387,7 @@
    "group:Ultra-Baggy-Fleece-Sweatpants-group"
   ],
   "publishedAt": "2026-02-04T12:06:50-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087713864",
@@ -21471,7 +21421,7 @@
    "going out top men"
   ],
   "publishedAt": "2026-01-27T15:45:10-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734752328",
@@ -21508,7 +21458,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2026-01-27T15:45:09-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734588488",
@@ -21547,7 +21497,7 @@
    "category:bottoms:denim:barrel"
   ],
   "publishedAt": "2026-01-27T15:45:02-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734555720",
@@ -21587,7 +21537,7 @@
    "group:waxed-rave-seam-cargo-pants-group"
   ],
   "publishedAt": "2026-01-27T15:45:01-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734457416",
@@ -21621,7 +21571,7 @@
    "hoodie men"
   ],
   "publishedAt": "2026-01-20T16:01:54-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734522952",
@@ -21637,8 +21587,7 @@
    "S",
    "M",
    "L",
-   "XXL",
-   "XXXL"
+   "XXL"
   ],
   "url": "https://mnml.la/products/mnml-tops-enemy-tee-m2025-t648-wbk",
   "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Enemy-Tee-Washed-Black_83925e78.jpg?v=1768387326",
@@ -21660,7 +21609,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2026-01-20T16:01:48-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733343304",
@@ -21696,7 +21645,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-01-13T11:33:08-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734359112",
@@ -21733,7 +21682,7 @@
    "festival top men"
   ],
   "publishedAt": "2026-01-12T17:12:25-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734260808",
@@ -21772,7 +21721,7 @@
    "Just Restocked"
   ],
   "publishedAt": "2026-01-12T17:12:23-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997734162504",
@@ -21811,7 +21760,7 @@
    "Extra Long"
   ],
   "publishedAt": "2026-01-12T17:12:21-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004087517256",
@@ -21851,7 +21800,7 @@
    "going out top men"
   ],
   "publishedAt": "2026-01-12T14:51:27-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290402888",
@@ -21894,7 +21843,7 @@
    "Denim Fit_Skinny Denim"
   ],
   "publishedAt": "2026-01-12T14:51:26-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7003290370120",
@@ -21938,7 +21887,7 @@
    "denim features_DISTRESSED DENIM"
   ],
   "publishedAt": "2026-01-12T14:51:25-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733670984",
@@ -21978,7 +21927,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2026-01-09T12:42:16-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004751429704",
@@ -22019,7 +21968,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-01-07T09:55:24-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004751364168",
@@ -22063,7 +22012,7 @@
    "coated jeans streetwear"
   ],
   "publishedAt": "2026-01-07T09:55:21-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7004751331400",
@@ -22103,7 +22052,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2026-01-07T09:55:20-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733900360",
@@ -22139,7 +22088,7 @@
    "Flare Sweatpants"
   ],
   "publishedAt": "2026-01-07T09:55:06-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992680714312",
@@ -22183,7 +22132,7 @@
    "color_NATURAL"
   ],
   "publishedAt": "2025-12-31T11:35:22-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992623403080",
@@ -22225,7 +22174,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2025-12-31T11:35:10-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992623370312",
@@ -22269,7 +22218,7 @@
    "Denim Features_STRETCH DENIM"
   ],
   "publishedAt": "2025-12-31T11:35:09-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6776948424776",
@@ -22304,7 +22253,7 @@
    "baggy jeans men"
   ],
   "publishedAt": "2025-12-30T15:30:52-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6620506849352",
@@ -22348,7 +22297,7 @@
    "Aument B Denim High"
   ],
   "publishedAt": "2025-12-30T15:30:48-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6870088745032",
@@ -22382,7 +22331,7 @@
    "category:tops:long-sleeve"
   ],
   "publishedAt": "2025-12-29T20:05:05-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:7000630493256",
@@ -22418,7 +22367,7 @@
    "NSJan26"
   ],
   "publishedAt": "2025-12-18T14:03:57-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6998072066120",
@@ -22453,7 +22402,7 @@
    "Low Stock"
   ],
   "publishedAt": "2025-12-18T14:03:53-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733834824",
@@ -22493,7 +22442,7 @@
    "group:power-ringer-tee-group"
   ],
   "publishedAt": "2025-12-18T14:03:52-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733802056",
@@ -22527,7 +22476,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2025-12-18T14:03:50-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733736520",
@@ -22565,7 +22514,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2025-12-18T14:03:45-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733408840",
@@ -22599,7 +22548,7 @@
    "multi color streetwear"
   ],
   "publishedAt": "2025-12-11T14:42:04-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733605448",
@@ -22634,7 +22583,7 @@
    "namedsizing"
   ],
   "publishedAt": "2025-12-10T12:06:37-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733572680",
@@ -22674,7 +22623,7 @@
    "going out top men"
   ],
   "publishedAt": "2025-12-10T12:06:36-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733539912",
@@ -22714,7 +22663,7 @@
    "namedsizing"
   ],
   "publishedAt": "2025-12-10T12:06:34-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733507144",
@@ -22753,7 +22702,7 @@
    "group:criminal-l/s-thermal-shirt-group"
   ],
   "publishedAt": "2025-12-10T12:06:33-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733474376",
@@ -22793,7 +22742,7 @@
    "going out top men"
   ],
   "publishedAt": "2025-12-10T12:06:31-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733310536",
@@ -22833,7 +22782,7 @@
    "going out top men"
   ],
   "publishedAt": "2025-12-10T12:06:30-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733245000",
@@ -22873,7 +22822,7 @@
    "Outerwear"
   ],
   "publishedAt": "2025-12-10T12:06:27-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733212232",
@@ -22911,7 +22860,7 @@
    "festival layering men"
   ],
   "publishedAt": "2025-12-10T12:06:25-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733146696",
@@ -22948,7 +22897,7 @@
    "Hoodies"
   ],
   "publishedAt": "2025-12-10T12:06:23-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733081160",
@@ -22984,7 +22933,7 @@
    "Denim"
   ],
   "publishedAt": "2025-12-10T12:06:20-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997733015624",
@@ -23022,7 +22971,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2025-12-10T12:06:17-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732917320",
@@ -23066,7 +23015,7 @@
    "category:denim:ultra-baggy-denim"
   ],
   "publishedAt": "2025-12-10T12:06:12-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732819016",
@@ -23110,7 +23059,7 @@
    "category:denim"
   ],
   "publishedAt": "2025-12-10T12:06:06-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732753480",
@@ -23147,7 +23096,7 @@
    "group:leather-ultra-baggy-sweatpants-group"
   ],
   "publishedAt": "2025-12-10T12:06:00-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732687944",
@@ -23181,7 +23130,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2025-12-10T12:05:57-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732655176",
@@ -23219,7 +23168,7 @@
    "color_GREEN"
   ],
   "publishedAt": "2025-12-10T12:05:55-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732622408",
@@ -23254,7 +23203,7 @@
    "category:bottoms:track-pants"
   ],
   "publishedAt": "2025-12-10T12:05:54-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732589640",
@@ -23298,7 +23247,7 @@
    "group:double-knee-cargo-pants-group"
   ],
   "publishedAt": "2025-12-10T12:05:52-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6997732556872",
@@ -23334,7 +23283,7 @@
    "camouflage trousers men"
   ],
   "publishedAt": "2025-12-10T12:05:50-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992680550472",
@@ -23369,7 +23318,7 @@
    "Denim"
   ],
   "publishedAt": "2025-12-10T12:05:49-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992623173704",
@@ -23382,7 +23331,6 @@
   "currency": "USD",
   "sizes": [
    "28",
-   "31",
    "36",
    "38"
   ],
@@ -23406,7 +23354,7 @@
    "Denim Features_NON-STRETCH DENIM"
   ],
   "publishedAt": "2025-12-10T12:05:47-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6992623140936",
@@ -23450,7 +23398,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2025-12-10T12:05:45-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6987285299272",
@@ -23490,7 +23438,7 @@
    "festival top men"
   ],
   "publishedAt": "2025-12-01T13:38:45-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6987285233736",
@@ -23530,7 +23478,7 @@
    "Hoodies"
   ],
   "publishedAt": "2025-12-01T13:38:07-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183294024",
@@ -23565,7 +23513,7 @@
    "festival layering men"
   ],
   "publishedAt": "2025-12-01T13:34:02-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6987285168200",
@@ -23605,7 +23553,7 @@
    "Live On Site"
   ],
   "publishedAt": "2025-11-17T09:20:48-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980185391176",
@@ -23639,7 +23587,7 @@
    "Hoodie"
   ],
   "publishedAt": "2025-11-03T11:00:05-08:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6979928227912",
@@ -23677,7 +23625,7 @@
    "group:lightweight-zippered-shorts-group"
   ],
   "publishedAt": "2025-10-24T09:55:41-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981352718408",
@@ -23714,7 +23662,7 @@
    "Denim Features_NON-STRETCH DENIM"
   ],
   "publishedAt": "2025-10-23T16:08:54-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981352685640",
@@ -23757,7 +23705,7 @@
    "Denim Features_NON-ZIPPER DENIM"
   ],
   "publishedAt": "2025-10-21T11:05:48-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981352620104",
@@ -23793,7 +23741,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2025-10-21T11:05:46-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981352521800",
@@ -23829,7 +23777,7 @@
    "category:denim:rave-denim"
   ],
   "publishedAt": "2025-10-14T17:21:46-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981352390728",
@@ -23872,7 +23820,7 @@
    "category:bottoms:cargo-pants"
   ],
   "publishedAt": "2025-10-14T17:21:40-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980056318024",
@@ -23912,7 +23860,7 @@
    "festival top men"
   ],
   "publishedAt": "2025-10-14T17:21:32-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6977278509128",
@@ -23947,7 +23895,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2025-10-14T17:21:18-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981353537608",
@@ -23987,7 +23935,7 @@
    "favorites-flash-bf-2025"
   ],
   "publishedAt": "2025-10-13T14:25:31-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6981353472072",
@@ -24027,7 +23975,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2025-10-13T14:24:54-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183097416",
@@ -24071,7 +24019,7 @@
    "NSSepOct25"
   ],
   "publishedAt": "2025-10-03T10:09:50-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183064648",
@@ -24111,7 +24059,7 @@
    "Hoodies"
   ],
   "publishedAt": "2025-10-03T10:09:49-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980056481864",
@@ -24145,7 +24093,7 @@
    "Hidden On Site"
   ],
   "publishedAt": "2025-10-03T10:09:48-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980056416328",
@@ -24179,7 +24127,7 @@
    "full zip sweatshirt"
   ],
   "publishedAt": "2025-10-03T10:09:46-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6891914133576",
@@ -24219,7 +24167,7 @@
    "BFCM BEST"
   ],
   "publishedAt": "2025-09-29T18:22:37-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183720008",
@@ -24253,7 +24201,7 @@
    "category:denim"
   ],
   "publishedAt": "2025-09-26T10:33:02-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183687240",
@@ -24296,7 +24244,7 @@
    "category:bottoms:denim:baggy-relaxed"
   ],
   "publishedAt": "2025-09-26T10:11:03-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6970076692552",
@@ -24331,41 +24279,7 @@
    "D Denim"
   ],
   "publishedAt": "2025-09-25T21:45:53-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
- },
- {
-  "id": "mnml.la:6980183785544",
-  "brand": "Mnml",
-  "title": "Raw Bootcut Denim - Rinsed Indigo",
-  "kind": "pants",
-  "type": "Denim",
-  "price": 84.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "33"
-  ],
-  "url": "https://mnml.la/products/mnml-denim-raw-bootcut-denim-m2025-d550-rin",
-  "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Raw-Bootcut-Denim-Rinsed-Indigo_67cf323a.jpg?v=1758880457",
-  "tags": [
-   "12-11-26-MSRP",
-   "9/12/25 Launch",
-   "9/26/25 Launch",
-   "B Denim",
-   "B-Fit Denim Collection",
-   "bestsellers-resort",
-   "BFEARLY2025",
-   "BFEARLY25",
-   "bootcut jeans men",
-   "category:bottoms:denim",
-   "category:bottoms:denim:bootcut",
-   "category:denim",
-   "CLD Evergreen",
-   "cmplx1125",
-   "color_BLACK"
-  ],
-  "publishedAt": "2025-09-25T21:45:38-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6973914742856",
@@ -24409,7 +24323,7 @@
    "category:bottoms:denim"
   ],
   "publishedAt": "2025-09-12T13:51:43-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6973914775624",
@@ -24453,7 +24367,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2025-09-12T13:51:37-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6970076364872",
@@ -24487,7 +24401,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2025-09-12T13:39:58-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6970076627016",
@@ -24530,7 +24444,7 @@
    "category:denim:skinny-denim"
   ],
   "publishedAt": "2025-09-12T13:38:20-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183752776",
@@ -24574,7 +24488,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2025-09-12T13:38:02-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6970076430408",
@@ -24617,7 +24531,7 @@
    "D Denim"
   ],
   "publishedAt": "2025-09-12T13:37:05-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6970076528712",
@@ -24652,7 +24566,7 @@
    "Denim"
   ],
   "publishedAt": "2025-09-12T13:36:44-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6980183818312",
@@ -24686,7 +24600,7 @@
    "color_NAVY"
   ],
   "publishedAt": "2025-09-12T13:35:39-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6975031214152",
@@ -24720,7 +24634,7 @@
    "every day"
   ],
   "publishedAt": "2025-09-12T13:22:26-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6975030886472",
@@ -24755,41 +24669,7 @@
    "Heavyweight Every Day"
   ],
   "publishedAt": "2025-09-12T13:22:20-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
- },
- {
-  "id": "mnml.la:6975030820936",
-  "brand": "Mnml",
-  "title": "Heavy Basic Sweatshorts - Black",
-  "kind": "other",
-  "type": "Bottoms",
-  "price": 48.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "M"
-  ],
-  "url": "https://mnml.la/products/mnml-bottoms-heavy-basic-sweatshorts-m2025-y506-blk",
-  "image": "https://cdn.shopify.com/s/files/1/1300/6871/files/Heavy-Basic-Sweatshorts-Black.jpg?v=1797757361",
-  "tags": [
-   "12DAYS-SHORTS",
-   "9/10/25 Launch",
-   "9/19/25 Launch",
-   "BFCM26-EOS",
-   "black streetwear",
-   "Bottoms",
-   "bottoms-flash-bf-2025",
-   "casual shorts men",
-   "category:bottoms",
-   "category:bottoms:shorts",
-   "category:bottoms:shorts:sweatshorts",
-   "color_BLACK",
-   "every day",
-   "Every Day Collection",
-   "group:heavy-basic-sweatshorts-group"
-  ],
-  "publishedAt": "2025-09-12T13:22:17-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6974071865416",
@@ -24823,7 +24703,7 @@
    "Denim"
   ],
   "publishedAt": "2025-09-12T13:02:21-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965750366280",
@@ -24863,7 +24743,7 @@
    "going out top men"
   ],
   "publishedAt": "2025-09-12T13:00:12-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6961357717576",
@@ -24899,7 +24779,7 @@
    "Live On Site"
   ],
   "publishedAt": "2025-09-02T13:53:56-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965749973064",
@@ -24939,7 +24819,7 @@
    "festival top men"
   ],
   "publishedAt": "2025-08-21T11:41:44-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965749907528",
@@ -24978,7 +24858,7 @@
    "category:tops:graphic-tees:cutoff"
   ],
   "publishedAt": "2025-08-21T11:41:41-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6820368449608",
@@ -25014,7 +24894,7 @@
    "bottoms-flash-bf-2025"
   ],
   "publishedAt": "2025-08-13T10:34:31-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965750104136",
@@ -25054,7 +24934,7 @@
    "graphic tee men"
   ],
   "publishedAt": "2025-08-11T15:26:35-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965750136904",
@@ -25094,7 +24974,7 @@
    "going out top men"
   ],
   "publishedAt": "2025-08-11T15:26:05-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6968287133768",
@@ -25138,7 +25018,7 @@
    "BFEARLY25"
   ],
   "publishedAt": "2025-08-11T15:09:42-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6804673986632",
@@ -25178,7 +25058,7 @@
    "8.19.26 EOS MDs"
   ],
   "publishedAt": "2025-08-11T14:03:33-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965749612616",
@@ -25213,7 +25093,7 @@
    "FP-Dec-3"
   ],
   "publishedAt": "2025-08-05T17:09:12-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6978122776648",
@@ -25247,7 +25127,7 @@
    "everyday outfit men"
   ],
   "publishedAt": "2025-08-05T16:59:53-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965749252168",
@@ -25285,7 +25165,7 @@
    "festival layering men"
   ],
   "publishedAt": "2025-08-05T16:36:08-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6763929010248",
@@ -25321,7 +25201,7 @@
    "BFCM24 Best Of Flash"
   ],
   "publishedAt": "2025-07-21T14:22:25-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6885711642696",
@@ -25359,7 +25239,7 @@
    "Live On Site"
   ],
   "publishedAt": "2025-07-17T09:22:49-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:3559076921416",
@@ -25394,7 +25274,7 @@
    "4/29/24 Launch"
   ],
   "publishedAt": "2025-07-17T09:04:07-07:00",
-  "checkedAt": "2026-12-31T23:31:28Z"
+  "checkedAt": "2027-01-01T06:45:22Z"
  },
  {
   "id": "mnml.la:6965748826184",
@@ -25428,7 +25308,7 @@
    "group:washed-LA-thermal-shirt"
   ],
   "publishedAt": "2025-07-15T16:41:47-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6965748891720",
@@ -25464,7 +25344,7 @@
    "flannel shirt streetwear"
   ],
   "publishedAt": "2025-07-11T16:56:12-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6968293195848",
@@ -25508,7 +25388,7 @@
    "cmplx1125"
   ],
   "publishedAt": "2025-07-07T14:23:49-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6953999368264",
@@ -25548,7 +25428,7 @@
    "grin-influencer-product"
   ],
   "publishedAt": "2025-07-07T13:33:44-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6903033495624",
@@ -25582,7 +25462,7 @@
    "FP Threshold"
   ],
   "publishedAt": "2025-07-04T21:03:24-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:1672743157832",
@@ -25626,7 +25506,7 @@
    "5/1/25 Hidden"
   ],
   "publishedAt": "2025-07-02T21:03:14-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6790232080456",
@@ -25660,7 +25540,7 @@
    "BFCM24 Outerwear Flash"
   ],
   "publishedAt": "2025-06-30T15:38:16-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6953998909512",
@@ -25697,7 +25577,7 @@
    "category:bottoms:shorts:cargo-shorts"
   ],
   "publishedAt": "2025-06-27T10:18:59-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6919401046088",
@@ -25737,7 +25617,7 @@
    "category:bottoms:sweatpants:baggy-ultra-baggy"
   ],
   "publishedAt": "2025-06-24T13:17:12-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6758640484424",
@@ -25771,7 +25651,7 @@
    "BTS 2025 Sale - ALL"
   ],
   "publishedAt": "2025-06-16T17:12:34-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6968581390408",
@@ -25808,7 +25688,7 @@
    "favorites-flash-bf-2025"
   ],
   "publishedAt": "2025-06-11T13:38:57-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6953997992008",
@@ -25842,7 +25722,7 @@
    "concert shirt men"
   ],
   "publishedAt": "2025-06-05T12:44:13-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6953997959240",
@@ -25878,7 +25758,7 @@
    "India321PriceChanges"
   ],
   "publishedAt": "2025-06-05T12:44:11-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6953997828168",
@@ -25912,7 +25792,7 @@
    "festival layering men"
   ],
   "publishedAt": "2025-06-05T12:44:07-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948853153864",
@@ -25952,7 +25832,7 @@
    "BFEARLY2025"
   ],
   "publishedAt": "2025-06-05T12:43:06-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948426907720",
@@ -25987,7 +25867,7 @@
    "color_BLACK"
   ],
   "publishedAt": "2025-06-05T12:42:20-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948425957448",
@@ -26027,7 +25907,7 @@
    "category:tops"
   ],
   "publishedAt": "2025-05-27T12:42:47-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948426121288",
@@ -26065,7 +25945,7 @@
    "cmplx1125"
   ],
   "publishedAt": "2025-05-27T12:42:21-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948426580040",
@@ -26103,7 +25983,7 @@
    "category:bottoms:shorts"
   ],
   "publishedAt": "2025-05-27T12:41:34-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948427956296",
@@ -26142,7 +26022,7 @@
    "category:bottoms:denim:baggy-relaxed"
   ],
   "publishedAt": "2025-05-06T16:40:05-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948427825224",
@@ -26177,7 +26057,7 @@
    "category:tops:shirts"
   ],
   "publishedAt": "2025-05-06T16:40:01-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948427694152",
@@ -26217,7 +26097,7 @@
    "favorites-flash-bf-2025"
   ],
   "publishedAt": "2025-05-06T16:39:59-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948427628616",
@@ -26251,7 +26131,7 @@
    "category:bottoms"
   ],
   "publishedAt": "2025-05-06T16:39:57-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948426973256",
@@ -26291,7 +26171,7 @@
    "concert shirt men"
   ],
   "publishedAt": "2025-05-06T16:39:45-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948426448968",
@@ -26331,7 +26211,7 @@
    "CLD Evergreen"
   ],
   "publishedAt": "2025-05-06T16:39:29-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948425564232",
@@ -26374,7 +26254,7 @@
    "category:bottoms:shorts"
   ],
   "publishedAt": "2025-05-06T16:39:23-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948425465928",
@@ -26418,7 +26298,7 @@
    "camo print"
   ],
   "publishedAt": "2025-05-06T16:39:21-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948425334856",
@@ -26453,7 +26333,7 @@
    "concert outfit men"
   ],
   "publishedAt": "2025-05-06T16:39:19-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948424810568",
@@ -26497,7 +26377,7 @@
    "category:bottoms:denim"
   ],
   "publishedAt": "2025-05-06T16:39:06-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6916542890056",
@@ -26531,7 +26411,7 @@
    "baggy jeans men"
   ],
   "publishedAt": "2025-05-06T15:21:21-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6897789894728",
@@ -26565,7 +26445,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2025-05-06T15:21:13-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948853612616",
@@ -26609,7 +26489,7 @@
    "BFEARLY"
   ],
   "publishedAt": "2025-04-23T10:47:30-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6948853514312",
@@ -26647,7 +26527,7 @@
    "category:bottoms:denim:baggy-relaxed"
   ],
   "publishedAt": "2025-04-23T10:47:28-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6914534309960",
@@ -26683,7 +26563,7 @@
    "bottoms-flash-bf-2025"
   ],
   "publishedAt": "2025-04-03T11:37:24-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6914534277192",
@@ -26723,7 +26603,7 @@
    "BFEARLY25"
   ],
   "publishedAt": "2025-04-03T11:37:22-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6920155234376",
@@ -26763,7 +26643,7 @@
    "Bottoms"
   ],
   "publishedAt": "2025-04-02T14:17:10-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6912472088648",
@@ -26798,7 +26678,7 @@
    "Bottoms"
   ],
   "publishedAt": "2025-03-26T12:00:06-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6912472055880",
@@ -26838,7 +26718,7 @@
    "bottoms-flash-bf-2025"
   ],
   "publishedAt": "2025-03-26T11:59:55-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6922651107400",
@@ -26875,7 +26755,7 @@
    "category:bottoms:denim:bootcut"
   ],
   "publishedAt": "2025-03-25T13:13:14-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6922651074632",
@@ -26909,7 +26789,7 @@
    "category:bottoms:denim:baggy-relaxed"
   ],
   "publishedAt": "2025-03-25T13:11:50-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6912200933448",
@@ -26945,7 +26825,7 @@
    "edgy shorts streetwear"
   ],
   "publishedAt": "2025-03-17T15:55:38-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6917813764168",
@@ -26984,7 +26864,7 @@
    "BFCM26-BOTTOMS"
   ],
   "publishedAt": "2025-03-11T16:50:13-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6931858260040",
@@ -27018,7 +26898,7 @@
    "category:bottoms"
   ],
   "publishedAt": "2025-03-11T14:26:22-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6907634909256",
@@ -27062,7 +26942,7 @@
    "color_BLUE"
   ],
   "publishedAt": "2025-03-11T14:14:51-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6914555805768",
@@ -27096,7 +26976,7 @@
    "category:bottoms:trousers"
   ],
   "publishedAt": "2025-03-07T10:50:50-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6922651697224",
@@ -27140,7 +27020,7 @@
    "CLD Evergreen"
   ],
   "publishedAt": "2025-02-20T10:30:45-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6912200966216",
@@ -27179,7 +27059,7 @@
    "Bottoms"
   ],
   "publishedAt": "2025-02-13T11:23:56-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6922651828296",
@@ -27216,7 +27096,7 @@
    "bootcut jeans men"
   ],
   "publishedAt": "2025-02-10T12:14:44-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6922651631688",
@@ -27257,7 +27137,7 @@
    "BTS25-2026"
   ],
   "publishedAt": "2025-02-10T12:14:38-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6917813960776",
@@ -27272,7 +27152,6 @@
    "28",
    "29",
    "30",
-   "31",
    "32",
    "40",
    "42"
@@ -27297,7 +27176,7 @@
    "BFCM26-BOTTOMS"
   ],
   "publishedAt": "2025-02-05T11:02:12-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6901144485960",
@@ -27333,7 +27212,7 @@
    "category:bottoms:denim"
   ],
   "publishedAt": "2024-12-19T10:19:41-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6909512515656",
@@ -27373,7 +27252,7 @@
    "CLD Evergreen"
   ],
   "publishedAt": "2024-12-02T16:29:20-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6883048423496",
@@ -27411,7 +27290,7 @@
    "black streetwear"
   ],
   "publishedAt": "2024-09-20T09:26:50-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6891914199112",
@@ -27447,7 +27326,7 @@
    "bottoms-flash-bf-2025"
   ],
   "publishedAt": "2024-08-08T11:55:03-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6812660072520",
@@ -27484,7 +27363,7 @@
    "B Denim"
   ],
   "publishedAt": "2024-07-24T10:08:05-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6804507426888",
@@ -27520,7 +27399,7 @@
    "baggy jeans men"
   ],
   "publishedAt": "2024-06-26T12:17:44-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6799292039240",
@@ -27564,7 +27443,7 @@
    "baggy jeans men"
   ],
   "publishedAt": "2024-05-17T18:09:52-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6843967701064",
@@ -27604,7 +27483,7 @@
    "back in"
   ],
   "publishedAt": "2024-05-17T16:50:59-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6803590348872",
@@ -27638,7 +27517,7 @@
    "Bottoms"
   ],
   "publishedAt": "2024-05-08T13:42:33-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6804674019400",
@@ -27674,7 +27553,7 @@
    "8/26/25Markdowns"
   ],
   "publishedAt": "2024-04-15T14:16:21-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6790232735816",
@@ -27687,7 +27566,6 @@
   "currency": "USD",
   "sizes": [
    "28",
-   "29",
    "38",
    "40",
    "42"
@@ -27712,7 +27590,7 @@
    "back in"
   ],
   "publishedAt": "2024-04-15T14:11:16-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6800818241608",
@@ -27751,7 +27629,7 @@
    "9/29 MDs"
   ],
   "publishedAt": "2024-04-03T10:23:06-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6797962215496",
@@ -27789,7 +27667,7 @@
    "Back To School 24"
   ],
   "publishedAt": "2024-04-03T09:35:08-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6773226766408",
@@ -27833,7 +27711,7 @@
    "BestPriceAdjust"
   ],
   "publishedAt": "2024-03-11T16:16:33-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6795728945224",
@@ -27873,7 +27751,7 @@
    "6/14/24 Launch"
   ],
   "publishedAt": "2024-03-07T17:34:44-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6773226340424",
@@ -27908,7 +27786,7 @@
    "AMZJULYREFRESH"
   ],
   "publishedAt": "2024-01-10T17:39:31-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6776966447176",
@@ -27942,7 +27820,7 @@
    "BTS 2025 Sale - GENERAL"
   ],
   "publishedAt": "2024-01-02T16:32:14-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6734906753096",
@@ -27984,7 +27862,7 @@
    "9/22DenimReprice"
   ],
   "publishedAt": "2023-12-28T13:20:02-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6764785565768",
@@ -28028,7 +27906,7 @@
    "August 2024 BOGO"
   ],
   "publishedAt": "2023-09-15T11:12:33-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6763876319304",
@@ -28042,7 +27920,6 @@
   "sizes": [
    "S",
    "M",
-   "XXL",
    "XXXL"
   ],
   "url": "https://mnml.la/products/mnml-bottoms-rave-double-cargo-pants-m2023-p905-blk",
@@ -28065,7 +27942,7 @@
    "6/24/26-mnml-day"
   ],
   "publishedAt": "2023-09-05T10:02:37-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6748358213704",
@@ -28108,7 +27985,7 @@
    "AZAW25"
   ],
   "publishedAt": "2023-07-28T12:11:23-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6734820114504",
@@ -28150,7 +28027,7 @@
    "6th Decile"
   ],
   "publishedAt": "2023-07-28T12:08:20-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6748357525576",
@@ -28190,7 +28067,7 @@
    "8/23/24 Launch"
   ],
   "publishedAt": "2023-07-28T12:06:42-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6669771997256",
@@ -28234,7 +28111,7 @@
    "back in"
   ],
   "publishedAt": "2023-01-09T11:29:28-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6635166367816",
@@ -28271,7 +28148,7 @@
    "AMZJULYREFRESH"
   ],
   "publishedAt": "2022-12-28T10:30:59-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:6620506259528",
@@ -28305,7 +28182,7 @@
    "6/16/23 Launch"
   ],
   "publishedAt": "2022-10-26T13:59:54-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:5531109195848",
@@ -28339,7 +28216,7 @@
    "5/1/25 Update"
   ],
   "publishedAt": "2021-04-16T10:26:33-07:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:3559076888648",
@@ -28374,7 +28251,7 @@
    "22 BFCM Cargo Flash"
   ],
   "publishedAt": "2020-11-08T14:22:48-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  },
  {
   "id": "mnml.la:1672743223368",
@@ -28418,6 +28295,6 @@
    "6/24/26-mnml-day"
   ],
   "publishedAt": "2020-11-04T11:06:32-08:00",
-  "checkedAt": "2026-12-31T23:31:30Z"
+  "checkedAt": "2027-01-01T06:45:24Z"
  }
 ]

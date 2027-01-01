@@ -31,7 +31,7 @@
    "discount-eligible"
   ],
   "publishedAt": "2026-11-30T10:09:07-07:00",
-  "checkedAt": "2026-12-31T23:45:51Z",
+  "checkedAt": "2027-01-01T06:58:23Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -67,7 +67,7 @@
    "Discount Amount:number:0.6"
   ],
   "publishedAt": "2026-11-09T12:02:03-07:00",
-  "checkedAt": "2026-12-31T23:45:52Z",
+  "checkedAt": "2027-01-01T06:58:25Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -103,7 +103,7 @@
    "ET-knitwear"
   ],
   "publishedAt": "2026-11-09T12:02:02-07:00",
-  "checkedAt": "2026-12-31T23:45:52Z",
+  "checkedAt": "2027-01-01T06:58:25Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -139,7 +139,7 @@
    "Discount Amount:number:0.6"
   ],
   "publishedAt": "2025-08-14T04:12:40-07:00",
-  "checkedAt": "2026-12-31T23:45:54Z",
+  "checkedAt": "2027-01-01T06:58:26Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -175,43 +175,7 @@
    "DISCOUNT-OK"
   ],
   "publishedAt": "2025-02-25T14:25:29-08:00",
-  "checkedAt": "2026-12-31T23:45:54Z",
-  "store": "Deadstock",
-  "region": "XX"
- },
- {
-  "id": "deadstock.ca:6987582177365",
-  "brand": "Dr. Martens",
-  "title": "Dr. Martens 1461 Hairy Suede / Black",
-  "kind": "other",
-  "type": "Footwear",
-  "price": 100.0,
-  "compareAt": 250.0,
-  "currency": "CAD",
-  "sizes": [
-   "6"
-  ],
-  "url": "https://deadstock.ca/products/dr-martens-1461-hairy-suede-black",
-  "image": "https://cdn.shopify.com/s/files/1/0616/3517/files/31834001_dr._martens_1461_hairy_suede_black_1.jpg?v=1737608040",
-  "tags": [
-   "01232025",
-   "already-published",
-   "BF-FURTHER-1111",
-   "BF26",
-   "boxing-day-2024",
-   "boxing-day-new-2024",
-   "Brand_Dr. Martens",
-   "broken-size-run",
-   "Class:Casual Shoe",
-   "Class_Casual Shoe",
-   "Colour:Black",
-   "Department:Mens Footwear",
-   "Department_Mens Footwear",
-   "Discount Amount:number:0.6",
-   "discount-eligible"
-  ],
-  "publishedAt": "2025-01-23T09:29:31-08:00",
-  "checkedAt": "2026-12-31T23:45:54Z",
+  "checkedAt": "2027-01-01T06:58:26Z",
   "store": "Deadstock",
   "region": "XX"
  },
@@ -250,7 +214,7 @@
    "DISCOUNT-OK"
   ],
   "publishedAt": "2024-04-09T09:25:52-07:00",
-  "checkedAt": "2026-12-31T23:45:54Z",
+  "checkedAt": "2027-01-01T06:58:26Z",
   "store": "Deadstock",
   "region": "XX"
  }
