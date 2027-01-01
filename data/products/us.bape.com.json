@@ -1,5 +1,131 @@
 [
  {
+  "id": "us.bape.com:15643781660850",
+  "brand": "A Bathing Ape",
+  "title": "A RISING BAPE HEAD TEE MENS",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 130.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "url": "https://us.bape.com/products/1n20-110-002-wht",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEN201002_WHT_A.jpg?v=1798488867",
+  "tags": [
+   "26-12-17",
+   "A Rising Bape",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "gender-men",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2027-01-01T11:00:04-05:00",
+  "checkedAt": "2027-01-01T19:48:19Z"
+ },
+ {
+  "id": "us.bape.com:15643781759154",
+  "brand": "A Bathing Ape",
+  "title": "YEAR OF SHEEP TEE MENS",
+  "kind": "tee",
+  "type": "T-SHIRTS",
+  "price": 130.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "url": "https://us.bape.com/products/1n20-110-001-blk",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001TEN201001_BLK_A.jpg?v=1798488696",
+  "tags": [
+   "26-12-17",
+   "A Rising Bape",
+   "AW26",
+   "brand-a-bathing-ape",
+   "category-clothing-t-shirt",
+   "gender-men",
+   "New",
+   "Product Stitching"
+  ],
+  "publishedAt": "2027-01-01T11:00:03-05:00",
+  "checkedAt": "2027-01-01T19:48:19Z"
+ },
+ {
+  "id": "us.bape.com:15546960249010",
+  "brand": "A Bathing Ape",
+  "title": "BAPE STA #9 LADIES",
+  "kind": "other",
+  "type": "FOOTWEAR",
+  "price": 325.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "4",
+   "5",
+   "6"
+  ],
+  "url": "https://us.bape.com/products/1m72-291-301-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM7213101M_GRX_B.png?v=1798550132",
+  "tags": [
+   "26-11-26",
+   "AW26",
+   "bape sta collection",
+   "brand-a-bathing-ape",
+   "category-clothing-footwear",
+   "gender-women",
+   "Product Stitching"
+  ],
+  "publishedAt": "2027-01-01T10:56:17-05:00",
+  "checkedAt": "2027-01-01T19:48:19Z"
+ },
+ {
+  "id": "us.bape.com:15546960281778",
+  "brand": "A Bathing Ape",
+  "title": "BAPE STA #9 M2 MENS",
+  "kind": "other",
+  "type": "FOOTWEAR",
+  "price": 325.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "7",
+   "8",
+   "8.5",
+   "9",
+   "9.5",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "url": "https://us.bape.com/products/1m72-191-301-grn",
+  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWM7213101M_GRX_B.png?v=1798550132",
+  "tags": [
+   "26-11-26",
+   "AW26",
+   "bape sta collection",
+   "brand-a-bathing-ape",
+   "category-clothing-footwear",
+   "gender-men",
+   "Product Stitching"
+  ],
+  "publishedAt": "2027-01-01T10:46:26-05:00",
+  "checkedAt": "2027-01-01T19:48:19Z"
+ },
+ {
   "id": "us.bape.com:8631942316210",
   "brand": "A Bathing Ape",
   "title": "ABC CAMO ONE POINT METALLIC LONG FUR JACQUARD DOWN JACKET LADIES",
@@ -28,7 +154,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-31T19:58:27-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15398275776690",
@@ -52,7 +178,7 @@
    "gender-men"
   ],
   "publishedAt": "2026-12-30T19:06:38-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696780722354",
@@ -86,7 +212,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-29T15:06:30-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696779051186",
@@ -120,7 +246,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-29T15:06:30-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696767221938",
@@ -151,7 +277,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-29T15:02:28-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696764698802",
@@ -181,7 +307,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-29T15:02:27-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696747430066",
@@ -213,7 +339,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-29T14:58:19-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696746905778",
@@ -244,7 +370,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-29T14:58:19-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696745922738",
@@ -276,7 +402,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-29T14:58:18-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696537747634",
@@ -310,7 +436,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-29T13:23:15-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696104489138",
@@ -343,7 +469,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:52:16-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696101867698",
@@ -375,7 +501,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:52:15-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696096034994",
@@ -408,7 +534,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:52:14-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696079650994",
@@ -441,7 +567,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:43:38-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696079225010",
@@ -473,7 +599,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:43:37-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696064118962",
@@ -503,7 +629,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:36:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696061694130",
@@ -533,7 +659,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-29T11:36:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696026796210",
@@ -563,7 +689,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-29T11:27:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15696004972722",
@@ -593,7 +719,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-29T11:27:01-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15695970828466",
@@ -621,7 +747,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-29T11:17:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15695958442162",
@@ -649,7 +775,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-29T11:17:07-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15695923380402",
@@ -681,7 +807,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-29T11:11:17-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15695918530738",
@@ -713,7 +839,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-29T11:11:16-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8515193766066",
@@ -747,7 +873,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-28T13:45:50-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8631941267634",
@@ -776,7 +902,7 @@
    "over-300"
   ],
   "publishedAt": "2026-12-27T20:03:37-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15438024540338",
@@ -805,7 +931,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:16-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15438024573106",
@@ -834,7 +960,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:15-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609257296050",
@@ -865,7 +991,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-26T11:00:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609257263282",
@@ -896,7 +1022,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-26T11:00:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15644158132402",
@@ -931,7 +1057,7 @@
    "SS27"
   ],
   "publishedAt": "2026-12-26T11:00:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609257820338",
@@ -962,7 +1088,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-26T11:00:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609257230514",
@@ -993,7 +1119,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-26T11:00:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15644158165170",
@@ -1028,7 +1154,7 @@
    "SS27"
   ],
   "publishedAt": "2026-12-26T11:00:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609257328818",
@@ -1062,7 +1188,7 @@
    "SS27"
   ],
   "publishedAt": "2026-12-26T11:00:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609258344626",
@@ -1091,7 +1217,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-26T11:00:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609258279090",
@@ -1120,7 +1246,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-26T11:00:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15438024638642",
@@ -1151,7 +1277,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15438024605874",
@@ -1183,7 +1309,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15438024671410",
@@ -1212,7 +1338,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:07-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15444667629746",
@@ -1241,7 +1367,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:05-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15481892536498",
@@ -1271,7 +1397,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:04-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15489536196786",
@@ -1301,7 +1427,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-26T11:00:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15536725033138",
@@ -1331,7 +1457,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-26T11:00:01-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15536725000370",
@@ -1358,7 +1484,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-26T11:00:01-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8552839250098",
@@ -1387,7 +1513,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-24T17:13:56-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8749275513010",
@@ -1415,7 +1541,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-23T11:33:38-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15640154013874",
@@ -1451,7 +1577,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:03-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663806742706",
@@ -1480,7 +1606,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663805628594",
@@ -1509,7 +1635,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15640141234354",
@@ -1545,7 +1671,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-23T11:00:01-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8658502320306",
@@ -1574,7 +1700,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T16:58:36-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664044212402",
@@ -1607,7 +1733,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:23:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664044146866",
@@ -1643,7 +1769,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:23:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664041787570",
@@ -1680,7 +1806,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:17:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664041263282",
@@ -1712,7 +1838,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:17:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664035299506",
@@ -1746,7 +1872,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:03-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664034906290",
@@ -1779,7 +1905,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15664034349234",
@@ -1812,7 +1938,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T16:11:01-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663979167922",
@@ -1851,7 +1977,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:25-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663975137458",
@@ -1888,7 +2014,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:24-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663975006386",
@@ -1926,7 +2052,7 @@
    "SS26bestsellers"
   ],
   "publishedAt": "2026-12-22T15:17:23-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663973728434",
@@ -1957,7 +2083,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-22T15:03:51-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663963668658",
@@ -1996,7 +2122,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T14:39:44-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663963406514",
@@ -2035,7 +2161,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T14:39:43-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663944073394",
@@ -2066,7 +2192,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T14:06:53-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663939748018",
@@ -2104,7 +2230,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T13:58:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663938175154",
@@ -2139,7 +2265,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T13:58:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663933554866",
@@ -2170,7 +2296,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:53:14-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663933325490",
@@ -2201,7 +2327,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:53:13-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663926608050",
@@ -2238,7 +2364,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T13:46:07-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663903441074",
@@ -2269,7 +2395,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-22T13:39:46-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546734182578",
@@ -2301,7 +2427,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-22T13:20:33-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663726526642",
@@ -2337,7 +2463,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-22T11:02:40-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663723675826",
@@ -2372,7 +2498,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-22T11:02:38-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663658991794",
@@ -2403,7 +2529,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-22T10:56:24-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663643787442",
@@ -2436,7 +2562,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T10:42:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15663643263154",
@@ -2471,7 +2597,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-22T10:42:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8780732104882",
@@ -2496,7 +2622,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:49:41-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8780732629170",
@@ -2521,7 +2647,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:48:52-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8736187449522",
@@ -2549,7 +2675,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:44:51-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8791784784050",
@@ -2575,7 +2701,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:44:00-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8749320175794",
@@ -2604,7 +2730,7 @@
    "under-100"
   ],
   "publishedAt": "2026-12-21T16:42:55-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8780731711666",
@@ -2632,7 +2758,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:40:35-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8781726023858",
@@ -2661,7 +2787,7 @@
    "undergarments"
   ],
   "publishedAt": "2026-12-21T16:38:47-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8749329645746",
@@ -2687,7 +2813,7 @@
    "over-300"
   ],
   "publishedAt": "2026-12-21T16:37:17-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8775663222962",
@@ -2714,7 +2840,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:36:05-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8765674422450",
@@ -2740,7 +2866,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:33:53-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8780732563634",
@@ -2766,7 +2892,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:32:37-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8749275676850",
@@ -2798,7 +2924,7 @@
    "t-shirts"
   ],
   "publishedAt": "2026-12-21T16:31:41-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8765674225842",
@@ -2826,7 +2952,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-21T16:29:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8757497528498",
@@ -2854,7 +2980,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:28:26-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8757498380466",
@@ -2882,7 +3008,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:27:45-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8775663190194",
@@ -2911,7 +3037,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:26:32-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8780732006578",
@@ -2937,7 +3063,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T16:25:53-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8757498642610",
@@ -2968,7 +3094,7 @@
    "New"
   ],
   "publishedAt": "2026-12-21T16:24:04-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15659690852530",
@@ -2998,7 +3124,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-21T12:42:51-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15659626397874",
@@ -3034,7 +3160,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-21T12:24:23-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15659611324594",
@@ -3063,7 +3189,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-21T12:24:23-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15609171738802",
@@ -3092,7 +3218,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-19T11:00:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053113522",
@@ -3127,7 +3253,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:05-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053080754",
@@ -3156,7 +3282,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:05-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053637810",
@@ -3185,7 +3311,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053441202",
@@ -3214,7 +3340,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053179058",
@@ -3249,7 +3375,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:04-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15547053047986",
@@ -3284,7 +3410,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-18T11:00:03-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:10320844325042",
@@ -3312,7 +3438,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-17T14:25:55-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:10320844423346",
@@ -3340,7 +3466,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-17T14:25:28-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8748665897138",
@@ -3368,7 +3494,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-17T12:57:38-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8201828040882",
@@ -3399,7 +3525,7 @@
    "taxed"
   ],
   "publishedAt": "2026-12-17T11:53:39-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8749270073522",
@@ -3429,7 +3555,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-17T11:43:43-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8414964318386",
@@ -3455,7 +3581,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-17T10:40:51-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15640244486322",
@@ -3486,7 +3612,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-16T13:07:33-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8939177607346",
@@ -3516,7 +3642,7 @@
    "New"
   ],
   "publishedAt": "2026-12-16T12:27:35-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15640005378226",
@@ -3528,7 +3654,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "7",
    "8",
    "8.5",
    "9",
@@ -3555,7 +3680,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-16T11:30:35-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15639605313714",
@@ -3585,7 +3710,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-16T11:24:21-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8736164217010",
@@ -3614,7 +3739,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-15T19:41:46-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15635226067122",
@@ -3647,7 +3772,7 @@
    "Product Stitching Parent"
   ],
   "publishedAt": "2026-12-15T16:29:21-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15635206406322",
@@ -3677,7 +3802,7 @@
    "sk8 sta collection"
   ],
   "publishedAt": "2026-12-15T16:14:19-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8918004039858",
@@ -3704,7 +3829,7 @@
    "New"
   ],
   "publishedAt": "2026-12-15T11:40:23-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8611873358002",
@@ -3732,7 +3857,7 @@
    "under-100"
   ],
   "publishedAt": "2026-12-15T11:35:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15536722935986",
@@ -3762,7 +3887,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:31:05-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15536722968754",
@@ -3793,7 +3918,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:30:22-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15536723001522",
@@ -3825,7 +3950,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-15T11:29:27-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8967779057842",
@@ -3850,7 +3975,7 @@
    "New"
   ],
   "publishedAt": "2026-12-15T11:05:58-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8943952527538",
@@ -3880,7 +4005,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-13T19:54:36-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546878296242",
@@ -3910,7 +4035,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:14-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546877870258",
@@ -3941,7 +4066,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:14-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546734346418",
@@ -3971,7 +4096,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:13-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546734248114",
@@ -4003,7 +4128,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:13-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546878132402",
@@ -4031,7 +4156,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:11-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525247353010",
@@ -4061,7 +4186,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525247320242",
@@ -4089,7 +4214,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546878034098",
@@ -4116,7 +4241,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546877837490",
@@ -4143,7 +4268,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525247385778",
@@ -4173,7 +4298,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-12T11:00:09-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525248794802",
@@ -4203,7 +4328,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525248368818",
@@ -4238,7 +4363,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:08-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15525248401586",
@@ -4271,7 +4396,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:07-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15546879017138",
@@ -4300,7 +4425,7 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-12T11:00:02-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8758128050354",
@@ -4327,7 +4452,7 @@
    "gender-men"
   ],
   "publishedAt": "2026-12-11T13:01:10-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8716270928050",
@@ -4353,7 +4478,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-11T13:00:26-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8996730732722",
@@ -4377,7 +4502,7 @@
    "gender-men"
   ],
   "publishedAt": "2026-12-11T12:55:12-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:8791784947890",
@@ -4401,7 +4526,7 @@
    "SS26"
   ],
   "publishedAt": "2026-12-11T12:36:31-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:9018109034674",
@@ -4431,7 +4556,7 @@
    "Product Stitching"
   ],
   "publishedAt": "2026-12-11T12:24:43-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  },
  {
   "id": "us.bape.com:15415598842034",
@@ -4443,7 +4568,6 @@
   "compareAt": null,
   "currency": "USD",
   "sizes": [
-   "M",
    "L",
    "2XL"
   ],
@@ -4464,91 +4588,6 @@
    "type-collaboration"
   ],
   "publishedAt": "2026-12-11T12:16:24-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
- },
- {
-  "id": "us.bape.com:8564290060466",
-  "brand": "A Bathing Ape",
-  "title": "BAPE STA #1 LADIES",
-  "kind": "other",
-  "type": "FOOTWEAR",
-  "price": 325.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "4",
-   "6"
-  ],
-  "url": "https://us.bape.com/products/1l80-291-301",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001FWL801301_BLU_B_V2.jpg?v=1797976771",
-  "tags": [
-   "25-08-08",
-   "AW25",
-   "bape sta collection",
-   "brand-a-bathing-ape",
-   "category-clothing-footwear",
-   "footwear",
-   "gender-women",
-   "New",
-   "over-300"
-  ],
-  "publishedAt": "2026-12-10T15:15:06-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
- },
- {
-  "id": "us.bape.com:8564185399474",
-  "brand": "A Bathing Ape",
-  "title": "COLOR CAMO SWEAT SHORTS LADIES",
-  "kind": "pants",
-  "type": "PANTS",
-  "price": 309.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "S"
-  ],
-  "url": "https://us.bape.com/products/1l80-253-002",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001SPL802002_NVY_A.jpg?v=1756410615",
-  "tags": [
-   "25-08-08",
-   "AW25",
-   "bapesets",
-   "brand-a-bathing-ape",
-   "category-clothing-bottoms",
-   "Color Camo",
-   "gender-women",
-   "over-300",
-   "pants"
-  ],
-  "publishedAt": "2026-12-10T15:14:37-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
- },
- {
-  "id": "us.bape.com:8542560911538",
-  "brand": "A Bathing Ape",
-  "title": "DOUBLE WALL CUP",
-  "kind": "other",
-  "type": "GOODS",
-  "price": 59.0,
-  "compareAt": null,
-  "currency": "USD",
-  "sizes": [
-   "F"
-  ],
-  "url": "https://us.bape.com/products/1l80-193-004",
-  "image": "https://cdn.shopify.com/s/files/1/0214/3706/files/001KAL801004_BLK_A_V2_a3b7d315-b3b3-481c-8ed4-0807c270108c.jpg?v=1786597376",
-  "tags": [
-   "2026BapeGiftGuide",
-   "25-07-18",
-   "AW25",
-   "brand-a-bathing-ape",
-   "category-bape-home",
-   "Final Sale",
-   "gender-unisex",
-   "goods",
-   "under-100"
-  ],
-  "publishedAt": "2026-12-10T15:13:47-05:00",
-  "checkedAt": "2027-01-01T06:45:56Z"
+  "checkedAt": "2027-01-01T19:48:19Z"
  }
 ]
