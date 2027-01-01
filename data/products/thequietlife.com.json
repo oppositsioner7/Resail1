@@ -1,5 +1,76 @@
 [
  {
+  "id": "thequietlife.com:8780426019067",
+  "brand": "The Quiet Life",
+  "title": "Turtle Music T - LAST ONE - SMALL",
+  "kind": "tee",
+  "type": "T Shirt",
+  "price": 20.0,
+  "compareAt": 36.0,
+  "currency": "USD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://thequietlife.com/products/sign-painter-t-copy-1",
+  "image": "https://cdn.shopify.com/s/files/1/0612/2005/files/QLSP25-D151.jpg?v=1744391345",
+  "tags": [
+   "25SPD1",
+   "25SPD1 SALE",
+   "25SPD1 SHORT SLEEVE T",
+   "25SPD1 TSHIRT",
+   "new years sale 27",
+   "SHORT SLEEVE T"
+  ],
+  "publishedAt": "2026-12-31T13:02:13-08:00",
+  "checkedAt": "2026-12-31T23:36:43Z"
+ },
+ {
+  "id": "thequietlife.com:9264083697915",
+  "brand": "The Quiet Life",
+  "title": "Shhh... Embroidered T - Midnight - MEDIUM ONLY",
+  "kind": "tee",
+  "type": "T Shirt",
+  "price": 40.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://thequietlife.com/products/shhh-embroidered-t-emerald-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0612/2005/files/QLSPRINGDROP1_BRANDBOOM_8.jpg?v=1772490681",
+  "tags": [
+   "26SPD1",
+   "26SPD1 SHORT SLEEVE T",
+   "26SPD1 TSHIRT",
+   "new years sale 27"
+  ],
+  "publishedAt": "2026-12-31T12:41:06-08:00",
+  "checkedAt": "2026-12-31T23:36:43Z"
+ },
+ {
+  "id": "thequietlife.com:15409728553211",
+  "brand": "The Quiet Life",
+  "title": "ORIGINAL MIDDLE OF NOWHERE HAT - WASHED BLACK DENIM",
+  "kind": "pants",
+  "type": "",
+  "price": 42.0,
+  "compareAt": null,
+  "currency": "USD",
+  "sizes": [
+   "Default Title"
+  ],
+  "url": "https://thequietlife.com/products/original-middle-of-nowhere-hat-blue-cord-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0612/2005/files/1080x1250GRIDcopy.jpg?v=1791667597",
+  "tags": [
+   "26FAD1",
+   "26FAD1 HEADWEAR",
+   "26FAD1 SNAPBACK",
+   "MIDDLE OF NOWHERE COLLECTION"
+  ],
+  "publishedAt": "2026-12-31T11:59:02-08:00",
+  "checkedAt": "2026-12-31T23:36:43Z"
+ },
+ {
   "id": "thequietlife.com:15411972145403",
   "brand": "The Quiet Life",
   "title": "Community Meeting T - Dusk",
@@ -22,7 +93,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:12:11-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411972047099",
@@ -47,7 +118,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:12:01-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411972342011",
@@ -71,7 +142,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:11:50-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411970900219",
@@ -96,7 +167,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:11:41-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411984335099",
@@ -120,7 +191,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:11:28-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411985842427",
@@ -145,7 +216,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:11:15-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411985973499",
@@ -169,7 +240,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:11:05-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411982401787",
@@ -193,7 +264,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:10:47-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411985023227",
@@ -218,7 +289,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:08:55-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15415520559355",
@@ -243,7 +314,7 @@
    "EMBROIDERED FLEECE"
   ],
   "publishedAt": "2026-11-25T13:08:04-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411972407547",
@@ -267,7 +338,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:07:12-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411982139643",
@@ -292,7 +363,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:06:39-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414203941115",
@@ -316,7 +387,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-11-25T13:05:34-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411982500091",
@@ -340,7 +411,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:05:02-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411982237947",
@@ -365,7 +436,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:03:50-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411981844731",
@@ -389,7 +460,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:02:56-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414203646203",
@@ -414,7 +485,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:02:10-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15415518920955",
@@ -436,7 +507,7 @@
    "26FAD1 HOOD"
   ],
   "publishedAt": "2026-11-25T13:00:56-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414201581819",
@@ -461,7 +532,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T13:00:23-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414203711739",
@@ -485,7 +556,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T12:57:30-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413207204091",
@@ -508,7 +579,7 @@
    "EMBROIDERED FLEECE"
   ],
   "publishedAt": "2026-11-25T12:56:40-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414205022459",
@@ -533,7 +604,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-11-25T12:56:00-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411972571387",
@@ -557,7 +628,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-25T12:55:30-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413207073019",
@@ -581,7 +652,7 @@
    "EMBROIDERED FLEECE"
   ],
   "publishedAt": "2026-11-25T12:53:13-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264074719483",
@@ -604,7 +675,7 @@
    "26FAD1 FLEECE"
   ],
   "publishedAt": "2026-11-25T12:40:42-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413206712571",
@@ -628,7 +699,7 @@
    "EMBROIDERED FLEECE"
   ],
   "publishedAt": "2026-11-25T12:39:41-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413200060667",
@@ -656,7 +727,7 @@
    "MIDDLE OF NOWHERE HOOD"
   ],
   "publishedAt": "2026-11-25T12:38:10-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409691656443",
@@ -678,7 +749,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-25T10:12:07-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15414240903419",
@@ -703,7 +774,7 @@
    "26SPD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-23T19:59:12-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411969851643",
@@ -726,7 +797,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-23T19:42:17-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411970474235",
@@ -752,7 +823,7 @@
    "26FAD1 TSHIRT"
   ],
   "publishedAt": "2026-11-23T19:40:24-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409737433339",
@@ -774,7 +845,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T16:14:05-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409741529339",
@@ -796,7 +867,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T16:12:19-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413194883323",
@@ -818,7 +889,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:59:36-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413196325115",
@@ -840,7 +911,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:56:53-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409739792635",
@@ -862,7 +933,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:53:55-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409739137275",
@@ -884,7 +955,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:52:29-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413195866363",
@@ -906,7 +977,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:50:24-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9393266655483",
@@ -928,7 +999,7 @@
    "26FAD1 SNAPBACK"
   ],
   "publishedAt": "2026-11-19T15:48:58-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409729863931",
@@ -950,7 +1021,7 @@
    "26FAD1 SNAPBACK"
   ],
   "publishedAt": "2026-11-19T15:46:32-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409730945275",
@@ -974,7 +1045,7 @@
    "ART DEPT HAT"
   ],
   "publishedAt": "2026-11-19T15:45:24-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15413192261883",
@@ -996,7 +1067,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:40:10-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409720361211",
@@ -1018,7 +1089,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:37:12-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409702764795",
@@ -1040,7 +1111,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:34:13-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409697947899",
@@ -1062,7 +1133,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:30:38-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409695490299",
@@ -1084,7 +1155,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:26:55-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15409698701563",
@@ -1106,7 +1177,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-11-19T15:25:32-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8177789862139",
@@ -1127,10 +1198,11 @@
    "23FAD1 HOOD",
    "23FAD1 SALE",
    "AM23FAD1",
-   "BLACK FRIDAY 26"
+   "BLACK FRIDAY 26",
+   "new years sale 27"
   ],
   "publishedAt": "2026-11-12T17:36:16-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8685392036091",
@@ -1138,7 +1210,7 @@
   "title": "Seersucker Button Down - SMALL ONLY",
   "kind": "tee",
   "type": "Shirts",
-  "price": 74.0,
+  "price": 50.0,
   "compareAt": 92.0,
   "currency": "USD",
   "sizes": [
@@ -1152,10 +1224,11 @@
    "24SPD2 SALE",
    "24SPD2 TOPS/SHIRTS",
    "BLACK FRIDAY 26",
+   "new years sale 27",
    "TOPS/SHIRTS"
   ],
   "publishedAt": "2026-11-12T17:33:16-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031410221307",
@@ -1175,10 +1248,11 @@
    "25FAD2",
    "25FAD2 CUT&SEW",
    "25FAD2 JACKET",
-   "JACKET"
+   "JACKET",
+   "new years sale 27"
   ],
   "publishedAt": "2026-11-12T17:25:37-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411983614203",
@@ -1203,7 +1277,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-11-11T12:05:22-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:15411983352059",
@@ -1228,12 +1302,12 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-11-11T12:03:26-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9425138516219",
   "brand": "The Quiet Life",
-  "title": "Stripe Boxy T - Grey / White",
+  "title": "Stripe Boxy T - Grey / White - MEDIUM ONLY",
   "kind": "tee",
   "type": "T Shirt",
   "price": 42.0,
@@ -1247,10 +1321,11 @@
   "tags": [
    "25SPD2 SHORT SLEEVE T",
    "25SPD2 TSHIRT",
-   "26SPD1"
+   "26SPD1",
+   "new years sale 27"
   ],
   "publishedAt": "2026-09-22T11:23:33-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9415555154171",
@@ -1272,7 +1347,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-09-19T12:07:44-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8784461267195",
@@ -1296,7 +1371,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-09-19T12:07:12-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9415554990331",
@@ -1319,7 +1394,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-09-19T12:05:32-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9415553941755",
@@ -1342,7 +1417,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-09-11T16:34:26-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9401638715643",
@@ -1363,10 +1438,11 @@
    "26SPD1",
    "26SPD1 SHORT SLEEVE T",
    "26SPD1 TSHIRT",
-   "BLACK FRIDAY 26"
+   "BLACK FRIDAY 26",
+   "new years sale 27"
   ],
   "publishedAt": "2026-08-31T15:06:39-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9401639076091",
@@ -1387,10 +1463,11 @@
    "26SPD1",
    "26SPD1 SHORT SLEEVE T",
    "26SPD1 TSHIRT",
-   "BLACK FRIDAY 26"
+   "BLACK FRIDAY 26",
+   "new years sale 27"
   ],
   "publishedAt": "2026-08-31T15:05:14-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9376351650043",
@@ -1413,7 +1490,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-08-05T09:54:34-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8781236633851",
@@ -1436,7 +1513,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-07-31T16:13:41-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264081895675",
@@ -1455,10 +1532,11 @@
   "tags": [
    "26SPD1",
    "26SPD1 SHORT SLEEVE T",
-   "26SPD1 TSHIRT"
+   "26SPD1 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2026-05-15T16:08:52-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264084156667",
@@ -1466,8 +1544,8 @@
   "title": "Music Man Embroidered T - Pepper",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 40.0,
-  "compareAt": null,
+  "price": 30.0,
+  "compareAt": 40.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -1478,10 +1556,11 @@
   "tags": [
    "26SPD1",
    "26SPD1 SHORT SLEEVE T",
-   "26SPD1 TSHIRT"
+   "26SPD1 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2026-05-15T16:07:49-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264084713723",
@@ -1505,7 +1584,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T16:06:47-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264086941947",
@@ -1530,7 +1609,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T16:06:23-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264090054907",
@@ -1554,7 +1633,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T16:04:54-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264090677499",
@@ -1578,7 +1657,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T16:04:29-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264090513659",
@@ -1602,7 +1681,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T16:04:02-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264091595003",
@@ -1626,7 +1705,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-05-15T16:02:39-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264093102331",
@@ -1650,7 +1729,7 @@
    "MIDDLE OF NOWHERE COLLECTION"
   ],
   "publishedAt": "2026-05-15T16:02:08-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264098312443",
@@ -1672,7 +1751,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-05-15T16:00:59-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264098410747",
@@ -1694,7 +1773,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-05-15T16:00:17-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8784465428731",
@@ -1718,7 +1797,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-05-15T15:59:50-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264098935035",
@@ -1740,7 +1819,7 @@
    "26SPD1 TSHIRT"
   ],
   "publishedAt": "2026-05-15T15:57:47-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264099131643",
@@ -1762,7 +1841,7 @@
    "26FAD1 HEADWEAR"
   ],
   "publishedAt": "2026-05-15T13:37:25-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9264128786683",
@@ -1785,7 +1864,7 @@
    "BLACK FRIDAY 26"
   ],
   "publishedAt": "2026-05-15T13:06:24-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031393476859",
@@ -1804,10 +1883,11 @@
   "tags": [
    "25FAD2",
    "25FAD2 SHORT SLEEVE T",
-   "25FAD2 TSHIRT"
+   "25FAD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2025-12-05T17:32:19-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031386693883",
@@ -1826,10 +1906,11 @@
   "tags": [
    "25FAD2",
    "25FAD2 SHORT SLEEVE T",
-   "25FAD2 TSHIRT"
+   "25FAD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2025-12-05T17:26:35-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034511352059",
@@ -1849,10 +1930,11 @@
    "25FAD2",
    "25FAD2 SHORT SLEEVE T",
    "25FAD2 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-12-05T17:20:52-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034510074107",
@@ -1872,10 +1954,11 @@
    "25FAD2",
    "25FAD2 SHORT SLEEVE T",
    "25FAD2 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-12-05T17:19:15-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031374078203",
@@ -1896,10 +1979,11 @@
   "tags": [
    "25FAD2",
    "25FAD2 SHORT SLEEVE T",
-   "25FAD2 TSHIRT"
+   "25FAD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2025-12-05T16:36:04-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031288291579",
@@ -1907,8 +1991,8 @@
   "title": "Higton Embroidered Crewneck - MEDIUM ONLY",
   "kind": "hoodie",
   "type": "Fleece",
-  "price": 90.0,
-  "compareAt": null,
+  "price": 65.0,
+  "compareAt": 90.0,
   "currency": "USD",
   "sizes": [
    "M"
@@ -1918,10 +2002,11 @@
   "tags": [
    "25FAD2",
    "25FAD2 CREW",
-   "25FAD2 FLEECE"
+   "25FAD2 FLEECE",
+   "new years sale 27"
   ],
   "publishedAt": "2025-12-05T16:31:14-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034495688955",
@@ -1929,8 +2014,8 @@
   "title": "Hecox Polaroid Camera T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 36.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -1942,15 +2027,16 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:32:30-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034494476539",
   "brand": "The Quiet Life",
-  "title": "Hecox Polaroid Camera T",
+  "title": "Hecox Polaroid Camera T - MEDIUM ONLY",
   "kind": "tee",
   "type": "T Shirt",
   "price": 36.0,
@@ -1965,10 +2051,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:31:06-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034483990779",
@@ -1976,8 +2063,8 @@
   "title": "Landscape T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 36.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -1990,15 +2077,16 @@
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
    "MIDDLE OF NOWHERE COLLECTION",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:23:05-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034483499259",
   "brand": "The Quiet Life",
-  "title": "Eliza Flowers T - MEDIUM ONLY",
+  "title": "Eliza Flowers T - LAST ONE - MEDIUM",
   "kind": "tee",
   "type": "T Shirt",
   "price": 36.0,
@@ -2013,10 +2101,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:18:39-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034482745595",
@@ -2024,8 +2113,8 @@
   "title": "Wine & Cheese T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 36.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -2037,10 +2126,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:15:11-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031360020731",
@@ -2048,8 +2138,8 @@
   "title": "Wine & Cheese T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 38.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 38.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -2062,19 +2152,20 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "TSHIRT"
   ],
   "publishedAt": "2025-10-14T11:12:23-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034482090235",
   "brand": "The Quiet Life",
-  "title": "Radio Station T - SMALL ONLY",
+  "title": "Radio Station T - LAST ONE - SMALL",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 36.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
    "S"
@@ -2085,15 +2176,16 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:11:50-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034481434875",
   "brand": "The Quiet Life",
-  "title": "Radio Station T - MEDIUM ONLY",
+  "title": "Radio Station T - LAST ONE - MEDIUM",
   "kind": "tee",
   "type": "T Shirt",
   "price": 36.0,
@@ -2108,10 +2200,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:09:35-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9034480812283",
@@ -2131,10 +2224,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-10-14T11:07:12-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:9031351468283",
@@ -2142,8 +2236,8 @@
   "title": "Sunset T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 38.0,
-  "compareAt": null,
+  "price": 25.0,
+  "compareAt": 38.0,
   "currency": "USD",
   "sizes": [
    "S",
@@ -2155,10 +2249,11 @@
    "25FAD1",
    "25FAD1 SHORT SLEEVE T",
    "25FAD1 TSHIRT",
+   "new years sale 27",
    "TSHIRT"
   ],
   "publishedAt": "2025-10-14T11:05:27-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8784433512699",
@@ -2166,7 +2261,7 @@
   "title": "Swanski Camera T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 28.0,
+  "price": 25.0,
   "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
@@ -2181,15 +2276,16 @@
    "25SPD2 SHORT SLEEVE T",
    "25SPD2 SWANSKI COLLECTION",
    "25SPD2 TSHIRT",
+   "new years sale 27",
    "PHOTO T"
   ],
   "publishedAt": "2025-07-26T09:50:56-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8780287639803",
   "brand": "The Quiet Life",
-  "title": "Swanski Camera T",
+  "title": "Swanski Camera T - MEDIUM ONLY",
   "kind": "tee",
   "type": "T Shirt",
   "price": 28.0,
@@ -2206,18 +2302,19 @@
    "25SPD2 SHORT SLEEVE T",
    "25SPD2 SWANSKI COLLECTION",
    "25SPD2 TSHIRT",
+   "new years sale 27",
    "PHOTO T"
   ],
   "publishedAt": "2025-07-26T09:50:54-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8784460742907",
   "brand": "The Quiet Life",
-  "title": "Outdoor Division T - SMALL ONLY",
+  "title": "Outdoor Division T - LAST ONE - SMALL",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 28.0,
+  "price": 25.0,
   "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
@@ -2229,15 +2326,16 @@
    "25SPD2",
    "25SPD2 SALE",
    "25SPD2 SHORT SLEEVE T",
-   "25SPD2 TSHIRT"
+   "25SPD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2025-07-16T15:22:31-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8780379783419",
   "brand": "The Quiet Life",
-  "title": "Good Books T",
+  "title": "Good Books T - LAST ONE - XL",
   "kind": "tee",
   "type": "T Shirt",
   "price": 27.0,
@@ -2253,10 +2351,11 @@
    "25SPD1 SALE",
    "25SPD1 SHORT SLEEVE T",
    "25SPD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-04-10T16:16:20-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8780382470395",
@@ -2277,18 +2376,19 @@
    "25SPD1 SALE",
    "25SPD1 SHORT SLEEVE T",
    "25SPD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2025-04-10T16:15:32-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8781234438395",
   "brand": "The Quiet Life",
-  "title": "Sign Painter Unstructured Hat - NAVY",
+  "title": "Sign Painter Unstructured Hat - NAVY - LAST ONE",
   "kind": "other",
   "type": "",
-  "price": 32.0,
+  "price": 28.0,
   "compareAt": 40.0,
   "currency": "USD",
   "sizes": [
@@ -2301,10 +2401,11 @@
    "25SPD1 HEADWEAR",
    "25SPD1 SALE",
    "25SPD1 SNAPBACK",
-   "MIDDLE OF NOWHERE COLLECTION"
+   "MIDDLE OF NOWHERE COLLECTION",
+   "new years sale 27"
   ],
   "publishedAt": "2025-04-03T12:05:41-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8896468222203",
@@ -2325,15 +2426,16 @@
    "24FAD2",
    "24FAD2 SHORT SLEEVE T",
    "24FAD2 TSHIRT",
-   "4th Sale"
+   "4th Sale",
+   "new years sale 27"
   ],
   "publishedAt": "2024-12-09T21:23:01-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8896467042555",
   "brand": "The Quiet Life",
-  "title": "Read Books T",
+  "title": "Read Books T - XL ONLY",
   "kind": "tee",
   "type": "T Shirt",
   "price": 28.0,
@@ -2348,15 +2450,16 @@
    "24FAD2",
    "24FAD2 SHORT SLEEVE T",
    "24FAD2 TSHIRT",
-   "4th Sale"
+   "4th Sale",
+   "new years sale 27"
   ],
   "publishedAt": "2024-12-09T21:22:38-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8896462487803",
   "brand": "The Quiet Life",
-  "title": "Thank You Nature T - MEDIUM ONLY",
+  "title": "Thank You Nature T - LAST ONE - MEDIUM",
   "kind": "tee",
   "type": "T Shirt",
   "price": 28.0,
@@ -2370,15 +2473,16 @@
   "tags": [
    "24FAD2",
    "24FAD2 SHORT SLEEVE T",
-   "24FAD2 TSHIRT"
+   "24FAD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2024-12-09T21:20:22-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8896461734139",
   "brand": "The Quiet Life",
-  "title": "Thank You Nature T - MEDIUM ONLY",
+  "title": "Thank You Nature T - LAST ONE - MEDIUM",
   "kind": "tee",
   "type": "T Shirt",
   "price": 28.0,
@@ -2392,18 +2496,19 @@
   "tags": [
    "24FAD2",
    "24FAD2 SHORT SLEEVE T",
-   "24FAD2 TSHIRT"
+   "24FAD2 TSHIRT",
+   "new years sale 27"
   ],
   "publishedAt": "2024-12-09T21:20:01-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8896444039419",
   "brand": "The Quiet Life",
-  "title": "Tune In Fleece Pant",
+  "title": "Tune In Fleece Pant - LAST ONE - SMALL",
   "kind": "pants",
   "type": "Fleece",
-  "price": 70.0,
+  "price": 50.0,
   "compareAt": 90.0,
   "currency": "USD",
   "sizes": [
@@ -2416,10 +2521,11 @@
    "24FAD2 CUT N SEW",
    "24FAD2 FLEECE BOTTOM",
    "24FAD2 PANT",
-   "24FAD2CUT&SEW"
+   "24FAD2CUT&SEW",
+   "new years sale 27"
   ],
   "publishedAt": "2024-12-09T21:12:06-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8834413625595",
@@ -2440,10 +2546,11 @@
    "24FAD1 SALE",
    "24FAD1 SHORT SLEEVE T",
    "24FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2024-10-03T14:45:50-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8834411528443",
@@ -2451,7 +2558,7 @@
   "title": "In Search Of T",
   "kind": "tee",
   "type": "T Shirt",
-  "price": 28.0,
+  "price": 20.0,
   "compareAt": 36.0,
   "currency": "USD",
   "sizes": [
@@ -2465,15 +2572,16 @@
    "24FAD1 SALE",
    "24FAD1 SHORT SLEEVE T",
    "24FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2024-10-03T14:45:30-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8834392031483",
   "brand": "The Quiet Life",
-  "title": "Smell The Flowers T - MEDIUM ONLY",
+  "title": "Smell The Flowers T - LAST ONE - MEDIUM ONLY",
   "kind": "tee",
   "type": "T Shirt",
   "price": 28.0,
@@ -2489,10 +2597,11 @@
    "24FAD1 SALE",
    "24FAD1 SHORT SLEEVE T",
    "24FAD1 TSHIRT",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2024-10-03T14:44:12-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8685425426683",
@@ -2514,10 +2623,11 @@
    "24SPD2 SHORT SLEEVE T",
    "24SPD2 TSHIRTS",
    "BLACK FRIDAY 26",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2024-06-24T07:52:07-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:8362698637563",
@@ -2540,10 +2650,11 @@
    "24SPD1 TSHIRTS",
    "BLACK FRIDAY 26",
    "Jay Howell Collection",
+   "new years sale 27",
    "SHORT SLEEVE T"
   ],
   "publishedAt": "2024-04-08T17:28:29-07:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:7620384948475",
@@ -2567,7 +2678,7 @@
    "ZDSP22D1"
   ],
   "publishedAt": "2022-03-11T07:29:29-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:7480108318971",
@@ -2593,7 +2704,7 @@
    "ZDFA21D2"
   ],
   "publishedAt": "2021-12-04T08:51:56-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  },
  {
   "id": "thequietlife.com:5947172782233",
@@ -2613,6 +2724,6 @@
    "accessory"
   ],
   "publishedAt": "2020-11-21T08:48:50-08:00",
-  "checkedAt": "2026-12-31T14:30:37Z"
+  "checkedAt": "2026-12-31T23:36:43Z"
  }
 ]
