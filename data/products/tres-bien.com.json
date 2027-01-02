@@ -13,7 +13,6 @@
    "US 8",
    "US 8,5",
    "US 9",
-   "US 9,5",
    "US 10",
    "US 10,5",
    "US 11",
@@ -30,7 +29,7 @@
    "SP27"
   ],
   "publishedAt": "2026-12-01T09:41:28+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -62,7 +61,7 @@
    "SP27"
   ],
   "publishedAt": "2026-12-01T09:41:27+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -82,7 +81,6 @@
    "US 8,5",
    "US 9",
    "US 9,5",
-   "US 10",
    "US 10,5",
    "US 11",
    "US 11,5",
@@ -98,7 +96,7 @@
    "New Footwear"
   ],
   "publishedAt": "2026-11-27T10:41:35+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -134,7 +132,7 @@
    "New Footwear"
   ],
   "publishedAt": "2026-11-27T10:41:33+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -170,7 +168,7 @@
    "New Footwear"
   ],
   "publishedAt": "2026-11-27T10:41:32+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -184,21 +182,20 @@
   "compareAt": null,
   "currency": "EUR",
   "sizes": [
-   "2",
-   "3"
+   "2"
   ],
   "url": "https://tres-bien.com/products/public-release-feeling-x-nonnative-gore-tex-3l-hooded-jacket-black-nn-j4952",
   "image": "https://cdn.shopify.com/s/files/1/0686/0570/6472/files/Nonnative-Feeling_261120_001.jpg?v=1795186353",
   "tags": [
-   "Countdown",
    "Full Price",
    "In Stock",
+   "Last Chance",
    "New Clothing",
    "Souvenir",
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:27:33+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -228,7 +225,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:26:41+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -258,7 +255,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:25:44+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -288,35 +285,7 @@
    "WI26"
   ],
   "publishedAt": "2026-11-20T16:24:51+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
-  "store": "Très Bien",
-  "region": "EU"
- },
- {
-  "id": "tres-bien.com:15456717078760",
-  "brand": "nonnative",
-  "title": "Public Release / feeling x nonnative DJ Shoulder Bag Black",
-  "kind": "other",
-  "type": "Bags",
-  "price": 3500.0,
-  "compareAt": null,
-  "currency": "EUR",
-  "sizes": [
-   "One size"
-  ],
-  "url": "https://tres-bien.com/products/public-release-feeling-x-nonnative-dj-shoulder-bag-black-nn-bg4952",
-  "image": "https://cdn.shopify.com/s/files/1/0686/0570/6472/files/Nonnative-Feeling_261120_031.jpg?v=1795184494",
-  "tags": [
-   "Check Margin",
-   "Full Price",
-   "In Stock",
-   "Last Chance",
-   "New Accessories",
-   "Souvenir",
-   "WI26"
-  ],
-  "publishedAt": "2026-11-20T16:24:50+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -346,7 +315,7 @@
    "Sale"
   ],
   "publishedAt": "2026-11-18T11:54:19+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -376,7 +345,7 @@
    "Sale"
   ],
   "publishedAt": "2026-11-18T11:53:34+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -407,7 +376,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-09T08:57:58+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -436,7 +405,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:30:06+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -465,7 +434,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:05+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -495,7 +464,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:03+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -526,7 +495,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-11-06T11:30:02+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -555,7 +524,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:29:59+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -591,7 +560,7 @@
    "SP27"
   ],
   "publishedAt": "2026-11-06T11:29:57+01:00",
-  "checkedAt": "2027-01-01T20:03:54Z",
+  "checkedAt": "2027-01-02T06:15:45Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -624,7 +593,7 @@
    "SU26"
   ],
   "publishedAt": "2026-05-13T10:07:27+02:00",
-  "checkedAt": "2027-01-01T20:03:56Z",
+  "checkedAt": "2027-01-02T06:15:47Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -654,7 +623,7 @@
    "SU26"
   ],
   "publishedAt": "2026-05-13T10:07:23+02:00",
-  "checkedAt": "2027-01-01T20:03:56Z",
+  "checkedAt": "2027-01-02T06:15:47Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -686,7 +655,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-03-27T14:09:55+01:00",
-  "checkedAt": "2027-01-01T20:03:58Z",
+  "checkedAt": "2027-01-02T06:15:48Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -718,7 +687,7 @@
    "Tops & Knitwear"
   ],
   "publishedAt": "2026-03-27T14:09:51+01:00",
-  "checkedAt": "2027-01-01T20:03:58Z",
+  "checkedAt": "2027-01-02T06:15:48Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -750,7 +719,7 @@
    "Summer Sale 2026"
   ],
   "publishedAt": "2026-03-27T14:06:13+01:00",
-  "checkedAt": "2027-01-01T20:03:58Z",
+  "checkedAt": "2027-01-02T06:15:48Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -783,7 +752,7 @@
    "Summer Sale 2026"
   ],
   "publishedAt": "2026-03-17T10:30:53+01:00",
-  "checkedAt": "2027-01-01T20:03:58Z",
+  "checkedAt": "2027-01-02T06:15:48Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -813,7 +782,7 @@
    "SU25"
   ],
   "publishedAt": "2026-01-21T09:55:57+01:00",
-  "checkedAt": "2027-01-01T20:04:00Z",
+  "checkedAt": "2027-01-02T06:15:49Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -845,7 +814,7 @@
    "WI25"
   ],
   "publishedAt": "2025-12-01T11:53:40+01:00",
-  "checkedAt": "2027-01-01T20:04:00Z",
+  "checkedAt": "2027-01-02T06:15:49Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -874,7 +843,7 @@
    "SU25"
   ],
   "publishedAt": "2025-03-05T13:25:34+01:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -903,7 +872,7 @@
    "Sale"
   ],
   "publishedAt": "2025-01-16T11:29:18+01:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -931,7 +900,7 @@
    "Sale"
   ],
   "publishedAt": "2025-01-16T11:28:30+01:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -961,7 +930,7 @@
    "Sale"
   ],
   "publishedAt": "2024-06-10T19:04:32+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -991,7 +960,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:31+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1022,34 +991,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:31+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
-  "store": "Très Bien",
-  "region": "EU"
- },
- {
-  "id": "tres-bien.com:8824931778792",
-  "brand": "Comme des Garçons",
-  "title": "Comme des Garçons Wallet SA5100 Super Fluo Blue / Green",
-  "kind": "other",
-  "type": "Wallets",
-  "price": 950.0,
-  "compareAt": null,
-  "currency": "EUR",
-  "sizes": [
-   "One size"
-  ],
-  "url": "https://tres-bien.com/products/comme-des-garcons-wallet-sa5100-super-fluo-blue-green",
-  "image": "https://cdn.shopify.com/s/files/1/0686/0570/6472/files/cdg-wallets_180409_001_4_1.jpg?v=1750668811",
-  "tags": [
-   "COVR",
-   "Full Price",
-   "In Stock",
-   "Last Chance",
-   "Selected Products",
-   "Slow Mover"
-  ],
-  "publishedAt": "2024-06-10T19:04:10+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1075,7 +1017,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:10+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1102,7 +1044,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:08+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1129,7 +1071,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:08+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1156,7 +1098,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:07+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1183,7 +1125,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:07+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1209,7 +1151,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:06+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1236,7 +1178,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1263,7 +1205,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1290,7 +1232,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:04+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1317,7 +1259,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:03+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1345,7 +1287,7 @@
    "sold-in-last-30-days"
   ],
   "publishedAt": "2024-06-10T19:04:02+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1371,7 +1313,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:02+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1397,7 +1339,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:01+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1423,7 +1365,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:01+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  },
@@ -1449,7 +1391,7 @@
    "Slow Mover"
   ],
   "publishedAt": "2024-06-10T19:04:00+02:00",
-  "checkedAt": "2027-01-01T20:04:06Z",
+  "checkedAt": "2027-01-02T06:15:54Z",
   "store": "Très Bien",
   "region": "EU"
  }

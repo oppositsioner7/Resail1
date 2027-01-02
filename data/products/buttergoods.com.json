@@ -1,5 +1,163 @@
 [
  {
+  "id": "buttergoods.com:7422067048546",
+  "brand": "Butter Goods",
+  "title": "Melt Pullover Hood, Navy",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 89.0,
+  "compareAt": 129.95,
+  "currency": "AUD",
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "url": "https://buttergoods.com/products/melt-pullover-hood-navy",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/MeltPulloverHoodNavy1_2b51bf01-1ac8-4713-9a03-18c69c425e9d.jpg?v=1760056636",
+  "tags": [
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:50+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7422066360418",
+  "brand": "Butter Goods",
+  "title": "Steppin' Logo Tee, Black",
+  "kind": "tee",
+  "type": "T-Shirts",
+  "price": 45.0,
+  "compareAt": 59.95,
+  "currency": "AUD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://buttergoods.com/products/steppin-logo-tee-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/Steppin_LogoTeeBlack1_2e7d0f5a-8cc3-4803-aa9d-da9350659029.jpg?v=1760056547",
+  "tags": [
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:50+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7422069244002",
+  "brand": "Butter Goods",
+  "title": "Offside Jacket, Navy",
+  "kind": "jacket",
+  "type": "Jackets",
+  "price": 159.0,
+  "compareAt": 209.95,
+  "currency": "AUD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://buttergoods.com/products/offside-jacket-navy",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/OffsideJacketNavy1_638e06ee-456a-461d-909a-1bf691f7d9a8.jpg?v=1760057186",
+  "tags": [
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:48+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7422067572834",
+  "brand": "Butter Goods",
+  "title": "Basic Pullover Hood, Washed Steel",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 99.0,
+  "compareAt": 159.95,
+  "currency": "AUD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://buttergoods.com/products/basic-pullover-hood-washed-steel",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/BasicPulloverHoodWashedSteel1_b82c1499-b635-40fc-86f2-f56309e7f075.jpg?v=1760056713",
+  "tags": [
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:48+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7422067474530",
+  "brand": "Butter Goods",
+  "title": "Textured Logo Pullover Hood, Black",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 99.0,
+  "compareAt": 159.95,
+  "currency": "AUD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://buttergoods.com/products/textured-logo-pullover-hood-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/TexturedLogoPulloverHoodBlack1_44124483-8ffe-4124-bb23-4156fc9d4f86.jpg?v=1760056690",
+  "tags": [
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:48+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7422070095970",
+  "brand": "Butter Goods",
+  "title": "Blotch Fleece Pants, Washed Black",
+  "kind": "pants",
+  "type": "Pants",
+  "price": 99.0,
+  "compareAt": 159.95,
+  "currency": "AUD",
+  "sizes": [
+   "S"
+  ],
+  "url": "https://buttergoods.com/products/blotch-fleece-pants-washed-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/BlotchFleecePantsWashedBlack1_d35881c8-df27-4ef2-9a67-48d26dafda48.jpg?v=1760057474",
+  "tags": [
+   "bottoms-group",
+   "Q425-D1",
+   "sale"
+  ],
+  "publishedAt": "2026-12-22T12:30:46+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:7448702812258",
+  "brand": "Butter Goods",
+  "title": "Garage Zip-Thru Hood, Faded Navy",
+  "kind": "other",
+  "type": "Zip-Thru Hoods",
+  "price": 115.0,
+  "compareAt": 189.95,
+  "currency": "AUD",
+  "sizes": [
+   "M",
+   "XL"
+  ],
+  "url": "https://buttergoods.com/products/garage-zip-thru-hood-faded-navy-q425-d2",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/GarageZip-ThruHoodFadedNavy1.jpg?v=1762147584",
+  "tags": [
+   "Q425-D2",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-22T12:30:44+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
   "id": "buttergoods.com:10375887945826",
   "brand": "Butter Goods",
   "title": "Better Together Stripe Shirt, Light Blue",
@@ -25,7 +183,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:11+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888109666",
@@ -48,7 +206,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:09+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888044130",
@@ -71,7 +229,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:09+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888306274",
@@ -94,7 +252,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:08+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375887978594",
@@ -122,7 +280,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:08+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888273506",
@@ -148,7 +306,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:07+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888207970",
@@ -176,7 +334,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:07+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888601186",
@@ -202,7 +360,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:06+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888371810",
@@ -229,7 +387,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:06+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888437346",
@@ -252,7 +410,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:05+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888535650",
@@ -275,7 +433,7 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:04+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888470114",
@@ -303,7 +461,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:04+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888633954",
@@ -327,7 +485,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:03+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888765026",
@@ -353,7 +511,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-11T13:55:02+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:10375888699490",
@@ -376,7 +534,30 @@
    "SLINKY"
   ],
   "publishedAt": "2026-12-11T13:55:02+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
+ },
+ {
+  "id": "buttergoods.com:6974849581154",
+  "brand": "Butter Goods",
+  "title": "Baggy Denim Jeans, Washed Indigo",
+  "kind": "pants",
+  "type": "Denim Jeans",
+  "price": 69.0,
+  "compareAt": 149.95,
+  "currency": "AUD",
+  "sizes": [
+   "30\""
+  ],
+  "url": "https://buttergoods.com/products/baggy-denim-jeans-washed-indigo-5",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/products/BaggyDenimJeansWashedIndigo1_e68fd3da-8c19-48f8-bd14-897eb34a2623.jpg?v=1705634768",
+  "tags": [
+   "bottoms-group",
+   "DEADSTOCK",
+   "Q124",
+   "sale"
+  ],
+  "publishedAt": "2026-12-10T12:44:30+08:00",
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:7194043875426",
@@ -399,7 +580,7 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:44:23+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:7252689518690",
@@ -422,7 +603,7 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:44:10+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:7285967028322",
@@ -445,7 +626,7 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:43:38+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:7285970403426",
@@ -471,7 +652,7 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:43:30+08:00",
-  "checkedAt": "2027-01-01T19:56:55Z"
+  "checkedAt": "2027-01-02T06:09:11Z"
  },
  {
   "id": "buttergoods.com:7333355651170",
@@ -495,7 +676,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-10T12:43:09+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7346400854114",
@@ -518,7 +699,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-10T12:43:07+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7346400657506",
@@ -542,7 +723,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-10T12:43:07+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7346408030306",
@@ -564,7 +745,7 @@
    "SALE"
   ],
   "publishedAt": "2026-12-10T12:42:46+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7346409144418",
@@ -588,7 +769,7 @@
    "SALE"
   ],
   "publishedAt": "2026-12-10T12:42:41+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7346409603170",
@@ -612,7 +793,30 @@
    "SALE"
   ],
   "publishedAt": "2026-12-10T12:42:40+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7394606645346",
+  "brand": "Butter Goods",
+  "title": "Santosuosso Denim Jeans, Cordura Denim",
+  "kind": "pants",
+  "type": "Denim Jeans",
+  "price": 69.0,
+  "compareAt": 179.95,
+  "currency": "AUD",
+  "sizes": [
+   "30\""
+  ],
+  "url": "https://buttergoods.com/products/santosuosso-denim-jeans-cordura-denim",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/SantosuossoDenimPantsCorduraDenimJeans1.jpg?v=1754889261",
+  "tags": [
+   "bottoms-group",
+   "DEADSTOCK",
+   "Q325",
+   "sale"
+  ],
+  "publishedAt": "2026-12-10T12:42:07+08:00",
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7394607333474",
@@ -635,7 +839,104 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:42:04+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7422066819170",
+  "brand": "Butter Goods",
+  "title": "Steppin' Logo Pullover Hood, Black",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 79.0,
+  "compareAt": 129.95,
+  "currency": "AUD",
+  "sizes": [
+   "S",
+   "L"
+  ],
+  "url": "https://buttergoods.com/products/steppin-logo-pullover-hood-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/SteppinPulloverHoodBlack1_8089e533-5044-4af1-9906-ca3a713ed522.jpg?v=1760056625",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:43+08:00",
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7422067212386",
+  "brand": "Butter Goods",
+  "title": "Character Pullover Hood, Black",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 79.0,
+  "compareAt": 129.95,
+  "currency": "AUD",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "url": "https://buttergoods.com/products/character-pullover-hood-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/CharacterPulloverHoodBlack1_540f58d2-38e9-41ff-b642-169bd870a41c.jpg?v=1760056652",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:42+08:00",
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7422067114082",
+  "brand": "Butter Goods",
+  "title": "Melt Pullover Hood, Black",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 79.0,
+  "compareAt": 129.95,
+  "currency": "AUD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://buttergoods.com/products/melt-pullover-hood-black",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/MeltPulloverHoodBlack1_0b590cab-2381-4c03-9294-14366ca0a14f.jpg?v=1760056638",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:42+08:00",
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7422066851938",
+  "brand": "Butter Goods",
+  "title": "Steppin' Logo Pullover Hood, Ash",
+  "kind": "other",
+  "type": "Pullover Hoods",
+  "price": 79.0,
+  "compareAt": 129.95,
+  "currency": "AUD",
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "url": "https://buttergoods.com/products/steppin-logo-pullover-hood-ash",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/SteppinLogoPulloverHoodAsh1_f0cf8320-8b75-45b5-aa43-8e924c6148d3.jpg?v=1760056619",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D1",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:42+08:00",
+  "checkedAt": "2027-01-02T06:09:12Z"
  },
  {
   "id": "buttergoods.com:7422069342306",
@@ -658,7 +959,30 @@
    "tops-group"
   ],
   "publishedAt": "2026-12-10T12:41:40+08:00",
-  "checkedAt": "2027-01-01T19:56:57Z"
+  "checkedAt": "2027-01-02T06:09:12Z"
+ },
+ {
+  "id": "buttergoods.com:7448701763682",
+  "brand": "Butter Goods",
+  "title": "Newcomer Tee, Ash",
+  "kind": "tee",
+  "type": "T-Shirts",
+  "price": 45.0,
+  "compareAt": 59.95,
+  "currency": "AUD",
+  "sizes": [
+   "M"
+  ],
+  "url": "https://buttergoods.com/products/newcomer-tee-ash-q425-d2",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/NewcomerTeeAsh1.jpg?v=1762147559",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D2",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:30+08:00",
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7448702386274",
@@ -680,7 +1004,54 @@
    "sale"
   ],
   "publishedAt": "2026-12-10T12:41:28+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
+ },
+ {
+  "id": "buttergoods.com:7448704614498",
+  "brand": "Butter Goods",
+  "title": "Trim Denim Jeans, Sunfade Blue",
+  "kind": "pants",
+  "type": "Denim Jeans",
+  "price": 69.0,
+  "compareAt": 159.95,
+  "currency": "AUD",
+  "sizes": [
+   "32",
+   "36"
+  ],
+  "url": "https://buttergoods.com/products/trim-denim-jeans-sunfade-blue-q425-d2",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/TrimDenimJeansSunfadeBlue1.png?v=1776844422",
+  "tags": [
+   "bottoms-group",
+   "DEADSTOCK",
+   "Q425-D2",
+   "sale"
+  ],
+  "publishedAt": "2026-12-10T12:41:24+08:00",
+  "checkedAt": "2027-01-02T06:09:13Z"
+ },
+ {
+  "id": "buttergoods.com:7448705073250",
+  "brand": "Butter Goods",
+  "title": "Together Tee, White",
+  "kind": "tee",
+  "type": "T-Shirts",
+  "price": 39.0,
+  "compareAt": 59.95,
+  "currency": "AUD",
+  "sizes": [
+   "XL"
+  ],
+  "url": "https://buttergoods.com/products/together-tee-white-q425-d2",
+  "image": "https://cdn.shopify.com/s/files/1/1428/9764/files/TogetherTeeWhite1.jpg?v=1762147637",
+  "tags": [
+   "DEADSTOCK",
+   "Q425-D2",
+   "sale",
+   "tops-group"
+  ],
+  "publishedAt": "2026-12-10T12:41:22+08:00",
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759646687330",
@@ -700,7 +1071,7 @@
    "Q326"
   ],
   "publishedAt": "2026-12-08T14:29:07+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341296226",
@@ -723,7 +1094,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:17+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7461730254946",
@@ -749,7 +1120,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:17+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341099618",
@@ -775,7 +1146,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340247650",
@@ -801,7 +1172,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:15+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374338936930",
@@ -828,7 +1199,7 @@
    "sale"
   ],
   "publishedAt": "2026-11-25T14:55:15+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340804706",
@@ -855,7 +1226,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:14+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340968546",
@@ -882,7 +1253,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:13+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7422066032738",
@@ -907,7 +1278,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:13+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341394530",
@@ -933,7 +1304,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:12+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340018274",
@@ -959,7 +1330,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:12+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341165154",
@@ -984,7 +1355,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:11+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340411490",
@@ -1010,7 +1381,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:11+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340575330",
@@ -1037,7 +1408,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:10+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374338871394",
@@ -1064,7 +1435,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:10+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374339264610",
@@ -1087,7 +1458,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:09+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759643082850",
@@ -1114,7 +1485,7 @@
    "Q326"
   ],
   "publishedAt": "2026-11-25T14:55:09+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374339395682",
@@ -1141,7 +1512,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:08+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374339330146",
@@ -1169,7 +1540,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:08+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340116578",
@@ -1195,7 +1566,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:07+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374339526754",
@@ -1222,7 +1593,7 @@
    "BUTTER GOODS"
   ],
   "publishedAt": "2026-11-25T14:55:07+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340509794",
@@ -1249,7 +1620,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:06+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340182114",
@@ -1276,7 +1647,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:06+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341230690",
@@ -1302,7 +1673,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:05+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374341460066",
@@ -1328,7 +1699,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:04+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374340640866",
@@ -1355,7 +1726,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:03+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10374339035234",
@@ -1367,7 +1738,6 @@
   "compareAt": 159.95,
   "currency": "AUD",
   "sizes": [
-   "L",
    "XL"
   ],
   "url": "https://buttergoods.com/products/jive-stripe-knit-sweater-chocolate",
@@ -1380,7 +1750,7 @@
    "tops-group"
   ],
   "publishedAt": "2026-11-25T14:55:03+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7284820607074",
@@ -1403,7 +1773,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:44+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7284820181090",
@@ -1426,7 +1796,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:44+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7284820476002",
@@ -1449,7 +1819,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:43+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7507088506978",
@@ -1470,7 +1840,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:42+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7507088474210",
@@ -1491,7 +1861,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:41+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7422072356962",
@@ -1513,7 +1883,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:40+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7507089096802",
@@ -1535,7 +1905,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:39+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7507088736354",
@@ -1558,7 +1928,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:39+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7620052320354",
@@ -1580,7 +1950,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:38+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7507088703586",
@@ -1603,7 +1973,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:38+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759639576674",
@@ -1624,7 +1994,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:37+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7620052222050",
@@ -1646,7 +2016,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:37+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759647080546",
@@ -1667,7 +2037,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:36+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7620052254818",
@@ -1689,7 +2059,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:36+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7802421543010",
@@ -1717,7 +2087,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:35+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759639707746",
@@ -1739,7 +2109,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:35+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7759639740514",
@@ -1760,7 +2130,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:34+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7499429937250",
@@ -1785,7 +2155,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:34+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:7461731270754",
@@ -1811,7 +2181,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:33+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:6974819991650",
@@ -1833,7 +2203,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:33+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356365754466",
@@ -1856,7 +2226,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:32+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356365918306",
@@ -1881,7 +2251,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:31+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356365820002",
@@ -1903,7 +2273,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:31+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366016610",
@@ -1927,7 +2297,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:30+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356365787234",
@@ -1954,7 +2324,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:30+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366082146",
@@ -1980,7 +2350,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:29+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356365951074",
@@ -2004,7 +2374,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:29+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366114914",
@@ -2030,7 +2400,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:28+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366180450",
@@ -2056,7 +2426,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:27+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366147682",
@@ -2082,7 +2452,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:27+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366344290",
@@ -2104,7 +2474,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:26+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366213218",
@@ -2129,7 +2499,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:26+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366377058",
@@ -2154,7 +2524,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:25+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366245986",
@@ -2181,7 +2551,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:25+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366442594",
@@ -2206,7 +2576,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:24+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366573666",
@@ -2231,7 +2601,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:23+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366475362",
@@ -2258,7 +2628,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:23+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366409826",
@@ -2280,7 +2650,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:23+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366606434",
@@ -2303,7 +2673,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:22+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366704738",
@@ -2326,7 +2696,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:21+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366770274",
@@ -2348,7 +2718,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:20+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366803042",
@@ -2370,7 +2740,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:19+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366737506",
@@ -2393,7 +2763,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:19+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366934114",
@@ -2417,7 +2787,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:18+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366868578",
@@ -2443,7 +2813,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:18+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366966882",
@@ -2467,7 +2837,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:17+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367032418",
@@ -2489,7 +2859,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356366901346",
@@ -2513,7 +2883,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367065186",
@@ -2540,7 +2910,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:15+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367130722",
@@ -2566,7 +2936,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:14+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367097954",
@@ -2588,7 +2958,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:14+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367261794",
@@ -2614,7 +2984,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:12+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367327330",
@@ -2641,7 +3011,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:11+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367556706",
@@ -2665,7 +3035,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:10+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367458402",
@@ -2692,7 +3062,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:08+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367720546",
@@ -2716,7 +3086,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:07+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367622242",
@@ -2743,7 +3113,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:07+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367753314",
@@ -2765,7 +3135,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:06+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367851618",
@@ -2790,7 +3160,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:05+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367949922",
@@ -2815,7 +3185,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:04+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367786082",
@@ -2838,7 +3208,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:04+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367982690",
@@ -2860,7 +3230,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:03+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367917154",
@@ -2887,7 +3257,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:03+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368080994",
@@ -2909,7 +3279,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:02+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356367884386",
@@ -2931,7 +3301,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:02+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368113762",
@@ -2956,7 +3326,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:01+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368048226",
@@ -2979,7 +3349,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:01+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368146530",
@@ -3003,7 +3373,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:00+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368015458",
@@ -3027,7 +3397,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:56:00+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368244834",
@@ -3050,7 +3420,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:59+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368212066",
@@ -3075,7 +3445,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:59+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368343138",
@@ -3100,7 +3470,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:55+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368310370",
@@ -3123,7 +3493,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:54+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368408674",
@@ -3147,7 +3517,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:53+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368539746",
@@ -3169,7 +3539,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:52+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368572514",
@@ -3192,7 +3562,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:51+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368506978",
@@ -3220,7 +3590,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:50+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368474210",
@@ -3242,7 +3612,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:50+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368736354",
@@ -3268,7 +3638,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:49+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368670818",
@@ -3294,7 +3664,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:48+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368638050",
@@ -3321,7 +3691,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:47+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368834658",
@@ -3343,7 +3713,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:46+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368867426",
@@ -3368,7 +3738,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:45+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368932962",
@@ -3394,7 +3764,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:44+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368801890",
@@ -3421,7 +3791,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:44+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369031266",
@@ -3448,7 +3818,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:43+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356368965730",
@@ -3474,7 +3844,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:43+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369162338",
@@ -3497,7 +3867,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:42+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369064034",
@@ -3523,7 +3893,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:42+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369096802",
@@ -3546,7 +3916,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:41+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369293410",
@@ -3573,7 +3943,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:40+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369195106",
@@ -3596,7 +3966,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:40+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369227874",
@@ -3618,7 +3988,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:39+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369326178",
@@ -3646,7 +4016,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:38+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369260642",
@@ -3670,7 +4040,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:38+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369424482",
@@ -3692,7 +4062,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:37+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369358946",
@@ -3717,7 +4087,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:37+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369457250",
@@ -3740,7 +4110,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:36+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369391714",
@@ -3766,7 +4136,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:36+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369588322",
@@ -3788,7 +4158,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:35+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369490018",
@@ -3813,7 +4183,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:35+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369555554",
@@ -3838,7 +4208,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:34+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369522786",
@@ -3865,7 +4235,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:34+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369686626",
@@ -3887,7 +4257,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:33+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369621090",
@@ -3909,7 +4279,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:33+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369719394",
@@ -3931,7 +4301,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:32+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369653858",
@@ -3955,7 +4325,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:32+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369850466",
@@ -3981,7 +4351,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:31+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369752162",
@@ -4006,7 +4376,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:31+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356369916002",
@@ -4030,7 +4400,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:30+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370014306",
@@ -4056,7 +4426,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:29+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370079842",
@@ -4080,7 +4450,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:28+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370407522",
@@ -4102,7 +4472,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:27+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370309218",
@@ -4124,7 +4494,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:27+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370538594",
@@ -4149,7 +4519,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:26+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370473058",
@@ -4171,7 +4541,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:26+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370636898",
@@ -4197,7 +4567,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:24+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370604130",
@@ -4219,7 +4589,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:24+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370833506",
@@ -4242,7 +4612,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:23+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370767970",
@@ -4266,7 +4636,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:23+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370800738",
@@ -4290,7 +4660,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:22+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370702434",
@@ -4312,7 +4682,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:22+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370997346",
@@ -4335,7 +4705,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:21+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370964578",
@@ -4357,7 +4727,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:20+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371030114",
@@ -4380,7 +4750,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:19+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356370931810",
@@ -4406,7 +4776,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:19+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371128418",
@@ -4428,7 +4798,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:18+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371095650",
@@ -4454,7 +4824,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:18+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371193954",
@@ -4480,7 +4850,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:17+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371062882",
@@ -4502,7 +4872,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:17+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371259490",
@@ -4526,7 +4896,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371226722",
@@ -4548,7 +4918,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371161186",
@@ -4573,7 +4943,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:16+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371390562",
@@ -4598,7 +4968,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:15+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371292258",
@@ -4620,7 +4990,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:15+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371357794",
@@ -4646,7 +5016,7 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:14+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  },
  {
   "id": "buttergoods.com:10356371325026",
@@ -4671,6 +5041,6 @@
    "Q426D2"
   ],
   "publishedAt": "2026-11-12T13:55:14+08:00",
-  "checkedAt": "2027-01-01T19:56:58Z"
+  "checkedAt": "2027-01-02T06:09:13Z"
  }
 ]
